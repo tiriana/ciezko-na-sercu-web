@@ -4,1042 +4,4937 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 115751168,
-  "fileMtimeMs": 1789150459742.9082,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
       "start": 0,
-      "end": 30.43
+      "end": 5
     },
     {
       "index": 1,
-      "start": 68.96,
-      "end": 131.26
+      "start": 9,
+      "end": 12.08
     },
     {
       "index": 2,
-      "start": 316.32,
-      "end": 470.88
+      "start": 16.32,
+      "end": 24.52
     },
     {
       "index": 3,
-      "start": 848.07,
-      "end": 954.52
+      "start": 317.66,
+      "end": 469.32
     },
     {
       "index": 4,
-      "start": 1177.83,
-      "end": 1275.9
+      "start": 849.28,
+      "end": 915.32
     },
     {
       "index": 5,
-      "start": 1521.12,
-      "end": 1642.91
+      "start": 937.98,
+      "end": 939.82
     },
     {
       "index": 6,
-      "start": 1660.23,
-      "end": 1680.06
+      "start": 1178.78,
+      "end": 1274.4
     },
     {
       "index": 7,
-      "start": 1834.69,
-      "end": 1938.59
+      "start": 1522.01,
+      "end": 1640.71
     },
     {
       "index": 8,
-      "start": 2132.77,
-      "end": 2247.52
+      "start": 1835.61,
+      "end": 1936.23
     },
     {
       "index": 9,
-      "start": 2485.38,
-      "end": 2677.21
+      "start": 2133.69,
+      "end": 2241.03
     },
     {
       "index": 10,
-      "start": 2694.95,
-      "end": 2698.4
+      "start": 2486.3,
+      "end": 2675.94
     },
     {
       "index": 11,
-      "start": 2992.29,
-      "end": 3243.13
+      "start": 2695.45,
+      "end": 2697.03
     },
     {
       "index": 12,
-      "start": 3832.96,
-      "end": 3910.62
+      "start": 2993.66,
+      "end": 3241.28
     },
     {
       "index": 13,
-      "start": 4598.85,
-      "end": 4687.26
+      "start": 3853.53,
+      "end": 3908.81
     },
     {
       "index": 14,
-      "start": 4927.94,
-      "end": 5023.16
+      "start": 4600.12,
+      "end": 4684.32
     },
     {
       "index": 15,
-      "start": 5358.79,
-      "end": 5578.36
+      "start": 4930.14,
+      "end": 5015.56
     },
     {
       "index": 16,
-      "start": 6281.7,
-      "end": 6408.57
+      "start": 5360.22,
+      "end": 5576.48
     },
     {
       "index": 17,
-      "start": 6764.52,
-      "end": 6837.53
+      "start": 6283.26,
+      "end": 6407.46
+    },
+    {
+      "index": 18,
+      "start": 6765.88,
+      "end": 6834.04
     }
   ],
   "segments": [
     {
       "start": 0,
-      "end": 4.34,
-      "text": "Trójka. Program trzeci Polskiego Radia."
+      "end": 2,
+      "text": "Trójka."
     },
     {
-      "start": 9.16,
-      "end": 11.1,
+      "start": 2,
+      "end": 4.42,
+      "text": "Program Trzeci Polskiego"
+    },
+    {
+      "start": 4.42,
+      "end": 5,
+      "text": "Radia."
+    },
+    {
+      "start": 9,
+      "end": 12.08,
       "text": "Ciężko na sercu."
     },
     {
-      "start": 30,
-      "end": 30.44,
-      "text": "KONIEC!"
+      "start": 16.32,
+      "end": 17.47,
+      "text": "Like, yeah, you"
     },
     {
-      "start": 68.96,
-      "end": 98.94,
-      "text": "Dziękuje za oglądanie."
+      "start": 17.47,
+      "end": 17.88,
+      "text": "right."
     },
     {
-      "start": 98.96,
-      "end": 128.94,
-      "text": "Dziękuje za oglądanie."
+      "start": 18.42,
+      "end": 19.27,
+      "text": "We got some cool"
     },
     {
-      "start": 128.96,
-      "end": 131.26,
-      "text": "Zdjęcia i montaż"
+      "start": 19.27,
+      "end": 20.63,
+      "text": "cats tonight down"
     },
     {
-      "start": 317.16,
-      "end": 324.8,
-      "text": "Zespół Down upewniał się, czy będziecie we właściwym miejscu i we właściwym czasie."
+      "start": 20.63,
+      "end": 21.42,
+      "text": "from New Orleans."
     },
     {
-      "start": 325.44,
+      "start": 21.8,
+      "end": 22.37,
+      "text": "They're going to"
+    },
+    {
+      "start": 22.37,
+      "end": 23.21,
+      "text": "take you on a trip,"
+    },
+    {
+      "start": 23.21,
+      "end": 23.7,
+      "text": "baby."
+    },
+    {
+      "start": 24.12,
+      "end": 24.52,
+      "text": "Ow!"
+    },
+    {
+      "start": 317.66,
+      "end": 319.05,
+      "text": "Zespół Down upewniał"
+    },
+    {
+      "start": 319.05,
+      "end": 320.63,
+      "text": "się, czy będziecie"
+    },
+    {
+      "start": 320.63,
+      "end": 322.45,
+      "text": "we właściwym miejscu"
+    },
+    {
+      "start": 322.45,
+      "end": 323.71,
+      "text": "i we właściwym"
+    },
+    {
+      "start": 323.71,
+      "end": 324.78,
+      "text": "czasie."
+    },
+    {
+      "start": 324.78,
+      "end": 325.9,
+      "text": "A to oznacza, że"
+    },
+    {
+      "start": 325.9,
+      "end": 327.13,
+      "text": "dziś podpowiadał"
+    },
+    {
+      "start": 327.13,
+      "end": 329.24,
+      "text": "wam będę, jakie koncerty"
+    },
+    {
+      "start": 329.24,
+      "end": 330.72,
+      "text": "i festiwale warto"
+    },
+    {
+      "start": 330.72,
       "end": 332.76,
-      "text": "A to oznacza, że dziś podpowiadał Wam będę, jakie koncerty i festiwale warto odwiedzić w czerwcu."
+      "text": "odwiedzić w czerwcu."
     },
     {
-      "start": 333.36,
-      "end": 341.18,
-      "text": "Słuchacie ciężko na sercu, mówi do Was Jarek Szubrycht, audycję wydaje Mariusz Owczarek."
+      "start": 333.38,
+      "end": 334.57,
+      "text": "Słuchacie ciężko na"
     },
     {
-      "start": 341.42,
+      "start": 334.57,
+      "end": 336.19,
+      "text": "sercu, mówi do was"
+    },
+    {
+      "start": 336.19,
+      "end": 337.83,
+      "text": "Jarek Szubrycht,"
+    },
+    {
+      "start": 337.83,
+      "end": 340.08,
+      "text": "audycję wydaje Mariusz"
+    },
+    {
+      "start": 340.08,
+      "end": 341.2,
+      "text": "Owczarek."
+    },
+    {
+      "start": 342.02,
+      "end": 343.8,
+      "text": "Down wystąpi w Gdańsku"
+    },
+    {
+      "start": 343.8,
+      "end": 345.59,
+      "text": "na Mystic Festiwalu,"
+    },
+    {
+      "start": 345.59,
+      "end": 347.14,
+      "text": "który zaczyna się w"
+    },
+    {
+      "start": 347.14,
+      "end": 348.71,
+      "text": "środę, a więc już"
+    },
+    {
+      "start": 348.71,
       "end": 350.22,
-      "text": "Down wystąpi w Gdańsku na Mystic Festiwalu, który zaczyna się w środę, a więc już za kilka godzin."
+      "text": "za kilka godzin."
     },
     {
-      "start": 350.84,
-      "end": 362.54,
-      "text": "Ja już jestem w Gdańsku i wraz z doborową ekipą przyjaciół z całej Polski przygotowuje dla chętnych to piękne wydarzenie."
+      "start": 350.34,
+      "end": 352.4,
+      "text": "Ja już jestem w Gdańsku"
     },
     {
-      "start": 362.88,
-      "end": 370.54,
-      "text": "Długo opowiadam o nim nie będę, bo kto miał być ten już w Gdańsku jest lub do niego zmierza."
+      "start": 352.4,
+      "end": 354.03,
+      "text": "i wraz z doborową"
     },
     {
-      "start": 371.42,
-      "end": 379.54,
-      "text": "Ale warto wiedzieć, że to niezmiennie największy festiwal z ciężarami w Polsce i że w tym roku będzie komplet widzów."
+      "start": 354.03,
+      "end": 355.87,
+      "text": "ekipą przyjaciół z"
+    },
+    {
+      "start": 355.87,
+      "end": 357.16,
+      "text": "całej Polski"
+    },
+    {
+      "start": 357.16,
+      "end": 359.85,
+      "text": "przygotowuje dla chętnych"
+    },
+    {
+      "start": 359.85,
+      "end": 362.56,
+      "text": "to piękne wydarzenie."
+    },
+    {
+      "start": 363.36,
+      "end": 364.21,
+      "text": "Długo opowiadam o"
+    },
+    {
+      "start": 364.21,
+      "end": 365.75,
+      "text": "nim nie będę, bo"
+    },
+    {
+      "start": 365.75,
+      "end": 367.18,
+      "text": "kto miał być ten"
+    },
+    {
+      "start": 367.18,
+      "end": 368.83,
+      "text": "już w Gdańsku jest"
+    },
+    {
+      "start": 368.83,
+      "end": 371.1,
+      "text": "lub do niego zmierza."
+    },
+    {
+      "start": 371.1,
+      "end": 372.68,
+      "text": "Ale warto wiedzieć,"
+    },
+    {
+      "start": 372.68,
+      "end": 373.97,
+      "text": "że to niezmiennie"
+    },
+    {
+      "start": 373.97,
+      "end": 375.56,
+      "text": "największy festiwal"
+    },
+    {
+      "start": 375.56,
+      "end": 376.48,
+      "text": "z ciężarami w"
+    },
+    {
+      "start": 376.48,
+      "end": 377.8,
+      "text": "Polsce i że w tym"
+    },
+    {
+      "start": 377.8,
+      "end": 378.89,
+      "text": "roku będzie komplet"
+    },
+    {
+      "start": 378.89,
+      "end": 379.56,
+      "text": "widzów."
     },
     {
       "start": 380.34,
+      "end": 381.4,
+      "text": "Więcej w stoczni"
+    },
+    {
+      "start": 381.4,
       "end": 383.54,
-      "text": "Więcej w stoczni się nie zmieści."
+      "text": "się nie zmieści."
     },
     {
       "start": 384.1,
-      "end": 392.02,
-      "text": "Dlatego to ostatnia edycja w tym miejscu, a zatem wydarzenie ze wszech miar historyczne."
+      "end": 385.37,
+      "text": "Dlatego to ostatnia"
     },
     {
-      "start": 392.84,
+      "start": 385.37,
+      "end": 387.38,
+      "text": "edycja w tym miejscu,"
+    },
+    {
+      "start": 387.38,
+      "end": 389.22,
+      "text": "a zatem wydarzenie"
+    },
+    {
+      "start": 389.22,
+      "end": 390.8,
+      "text": "ze wszech miar"
+    },
+    {
+      "start": 390.8,
+      "end": 392.02,
+      "text": "historyczne."
+    },
+    {
+      "start": 392.88,
+      "end": 394.84,
+      "text": "Będzie to też wydarzenie"
+    },
+    {
+      "start": 394.84,
+      "end": 397.14,
+      "text": "atrakcyjne artystycznie,"
+    },
+    {
+      "start": 397.14,
+      "end": 398.95,
+      "text": "choć sam nie nastawiam"
+    },
+    {
+      "start": 398.95,
+      "end": 400.39,
+      "text": "się, że uda mi się"
+    },
+    {
+      "start": 400.39,
+      "end": 402.26,
+      "text": "zbyt dużo zobaczyć,"
+    },
+    {
+      "start": 402.26,
+      "end": 404.21,
+      "text": "bo będę miał niemało"
+    },
+    {
+      "start": 404.21,
       "end": 405.72,
-      "text": "Będzie to też wydarzenie atrakcyjne artystycznie, choć sam nie nastawiam się, że uda mi się zbyt dużo zobaczyć, bo będę miał niemało obowiązków."
+      "text": "obowiązków."
     },
     {
       "start": 406.4,
+      "end": 408.74,
+      "text": "Ale wśród zespołów,"
+    },
+    {
+      "start": 408.74,
+      "end": 409.7,
+      "text": "które na pewno"
+    },
+    {
+      "start": 409.7,
+      "end": 412.29,
+      "text": "chciałbym, przynajmniej"
+    },
+    {
+      "start": 412.29,
+      "end": 414.68,
+      "text": "na chwilę muszę wymienić"
+    },
+    {
+      "start": 414.68,
+      "end": 415.58,
+      "text": "Antrax, grający w"
+    },
+    {
+      "start": 415.58,
+      "end": 417.74,
+      "text": "ramach Trashowego Czwartku"
+    },
+    {
+      "start": 417.74,
       "end": 419.46,
-      "text": "Ale wśród zespołów, które na pewno chciałbym, przynajmniej na chwilę, muszę wymienić Antrax, grający w ramach Trashowego Czwartku na głównej scenie."
+      "text": "na głównej scenie."
     },
     {
       "start": 419.46,
+      "end": 420.65,
+      "text": "Bo ich koncerty to"
+    },
+    {
+      "start": 420.65,
+      "end": 422.06,
+      "text": "zawsze dobra zabawa,"
+    },
+    {
+      "start": 422.06,
+      "end": 423.5,
+      "text": "a najnowszy singiel,"
+    },
+    {
+      "start": 423.5,
+      "end": 425.04,
+      "text": "czyli It's for the"
+    },
+    {
+      "start": 425.04,
+      "end": 427.24,
+      "text": "Kids jest na poziomie"
+    },
+    {
+      "start": 427.24,
+      "end": 428.59,
+      "text": "najlepszych nagrań"
+    },
+    {
+      "start": 428.59,
       "end": 430.2,
-      "text": "Bo ich koncerty to zawsze dobra zabawa, a najnowszy singiel, czyli It's for the Kids, jest na poziomie najlepszych nagrań nowojorczyków."
+      "text": "nowojorczyków."
     },
     {
-      "start": 430.76,
-      "end": 434.72,
-      "text": "Bardzo będę chciał też zobaczyć Today is the Day."
+      "start": 430.8,
+      "end": 432.12,
+      "text": "Bardzo będę chciał"
     },
     {
-      "start": 435.3,
-      "end": 447.04,
-      "text": "Zespół, który lubię, cenię, a który ostatnio widziałem jeszcze w ubiegłym stuleciu, na wspólnej trasie z Wojwot i New Roses."
+      "start": 432.12,
+      "end": 434.04,
+      "text": "też zobaczyć Today"
     },
     {
-      "start": 447.46,
-      "end": 455.06,
-      "text": "Mystic Festival potrwa do soboty, a właściwie do pierwszych godzin niedzieli."
+      "start": 434.04,
+      "end": 436.2,
+      "text": "is the Day, zespół,"
     },
     {
-      "start": 455.22,
-      "end": 464.66,
-      "text": "Wystąpi blisko setka wykonawców, do tego będą rozmowy, pokazy filmowe, pokazy zapasów i wiele innych atrakcji."
+      "start": 436.2,
+      "end": 437.66,
+      "text": "który lubi."
     },
     {
-      "start": 465.32,
+      "start": 437.66,
+      "end": 439.32,
+      "text": "cenię, a który"
+    },
+    {
+      "start": 439.32,
+      "end": 439.86,
+      "text": "ostatnio"
+    },
+    {
+      "start": 439.86,
+      "end": 441.44,
+      "text": "widziałem jeszcze w"
+    },
+    {
+      "start": 441.44,
+      "end": 442.8,
+      "text": "ubiegłym stuleciu"
+    },
+    {
+      "start": 442.8,
+      "end": 443.6,
+      "text": "na wspólnej"
+    },
+    {
+      "start": 443.6,
+      "end": 445.66,
+      "text": "trasie z Wojwot"
+    },
+    {
+      "start": 445.66,
+      "end": 447.14,
+      "text": "i Neurosis."
+    },
+    {
+      "start": 447.98,
+      "end": 449.48,
+      "text": "Mystic Festival potrwa"
+    },
+    {
+      "start": 449.48,
+      "end": 451.86,
+      "text": "do soboty,"
+    },
+    {
+      "start": 452.44,
+      "end": 453.48,
+      "text": "a właściwie do"
+    },
+    {
+      "start": 453.48,
+      "end": 455.23,
+      "text": "pierwszych godzin niedzieli."
+    },
+    {
+      "start": 455.23,
+      "end": 455.66,
+      "text": "Wystąpi"
+    },
+    {
+      "start": 455.66,
+      "end": 457.78,
+      "text": "blisko setka wykonawców."
+    },
+    {
+      "start": 457.88,
+      "end": 459.84,
+      "text": "Do tego będą rozmowy,"
+    },
+    {
+      "start": 460.02,
+      "end": 461.8,
+      "text": "pokazy filmowe, pokazy"
+    },
+    {
+      "start": 461.8,
+      "end": 463.09,
+      "text": "zapasów i wiele"
+    },
+    {
+      "start": 463.09,
+      "end": 463.3,
+      "text": "innych"
+    },
+    {
+      "start": 463.3,
+      "end": 465.56,
+      "text": "atrakcji. I mam"
+    },
+    {
+      "start": 465.56,
+      "end": 466.85,
+      "text": "nadzieję, że się"
+    },
+    {
+      "start": 466.85,
+      "end": 467.6,
+      "text": "tam zobaczymy"
+    },
+    {
+      "start": 467.6,
       "end": 469.32,
-      "text": "I mam nadzieję, że się tam zobaczymy i zbijemy piątkę."
+      "text": "i zbijemy piątkę."
     },
     {
-      "start": 848.07,
-      "end": 854.69,
-      "text": "Puszczę Wam jeszcze jedną piosenkę, którą pewnie usłyszymy na tegorocznym Mystic Festiwalu."
+      "start": 849.28,
+      "end": 850.25,
+      "text": "Puszczę Wam jeszcze"
     },
     {
-      "start": 854.69,
-      "end": 866.87,
-      "text": "To piosenka o wilkach śpiewana przez A.A. Williams, zapowiedź jej nowego albumu Solstice, który ukazuje się już za chwilę."
+      "start": 850.25,
+      "end": 851.16,
+      "text": "jedną piosenkę,"
     },
     {
-      "start": 867.27,
-      "end": 883.15,
-      "text": "Po debiucie, czyli po płycie Forever Blue, wydanej w 2020 roku, A.A. Williams porównywano do Chelsea Wolfe całkiem trafnie, choć A.A. Williams jest bardziej europejska."
+      "start": 851.16,
+      "end": 852.98,
+      "text": "którą pewnie usłyszymy"
     },
     {
-      "start": 883.15,
-      "end": 894.49,
-      "text": "I do P.J. Harvey też słusznie, chociaż A.A. jest bardziej mroczna i metalowo-folkowa niż alternatywna."
+      "start": 852.98,
+      "end": 854.03,
+      "text": "na tegorocznym Mystic"
     },
     {
-      "start": 894.93,
-      "end": 908.99,
-      "text": "Tak czy owak, jej specjalizacją są ballady, czasem żewne i urocze, zawsze mroczne i często przełamywane uderzeniami ciężaru."
+      "start": 854.03,
+      "end": 854.68,
+      "text": "Festiwalu."
     },
     {
-      "start": 909.59,
-      "end": 915.33,
-      "text": "Wspaniałe to zjawisko na muzycznej scenie, sami zresztą posłuchajcie."
+      "start": 854.68,
+      "end": 856.58,
+      "text": "To piosenka o wilkach"
     },
     {
-      "start": 922.59,
-      "end": 924.59,
-      "text": "KONIEC!"
+      "start": 856.58,
+      "end": 858.79,
+      "text": "śpiewana przez A.A."
     },
     {
-      "start": 924.59,
-      "end": 924.59,
-      "text": "KONIEC!"
+      "start": 858.79,
+      "end": 860.95,
+      "text": "Williams, zapowiedź"
     },
     {
-      "start": 952.59,
-      "end": 954.53,
-      "text": "Nie powinno być"
+      "start": 860.95,
+      "end": 862.61,
+      "text": "jej nowego albumu"
     },
     {
-      "start": 1177.83,
-      "end": 1195.41,
-      "text": "Fajna inicjatywa ma miejsce w Rogoźniku. 6 czerwca odbędzie się tam festiwal rockowych kapel garażowych Rykowisko, czyli przegląd tego, co nowe w roku i metalu i pewnie okolicach."
+      "start": 862.61,
+      "end": 864.97,
+      "text": "Solstice, który ukazuje"
     },
     {
-      "start": 1195.41,
-      "end": 1211.47,
-      "text": "Jestem gorącym zwolennikiem takich inicjatyw, bo młodzi artyści powinni mieć możliwość uczenia się sceny, obserwowania siebie nawzajem i nawiązywania kontaktów poza internetem."
+      "start": 864.97,
+      "end": 866.86,
+      "text": "się już za chwilę."
     },
     {
-      "start": 1211.47,
-      "end": 1237.93,
-      "text": "Gwiazdą imprezy będzie Vader. Nie bez przyczyny. Organizatorzy szykują bowiem jakoweś upamiętnienie festiwalu Trash Camp, który był inspiracją dla Rykowiska, a który odbył się w 1988 roku z udziałem ówczesnych gwiazd polskiego ekstremalnego podziemia."
+      "start": 867.28,
+      "end": 868.99,
+      "text": "Po debiucie, czyli"
     },
     {
-      "start": 1237.93,
-      "end": 1250.15,
-      "text": "Kroniki wspominają o tym, że obok Vadera na Trash Camp grali m.in. Slashing Death, Merciless Death i Trasher Death."
+      "start": 868.99,
+      "end": 870.5,
+      "text": "po płycie Forever"
     },
     {
-      "start": 1251.23,
-      "end": 1259.11,
-      "text": "Nie mam pojęcia jak Vader się załapał, bez tego Death w nazwie to było jakieś grube niedopatrzenie."
+      "start": 870.5,
+      "end": 871.9,
+      "text": "Blue, wydanej w"
     },
     {
-      "start": 1259.11,
-      "end": 1274.41,
-      "text": "A przed nami Vader, nagranie z kasety demo Necrolast, a więc mniej więcej z czasów, kiedy w Rogoźniku odbyło się to legendarne już dziś święto polskiego metalowego undergroundu."
+      "start": 871.9,
+      "end": 874.52,
+      "text": "2020 roku, A.A."
     },
     {
-      "start": 1521.12,
-      "end": 1534.42,
-      "text": "Kiedyś każde pojawienie się nad Wisłą zespołu z zachodu było wielkim wydarzeniem, wyczekiwanym i długo, naprawdę długo, bo latami komentowanym."
+      "start": 874.52,
+      "end": 876.43,
+      "text": "Williams porównywano"
     },
     {
-      "start": 1534.42,
-      "end": 1546.32,
-      "text": "Dzisiaj wszyscy do nas przyjeżdżają i wszędzie i coraz częściej kapele z wielkiego świata grają w małych klubach i przemykają niemal niezauważone."
+      "start": 876.43,
+      "end": 877.84,
+      "text": "do Chelsea Wolfe"
     },
     {
-      "start": 1546.92,
-      "end": 1558.22,
-      "text": "Zatem proszę, żeby zauważyć te dwa skromne, podziemne koncerty, bo na pewno będzie miła, serdeczna atmosfera i szampańska zabawa."
+      "start": 877.84,
+      "end": 879.64,
+      "text": "całkiem trafnie,"
     },
     {
-      "start": 1558.64,
-      "end": 1573.22,
-      "text": "Amerykański zespół In Human Condition, stworzony przez ludzi, którzy otarli się o masakrę oraz Finowie z defmetalowej załogi Ashen Tomb, wystąpią 7 czerwca w Warszawie w klubie voodoo."
+      "start": 879.64,
+      "end": 881.27,
+      "text": "choć A.A. Williams"
     },
     {
-      "start": 1574.18,
-      "end": 1580.22,
-      "text": "Towarzyszyć im będą nasi rodzimi Deathgrindowi chirurdzy z Epitome."
+      "start": 881.27,
+      "end": 882.26,
+      "text": "jest bardziej"
     },
     {
-      "start": 1581.1,
-      "end": 1591.8,
-      "text": "Dzień później natomiast, 8 czerwca w Bydgoszczy, w Over the Under Pub zagra amerykańska grupa Jungle Road."
+      "start": 882.26,
+      "end": 883.14,
+      "text": "europejska."
     },
     {
-      "start": 1591.8,
-      "end": 1599.6,
-      "text": "I to jest właśnie ten znak czasów w Bydgoszczy przy całym szacunku dla tego pięknego miasta."
+      "start": 883.14,
+      "end": 885.09,
+      "text": "I do P.J. Harvey"
     },
     {
-      "start": 1599.78,
-      "end": 1604.26,
-      "text": "Jest to miasto bardzo muzyczne, ale akurat nie stolica metalowych koncertów."
+      "start": 885.09,
+      "end": 886.51,
+      "text": "też słusznie,"
     },
     {
-      "start": 1604.26,
-      "end": 1612.56,
-      "text": "W pubie, w poniedziałek, wystąpi zespół, który kiedyś się pojawił, a było to na początku lat 90."
+      "start": 886.51,
+      "end": 889.1,
+      "text": "chociaż A.A. jest"
     },
     {
-      "start": 1613.18,
-      "end": 1620.52,
-      "text": "Witany był jako brakujące ogniwo pomiędzy Obituary a Cannibal Corpse."
+      "start": 889.1,
+      "end": 890.48,
+      "text": "bardziej mroczna i"
     },
     {
-      "start": 1621.18,
-      "end": 1630.36,
-      "text": "Nigdy takiej, a nawet zbliżonej popularności i nigdy też takiego poziomu Jungle Road nie osiągnęli,"
+      "start": 890.48,
+      "end": 892.26,
+      "text": "metalowo-folkowa"
     },
     {
-      "start": 1631.16,
-      "end": 1640.28,
-      "text": "ale to solidna, death metalowa firma i szanuję ich bardzo za to, że niestrudzenie trwają na posterunku."
+      "start": 892.26,
+      "end": 894.48,
+      "text": "niż alternatywna."
     },
     {
-      "start": 1660.23,
-      "end": 1663.19,
-      "text": "DESTROYING MY SLOCK OF MY FAITHER"
+      "start": 894.9,
+      "end": 896.76,
+      "text": "Tak czy owak, jej"
     },
     {
-      "start": 1663.19,
-      "end": 1665.77,
-      "text": "NO FEAR, NO PAIN"
+      "start": 896.76,
+      "end": 898.63,
+      "text": "specjalizacją są"
     },
     {
-      "start": 1665.77,
-      "end": 1668.77,
-      "text": "TURNED TO THE BURNING CYDOM"
+      "start": 898.63,
+      "end": 901.12,
+      "text": "ballady, czasem żewne"
     },
     {
-      "start": 1668.77,
-      "end": 1670.89,
-      "text": "THE COST IS GRAVE"
+      "start": 901.12,
+      "end": 903.85,
+      "text": "i urocze, zawsze mroczne"
     },
     {
-      "start": 1670.89,
-      "end": 1673.69,
-      "text": "WE FOUND A LIFE"
+      "start": 903.85,
+      "end": 906.2,
+      "text": "i często przełamywane"
     },
     {
-      "start": 1673.69,
-      "end": 1676.39,
-      "text": "THE INBELIEVE"
+      "start": 906.2,
+      "end": 908.98,
+      "text": "uderzeniami ciężaru."
     },
     {
-      "start": 1676.39,
-      "end": 1680.07,
-      "text": "THIS FUCKING LIFE"
+      "start": 909.62,
+      "end": 910.8,
+      "text": "Wspaniałe to zjawisko"
     },
     {
-      "start": 1834.69,
+      "start": 910.8,
+      "end": 912.69,
+      "text": "na muzycznej scenie,"
+    },
+    {
+      "start": 912.69,
+      "end": 915.32,
+      "text": "sami zresztą posłuchajcie."
+    },
+    {
+      "start": 937.98,
+      "end": 939.82,
+      "text": "Wielkie prawa zastrzeżone."
+    },
+    {
+      "start": 1178.78,
+      "end": 1180.4,
+      "text": "Fajna inicjatywa ma"
+    },
+    {
+      "start": 1180.4,
+      "end": 1182.4,
+      "text": "miejsce w Rogoźniku."
+    },
+    {
+      "start": 1182.96,
+      "end": 1184.57,
+      "text": "6 czerwca odbędzie"
+    },
+    {
+      "start": 1184.57,
+      "end": 1186.8,
+      "text": "się tam festiwal"
+    },
+    {
+      "start": 1186.8,
+      "end": 1189.02,
+      "text": "rockowych kapel garażowych"
+    },
+    {
+      "start": 1189.02,
+      "end": 1190.22,
+      "text": "Rykowisko,"
+    },
+    {
+      "start": 1190.86,
+      "end": 1191.98,
+      "text": "czyli przegląd tego,"
+    },
+    {
+      "start": 1191.98,
+      "end": 1193.04,
+      "text": "co nowe w roku i"
+    },
+    {
+      "start": 1193.04,
+      "end": 1195.42,
+      "text": "metalu i pewnie okolicach."
+    },
+    {
+      "start": 1196.14,
+      "end": 1197.92,
+      "text": "Jestem gorącym zwolennikiem"
+    },
+    {
+      "start": 1197.92,
+      "end": 1199.67,
+      "text": "takich inicjatyw,"
+    },
+    {
+      "start": 1199.67,
+      "end": 1200.78,
+      "text": "bo młodzi artyści"
+    },
+    {
+      "start": 1200.78,
+      "end": 1203.02,
+      "text": "powinni mieć możliwość"
+    },
+    {
+      "start": 1203.02,
+      "end": 1204.72,
+      "text": "uczenia się sceny,"
+    },
+    {
+      "start": 1204.72,
+      "end": 1206.51,
+      "text": "obserwowania siebie"
+    },
+    {
+      "start": 1206.51,
+      "end": 1208.62,
+      "text": "nawzajem i nawiązywania"
+    },
+    {
+      "start": 1208.62,
+      "end": 1210.04,
+      "text": "kontaktów poza"
+    },
+    {
+      "start": 1210.04,
+      "end": 1211.48,
+      "text": "internetem."
+    },
+    {
+      "start": 1211.94,
+      "end": 1213.08,
+      "text": "Gwiazdą imprezy"
+    },
+    {
+      "start": 1213.08,
+      "end": 1215,
+      "text": "będzie Vader. Nie"
+    },
+    {
+      "start": 1215,
+      "end": 1216.54,
+      "text": "bez przyczyny."
+    },
+    {
+      "start": 1217.12,
+      "end": 1218.49,
+      "text": "Organizatorzy szykują"
+    },
+    {
+      "start": 1218.49,
+      "end": 1220.96,
+      "text": "bowiem jakoweś upamiętnienie"
+    },
+    {
+      "start": 1220.96,
+      "end": 1222.26,
+      "text": "festiwalu Trash"
+    },
+    {
+      "start": 1222.26,
+      "end": 1222.94,
+      "text": "Camp,"
+    },
+    {
+      "start": 1222.94,
+      "end": 1225.46,
+      "text": "który był inspiracją"
+    },
+    {
+      "start": 1225.46,
+      "end": 1227.56,
+      "text": "dla Rykowiska, a"
+    },
+    {
+      "start": 1227.56,
+      "end": 1229.69,
+      "text": "który odbył się w"
+    },
+    {
+      "start": 1229.69,
+      "end": 1231.86,
+      "text": "1988 roku"
+    },
+    {
+      "start": 1231.86,
+      "end": 1233.78,
+      "text": "z udziałem ówczesnych"
+    },
+    {
+      "start": 1233.78,
+      "end": 1236.62,
+      "text": "gwiazd polskiego ekstremalnego"
+    },
+    {
+      "start": 1236.62,
+      "end": 1237.94,
+      "text": "podziemia."
+    },
+    {
+      "start": 1238.44,
+      "end": 1239.92,
+      "text": "Kroniki wspominają"
+    },
+    {
+      "start": 1239.92,
+      "end": 1241.97,
+      "text": "o tym, że obok Vadera"
+    },
+    {
+      "start": 1241.97,
+      "end": 1243.88,
+      "text": "na Trash Camp grali"
+    },
+    {
+      "start": 1243.88,
+      "end": 1245.82,
+      "text": "m.in. Slashing"
+    },
+    {
+      "start": 1245.82,
+      "end": 1247.72,
+      "text": "Death, Merciless"
+    },
+    {
+      "start": 1247.72,
+      "end": 1249.13,
+      "text": "Death i Trasher"
+    },
+    {
+      "start": 1249.13,
+      "end": 1250.14,
+      "text": "Death."
+    },
+    {
+      "start": 1250.5,
+      "end": 1251.74,
+      "text": "Nie mam pojęcia jak"
+    },
+    {
+      "start": 1251.74,
+      "end": 1253.24,
+      "text": "Vader się załapał"
+    },
+    {
+      "start": 1253.24,
+      "end": 1254.76,
+      "text": "bez tego Death."
+    },
+    {
+      "start": 1255.3,
+      "end": 1256.11,
+      "text": "W nazwie to było"
+    },
+    {
+      "start": 1256.11,
+      "end": 1259.12,
+      "text": "jakieś grube niedopatrzenie."
+    },
+    {
+      "start": 1259.56,
+      "end": 1260.98,
+      "text": "A przed nami Vader,"
+    },
+    {
+      "start": 1260.98,
+      "end": 1262.23,
+      "text": "nagranie z kasety"
+    },
+    {
+      "start": 1262.23,
+      "end": 1263.58,
+      "text": "demo Necrolast,"
+    },
+    {
+      "start": 1263.74,
+      "end": 1265.11,
+      "text": "a więc mniej więcej"
+    },
+    {
+      "start": 1265.11,
+      "end": 1266.42,
+      "text": "z czasów, kiedy w"
+    },
+    {
+      "start": 1266.42,
+      "end": 1267.85,
+      "text": "Rogoźniku odbyło"
+    },
+    {
+      "start": 1267.85,
+      "end": 1268.44,
+      "text": "się to"
+    },
+    {
+      "start": 1268.44,
+      "end": 1270.18,
+      "text": "legendarne już dziś"
+    },
+    {
+      "start": 1270.18,
+      "end": 1271.72,
+      "text": "święto polskiego"
+    },
+    {
+      "start": 1271.72,
+      "end": 1272.76,
+      "text": "metalowego"
+    },
+    {
+      "start": 1272.76,
+      "end": 1274.4,
+      "text": "undergroundu."
+    },
+    {
+      "start": 1522.01,
+      "end": 1523.8,
+      "text": "Kiedyś każde pojawienie"
+    },
+    {
+      "start": 1523.8,
+      "end": 1525.66,
+      "text": "się nad Wisłą zespołu"
+    },
+    {
+      "start": 1525.66,
+      "end": 1527.45,
+      "text": "z zachodu było wielkim"
+    },
+    {
+      "start": 1527.45,
+      "end": 1529.63,
+      "text": "wydarzeniem, wyczekiwanym"
+    },
+    {
+      "start": 1529.63,
+      "end": 1531.2,
+      "text": "i długo, naprawdę"
+    },
+    {
+      "start": 1531.2,
+      "end": 1532.76,
+      "text": "długo, bo latami"
+    },
+    {
+      "start": 1532.76,
+      "end": 1534.43,
+      "text": "komentowanym."
+    },
+    {
+      "start": 1535.05,
+      "end": 1535.9,
+      "text": "Dzisiaj wszyscy do"
+    },
+    {
+      "start": 1535.9,
+      "end": 1537.37,
+      "text": "nas przyjeżdżają i"
+    },
+    {
+      "start": 1537.37,
+      "end": 1538.67,
+      "text": "wszędzie i coraz"
+    },
+    {
+      "start": 1538.67,
+      "end": 1540.03,
+      "text": "częściej kapele z"
+    },
+    {
+      "start": 1540.03,
+      "end": 1541.42,
+      "text": "wielkiego świata"
+    },
+    {
+      "start": 1541.42,
+      "end": 1543.16,
+      "text": "grają w małych klubach"
+    },
+    {
+      "start": 1543.16,
+      "end": 1544.74,
+      "text": "i przemykają niemal"
+    },
+    {
+      "start": 1544.74,
+      "end": 1546.31,
+      "text": "niezauważone."
+    },
+    {
+      "start": 1546.31,
+      "end": 1548.02,
+      "text": "Zatem proszę, żeby"
+    },
+    {
+      "start": 1548.02,
+      "end": 1550.22,
+      "text": "zauważyć te dwa skromne,"
+    },
+    {
+      "start": 1550.22,
+      "end": 1552.12,
+      "text": "podziemne koncerty,"
+    },
+    {
+      "start": 1552.12,
+      "end": 1553.42,
+      "text": "bo na pewno będzie"
+    },
+    {
+      "start": 1553.42,
+      "end": 1555.13,
+      "text": "miła, serdeczna"
+    },
+    {
+      "start": 1555.13,
+      "end": 1557.13,
+      "text": "atmosfera i szampańska"
+    },
+    {
+      "start": 1557.13,
+      "end": 1558.23,
+      "text": "zabawa."
+    },
+    {
+      "start": 1558.73,
+      "end": 1559.73,
+      "text": "Amerykański zespół"
+    },
+    {
+      "start": 1559.73,
+      "end": 1561.35,
+      "text": "In Human Condition,"
+    },
+    {
+      "start": 1561.35,
+      "end": 1562.54,
+      "text": "stworzony przez"
+    },
+    {
+      "start": 1562.54,
+      "end": 1564.21,
+      "text": "ludzi, którzy otarli"
+    },
+    {
+      "start": 1564.21,
+      "end": 1565.53,
+      "text": "się o masakrę oraz"
+    },
+    {
+      "start": 1565.53,
+      "end": 1567.35,
+      "text": "Finowie z defmetalowej"
+    },
+    {
+      "start": 1567.35,
+      "end": 1569.07,
+      "text": "załogi Ashen Tomb,"
+    },
+    {
+      "start": 1569.07,
+      "end": 1571.03,
+      "text": "wystąpią 7 czerwca"
+    },
+    {
+      "start": 1571.03,
+      "end": 1572.96,
+      "text": "w Warszawie w klubie"
+    },
+    {
+      "start": 1572.96,
+      "end": 1574.01,
+      "text": "voodoo."
+    },
+    {
+      "start": 1574.01,
+      "end": 1575.71,
+      "text": "Towarzyszyć im będą"
+    },
+    {
+      "start": 1575.71,
+      "end": 1578.12,
+      "text": "nasi rodzimi deathgrindowi"
+    },
+    {
+      "start": 1578.12,
+      "end": 1580.23,
+      "text": "chirurdzy z Epitome."
+    },
+    {
+      "start": 1581.03,
+      "end": 1581.69,
+      "text": "Dzień później"
+    },
+    {
+      "start": 1581.69,
+      "end": 1584.32,
+      "text": "natomiast, 8 czerwca"
+    },
+    {
+      "start": 1584.32,
+      "end": 1586.16,
+      "text": "w Bydgoszczy w Over"
+    },
+    {
+      "start": 1586.16,
+      "end": 1588.09,
+      "text": "the Under Pub zagra"
+    },
+    {
+      "start": 1588.09,
+      "end": 1590.02,
+      "text": "amerykańska grupa"
+    },
+    {
+      "start": 1590.02,
+      "end": 1591.79,
+      "text": "Jungle Road."
+    },
+    {
+      "start": 1592.61,
+      "end": 1593.83,
+      "text": "I to jest właśnie"
+    },
+    {
+      "start": 1593.83,
+      "end": 1595.03,
+      "text": "ten znak czasów w"
+    },
+    {
+      "start": 1595.03,
+      "end": 1596.65,
+      "text": "Bydgoszczy przy całym"
+    },
+    {
+      "start": 1596.65,
+      "end": 1598.05,
+      "text": "szacunku dla tego"
+    },
+    {
+      "start": 1598.05,
+      "end": 1599.63,
+      "text": "pięknego miasta."
+    },
+    {
+      "start": 1599.63,
+      "end": 1600.41,
+      "text": "Jest to miasto"
+    },
+    {
+      "start": 1600.41,
+      "end": 1601.46,
+      "text": "bardzo muzyczne,"
+    },
+    {
+      "start": 1601.46,
+      "end": 1602.82,
+      "text": "ale akurat nie stolica"
+    },
+    {
+      "start": 1602.82,
+      "end": 1604.27,
+      "text": "metalowych koncertów."
+    },
+    {
+      "start": 1604.85,
+      "end": 1606.05,
+      "text": "W pubie w poniedziałek"
+    },
+    {
+      "start": 1606.05,
+      "end": 1607.47,
+      "text": "wystąpi zespół,"
+    },
+    {
+      "start": 1607.47,
+      "end": 1608.79,
+      "text": "który kiedyś się"
+    },
+    {
+      "start": 1608.79,
+      "end": 1610.31,
+      "text": "pojawił, a było to"
+    },
+    {
+      "start": 1610.31,
+      "end": 1612.55,
+      "text": "na początku lat 90."
+    },
+    {
+      "start": 1613.15,
+      "end": 1615.7,
+      "text": "Witany był jako brakujące"
+    },
+    {
+      "start": 1615.7,
+      "end": 1618.28,
+      "text": "ogniwo pomiędzy Obituary"
+    },
+    {
+      "start": 1618.28,
+      "end": 1620.51,
+      "text": "a Cannibal Corpse."
+    },
+    {
+      "start": 1621.33,
+      "end": 1622.07,
+      "text": "Nigdy takiej, a"
+    },
+    {
+      "start": 1622.07,
+      "end": 1623.62,
+      "text": "nawet zbliżonej"
+    },
+    {
+      "start": 1623.62,
+      "end": 1625.64,
+      "text": "popularności i nigdy"
+    },
+    {
+      "start": 1625.64,
+      "end": 1627.55,
+      "text": "też takiego poziomu"
+    },
+    {
+      "start": 1627.55,
+      "end": 1630.37,
+      "text": "Jungle Road nie osiągnęli,"
+    },
+    {
+      "start": 1630.37,
+      "end": 1631.75,
+      "text": "ale to solidna"
+    },
+    {
+      "start": 1631.75,
+      "end": 1633.82,
+      "text": "death metalowa firma"
+    },
+    {
+      "start": 1633.82,
+      "end": 1635.07,
+      "text": "i szanuję ich"
+    },
+    {
+      "start": 1635.07,
+      "end": 1638.16,
+      "text": "bardzo za to, że niestrudzenie"
+    },
+    {
+      "start": 1638.16,
+      "end": 1640.71,
+      "text": "trwają na posterunku."
+    },
+    {
+      "start": 1835.61,
+      "end": 1837.81,
+      "text": "9 czerwca krakowską"
+    },
+    {
+      "start": 1837.81,
+      "end": 1839.9,
+      "text": "Tauron Arenę wypełni"
+    },
+    {
+      "start": 1839.9,
+      "end": 1840.93,
+      "text": "Bring Me The"
+    },
+    {
+      "start": 1840.93,
+      "end": 1842.77,
+      "text": "Horizon i będzie to"
+    },
+    {
+      "start": 1842.77,
+      "end": 1845.65,
+      "text": "oszałamiający spektakl,"
+    },
+    {
+      "start": 1845.65,
+      "end": 1846.87,
+      "text": "bo oni teraz mają"
+    },
+    {
+      "start": 1846.87,
+      "end": 1848.8,
+      "text": "te koncerty tak wymyślone"
+    },
+    {
+      "start": 1848.8,
+      "end": 1850.8,
+      "text": "i wyprodukowane, że"
+    },
+    {
+      "start": 1850.8,
+      "end": 1852.86,
+      "text": "dech zapiera i"
+    },
+    {
+      "start": 1852.86,
+      "end": 1854.69,
+      "text": "naprawdę nie trzeba"
+    },
+    {
+      "start": 1854.69,
+      "end": 1856.24,
+      "text": "być fanem tej grupy,"
+    },
+    {
+      "start": 1856.24,
+      "end": 1857.91,
+      "text": "żeby docenić, żeby"
+    },
+    {
+      "start": 1857.91,
+      "end": 1859.67,
+      "text": "to z wielką przyjemnością"
+    },
+    {
+      "start": 1859.67,
       "end": 1860.57,
-      "text": "9 czerwca krakowską Tauron Arenę wypełni Bring Me The Horizon i będzie to oszałamiający spektakl, bo oni teraz mają te koncerty tak wymyślone i wyprodukowane, że dech zapiera i naprawdę nie trzeba być fanem tej grupy, żeby docenić, żeby to z wielką przyjemnością obejrzeć."
+      "text": "obejrzeć."
     },
     {
       "start": 1860.57,
+      "end": 1862.01,
+      "text": "Przed Bring Me The"
+    },
+    {
+      "start": 1862.01,
+      "end": 1863.38,
+      "text": "Horizon zagrają"
+    },
+    {
+      "start": 1863.38,
+      "end": 1864.82,
+      "text": "Knocked Loose i to"
+    },
+    {
+      "start": 1864.82,
+      "end": 1867.05,
+      "text": "jest bardzo dobry zespół,"
+    },
+    {
+      "start": 1867.05,
+      "end": 1868.11,
+      "text": "o czym wiedzą"
+    },
+    {
+      "start": 1868.11,
+      "end": 1870,
+      "text": "wszyscy, którzy byli"
+    },
+    {
+      "start": 1870,
+      "end": 1871.9,
+      "text": "ostatnio na metalice,"
+    },
+    {
+      "start": 1871.9,
+      "end": 1873.64,
+      "text": "wyłączając tych, co"
+    },
+    {
+      "start": 1873.64,
+      "end": 1875.76,
+      "text": "Knocked Loose przegadali"
+    },
+    {
+      "start": 1875.76,
+      "end": 1877.12,
+      "text": "albo przestali w"
+    },
+    {
+      "start": 1877.12,
+      "end": 1878.66,
+      "text": "kolejce po piwo lub"
+    },
+    {
+      "start": 1878.66,
+      "end": 1880.58,
+      "text": "do kibla, czyli pewnie"
+    },
+    {
+      "start": 1880.58,
       "end": 1882.23,
-      "text": "Przed Bring Me The Horizon zagrają Knocked Loose i to jest bardzo dobry zespół, o czym wiedzą wszyscy, którzy byli ostatnio na metalice, wyłączając tych, co Knocked Loose przegadali albo przestali w kolejce po piwo lub do kibla, czyli pewnie większość."
+      "text": "większość."
     },
     {
       "start": 1882.23,
-      "end": 1896.03,
-      "text": "Z dwoma koncertami powraca do nas High Viz. 9 czerwca w Poznaniu w dwóch progach i 10 w Łączniku we Wrocławiu."
+      "end": 1883.94,
+      "text": "Z dwoma koncertami"
+    },
+    {
+      "start": 1883.94,
+      "end": 1885.63,
+      "text": "powraca do nas High"
+    },
+    {
+      "start": 1885.63,
+      "end": 1889.08,
+      "text": "Vis. 9 czerwca w Poznaniu"
+    },
+    {
+      "start": 1889.08,
+      "end": 1890.98,
+      "text": "w dwóch progach i"
+    },
+    {
+      "start": 1890.98,
+      "end": 1895.23,
+      "text": "10 w Łączniku we Wrocławiu."
     },
     {
       "start": 1896.23,
+      "end": 1898.8,
+      "text": "Natomiast 10 czerwca"
+    },
+    {
+      "start": 1898.8,
+      "end": 1900.43,
+      "text": "tego samego dnia"
+    },
+    {
+      "start": 1900.43,
+      "end": 1902.29,
+      "text": "warszawski Torwar"
+    },
+    {
+      "start": 1902.29,
+      "end": 1904.27,
+      "text": "też na pewno zapełni"
+    },
+    {
+      "start": 1904.27,
+      "end": 1905.84,
+      "text": "bez trudu grupa"
+    },
+    {
+      "start": 1905.84,
+      "end": 1907.54,
+      "text": "Perfect Circle,"
+    },
+    {
+      "start": 1907.54,
+      "end": 1909.43,
+      "text": "czyli drugi zespół"
+    },
+    {
+      "start": 1909.43,
+      "end": 1911.42,
+      "text": "tego ponurego typa"
+    },
+    {
+      "start": 1911.42,
       "end": 1912.45,
-      "text": "Natomiast 10 czerwca tego samego dnia warszawski Torwar też na pewno zapełni bez trudu grupa Perfect Circle, czyli drugi zespół tego ponurego typa Stula."
+      "text": "Stula."
     },
     {
       "start": 1913.23,
-      "end": 1918.99,
-      "text": "Gdyby to ode mnie zależało, Perfect Circle upchałbym do tych najmniejszych klubów."
+      "end": 1915.04,
+      "text": "Gdyby to ode mnie zależało,"
     },
     {
-      "start": 1919.43,
+      "start": 1915.04,
+      "end": 1916.73,
+      "text": "Perfect Circle upchałbym"
+    },
+    {
+      "start": 1916.73,
+      "end": 1918.18,
+      "text": "do tych najmniejszych"
+    },
+    {
+      "start": 1918.18,
+      "end": 1918.99,
+      "text": "klubów."
+    },
+    {
+      "start": 1919.41,
+      "end": 1919.89,
+      "text": "Bring Me The"
+    },
+    {
+      "start": 1919.89,
+      "end": 1921.47,
+      "text": "Horizon zaprosiłbym"
+    },
+    {
+      "start": 1921.47,
+      "end": 1922.97,
+      "text": "na Torwar, niech im"
+    },
+    {
+      "start": 1922.97,
+      "end": 1924.47,
+      "text": "będzie, natomiast"
+    },
+    {
+      "start": 1924.47,
+      "end": 1925.7,
+      "text": "High Vis byliby z"
+    },
+    {
+      "start": 1925.7,
+      "end": 1927.18,
+      "text": "tych wszystkich tu"
+    },
+    {
+      "start": 1927.18,
+      "end": 1929.2,
+      "text": "wymienionych największą"
+    },
+    {
+      "start": 1929.2,
+      "end": 1931.22,
+      "text": "gwiazdą, taką, że"
+    },
+    {
+      "start": 1931.22,
       "end": 1934.23,
-      "text": "Bring Me The Horizon zaprosiłbym na Torwar, niech im będzie, natomiast High Viz byliby z tych wszystkich tu wymienionych największą gwiazdą, taką, że hale pełne po sufit."
+      "text": "halę pełne po sufit."
     },
     {
       "start": 1934.23,
-      "end": 1937.03,
-      "text": "No ale znowu nikt mnie nie zapytał."
+      "end": 1935.24,
+      "text": "No ale znowu nikt"
     },
     {
-      "start": 2133.27,
-      "end": 2141.15,
-      "text": "The Casualties, czyli punkowa ekipa z Nowego Jorku, która powstała na początku lat dziewięćdziesiątych,"
+      "start": 1935.24,
+      "end": 1936.23,
+      "text": "mnie..."
     },
     {
-      "start": 2141.69,
+      "start": 2133.69,
+      "end": 2135.1,
+      "text": "The Casualties,"
+    },
+    {
+      "start": 2135.1,
+      "end": 2136.61,
+      "text": "czyli punkowa ekipa"
+    },
+    {
+      "start": 2136.61,
+      "end": 2137.59,
+      "text": "z Nowego Jorku,"
+    },
+    {
+      "start": 2137.59,
+      "end": 2138.7,
+      "text": "która powstała na"
+    },
+    {
+      "start": 2138.7,
+      "end": 2141.19,
+      "text": "początku lat dziewięćdziesiątych,"
+    },
+    {
+      "start": 2141.19,
+      "end": 2142.78,
+      "text": "ale brzmi i wygląda"
+    },
+    {
+      "start": 2142.78,
+      "end": 2144.71,
+      "text": "jakby było pokolenie"
+    },
+    {
+      "start": 2144.71,
+      "end": 2146.69,
+      "text": "starsza, przyjeżdża"
+    },
+    {
+      "start": 2146.69,
+      "end": 2148.83,
+      "text": "do nas na trzy koncerty"
+    },
+    {
+      "start": 2148.83,
       "end": 2150.09,
-      "text": "ale brzmi i wygląda jakby było pokolenie starsza, przyjeżdża do nas na trzy koncerty i polecam."
+      "text": "i polecam."
     },
     {
-      "start": 2150.19,
-      "end": 2154.95,
-      "text": "To jest czysty, czyli brudny, punkowy konkret."
+      "start": 2150.09,
+      "end": 2151.63,
+      "text": "To jest czysty,"
     },
     {
-      "start": 2154.95,
-      "end": 2167.47,
-      "text": "10 czerwca w Krakowie, w Zaścianku, potem gdzieś znikają na długo, wracają 30 czerwca do Poznania i 1 lipca zagrają w Warszawie."
+      "start": 2151.63,
+      "end": 2153.87,
+      "text": "czyli brudny, punkowy"
     },
     {
-      "start": 2168.35,
-      "end": 2176.81,
-      "text": "Po raz kolejny odwiedza nasz kraj brytyjska grupa Melvolence, jeden z czołowych przedstawicieli tej sceny brytyjskiej,"
+      "start": 2153.87,
+      "end": 2155.81,
+      "text": "konkret. Dziesiątego"
     },
     {
-      "start": 2176.81,
+      "start": 2155.81,
+      "end": 2157.32,
+      "text": "czerwca w Krakowie"
+    },
+    {
+      "start": 2157.32,
+      "end": 2158.77,
+      "text": "w Zaścianku, potem"
+    },
+    {
+      "start": 2158.77,
+      "end": 2160.09,
+      "text": "gdzieś znikają na"
+    },
+    {
+      "start": 2160.09,
+      "end": 2162.44,
+      "text": "długo, wracają trzydziestego"
+    },
+    {
+      "start": 2162.44,
+      "end": 2163.91,
+      "text": "czerwca do Poznania"
+    },
+    {
+      "start": 2163.91,
+      "end": 2165.57,
+      "text": "i pierwszego lipca"
+    },
+    {
+      "start": 2165.57,
+      "end": 2167.43,
+      "text": "zagrają w Warszawie."
+    },
+    {
+      "start": 2167.43,
+      "end": 2169.28,
+      "text": "Po raz kolejny odwiedza"
+    },
+    {
+      "start": 2169.28,
+      "end": 2170.79,
+      "text": "nasz kraj brytyjska"
+    },
+    {
+      "start": 2170.79,
+      "end": 2172.26,
+      "text": "grupa Melvolans,"
+    },
+    {
+      "start": 2172.26,
+      "end": 2173.63,
+      "text": "jeden z czołowych"
+    },
+    {
+      "start": 2173.63,
+      "end": 2175.44,
+      "text": "przedstawicieli tej"
+    },
+    {
+      "start": 2175.44,
+      "end": 2176.93,
+      "text": "sceny brytyjskiej,"
+    },
+    {
+      "start": 2176.93,
+      "end": 2178.45,
+      "text": "która wymyśla na"
+    },
+    {
+      "start": 2178.45,
+      "end": 2179.99,
+      "text": "nowo zmetalizowanego"
+    },
+    {
+      "start": 2179.99,
+      "end": 2181.99,
+      "text": "hardcora, robiąc to"
+    },
+    {
+      "start": 2181.99,
+      "end": 2183.64,
+      "text": "trochę inaczej niż"
+    },
+    {
+      "start": 2183.64,
+      "end": 2185.38,
+      "text": "Amerykanie w latach"
+    },
+    {
+      "start": 2185.38,
       "end": 2187.77,
-      "text": "która wymyśla na nowo zmetalizowanego hardcora, robiąc to trochę inaczej niż Amerykanie w latach dziewięćdziesiątych."
+      "text": "dziewięćdziesiątych."
     },
     {
-      "start": 2188.77,
-      "end": 2199.01,
-      "text": "Więcej w tym z jednej strony melodii, tak po metalkorowemu, ale z drugiej też więcej ciężaru i brzmieniowej klarowności."
+      "start": 2188.43,
+      "end": 2190.11,
+      "text": "Więcej w tym z jednej"
     },
     {
-      "start": 2199.01,
-      "end": 2209.93,
-      "text": "Tak czy owak, na płytach jest fajnie, zaraz natomiast usłyszycie dowód w postaci piosenki z ostatniego albumu Melvolence,"
+      "start": 2190.11,
+      "end": 2191.88,
+      "text": "strony melodii, tak"
     },
     {
-      "start": 2210.09,
+      "start": 2191.88,
+      "end": 2193.54,
+      "text": "po metalkorowemu,"
+    },
+    {
+      "start": 2193.54,
+      "end": 2194.93,
+      "text": "ale z drugiej też"
+    },
+    {
+      "start": 2194.93,
+      "end": 2197.46,
+      "text": "więcej ciężaru i brzmieniowej"
+    },
+    {
+      "start": 2197.46,
+      "end": 2199.03,
+      "text": "klarowności."
+    },
+    {
+      "start": 2199.81,
+      "end": 2201.22,
+      "text": "Tak czy owak, na płytach"
+    },
+    {
+      "start": 2201.22,
+      "end": 2203.01,
+      "text": "jest fajnie. Zaraz"
+    },
+    {
+      "start": 2203.01,
+      "end": 2204.92,
+      "text": "natomiast usłyszycie"
+    },
+    {
+      "start": 2204.92,
+      "end": 2207.04,
+      "text": "dowód w postaci piosenki"
+    },
+    {
+      "start": 2207.04,
+      "end": 2208.72,
+      "text": "z ostatniego albumu"
+    },
+    {
+      "start": 2208.72,
+      "end": 2210.39,
+      "text": "Melvolans, czyli"
+    },
+    {
+      "start": 2210.39,
+      "end": 2211.55,
+      "text": "Where Only the"
+    },
+    {
+      "start": 2211.55,
+      "end": 2213.03,
+      "text": "Truth is Spoken,"
+    },
+    {
+      "start": 2213.03,
+      "end": 2214.63,
+      "text": "że na koncertach"
+    },
+    {
+      "start": 2214.63,
+      "end": 2216.93,
+      "text": "jest jeszcze fajniej,"
+    },
+    {
+      "start": 2216.93,
+      "end": 2218.53,
+      "text": "już w ogóle nołby"
+    },
+    {
+      "start": 2218.53,
       "end": 2220.25,
-      "text": "czyli Where Only the Truth is Spoken, że na koncertach jest jeszcze fajniej, już w ogóle nołby się tam ścina."
+      "text": "się tam ścina."
     },
     {
-      "start": 2220.25,
-      "end": 2230.77,
-      "text": "Na koncercie w Warszawie, w hybrydach, 11 czerwca, grupie Melvolence stowarzyszyć będą Boundaries, Grideron i Heavy Runner,"
+      "start": 2220.93,
+      "end": 2221.4,
+      "text": "Na koncercie w"
     },
     {
-      "start": 2231.53,
-      "end": 2241.83,
-      "text": "a dzień później część tego składu, czyli Grideron i Heavy Runner, wystąpią w Poznaniu pod Minogą, już bez Melvolence."
+      "start": 2221.4,
+      "end": 2223.41,
+      "text": "Warszawie, w hybrydach,"
     },
     {
-      "start": 2485.38,
+      "start": 2223.41,
+      "end": 2225.47,
+      "text": "11 czerwca, grupie"
+    },
+    {
+      "start": 2225.47,
+      "end": 2227.31,
+      "text": "Melvolans stowarzyszyć"
+    },
+    {
+      "start": 2227.31,
+      "end": 2228.94,
+      "text": "będą Boundaries,"
+    },
+    {
+      "start": 2228.94,
+      "end": 2230,
+      "text": "Gridiron i Heavy"
+    },
+    {
+      "start": 2230,
+      "end": 2230.75,
+      "text": "Runner,"
+    },
+    {
+      "start": 2231.51,
+      "end": 2232.14,
+      "text": "a dzień później"
+    },
+    {
+      "start": 2232.14,
+      "end": 2233.95,
+      "text": "część tego składu,"
+    },
+    {
+      "start": 2233.95,
+      "end": 2235.46,
+      "text": "czyli Gridiron i"
+    },
+    {
+      "start": 2235.46,
+      "end": 2237.55,
+      "text": "Heavy Runner wystąpią"
+    },
+    {
+      "start": 2237.55,
+      "end": 2239.58,
+      "text": "w Poznaniu pod minogą,"
+    },
+    {
+      "start": 2239.58,
+      "end": 2241.03,
+      "text": "już bez minogą."
+    },
+    {
+      "start": 2486.3,
+      "end": 2488.68,
+      "text": "12 czerwca w Krakowie"
+    },
+    {
+      "start": 2488.68,
+      "end": 2490.33,
+      "text": "w Zaścianku zagra"
+    },
+    {
+      "start": 2490.33,
+      "end": 2492.38,
+      "text": "Venom Inc., czyli"
+    },
+    {
+      "start": 2492.38,
+      "end": 2493.84,
+      "text": "jeden z trzech Wenomów"
+    },
+    {
+      "start": 2493.84,
+      "end": 2495.89,
+      "text": "jeżdżących po świecie"
+    },
+    {
+      "start": 2495.89,
       "end": 2497.7,
-      "text": "12 czerwca w Krakowie w Zaścianku zagra Venom Inc., czyli jeden z trzech Venomów jeżdżących po świecie w tym sezonie."
+      "text": "w tym sezonie."
     },
     {
-      "start": 2497.78,
-      "end": 2509.94,
-      "text": "Żal na to wszystko patrzeć, w dodatku ten Venom ma najmniej wspólnego z Venomem, bo nie ma w nim nikogo z oryginalnego składu."
+      "start": 2498.54,
+      "end": 2499.5,
+      "text": "Żal na to wszystko"
     },
     {
-      "start": 2510.48,
+      "start": 2499.5,
+      "end": 2501.54,
+      "text": "patrzeć, w dodatku"
+    },
+    {
+      "start": 2501.54,
+      "end": 2503.7,
+      "text": "ten Wenom ma najmniej"
+    },
+    {
+      "start": 2503.7,
+      "end": 2506,
+      "text": "wspólnego z Venomem,"
+    },
+    {
+      "start": 2506,
+      "end": 2507.71,
+      "text": "bo nie ma w nim nikogo"
+    },
+    {
+      "start": 2507.71,
+      "end": 2509.92,
+      "text": "z oryginalnego składu."
+    },
+    {
+      "start": 2509.92,
       "end": 2512.06,
       "text": "Jedźmy zatem dalej."
     },
     {
-      "start": 2512.3,
-      "end": 2516.28,
-      "text": "Chwaliłem Rogoźnik za festiwal dla młodych gniewnych."
+      "start": 2512.06,
+      "end": 2513.63,
+      "text": "Chwaliłem Rogoźnik"
     },
     {
-      "start": 2516.28,
-      "end": 2535.16,
-      "text": "To teraz pochwalę zduńską wolę za to, że siłami instytucji miejskich organizowane są tam imprezy, dzięki którym kwitnie kultura alternatywna i zjeżdżają do miasta fani z całego kraju oraz artyści z całego świata."
+      "start": 2513.63,
+      "end": 2515.38,
+      "text": "za festiwal dla młodych"
     },
     {
-      "start": 2535.16,
-      "end": 2544.06,
-      "text": "Otóż dni miasta są wszędzie i wiadomo jaki repertuar muzyczny zwykle tam króluje."
+      "start": 2515.38,
+      "end": 2517.01,
+      "text": "gniewnych, to teraz"
+    },
+    {
+      "start": 2517.01,
+      "end": 2518.36,
+      "text": "pochwalę zduńską"
+    },
+    {
+      "start": 2518.36,
+      "end": 2520.56,
+      "text": "wolę za to, że siłami"
+    },
+    {
+      "start": 2520.56,
+      "end": 2522.59,
+      "text": "instytucji miejskich"
+    },
+    {
+      "start": 2522.59,
+      "end": 2523.83,
+      "text": "organizowane są tam"
+    },
+    {
+      "start": 2523.83,
+      "end": 2524.46,
+      "text": "imprezy,"
+    },
+    {
+      "start": 2524.58,
+      "end": 2526.55,
+      "text": "dzięki którym kwitnie"
+    },
+    {
+      "start": 2526.55,
+      "end": 2528.49,
+      "text": "kultura alternatywna"
+    },
+    {
+      "start": 2528.49,
+      "end": 2530.37,
+      "text": "i zjeżdżają do miasta"
+    },
+    {
+      "start": 2530.37,
+      "end": 2531.99,
+      "text": "fani z całego kraju"
+    },
+    {
+      "start": 2531.99,
+      "end": 2533.96,
+      "text": "oraz artyści z całego"
+    },
+    {
+      "start": 2533.96,
+      "end": 2535.14,
+      "text": "świata."
+    },
+    {
+      "start": 2535.14,
+      "end": 2536.94,
+      "text": "Otóż dni miasta są"
+    },
+    {
+      "start": 2536.94,
+      "end": 2539.1,
+      "text": "wszędzie i wiadomo,"
+    },
+    {
+      "start": 2539.1,
+      "end": 2541.68,
+      "text": "jaki repertuar muzyczny"
+    },
+    {
+      "start": 2541.68,
+      "end": 2544.04,
+      "text": "zwykle tam króluje."
     },
     {
       "start": 2544.78,
+      "end": 2546.89,
+      "text": "Trzeba znaleźć dostarczycieli"
+    },
+    {
+      "start": 2546.89,
+      "end": 2549.22,
+      "text": "refrenów, które pogodzą"
+    },
+    {
+      "start": 2549.22,
+      "end": 2551.32,
+      "text": "bardzo różne gusta,"
+    },
+    {
+      "start": 2551.32,
+      "end": 2553.46,
+      "text": "co właściwie w praktyce"
+    },
+    {
+      "start": 2553.46,
+      "end": 2555.43,
+      "text": "oznacza najniższy"
+    },
+    {
+      "start": 2555.43,
       "end": 2557.36,
-      "text": "Trzeba znaleźć dostarczycieli refrenów, które pogodzą bardzo różne gusta, co właściwie w praktyce oznacza najniższy wspólny mianownik."
+      "text": "wspólny mianownik."
     },
     {
       "start": 2557.36,
-      "end": 2577.36,
-      "text": "Tymczasem dni zduńskiej woli mają oprócz tego masowego ekumenicznego oblicza również część o nazwie alternatywna zduńska wola, a tam koncerty, spotkania, prelekcje, wystawy, fantastyczne wydarzenia."
+      "end": 2559.79,
+      "text": "Tymczasem dni zduńskiej"
     },
     {
-      "start": 2577.36,
-      "end": 2588.36,
-      "text": "W tym roku obchody rozpoczynają się 14 czerwca, jedynym w Polsce koncertem Sheltera, już zresztą wyprzedanym."
+      "start": 2559.79,
+      "end": 2561.41,
+      "text": "woli mają oprócz"
     },
     {
-      "start": 2589.36,
-      "end": 2611.14,
-      "text": "18 czerwca zagra Ania Huwe, właściwie zaśpiewa, bo to wokalistka XMEL Deutschland, która wystąpi obok klanów Zymox, a zatem radować się będą fani ponurych, nowofalowych brzmień z lat osiemdziesiątych."
+      "start": 2561.41,
+      "end": 2564.57,
+      "text": "tego masowego, ekumenicznego"
     },
     {
-      "start": 2611.14,
-      "end": 2615.04,
-      "text": "Z kolei 19 czerwca będzie głośno."
+      "start": 2564.57,
+      "end": 2566.25,
+      "text": "oblicza również"
     },
     {
-      "start": 2615.54,
-      "end": 2627.14,
-      "text": "Gwiazdą wieczoru będzie nowojorski medball, weterani tamtejszej sceny hardkorowej, a przed nimi pojawią się nasi ludzie z Auswoods."
+      "start": 2566.25,
+      "end": 2567.61,
+      "text": "część o nazwie"
     },
     {
-      "start": 2627.14,
+      "start": 2567.61,
+      "end": 2569.22,
+      "text": "alternatywna."
+    },
+    {
+      "start": 2569.58,
+      "end": 2570.97,
+      "text": "Zduńska wola, a tam"
+    },
+    {
+      "start": 2570.97,
+      "end": 2573.29,
+      "text": "koncerty, spotkania,"
+    },
+    {
+      "start": 2573.29,
+      "end": 2575.3,
+      "text": "prelekcje, wystawy,"
+    },
+    {
+      "start": 2575.3,
+      "end": 2578,
+      "text": "fantastyczne wydarzenia."
+    },
+    {
+      "start": 2578,
+      "end": 2579.7,
+      "text": "W tym roku obchody"
+    },
+    {
+      "start": 2579.7,
+      "end": 2581.96,
+      "text": "rozpoczynają się 14"
+    },
+    {
+      "start": 2581.96,
+      "end": 2583.83,
+      "text": "czerwca, jedynym w"
+    },
+    {
+      "start": 2583.83,
+      "end": 2585.41,
+      "text": "Polsce koncertem"
+    },
+    {
+      "start": 2585.41,
+      "end": 2587.72,
+      "text": "Sheltera, już zresztą"
+    },
+    {
+      "start": 2587.72,
+      "end": 2589.28,
+      "text": "wyprzedanym."
+    },
+    {
+      "start": 2590.2,
+      "end": 2591.59,
+      "text": "18 czerwca zagra Ania"
+    },
+    {
+      "start": 2591.59,
+      "end": 2594.2,
+      "text": "Hube, właściwie zaśpiewa,"
+    },
+    {
+      "start": 2594.2,
+      "end": 2596.28,
+      "text": "bo to wokalistka X-Mell"
+    },
+    {
+      "start": 2596.28,
+      "end": 2597.82,
+      "text": "Deutschland,"
+    },
+    {
+      "start": 2598.72,
+      "end": 2599.95,
+      "text": "która wystąpi obok"
+    },
+    {
+      "start": 2599.95,
+      "end": 2602.64,
+      "text": "Klanów Zajmoks, a zatem"
+    },
+    {
+      "start": 2602.64,
+      "end": 2604.5,
+      "text": "radować się będą"
+    },
+    {
+      "start": 2604.5,
+      "end": 2606.3,
+      "text": "fani ponurych,"
+    },
+    {
+      "start": 2606.3,
+      "end": 2608.38,
+      "text": "nowofalowych brzmień"
+    },
+    {
+      "start": 2608.38,
+      "end": 2611.12,
+      "text": "z lat osiemdziesiątych."
+    },
+    {
+      "start": 2611.12,
+      "end": 2613.56,
+      "text": "Z kolei 19 czerwca"
+    },
+    {
+      "start": 2613.56,
+      "end": 2615.06,
+      "text": "będzie głośno."
+    },
+    {
+      "start": 2615.52,
+      "end": 2616.33,
+      "text": "Gwiazdą wieczoru"
+    },
+    {
+      "start": 2616.33,
+      "end": 2617.75,
+      "text": "będzie nowojorski"
+    },
+    {
+      "start": 2617.75,
+      "end": 2618.38,
+      "text": "medball,"
+    },
+    {
+      "start": 2619.1,
+      "end": 2620.39,
+      "text": "weterani tamtejszej"
+    },
+    {
+      "start": 2620.39,
+      "end": 2621.9,
+      "text": "sceny hardkorowej,"
+    },
+    {
+      "start": 2623.02,
+      "end": 2623.7,
+      "text": "a przed nimi pojawią"
+    },
+    {
+      "start": 2623.7,
+      "end": 2625.46,
+      "text": "się nasi ludzie z"
+    },
+    {
+      "start": 2625.46,
+      "end": 2627.92,
+      "text": "Auswoods Graves,"
+    },
+    {
+      "start": 2628.06,
+      "end": 2630.49,
+      "text": "londyńczycy z Ballkick,"
+    },
+    {
+      "start": 2630.49,
+      "end": 2631.88,
+      "text": "to też okolica hardkora,"
+    },
+    {
+      "start": 2633,
+      "end": 2635.53,
+      "text": "oraz Dola, a więc"
+    },
+    {
+      "start": 2635.53,
+      "end": 2637.68,
+      "text": "Jazz Black, nie"
+    },
+    {
+      "start": 2637.68,
+      "end": 2639.22,
+      "text": "wiem jak to nazwać,"
+    },
+    {
+      "start": 2639.22,
+      "end": 2640.85,
+      "text": "ale mroczne to jadowite"
+    },
+    {
+      "start": 2640.85,
+      "end": 2642.09,
+      "text": "i bardzo, bardzo"
+    },
+    {
+      "start": 2642.09,
       "end": 2643.14,
-      "text": "Graves, londyńczycy z Ballkick, to też okolica hardkora, oraz Dola, a więc Jazz Black, nie wiem jak to nazwać, ale mroczne to jadowite i bardzo, bardzo pokręcone."
+      "text": "pokręcone."
     },
     {
-      "start": 2643.52,
+      "start": 2643.5,
+      "end": 2644.8,
+      "text": "Grupa Six Steps"
+    },
+    {
+      "start": 2644.8,
+      "end": 2646.21,
+      "text": "Forward, to znowu"
+    },
+    {
+      "start": 2646.21,
+      "end": 2647.04,
+      "text": "hardkor,"
+    },
+    {
+      "start": 2647.14,
+      "end": 2648.69,
+      "text": "i Lowdown, czyli"
+    },
+    {
+      "start": 2648.69,
       "end": 2649.48,
-      "text": "Grupa Six Steps Forward, to znowu hardcore i Lowdown, czyli punk."
+      "text": "punk."
     },
     {
-      "start": 2650.14,
-      "end": 2655.94,
-      "text": "Pokażcie mi fajniejsze dni miasta, no proszę bardzo, rzucam wyzwanie."
+      "start": 2650.12,
+      "end": 2651.69,
+      "text": "Pokażcie mi fajniejsze"
     },
     {
-      "start": 2655.94,
-      "end": 2670.9,
-      "text": "A to jeszcze nie koniec, bo przed koncertami odbędą się rozmowy z Tomaszem Barszczem, szefem festiwalu Summer Dine Loud oraz miłymi panami z Noise Magazine."
+      "start": 2651.69,
+      "end": 2653.06,
+      "text": "dni miasta."
+    },
+    {
+      "start": 2653.22,
+      "end": 2654.94,
+      "text": "No proszę bardzo, rzucam"
+    },
+    {
+      "start": 2654.94,
+      "end": 2655.96,
+      "text": "wyzwanie."
+    },
+    {
+      "start": 2656.68,
+      "end": 2657,
+      "text": "A to jeszcze nie"
+    },
+    {
+      "start": 2657,
+      "end": 2658.43,
+      "text": "koniec, bo przed"
+    },
+    {
+      "start": 2658.43,
+      "end": 2659.5,
+      "text": "koncertami"
+    },
+    {
+      "start": 2659.5,
+      "end": 2661.5,
+      "text": "odbędą się rozmowy"
+    },
+    {
+      "start": 2661.5,
+      "end": 2663.52,
+      "text": "z Tomaszem Barszczem,"
+    },
+    {
+      "start": 2664.2,
+      "end": 2665.01,
+      "text": "szefem festiwalu"
+    },
+    {
+      "start": 2665.01,
+      "end": 2666.48,
+      "text": "Summer Dine Loud"
+    },
+    {
+      "start": 2666.48,
+      "end": 2668.59,
+      "text": "oraz miłymi panami"
+    },
+    {
+      "start": 2668.59,
+      "end": 2670.92,
+      "text": "z Noise Magazine."
     },
     {
       "start": 2671.74,
+      "end": 2673.23,
+      "text": "Z Duńska Wolo, robisz"
+    },
+    {
+      "start": 2673.23,
+      "end": 2673.98,
+      "text": "to dobrze."
+    },
+    {
+      "start": 2674.58,
       "end": 2675.26,
-      "text": "Z Duńska Wolo, robisz to dobrze. Do zobaczenia."
+      "text": "Do zobaczenia."
     },
     {
-      "start": 2694.95,
-      "end": 2698.41,
-      "text": "Wszystkie prawa zastrzeżone!"
-    },
-    {
-      "start": 2992.29,
-      "end": 3010.07,
-      "text": "Lost Generation Festival to nowa impreza na naszej festiwalowej mapie, na obrzeżu tego, czym interesuje się wciężko na sercu, ale z pewnością wciąż w orbicie tak zwanego ciężkiego grania."
-    },
-    {
-      "start": 3010.07,
-      "end": 3023.59,
-      "text": "To podróż do przełomu lat dziewięćdziesiątych i pierwszej dekady dwutysięcznych do czasu świetności MTV, grającej wciąż muzykę gitarową, mocną, ale przebojową."
-    },
-    {
-      "start": 3023.59,
-      "end": 3038.25,
-      "text": "A więc punk, new metal, pop metal, itp. itd. Pokolenie w nazwie festiwalu to dobry pomysł, bo ten repertuar to chyba doświadczenie przede wszystkim generacyjne."
-    },
-    {
-      "start": 3039.33,
-      "end": 3052.99,
-      "text": "Większości interesujących się muzyką dzisiejszych czterdziestolatków wyjaśniać tego nie muszę, choć i starsi i młodsi znajdą na imprezie coś dla siebie."
-    },
-    {
-      "start": 3052.99,
-      "end": 3067.43,
-      "text": "Lost Generation odbędzie się w Krakowie, w Tauron Arenie 16 czerwca, a wystąpią m.in. The Offspring, Papa Roach, Derasmus i Hollywood Undead."
-    },
-    {
-      "start": 3068.79,
-      "end": 3082.39,
-      "text": "Alter Bridge z kolei, czyli amerykańska grupa hard rockowa, post-grange'owa zagra 17 czerwca w krakowskim klubie studio, więc po"
-    },
-    {
-      "start": 3082.39,
-      "end": 3101.35,
-      "text": "Lost Generation można zostać w mieście na fajnym afterze. Kolejna nowa impreza na mapie letnich polskich festiwali nazywa się Summer Punch, bo jak zapewniają organizatorzy, będzie letnim nokautem"
-    },
-    {
-      "start": 3101.35,
-      "end": 3102.35,
-      "text": "z rzeczywistości."
-    },
-    {
-      "start": 3102.35,
-      "end": 3113.43,
-      "text": "Dalej tak piszą w materiałach prasowych. Wracamy do czasów, w których wszystko było głośne, odważne i prawdziwe."
-    },
-    {
-      "start": 3114.63,
-      "end": 3130.59,
-      "text": "Zaraz, zaraz, wracamy? Przecież Summer Punch to prezentacja muzyki nowej. Gotów wręcz jestem w tym miejscu użyć dawno już przeterminowanego sformułowania muzyki młodzieżowej."
-    },
-    {
-      "start": 3130.59,
-      "end": 3149.59,
-      "text": "O ile bowiem największe kariery w większości metalowych podgatunków robiło się w XX wieku, a przynajmniej wtedy się je zaczynało, a zatem dzisiejsze gwiazdy to zespoły zrodzone w tamtej epoce,"
-    },
-    {
-      "start": 3149.59,
-      "end": 3170.39,
-      "text": "o tyle Summer Punch stawia zdecydowanie na zaciąg już z tego stulecia na artystów grających szeroko pojmowanego metal, kora, new metal, emu metal i inne takie, których nazwać nawet nie umiem, bo jestem za stary."
-    },
-    {
-      "start": 3170.39,
-      "end": 3193.27,
-      "text": "Impreza odbędzie się 18 i 19 czerwca na letniej scenie progresji w Warszawie w programie m.in. Bad Omens, Three Days Grace, Baby Metal, Landmarks, Alexis on Fire, Buried Tomorrow, Smashing to Pieces, Pale Fest Swiss, P.O.D."
-    },
-    {
-      "start": 3193.27,
-      "end": 3203.49,
-      "text": "O, ten akurat zespół to rzeczywiście wspomnienie nieco odleglejszej przeszłości, ale chyba wciąż jeszcze XXI wiek."
-    },
-    {
-      "start": 3204.01,
-      "end": 3217.57,
-      "text": "I dalej, Show Me The Body, Wargasm, House of Protection, ITP, ITD, niewiele takich rzeczy puszczam wciężko na sercu, bo to nie do końca moja muzyka,"
-    },
-    {
-      "start": 3217.57,
-      "end": 3226.01,
-      "text": "ale z okazji debiutu festiwalu Summer Punch warto chyba sprawdzić, co tam się będzie działo."
-    },
-    {
-      "start": 3226.61,
-      "end": 3236.41,
-      "text": "A zatem przed nami Baby Metal w piosence z gościnnym udziałem po Li-Fi, a więc będzie w dodatku Kosmicznie i Progresywnie"
-    },
-    {
-      "start": 3236.41,
-      "end": 3241.31,
-      "text": "i dalej Smash Into Pieces oraz Annie's OK."
-    },
-    {
-      "start": 3242.41,
-      "end": 3243.13,
+      "start": 2675.26,
+      "end": 2675.94,
       "text": "Muzyka"
     },
     {
-      "start": 3832.96,
-      "end": 3852.96,
-      "text": "Muzyka"
+      "start": 2695.45,
+      "end": 2696.31,
+      "text": "Wszystkie prawa"
     },
     {
-      "start": 3852.96,
-      "end": 3857.54,
-      "text": "Na dwa koncerty powraca do nas amerykańska grupa Trivium,"
+      "start": 2696.31,
+      "end": 2697.03,
+      "text": "zastrzeżone."
     },
     {
-      "start": 3858.12,
-      "end": 3861.24,
-      "text": "która próbuje połączyć stare i nowe czasy."
+      "start": 2993.66,
+      "end": 2994.75,
+      "text": "Lost Generation"
     },
     {
-      "start": 3861.94,
-      "end": 3866.04,
-      "text": "Bywa, że z lepszym to znów z nieco gorszym skutkiem,"
+      "start": 2994.75,
+      "end": 2995.98,
+      "text": "Festival to nowa"
     },
     {
-      "start": 3866.3,
-      "end": 3870.42,
-      "text": "ale nie ulega wątpliwości, że lider tego zespołu, Matt Heffey,"
+      "start": 2995.98,
+      "end": 2997.62,
+      "text": "impreza na naszej"
     },
     {
-      "start": 3870.98,
-      "end": 3873.48,
-      "text": "to muzyk bardzo utalentowany."
+      "start": 2997.62,
+      "end": 2999.79,
+      "text": "festiwalowej mapie,"
     },
     {
-      "start": 3874.06,
-      "end": 3877.02,
-      "text": "Przed Trivium wystąpi nasz rodzimy Frontside."
+      "start": 2999.79,
+      "end": 3001.4,
+      "text": "na obrzeżu tego,"
     },
     {
-      "start": 3877.8,
-      "end": 3880.42,
-      "text": "Zagra też brytyjska grupa Heriot."
+      "start": 3001.4,
+      "end": 3003.01,
+      "text": "czym interesuje się"
     },
     {
-      "start": 3881.04,
-      "end": 3886.1,
-      "text": "Jeden z najciekawszych przedstawicieli nowej fali brytyjskiego metalu."
+      "start": 3003.01,
+      "end": 3004.58,
+      "text": "wciężko na sercu,"
     },
     {
-      "start": 3886.8,
-      "end": 3891.72,
-      "text": "21 czerwca ten zestaw zaprezentuje się w Warszawie."
+      "start": 3004.58,
+      "end": 3006.4,
+      "text": "ale z pewnością wciąż"
     },
     {
-      "start": 3891.92,
-      "end": 3898.42,
-      "text": "w progresji, a dzień później zagra w Gdańsku w B-90."
+      "start": 3006.4,
+      "end": 3008.18,
+      "text": "w orbicie tak zwanego"
     },
     {
-      "start": 3899.3,
-      "end": 3902.64,
-      "text": "Frontside niedawno poświęciłem prawie całą audycję,"
+      "start": 3008.18,
+      "end": 3010.06,
+      "text": "ciężkiego grania."
     },
     {
-      "start": 3902.76,
-      "end": 3908.44,
-      "text": "więc sobie darujemy, ale Trivium i Heriot można zagrać."
+      "start": 3010.06,
+      "end": 3011.68,
+      "text": "To podróż do przełomu"
     },
     {
-      "start": 3908.44,
-      "end": 3910.62,
-      "text": "Muzyka"
+      "start": 3011.68,
+      "end": 3013.53,
+      "text": "lat dziewięćdziesiątych"
     },
     {
-      "start": 4598.85,
-      "end": 4615.03,
-      "text": "A Day to Remember wracają do Polski 22 czerwca, by wystąpić w poznańskim klubie B17 w towarzystwie wspominanego już dzisiaj Medball oraz grupy Dine Wish."
+      "start": 3013.53,
+      "end": 3015.1,
+      "text": "i pierwszej dekady"
     },
     {
-      "start": 4615.03,
-      "end": 4635.93,
-      "text": "Steel Panther, a więc kabaretowo incelski Pudel Metal, Kumulacja Nieszczęść zagra 23 czerwca w Warszawie w Progresji i oczywiście każdemu jego porno, jak ktoś lubi to życzę miłej zabawy."
+      "start": 3015.1,
+      "end": 3016.74,
+      "text": "dwutysięcznych do"
     },
     {
-      "start": 4635.93,
-      "end": 4655.47,
-      "text": "Ja wtedy będę w Krakowie na wspólnym koncercie Nothing i Heywire. Niedawno opowiadałem Wam o występie Nothing na holenderskim festiwalu Roadburn, absolutnie wspaniałym koncercie, choć festiwal też świetny."
+      "start": 3016.74,
+      "end": 3017.92,
+      "text": "czasu świetności"
     },
     {
-      "start": 4655.47,
-      "end": 4672.03,
-      "text": "Nothing przedstawili spektakl oniryczny, rozmażony i rozmazany, jak to przy Shugazie bywa, ale zarazem oszałamiający, chwytający i za serce, i za rozum."
+      "start": 3017.92,
+      "end": 3019.51,
+      "text": "MTV, grającej wciąż"
     },
     {
-      "start": 4672.03,
-      "end": 4684.91,
-      "text": "W Krakowie 23 czerwca Nothing zagrają w zaścianku w towarzystwie punkowej grupy Heywire. I zapowiada się bardzo. Udany wieczór."
+      "start": 3019.51,
+      "end": 3020.95,
+      "text": "muzykę gitarową,"
     },
     {
-      "start": 4685.47,
-      "end": 4687.23,
-      "text": "Dziękuje za oglądanie!"
+      "start": 3020.95,
+      "end": 3023.06,
+      "text": "mocną, ale przebojową."
     },
     {
-      "start": 4927.94,
-      "end": 4935.5,
-      "text": "Drowning Pool wystąpią 24 czerwca w Bielsku Białej w klubie Root Boy."
+      "start": 3023.66,
+      "end": 3025.25,
+      "text": "A więc punk, new"
     },
     {
-      "start": 4935.74,
+      "start": 3025.25,
+      "end": 3027.06,
+      "text": "metal, pop metal,"
+    },
+    {
+      "start": 3027.06,
+      "end": 3028.5,
+      "text": "itp, itd."
+    },
+    {
+      "start": 3029,
+      "end": 3029.98,
+      "text": "Pokolenie w nazwie"
+    },
+    {
+      "start": 3029.98,
+      "end": 3031.47,
+      "text": "festiwalu to dobry"
+    },
+    {
+      "start": 3031.47,
+      "end": 3032.85,
+      "text": "pomysł, bo ten"
+    },
+    {
+      "start": 3032.85,
+      "end": 3034.17,
+      "text": "repertuar to chyba"
+    },
+    {
+      "start": 3034.17,
+      "end": 3035.68,
+      "text": "doświadczenie"
+    },
+    {
+      "start": 3035.68,
+      "end": 3036.8,
+      "text": "przede wszystkim"
+    },
+    {
+      "start": 3036.8,
+      "end": 3038.26,
+      "text": "generacyjne."
+    },
+    {
+      "start": 3039.3,
+      "end": 3040.91,
+      "text": "Większości interesujących"
+    },
+    {
+      "start": 3040.91,
+      "end": 3043.24,
+      "text": "się muzyką dzisiejszych"
+    },
+    {
+      "start": 3043.24,
+      "end": 3045.22,
+      "text": "czterdziestolatków"
+    },
+    {
+      "start": 3045.22,
+      "end": 3046.99,
+      "text": "wyjaśniać tego nie"
+    },
+    {
+      "start": 3046.99,
+      "end": 3049.05,
+      "text": "muszę, choć i starsi"
+    },
+    {
+      "start": 3049.05,
+      "end": 3050.55,
+      "text": "i młodsi znajdą na"
+    },
+    {
+      "start": 3050.55,
+      "end": 3052.09,
+      "text": "imprezie coś dla"
+    },
+    {
+      "start": 3052.09,
+      "end": 3052.98,
+      "text": "siebie."
+    },
+    {
+      "start": 3052.98,
+      "end": 3055.22,
+      "text": "Lost Generation odbędzie"
+    },
+    {
+      "start": 3055.22,
+      "end": 3057.13,
+      "text": "się w Krakowie w Tauron"
+    },
+    {
+      "start": 3057.13,
+      "end": 3059.24,
+      "text": "Arenie 16 czerwca,"
+    },
+    {
+      "start": 3059.24,
+      "end": 3061.22,
+      "text": "a wystąpią m.in."
+    },
+    {
+      "start": 3061.22,
+      "end": 3063.33,
+      "text": "The Offspring, Papa"
+    },
+    {
+      "start": 3063.33,
+      "end": 3065.2,
+      "text": "Roach, Derasmus i"
+    },
+    {
+      "start": 3065.2,
+      "end": 3067.44,
+      "text": "Hollywood Undead."
+    },
+    {
+      "start": 3068.32,
+      "end": 3070.5,
+      "text": "Alter Bridge z kolei,"
+    },
+    {
+      "start": 3070.5,
+      "end": 3072.33,
+      "text": "czyli amerykańska"
+    },
+    {
+      "start": 3072.33,
+      "end": 3074.38,
+      "text": "grupa hard rockowa,"
+    },
+    {
+      "start": 3074.38,
+      "end": 3076.76,
+      "text": "post-grange'owa zagra"
+    },
+    {
+      "start": 3076.76,
+      "end": 3079.39,
+      "text": "17 czerwca w krakowskim"
+    },
+    {
+      "start": 3079.39,
+      "end": 3081.71,
+      "text": "klubie studio, więc"
+    },
+    {
+      "start": 3081.71,
+      "end": 3083.59,
+      "text": "po Lost Generation"
+    },
+    {
+      "start": 3083.59,
+      "end": 3085.81,
+      "text": "można zostać w mieście"
+    },
+    {
+      "start": 3085.81,
+      "end": 3088.44,
+      "text": "na fajnym afterze."
+    },
+    {
+      "start": 3088.44,
+      "end": 3090.4,
+      "text": "Kolejna nowa impreza"
+    },
+    {
+      "start": 3090.4,
+      "end": 3091.71,
+      "text": "na mapie letnich"
+    },
+    {
+      "start": 3091.71,
+      "end": 3093.47,
+      "text": "polskich festiwali"
+    },
+    {
+      "start": 3093.47,
+      "end": 3095.12,
+      "text": "nazywa się Summer"
+    },
+    {
+      "start": 3095.12,
+      "end": 3097.29,
+      "text": "Punch, bo jak zapewniają"
+    },
+    {
+      "start": 3097.29,
+      "end": 3098.81,
+      "text": "organizatorzy,"
+    },
+    {
+      "start": 3098.81,
+      "end": 3101.2,
+      "text": "będzie letnim nokautem"
+    },
+    {
+      "start": 3101.2,
+      "end": 3102.92,
+      "text": "rzeczywistości."
+    },
+    {
+      "start": 3103.66,
+      "end": 3104.32,
+      "text": "Dalej tak piszą w"
+    },
+    {
+      "start": 3104.32,
+      "end": 3106.68,
+      "text": "materiałach prasowych."
+    },
+    {
+      "start": 3107.28,
+      "end": 3108.57,
+      "text": "Wracamy do czasów,"
+    },
+    {
+      "start": 3108.57,
+      "end": 3110.17,
+      "text": "w których wszystko"
+    },
+    {
+      "start": 3110.17,
+      "end": 3112.16,
+      "text": "było głośne, odważne"
+    },
+    {
+      "start": 3112.16,
+      "end": 3113.66,
+      "text": "i prawdziwe."
+    },
+    {
+      "start": 3113.66,
+      "end": 3116.92,
+      "text": "Zaraz, zaraz, wracamy?"
+    },
+    {
+      "start": 3116.92,
+      "end": 3118.68,
+      "text": "Przecież Summer"
+    },
+    {
+      "start": 3118.68,
+      "end": 3120.97,
+      "text": "Punch to prezentacja"
+    },
+    {
+      "start": 3120.97,
+      "end": 3123.17,
+      "text": "muzyki nowej. Gotów"
+    },
+    {
+      "start": 3123.17,
+      "end": 3124.36,
+      "text": "wręcz jestem w tym"
+    },
+    {
+      "start": 3124.36,
+      "end": 3125.74,
+      "text": "miejscu użyć dawno"
+    },
+    {
+      "start": 3125.74,
+      "end": 3127.48,
+      "text": "już przeterminowanego"
+    },
+    {
+      "start": 3127.48,
+      "end": 3129.1,
+      "text": "sformułowania muzyki"
+    },
+    {
+      "start": 3129.1,
+      "end": 3130.6,
+      "text": "młodzieżowej."
+    },
+    {
+      "start": 3130.6,
+      "end": 3132.85,
+      "text": "O ile bowiem największe"
+    },
+    {
+      "start": 3132.85,
+      "end": 3134.97,
+      "text": "kariery w większości"
+    },
+    {
+      "start": 3134.97,
+      "end": 3137.25,
+      "text": "metalowych podgatunków"
+    },
+    {
+      "start": 3137.25,
+      "end": 3139.44,
+      "text": "robiło się w XX wieku,"
+    },
+    {
+      "start": 3139.44,
+      "end": 3140.86,
+      "text": "a przynajmniej"
+    },
+    {
+      "start": 3140.86,
+      "end": 3143.2,
+      "text": "wtedy się je zaczynało,"
+    },
+    {
+      "start": 3143.2,
+      "end": 3144.99,
+      "text": "a zatem dzisiejsze"
+    },
+    {
+      "start": 3144.99,
+      "end": 3146.75,
+      "text": "gwiazdy to zespoły"
+    },
+    {
+      "start": 3146.75,
+      "end": 3148.43,
+      "text": "zrodzone w tamtej"
+    },
+    {
+      "start": 3148.43,
+      "end": 3149.6,
+      "text": "epoce,"
+    },
+    {
+      "start": 3149.6,
+      "end": 3151.5,
+      "text": "o tyle Summer Punch"
+    },
+    {
+      "start": 3151.5,
+      "end": 3153.66,
+      "text": "stawia zdecydowanie"
+    },
+    {
+      "start": 3153.66,
+      "end": 3155.14,
+      "text": "na zaciąg już z"
+    },
+    {
+      "start": 3155.14,
+      "end": 3157.76,
+      "text": "tego stulecia na artystów"
+    },
+    {
+      "start": 3157.76,
+      "end": 3159.68,
+      "text": "grających szeroko"
+    },
+    {
+      "start": 3159.68,
+      "end": 3161.95,
+      "text": "pojmowanego metal,"
+    },
+    {
+      "start": 3161.95,
+      "end": 3163.29,
+      "text": "kora, new metal,"
+    },
+    {
+      "start": 3163.29,
+      "end": 3164.49,
+      "text": "emo metal i inne"
+    },
+    {
+      "start": 3164.49,
+      "end": 3167.22,
+      "text": "takie, których nazwać"
+    },
+    {
+      "start": 3167.22,
+      "end": 3168.4,
+      "text": "nawet nie umiem, bo"
+    },
+    {
+      "start": 3168.4,
+      "end": 3170.4,
+      "text": "jestem za stary."
+    },
+    {
+      "start": 3170.4,
+      "end": 3171.96,
+      "text": "Impreza odbędzie"
+    },
+    {
+      "start": 3171.96,
+      "end": 3174.35,
+      "text": "się 18 i 19 czerwca"
+    },
+    {
+      "start": 3174.35,
+      "end": 3175.94,
+      "text": "na letniej scenie"
+    },
+    {
+      "start": 3175.94,
+      "end": 3177.9,
+      "text": "progresji w Warszawie"
+    },
+    {
+      "start": 3177.9,
+      "end": 3180.02,
+      "text": "w programie m.in."
+    },
+    {
+      "start": 3180.02,
+      "end": 3181.66,
+      "text": "Bad Omens, Three"
+    },
+    {
+      "start": 3181.66,
+      "end": 3183.08,
+      "text": "Days Grace, Baby"
+    },
+    {
+      "start": 3183.08,
+      "end": 3185,
+      "text": "Metal, Landmarks,"
+    },
+    {
+      "start": 3185,
+      "end": 3187.09,
+      "text": "Alexis on Fire, Burry"
+    },
+    {
+      "start": 3187.09,
+      "end": 3189.1,
+      "text": "Tomorrow, Smashing"
+    },
+    {
+      "start": 3189.1,
+      "end": 3190.62,
+      "text": "to Pieces, Pale"
+    },
+    {
+      "start": 3190.62,
+      "end": 3193.26,
+      "text": "Fest Swiss, P.O.D."
+    },
+    {
+      "start": 3193.26,
+      "end": 3194.98,
+      "text": "O, ten akurat zespół"
+    },
+    {
+      "start": 3194.98,
+      "end": 3197.44,
+      "text": "to rzeczywiście wspomnienie"
+    },
+    {
+      "start": 3197.44,
+      "end": 3199.08,
+      "text": "nieco odleglejszej"
+    },
+    {
+      "start": 3199.08,
+      "end": 3200.65,
+      "text": "przeszłości, ale"
+    },
+    {
+      "start": 3200.65,
+      "end": 3202.48,
+      "text": "chyba wciąż jeszcze"
+    },
+    {
+      "start": 3202.48,
+      "end": 3203.48,
+      "text": "XXI wiek."
+    },
+    {
+      "start": 3203.48,
+      "end": 3204.87,
+      "text": "I dalej, Show Me"
+    },
+    {
+      "start": 3204.87,
+      "end": 3206.69,
+      "text": "The Body, Wargasm,"
+    },
+    {
+      "start": 3206.69,
+      "end": 3208.68,
+      "text": "House of Protection,"
+    },
+    {
+      "start": 3208.68,
+      "end": 3210.69,
+      "text": "ITP, ITD. Niewiele"
+    },
+    {
+      "start": 3210.69,
+      "end": 3212.99,
+      "text": "takich rzeczy puszczam"
+    },
+    {
+      "start": 3212.99,
+      "end": 3214.74,
+      "text": "wciężko na sercu,"
+    },
+    {
+      "start": 3214.74,
+      "end": 3216.2,
+      "text": "bo to nie do końca"
+    },
+    {
+      "start": 3216.2,
+      "end": 3217.96,
+      "text": "moja muzyka, ale z"
+    },
+    {
+      "start": 3217.96,
+      "end": 3220.16,
+      "text": "okazji debiutu festiwalu"
+    },
+    {
+      "start": 3220.16,
+      "end": 3221.32,
+      "text": "Summer Punch"
+    },
+    {
+      "start": 3221.32,
+      "end": 3223.55,
+      "text": "Warto chyba sprawdzić,"
+    },
+    {
+      "start": 3223.55,
+      "end": 3224.98,
+      "text": "co tam się będzie"
+    },
+    {
+      "start": 3224.98,
+      "end": 3226,
+      "text": "działo."
+    },
+    {
+      "start": 3226,
+      "end": 3227.68,
+      "text": "A zatem przed nami"
+    },
+    {
+      "start": 3227.68,
+      "end": 3229.83,
+      "text": "Baby Metal w piosence"
+    },
+    {
+      "start": 3229.83,
+      "end": 3231.51,
+      "text": "z gościnnym udziałem"
+    },
+    {
+      "start": 3231.51,
+      "end": 3233.01,
+      "text": "Paul Leafy, a więc"
+    },
+    {
+      "start": 3233.01,
+      "end": 3233.66,
+      "text": "będzie"
+    },
+    {
+      "start": 3233.66,
+      "end": 3235.42,
+      "text": "w dodatku kosmicznie"
+    },
+    {
+      "start": 3235.42,
+      "end": 3236.42,
+      "text": "i progresywnie"
+    },
+    {
+      "start": 3236.42,
+      "end": 3238.63,
+      "text": "i dalej smash into"
+    },
+    {
+      "start": 3238.63,
+      "end": 3239.4,
+      "text": "pieces"
+    },
+    {
+      "start": 3239.4,
+      "end": 3241.28,
+      "text": "oraz anis ok."
+    },
+    {
+      "start": 3853.53,
+      "end": 3855,
+      "text": "Na dwa koncerty powraca"
+    },
+    {
+      "start": 3855,
+      "end": 3856.33,
+      "text": "do nas amerykańska"
+    },
+    {
+      "start": 3856.33,
+      "end": 3857.53,
+      "text": "grupa Trivium,"
+    },
+    {
+      "start": 3857.53,
+      "end": 3859.44,
+      "text": "która próbuje połączyć"
+    },
+    {
+      "start": 3859.44,
+      "end": 3861.23,
+      "text": "stare i nowe czasy."
+    },
+    {
+      "start": 3861.23,
+      "end": 3862.9,
+      "text": "Bywa, że z lepszym"
+    },
+    {
+      "start": 3862.9,
+      "end": 3865.09,
+      "text": "to znów z nieco gorszym"
+    },
+    {
+      "start": 3865.09,
+      "end": 3867.02,
+      "text": "skutkiem, ale nie ulega"
+    },
+    {
+      "start": 3867.02,
+      "end": 3868.38,
+      "text": "wątpliwości, że"
+    },
+    {
+      "start": 3868.38,
+      "end": 3869.85,
+      "text": "lider tego zespołu"
+    },
+    {
+      "start": 3869.85,
+      "end": 3871.38,
+      "text": "Matt Heffey to muzyk"
+    },
+    {
+      "start": 3871.38,
+      "end": 3873.47,
+      "text": "bardzo utalentowany."
+    },
+    {
+      "start": 3873.47,
+      "end": 3875.19,
+      "text": "Przed Trivium wystąpi"
+    },
+    {
+      "start": 3875.19,
+      "end": 3877.2,
+      "text": "nasz rodzimy Frontside,"
+    },
+    {
+      "start": 3877.2,
+      "end": 3878.73,
+      "text": "zagra też brytyjska"
+    },
+    {
+      "start": 3878.73,
+      "end": 3880.37,
+      "text": "grupa Heriot, jeden"
+    },
+    {
+      "start": 3880.37,
+      "end": 3881.85,
+      "text": "z najciekawszych"
+    },
+    {
+      "start": 3881.85,
+      "end": 3883.68,
+      "text": "przedstawicieli nowej"
+    },
+    {
+      "start": 3883.68,
+      "end": 3885.1,
+      "text": "fali brytyjskiego"
+    },
+    {
+      "start": 3885.1,
+      "end": 3886.13,
+      "text": "metalu."
+    },
+    {
+      "start": 3886.13,
+      "end": 3889.08,
+      "text": "21 czerwca ten zestaw"
+    },
+    {
+      "start": 3889.08,
+      "end": 3891.24,
+      "text": "zaprezentuje się w"
+    },
+    {
+      "start": 3891.24,
+      "end": 3893.95,
+      "text": "Warszawie w progresji,"
+    },
+    {
+      "start": 3893.95,
+      "end": 3896.48,
+      "text": "a dzień później zagra"
+    },
+    {
+      "start": 3896.48,
+      "end": 3898.85,
+      "text": "w Gdańsku w B90."
+    },
+    {
+      "start": 3898.85,
+      "end": 3900.25,
+      "text": "Frontside niedawno"
+    },
+    {
+      "start": 3900.25,
+      "end": 3901.59,
+      "text": "poświęciłem prawie"
+    },
+    {
+      "start": 3901.59,
+      "end": 3903.23,
+      "text": "całą audycję, więc"
+    },
+    {
+      "start": 3903.23,
+      "end": 3905.23,
+      "text": "sobie darujemy, ale"
+    },
+    {
+      "start": 3905.23,
+      "end": 3907.22,
+      "text": "Trivium i Heriot"
+    },
+    {
+      "start": 3907.22,
+      "end": 3908.81,
+      "text": "można zagrać."
+    },
+    {
+      "start": 4600.12,
+      "end": 4601.5,
+      "text": "A Day to Remember"
+    },
+    {
+      "start": 4601.5,
+      "end": 4602.86,
+      "text": "wracają do Polski"
+    },
+    {
+      "start": 4602.86,
+      "end": 4605.87,
+      "text": "22 czerwca, by wystąpić"
+    },
+    {
+      "start": 4605.87,
+      "end": 4607.47,
+      "text": "w poznańskim klubie"
+    },
+    {
+      "start": 4607.47,
+      "end": 4609.58,
+      "text": "B17 w towarzystwie"
+    },
+    {
+      "start": 4609.58,
+      "end": 4611.18,
+      "text": "wspominanego już"
+    },
+    {
+      "start": 4611.18,
+      "end": 4612.71,
+      "text": "dzisiaj Medball"
+    },
+    {
+      "start": 4612.71,
+      "end": 4614.47,
+      "text": "oraz grupy Dying"
+    },
+    {
+      "start": 4614.47,
+      "end": 4615.04,
+      "text": "Wish."
+    },
+    {
+      "start": 4615.04,
+      "end": 4617.04,
+      "text": "Steel Panther, a"
+    },
+    {
+      "start": 4617.04,
+      "end": 4619.97,
+      "text": "więc kabaretowo incelski"
+    },
+    {
+      "start": 4619.97,
+      "end": 4622.73,
+      "text": "Pudel Metal, kumulacja"
+    },
+    {
+      "start": 4622.73,
+      "end": 4625.52,
+      "text": "nieszczęść zagra 23"
+    },
+    {
+      "start": 4625.52,
+      "end": 4627.76,
+      "text": "czerwca w Warszawie"
+    },
+    {
+      "start": 4627.76,
+      "end": 4629.36,
+      "text": "w progresji."
+    },
+    {
+      "start": 4630.12,
+      "end": 4631.75,
+      "text": "I oczywiście każdemu"
+    },
+    {
+      "start": 4631.75,
+      "end": 4633.01,
+      "text": "jego porno, jak"
+    },
+    {
+      "start": 4633.01,
+      "end": 4634.54,
+      "text": "ktoś lubi, to życzę"
+    },
+    {
+      "start": 4634.54,
+      "end": 4635.92,
+      "text": "miłej zabawy."
+    },
+    {
+      "start": 4635.92,
+      "end": 4637.97,
+      "text": "Ja wtedy będę w Krakowie"
+    },
+    {
+      "start": 4637.97,
+      "end": 4639.93,
+      "text": "na wspólnym koncercie"
+    },
+    {
+      "start": 4639.93,
+      "end": 4641.88,
+      "text": "Nothing i Haywire."
+    },
+    {
+      "start": 4642.74,
+      "end": 4643.65,
+      "text": "Niedawno opowiadałem"
+    },
+    {
+      "start": 4643.65,
+      "end": 4644.77,
+      "text": "wam o występie"
+    },
+    {
+      "start": 4644.77,
+      "end": 4646.74,
+      "text": "Nothing na holenderskim"
+    },
+    {
+      "start": 4646.74,
+      "end": 4648.66,
+      "text": "festiwalu Roadburn,"
+    },
+    {
+      "start": 4648.66,
+      "end": 4651.46,
+      "text": "absolutnie wspaniałym"
+    },
+    {
+      "start": 4651.46,
+      "end": 4653.38,
+      "text": "koncercie, choć"
+    },
+    {
+      "start": 4653.38,
+      "end": 4655.46,
+      "text": "festiwal też świetny."
+    },
+    {
+      "start": 4656.22,
+      "end": 4658.26,
+      "text": "Nothing przedstawili"
+    },
+    {
+      "start": 4658.26,
+      "end": 4660.26,
+      "text": "spektakl oniryczny,"
+    },
+    {
+      "start": 4660.26,
+      "end": 4662.48,
+      "text": "rozmażony i rozmazany,"
+    },
+    {
+      "start": 4662.48,
+      "end": 4664.49,
+      "text": "jak to przy Shugaze'ie"
+    },
+    {
+      "start": 4664.49,
+      "end": 4666.09,
+      "text": "bywa, ale zarazem"
+    },
+    {
+      "start": 4666.09,
+      "end": 4668.81,
+      "text": "oszałamiający, chwytający"
+    },
+    {
+      "start": 4668.81,
+      "end": 4670.77,
+      "text": "i za serce, i za"
+    },
+    {
+      "start": 4670.77,
+      "end": 4672.04,
+      "text": "rozum."
+    },
+    {
+      "start": 4672.66,
+      "end": 4674.58,
+      "text": "W Krakowie 23 czerwca"
+    },
+    {
+      "start": 4674.58,
+      "end": 4676.32,
+      "text": "Nothing zagrają w"
+    },
+    {
+      "start": 4676.32,
+      "end": 4678.87,
+      "text": "zaścianku w towarzystwie"
+    },
+    {
+      "start": 4678.87,
+      "end": 4681.7,
+      "text": "punkowej grupy Haywire."
+    },
+    {
+      "start": 4682.46,
+      "end": 4682.87,
+      "text": "I zapowiada się"
+    },
+    {
+      "start": 4682.87,
+      "end": 4684.32,
+      "text": "bardzo udalnie."
+    },
+    {
+      "start": 4930.14,
+      "end": 4933.36,
+      "text": "24 czerwca w Bielsku"
+    },
+    {
+      "start": 4933.36,
+      "end": 4935.23,
+      "text": "Białej w klubie Root"
+    },
+    {
+      "start": 4935.23,
+      "end": 4935.52,
+      "text": "Boy."
+    },
+    {
+      "start": 4936.12,
+      "end": 4936.9,
+      "text": "Drowning Pool to"
+    },
+    {
+      "start": 4936.9,
+      "end": 4938.76,
+      "text": "taki new metal z wychyleniem"
+    },
+    {
+      "start": 4938.76,
+      "end": 4940.11,
+      "text": "raczej w stronę metalu"
+    },
+    {
+      "start": 4940.11,
       "end": 4941.38,
-      "text": "Drowning Pool to taki new metal z wychyleniem raczej w stronę metalu niż rapu."
+      "text": "niż rapu."
     },
     {
       "start": 4941.56,
-      "end": 4951.5,
-      "text": "Zespół pamiętany przede wszystkim przez singiel Bodice, który często trafiał do różnych filmów i trailerów i memów."
+      "end": 4942.69,
+      "text": "Zespół pamiętany"
     },
     {
-      "start": 4953.22,
-      "end": 4962.64,
-      "text": "W sumie to nie wiem, czy Drowning Pool jest przez to pamiętany, bo Bodice żyją własnym życiem z dala od zespołu."
+      "start": 4942.69,
+      "end": 4944.03,
+      "text": "przede wszystkim"
     },
     {
-      "start": 4963,
+      "start": 4944.03,
+      "end": 4945.88,
+      "text": "przez singiel Bodies,"
+    },
+    {
+      "start": 4946.08,
+      "end": 4947.99,
+      "text": "który często trafiał"
+    },
+    {
+      "start": 4947.99,
+      "end": 4949.86,
+      "text": "do różnych filmów i"
+    },
+    {
+      "start": 4949.86,
+      "end": 4952.06,
+      "text": "trailerów i memów."
+    },
+    {
+      "start": 4953.2,
+      "end": 4953.52,
+      "text": "W sumie to nie wiem,"
+    },
+    {
+      "start": 4953.52,
+      "end": 4954.82,
+      "text": "czy Drowning Pool"
+    },
+    {
+      "start": 4954.82,
+      "end": 4956.8,
+      "text": "jest przez to pamiętany,"
+    },
+    {
+      "start": 4956.8,
+      "end": 4959.56,
+      "text": "bo Bodies żyją własnym,"
+    },
+    {
+      "start": 4959.56,
+      "end": 4962.66,
+      "text": "życiem z dala od zespołu."
+    },
+    {
+      "start": 4963.22,
+      "end": 4964.33,
+      "text": "Rivers of Nihil"
+    },
+    {
+      "start": 4964.33,
+      "end": 4967.31,
+      "text": "przybywają 25 czerwca"
+    },
+    {
+      "start": 4967.31,
+      "end": 4969.61,
+      "text": "do Warszawy, by zagrać"
+    },
+    {
+      "start": 4969.61,
       "end": 4970.76,
-      "text": "Rivers of Neheal przybywają 25 czerwca do Warszawy, by zagrać w hybrydach."
+      "text": "w hybrydach."
     },
     {
-      "start": 4971.5,
+      "start": 4971.56,
+      "end": 4972.47,
+      "text": "Mówi się, że Rivers"
+    },
+    {
+      "start": 4972.47,
+      "end": 4974.51,
+      "text": "of Nihil to progresywny"
+    },
+    {
+      "start": 4974.51,
+      "end": 4975.78,
+      "text": "death metal,"
+    },
+    {
+      "start": 4976.52,
+      "end": 4977.56,
+      "text": "ale tak po prawdzie"
+    },
+    {
+      "start": 4977.56,
+      "end": 4979.27,
+      "text": "death metalu jest"
+    },
+    {
+      "start": 4979.27,
       "end": 4980.98,
-      "text": "Mówi się, że Rivers of Neheal to progresywny death metal, ale tak po prawdzie death metalu jest tam coraz mniej,"
+      "text": "tam coraz mniej,"
     },
     {
-      "start": 4981.14,
-      "end": 4988.52,
-      "text": "choć oczywiście bywa ciężko i brutalnie, progresywnego grania, kombinowania, wymyślania koła na nowo."
+      "start": 4980.98,
+      "end": 4982.22,
+      "text": "i choć oczywiście"
     },
     {
-      "start": 4988.66,
-      "end": 4998.64,
-      "text": "Jest za to w muzyce Rivers of Neheal całkiem sporo, a wszystko to podano oczywiście z techniczną biegłością."
+      "start": 4982.22,
+      "end": 4983.11,
+      "text": "bywa ciężko i"
+    },
+    {
+      "start": 4983.11,
+      "end": 4984.06,
+      "text": "brutalnie,"
+    },
+    {
+      "start": 4984.46,
+      "end": 4985.43,
+      "text": "progresywnego grania,"
+    },
+    {
+      "start": 4985.43,
+      "end": 4987.41,
+      "text": "kombinowania, wymyślania"
+    },
+    {
+      "start": 4987.41,
+      "end": 4988.54,
+      "text": "koła na nowo"
+    },
+    {
+      "start": 4988.54,
+      "end": 4990.27,
+      "text": "jest za to w muzyce"
+    },
+    {
+      "start": 4990.27,
+      "end": 4992.63,
+      "text": "Rivers of Nihil całkiem"
+    },
+    {
+      "start": 4992.63,
+      "end": 4993.42,
+      "text": "sporo,"
+    },
+    {
+      "start": 4993.54,
+      "end": 4994.91,
+      "text": "a wszystko to podane"
+    },
+    {
+      "start": 4994.91,
+      "end": 4996.76,
+      "text": "oczywiście z techniczną"
+    },
+    {
+      "start": 4996.76,
+      "end": 4997.98,
+      "text": "biegłością."
     },
     {
       "start": 4998.88,
+      "end": 4999.71,
+      "text": "Krótko mówiąc, jak"
+    },
+    {
+      "start": 4999.71,
+      "end": 5001.18,
+      "text": "ktoś lubi, kiedy"
+    },
+    {
+      "start": 5001.18,
+      "end": 5002.18,
+      "text": "jest dużo nut,"
+    },
+    {
+      "start": 5002.66,
       "end": 5005.3,
-      "text": "Krótko mówiąc, jak ktoś lubi, kiedy jest dużo nut, to będzie zachwycony."
+      "text": "kto będzie zachwycony."
     },
     {
-      "start": 5005.9,
-      "end": 5015.54,
-      "text": "Ja może tych zachwytów nie podzielam, ale doskonale rozumiem, bo jest w tym i jakość, i oryginalna myśl."
+      "start": 5006.5,
+      "end": 5007.13,
+      "text": "Ja może tych zachwytów"
     },
     {
-      "start": 5022.54,
-      "end": 5023.16,
-      "text": "Muzyka"
+      "start": 5007.13,
+      "end": 5008.56,
+      "text": "nie podzielam,"
     },
     {
-      "start": 5359.57,
-      "end": 5378.13,
-      "text": "Tak jakoś się porobiło, że ten czerwiec to czas wielu festiwalowych debiutów, zobaczymy komu się powiedzie, która inicjatywa przetrwa, oczywiście wszystkim życzę jak najlepiej, tym bardziej, że są to imprezy bardzo różne i dla odmiennej publiczności."
+      "start": 5008.7,
+      "end": 5010.94,
+      "text": "ale doskonale rozumiem,"
     },
     {
-      "start": 5378.13,
-      "end": 5398.17,
-      "text": "Pierwsza edycja Hells Bells Festival odbędzie się w Szczecinie 26 i 27 czerwca. Przez te dwa dni na trzech scenach zaprezentuje się blisko 30 zespołów, tudzież podmiotów wykonawczych."
+      "start": 5011.12,
+      "end": 5012.25,
+      "text": "bo jest w tym i"
     },
     {
-      "start": 5398.17,
-      "end": 5413.79,
-      "text": "Pomysł na Hells Bells Festival jest ciekawy, choć dość karkołomny, bo to połączenie punk rocka, raczej klasycznego, z metalem, też albo klasycznym, albo ekstremalnym."
+      "start": 5012.25,
+      "end": 5014.68,
+      "text": "jakość, i oryginalna"
     },
     {
-      "start": 5413.79,
-      "end": 5423.71,
-      "text": "Punkową załogę reprezentują m.in. UK Subs, Dischurch, Cockney Rejects, Deserter i The Analogues."
+      "start": 5014.68,
+      "end": 5015.56,
+      "text": "myśl."
     },
     {
-      "start": 5424.27,
-      "end": 5435.83,
-      "text": "Po stronie metalowej znaleźli się m.in. Udo Dirk Schneider, czyli pierwszy głos Accept i z tym przyjeżdża repertuarem."
+      "start": 5360.22,
+      "end": 5361.76,
+      "text": "Tak jakoś się porobiło,"
     },
     {
-      "start": 5435.83,
-      "end": 5447.73,
-      "text": "Grupy Gravediggery, Possessed, Furia, Belzebong, Dead Congregation, Non-Slaughter, The Materia i Dola."
+      "start": 5361.76,
+      "end": 5363.11,
+      "text": "że ten czerwiec to"
     },
     {
-      "start": 5448.61,
-      "end": 5458.47,
-      "text": "A w rozkroku stoją m.in. Owls Woods Graves i Propane, którzy w sumie mogliby się zapisać do obu stronnictw."
+      "start": 5363.11,
+      "end": 5365.22,
+      "text": "czas wielu festiwalowych"
     },
     {
-      "start": 5458.47,
-      "end": 5468.93,
-      "text": "I jest jeszcze raper Słoń, którego horrorcore wszędzie pasuje i zarazem nigdzie nie pasuje."
+      "start": 5365.22,
+      "end": 5366.28,
+      "text": "debiutów."
     },
     {
-      "start": 5469.57,
-      "end": 5483.59,
-      "text": "Po raz któryś pojawia nam się tutaj już dziś w tej wyliczance Dola, zatem wypada jej posłuchać, bo to znakomity zespół, ale puszczę też gwiazdy pewnie, że puszczę."
+      "start": 5366.4,
+      "end": 5367.22,
+      "text": "Zobaczymy, komu się"
     },
     {
-      "start": 5483.59,
-      "end": 5493.61,
-      "text": "UK Subs i Possessed. Ci pierwsi to pionierzy brytyjskiego panka, ci drudzy to legenda death metalu."
+      "start": 5367.22,
+      "end": 5368.28,
+      "text": "powiedzie, która"
     },
     {
-      "start": 5494.25,
-      "end": 5505.45,
-      "text": "I teraz uwaga. Charlie Harper, wokalista UK Subs, obchodził parę dni temu osiemdziesiąte drugie urodziny."
+      "start": 5368.28,
+      "end": 5370.3,
+      "text": "inicjatywa przetrwa."
     },
     {
-      "start": 5505.45,
-      "end": 5514.35,
-      "text": "Wszystkiego najlepszego. Ale niezmiennie na scenie toczy heroiczną walkę z systemem."
+      "start": 5370.3,
+      "end": 5371.12,
+      "text": "Oczywiście"
     },
     {
-      "start": 5515.15,
-      "end": 5518.57,
-      "text": "Z kolei Jeff Beckera, wokalista Possessed."
+      "start": 5371.12,
+      "end": 5372.32,
+      "text": "wszystkim życzę jak"
     },
     {
-      "start": 5519.17,
-      "end": 5525.85,
-      "text": "Ten to jest smarkacz, bo liczy sobie zaledwie 57 lat."
+      "start": 5372.32,
+      "end": 5373.27,
+      "text": "najlepiej, tym"
     },
     {
-      "start": 5525.85,
-      "end": 5533.35,
-      "text": "W 1989 roku został napadnięty i postrzelony."
+      "start": 5373.27,
+      "end": 5373.99,
+      "text": "bardziej, że są to"
     },
     {
-      "start": 5533.45,
-      "end": 5537.15,
-      "text": "Fani Possessed doskonale znają tę historię."
+      "start": 5373.99,
+      "end": 5374.91,
+      "text": "imprezy bardzo"
     },
     {
-      "start": 5537.71,
-      "end": 5542.05,
-      "text": "Od tamtej pory Jeff jest sparaliżowany od pasa w dół."
+      "start": 5374.91,
+      "end": 5376.56,
+      "text": "różne i dla odmiennej"
     },
     {
-      "start": 5542.63,
-      "end": 5545.05,
-      "text": "Porusza się na wózku."
+      "start": 5376.56,
+      "end": 5378.12,
+      "text": "publiczności."
     },
     {
-      "start": 5545.05,
-      "end": 5554.31,
-      "text": "Mimo to niestrudzenie ryczy ten swój death metal, machał bem i jeździ z koncertami po całym świecie."
+      "start": 5378.86,
+      "end": 5380.19,
+      "text": "Pierwsza edycja"
     },
     {
-      "start": 5555.13,
-      "end": 5561.71,
-      "text": "Pomyślałem, że opowiem te szczegóły, bo warto pamiętać o tych dwóch panach."
+      "start": 5380.19,
+      "end": 5381.13,
+      "text": "Hells Bells"
     },
     {
-      "start": 5561.71,
-      "end": 5569.77,
-      "text": "Chociażby jutro, kiedy po zarwanej nocy nie będzie wam się chciało wstawać z łóżek."
+      "start": 5381.13,
+      "end": 5382.66,
+      "text": "Festival odbędzie"
     },
     {
-      "start": 5570.57,
-      "end": 5574.97,
-      "text": "Ich historyczne spotkanie na szczycie odbędzie się w Szczecinie."
+      "start": 5382.66,
+      "end": 5384.58,
+      "text": "się w Szczecinie 26"
     },
     {
-      "start": 5575.57,
-      "end": 5576.51,
-      "text": "No kto by pomyślał."
+      "start": 5384.58,
+      "end": 5386.32,
+      "text": "i 27 czerwca."
     },
     {
-      "start": 6281.7,
+      "start": 5386.32,
+      "end": 5388.14,
+      "text": "Przez te dwa dni na"
+    },
+    {
+      "start": 5388.14,
+      "end": 5391.2,
+      "text": "trzech scenach zaprezentuje"
+    },
+    {
+      "start": 5391.2,
+      "end": 5394.35,
+      "text": "się blisko 30 zespołów,"
+    },
+    {
+      "start": 5394.35,
+      "end": 5396.19,
+      "text": "tudzież podmiotów"
+    },
+    {
+      "start": 5396.19,
+      "end": 5398.18,
+      "text": "wykonawczych."
+    },
+    {
+      "start": 5398.58,
+      "end": 5399.55,
+      "text": "Pomysł na Hells"
+    },
+    {
+      "start": 5399.55,
+      "end": 5401.35,
+      "text": "Bells Festival jest"
+    },
+    {
+      "start": 5401.35,
+      "end": 5403.13,
+      "text": "ciekawy, choć dość"
+    },
+    {
+      "start": 5403.13,
+      "end": 5404.5,
+      "text": "karkołomny,"
+    },
+    {
+      "start": 5405.28,
+      "end": 5406.28,
+      "text": "bo to połączenie"
+    },
+    {
+      "start": 5406.28,
+      "end": 5407.51,
+      "text": "punk rocka, raczej"
+    },
+    {
+      "start": 5407.51,
+      "end": 5408.69,
+      "text": "klasycznego, z"
+    },
+    {
+      "start": 5408.69,
+      "end": 5410.69,
+      "text": "metalem, też albo"
+    },
+    {
+      "start": 5410.69,
+      "end": 5413.78,
+      "text": "klasycznym, albo ekstremalnym."
+    },
+    {
+      "start": 5413.78,
+      "end": 5416.41,
+      "text": "Punkową załogę reprezentują"
+    },
+    {
+      "start": 5416.41,
+      "end": 5419.43,
+      "text": "m.in. UK Subs, Dischurch,"
+    },
+    {
+      "start": 5419.43,
+      "end": 5421.1,
+      "text": "Cockney Rejects,"
+    },
+    {
+      "start": 5421.1,
+      "end": 5423.7,
+      "text": "Deserter i The Analogues."
+    },
+    {
+      "start": 5424.26,
+      "end": 5425.5,
+      "text": "Po stronie metalowej"
+    },
+    {
+      "start": 5425.5,
+      "end": 5427.5,
+      "text": "znaleźli się m.in."
+    },
+    {
+      "start": 5427.5,
+      "end": 5429.36,
+      "text": "Udo Dirk Schneider,"
+    },
+    {
+      "start": 5429.36,
+      "end": 5431.07,
+      "text": "czyli pierwszy głos"
+    },
+    {
+      "start": 5431.07,
+      "end": 5431.7,
+      "text": "Accept"
+    },
+    {
+      "start": 5431.7,
+      "end": 5433.86,
+      "text": "i z tym przyjeżdża"
+    },
+    {
+      "start": 5433.86,
+      "end": 5436.49,
+      "text": "repertuarem, grupy"
+    },
+    {
+      "start": 5436.49,
+      "end": 5438.9,
+      "text": "Gravediggery, Possessed,"
+    },
+    {
+      "start": 5438.9,
+      "end": 5441.48,
+      "text": "Furia, Belzebong,"
+    },
+    {
+      "start": 5442.1,
+      "end": 5443.65,
+      "text": "Dead Congregation,"
+    },
+    {
+      "start": 5443.65,
+      "end": 5445.83,
+      "text": "Non-Slaughter, The"
+    },
+    {
+      "start": 5445.83,
+      "end": 5447.7,
+      "text": "Materia i Dola."
+    },
+    {
+      "start": 5448.64,
+      "end": 5449.59,
+      "text": "A w rozkroku stoją"
+    },
+    {
+      "start": 5449.59,
+      "end": 5451.89,
+      "text": "m.in. Owls Woods"
+    },
+    {
+      "start": 5451.89,
+      "end": 5454.06,
+      "text": "Graves i Propane,"
+    },
+    {
+      "start": 5454.7,
+      "end": 5456.29,
+      "text": "którzy w sumie mogliby"
+    },
+    {
+      "start": 5456.29,
+      "end": 5457.54,
+      "text": "się zapisać do obu"
+    },
+    {
+      "start": 5457.54,
+      "end": 5458.46,
+      "text": "stronnictw."
+    },
+    {
+      "start": 5459.14,
+      "end": 5460.64,
+      "text": "I jest jeszcze raper"
+    },
+    {
+      "start": 5460.64,
+      "end": 5462.39,
+      "text": "Słoń, którego"
+    },
+    {
+      "start": 5462.39,
+      "end": 5464.46,
+      "text": "horrorcore wszędzie"
+    },
+    {
+      "start": 5464.46,
+      "end": 5465.22,
+      "text": "pasuje"
+    },
+    {
+      "start": 5465.22,
+      "end": 5467.25,
+      "text": "i zarazem nigdzie"
+    },
+    {
+      "start": 5467.25,
+      "end": 5468.92,
+      "text": "nie pasuje."
+    },
+    {
+      "start": 5469.54,
+      "end": 5471.14,
+      "text": "Po raz któryś pojawia"
+    },
+    {
+      "start": 5471.14,
+      "end": 5472.94,
+      "text": "nam się tutaj już"
+    },
+    {
+      "start": 5472.94,
+      "end": 5475.15,
+      "text": "dziś w tej wyliczance"
+    },
+    {
+      "start": 5475.15,
+      "end": 5475.94,
+      "text": "Dola,"
+    },
+    {
+      "start": 5476.14,
+      "end": 5477.21,
+      "text": "zatem wypada jej"
+    },
+    {
+      "start": 5477.21,
+      "end": 5479.38,
+      "text": "posłuchać, bo to znakomity"
+    },
+    {
+      "start": 5479.38,
+      "end": 5480.22,
+      "text": "zespołów."
+    },
+    {
+      "start": 5480.22,
+      "end": 5481.99,
+      "text": "ale puszczę też gwiazdy"
+    },
+    {
+      "start": 5481.99,
+      "end": 5483.92,
+      "text": "pewnie, że puszczę,"
+    },
+    {
+      "start": 5483.92,
+      "end": 5486.66,
+      "text": "UK Subs i Possessed."
+    },
+    {
+      "start": 5487.16,
+      "end": 5488.54,
+      "text": "Ci pierwsi to pionierzy"
+    },
+    {
+      "start": 5488.54,
+      "end": 5490.41,
+      "text": "brytyjskiego punka,"
+    },
+    {
+      "start": 5490.41,
+      "end": 5492.1,
+      "text": "ci drudzy to legenda"
+    },
+    {
+      "start": 5492.1,
+      "end": 5493.6,
+      "text": "death metalu."
+    },
+    {
+      "start": 5494.24,
+      "end": 5495.55,
+      "text": "I teraz uwaga,"
+    },
+    {
+      "start": 5495.55,
+      "end": 5499.16,
+      "text": "Charlie Harper, wokalista"
+    },
+    {
+      "start": 5499.16,
+      "end": 5501.06,
+      "text": "UK Subs, obchodził"
+    },
+    {
+      "start": 5501.06,
+      "end": 5505.46,
+      "text": "parę dni temu 82. urodziny."
+    },
+    {
+      "start": 5505.46,
+      "end": 5508.28,
+      "text": "Wszystkiego najlepszego,"
+    },
+    {
+      "start": 5508.28,
+      "end": 5510.38,
+      "text": "ale niezmiennie na"
+    },
+    {
+      "start": 5510.38,
+      "end": 5512.49,
+      "text": "scenie toczy heroiczną"
+    },
+    {
+      "start": 5512.49,
+      "end": 5514.68,
+      "text": "walkę z systemem."
+    },
+    {
+      "start": 5515.16,
+      "end": 5516.7,
+      "text": "Z kolei Jeff Beckera,"
+    },
+    {
+      "start": 5516.7,
+      "end": 5518.86,
+      "text": "wokalista Possessed,"
+    },
+    {
+      "start": 5518.86,
+      "end": 5520.94,
+      "text": "ten to jest smarkacz,"
+    },
+    {
+      "start": 5520.94,
+      "end": 5523.97,
+      "text": "bo liczy sobie zaledwie"
+    },
+    {
+      "start": 5523.97,
+      "end": 5525.86,
+      "text": "57 lat."
+    },
+    {
+      "start": 5525.86,
+      "end": 5529.56,
+      "text": "W 1989 roku został"
+    },
+    {
+      "start": 5529.56,
+      "end": 5533.34,
+      "text": "napadnięty i postrzelony."
+    },
+    {
+      "start": 5533.44,
+      "end": 5535.4,
+      "text": "Fani Possessed doskonale"
+    },
+    {
+      "start": 5535.4,
+      "end": 5537.16,
+      "text": "znają tę historię."
+    },
+    {
+      "start": 5537.7,
+      "end": 5538.85,
+      "text": "Od tamtej pory Jeff"
+    },
+    {
+      "start": 5538.85,
+      "end": 5540.7,
+      "text": "jest sparaliżowany"
+    },
+    {
+      "start": 5540.7,
+      "end": 5543.11,
+      "text": "od pasa w dół, porusza"
+    },
+    {
+      "start": 5543.11,
+      "end": 5545.06,
+      "text": "się na wózku."
+    },
+    {
+      "start": 5545.06,
+      "end": 5547.04,
+      "text": "Mimo to niestrudzenie"
+    },
+    {
+      "start": 5547.04,
+      "end": 5548.31,
+      "text": "ryczy ten swój"
+    },
+    {
+      "start": 5548.31,
+      "end": 5550.17,
+      "text": "death metal, machał"
+    },
+    {
+      "start": 5550.17,
+      "end": 5552.35,
+      "text": "bem i jeździ z koncertami"
+    },
+    {
+      "start": 5552.35,
+      "end": 5554.32,
+      "text": "po całym świecie."
+    },
+    {
+      "start": 5555.14,
+      "end": 5556.66,
+      "text": "Pomyślałem, że opowiem"
+    },
+    {
+      "start": 5556.66,
+      "end": 5558.39,
+      "text": "te szczegóły, bo"
+    },
+    {
+      "start": 5558.39,
+      "end": 5560.06,
+      "text": "warto pamiętać o"
+    },
+    {
+      "start": 5560.06,
+      "end": 5561.72,
+      "text": "tych dwóch panach,"
+    },
+    {
+      "start": 5561.72,
+      "end": 5563.48,
+      "text": "chociażby jutro,"
+    },
+    {
+      "start": 5563.48,
+      "end": 5565.13,
+      "text": "kiedy po zarwanej"
+    },
+    {
+      "start": 5565.13,
+      "end": 5566.89,
+      "text": "nocy nie będzie wam"
+    },
+    {
+      "start": 5566.89,
+      "end": 5568.76,
+      "text": "się chciało wstawać"
+    },
+    {
+      "start": 5568.76,
+      "end": 5569.78,
+      "text": "z łóżek."
+    },
+    {
+      "start": 5570.56,
+      "end": 5571.69,
+      "text": "Ich historyczne"
+    },
+    {
+      "start": 5571.69,
+      "end": 5573.21,
+      "text": "spotkanie na szczycie"
+    },
+    {
+      "start": 5573.21,
+      "end": 5575.3,
+      "text": "odbędzie się w Szczecinie."
+    },
+    {
+      "start": 5575.56,
+      "end": 5576.48,
+      "text": "No kto by pomyślał?"
+    },
+    {
+      "start": 6283.26,
+      "end": 6284.11,
+      "text": "Amerykański zespół"
+    },
+    {
+      "start": 6284.11,
+      "end": 6285.65,
+      "text": "Nonslaughter, który"
+    },
+    {
+      "start": 6285.65,
+      "end": 6287.57,
+      "text": "wystąpi na festiwalu"
+    },
+    {
+      "start": 6287.57,
+      "end": 6289.92,
+      "text": "Hells Bells w Szczecinie,"
+    },
+    {
+      "start": 6289.92,
+      "end": 6292.14,
+      "text": "zagra też w Krakowie"
+    },
+    {
+      "start": 6292.14,
+      "end": 6294.74,
+      "text": "27 czerwca w klubie"
+    },
+    {
+      "start": 6294.74,
       "end": 6296.44,
-      "text": "Amerykański zespół Nonslaughter, który wystąpi na festiwalu Hells Bells w Szczecinie, zagra też w Krakowie 27 czerwca w klubie Zaścianek."
+      "text": "Zaścianek."
     },
     {
       "start": 6296.44,
-      "end": 6302.82,
-      "text": "I zespół ten jest kapitalną ilustracją tezy, że cierpliwość popłaca."
+      "end": 6297.86,
+      "text": "I zespół ten jest"
+    },
+    {
+      "start": 6297.86,
+      "end": 6299.78,
+      "text": "kapitalną ilustracją"
+    },
+    {
+      "start": 6299.78,
+      "end": 6301.69,
+      "text": "tezy, że cierpliwość"
+    },
+    {
+      "start": 6301.69,
+      "end": 6302.84,
+      "text": "popłaca."
     },
     {
       "start": 6303.5,
+      "end": 6306.44,
+      "text": "Powstał w 1987 roku,"
+    },
+    {
+      "start": 6306.44,
+      "end": 6308.7,
+      "text": "a jego korzenie sięgają"
+    },
+    {
+      "start": 6308.7,
+      "end": 6310.83,
+      "text": "nawet głębiej, zatem"
+    },
+    {
+      "start": 6310.83,
+      "end": 6312.63,
+      "text": "mamy do czynienia z"
+    },
+    {
+      "start": 6312.63,
+      "end": 6314.47,
+      "text": "jedną z pierwszych"
+    },
+    {
+      "start": 6314.47,
+      "end": 6316.15,
+      "text": "death metalowych"
+    },
+    {
+      "start": 6316.15,
       "end": 6318.16,
-      "text": "Powstał w 1987 roku, a jego korzenie sięgają nawet głębiej, zatem mamy do czynienia z jedną z pierwszych death metalowych grup w historii."
+      "text": "grup w historii."
     },
     {
       "start": 6318.44,
+      "end": 6320.62,
+      "text": "Kłopot w tym, że wiedziała"
+    },
+    {
+      "start": 6320.62,
+      "end": 6322.14,
+      "text": "o tym tylko garstka"
+    },
+    {
+      "start": 6322.14,
+      "end": 6324.04,
+      "text": "koneserów podziemnego"
+    },
+    {
+      "start": 6324.04,
+      "end": 6326.05,
+      "text": "gruzu, bo Nonslaughter"
+    },
+    {
+      "start": 6326.05,
+      "end": 6327.24,
+      "text": "utknął na lata na"
+    },
+    {
+      "start": 6327.24,
+      "end": 6328.96,
+      "text": "etapie demówkowym."
+    },
+    {
+      "start": 6329.1,
+      "end": 6331.16,
+      "text": "Rozpadał się i powracał,"
+    },
+    {
+      "start": 6331.16,
+      "end": 6332.66,
+      "text": "by pierwszy album"
+    },
+    {
+      "start": 6332.66,
+      "end": 6333.96,
+      "text": "wydać dopiero w"
+    },
+    {
+      "start": 6333.96,
       "end": 6335.88,
-      "text": "Kłopot w tym, że wiedziała o tym tylko garstka koneserów podziemnego gruzu, bo Nonslaughter utknął na lata na etapie demówkowym, rozpadał się i powracał, by pierwszy album wydać dopiero w 2000 roku."
+      "text": "2000 roku."
     },
     {
-      "start": 6336.34,
+      "start": 6336.36,
+      "end": 6338,
+      "text": "Nigdy nie nadrobili"
+    },
+    {
+      "start": 6338,
+      "end": 6339.63,
+      "text": "zaległości, nigdy"
+    },
+    {
+      "start": 6339.63,
+      "end": 6341.93,
+      "text": "nie zyskali popularności,"
+    },
+    {
+      "start": 6341.93,
+      "end": 6343.75,
+      "text": "nie grają też muzyki,"
+    },
+    {
+      "start": 6343.75,
+      "end": 6345.37,
+      "text": "która w jakikolwiek"
+    },
+    {
+      "start": 6345.37,
+      "end": 6346.92,
+      "text": "sposób mogłaby być"
+    },
+    {
+      "start": 6346.92,
+      "end": 6348.86,
+      "text": "uznana za unikalną,"
+    },
+    {
+      "start": 6348.86,
       "end": 6351.88,
-      "text": "Nigdy nie nadrobili zaległości, nigdy nie zyskali popularności, nie grają też muzyki, która w jakikolwiek sposób mogłaby być uznana za unikalną, ale i tak są wspaniali."
+      "text": "ale i tak są wspaniali."
     },
     {
-      "start": 6352.56,
+      "start": 6352.48,
+      "end": 6355.03,
+      "text": "Nie umiem tego wytłumaczyć,"
+    },
+    {
+      "start": 6355.03,
+      "end": 6356.66,
+      "text": "to się albo czuję,"
+    },
+    {
+      "start": 6356.66,
+      "end": 6358.08,
+      "text": "albo nie, a ja to"
+    },
+    {
+      "start": 6358.08,
+      "end": 6359.81,
+      "text": "czuję od momentu,"
+    },
+    {
+      "start": 6359.81,
+      "end": 6362.01,
+      "text": "kiedy w 1989 albo"
+    },
+    {
+      "start": 6362.01,
+      "end": 6364.64,
+      "text": "1990 roku usłyszałem"
+    },
+    {
+      "start": 6364.64,
+      "end": 6366.61,
+      "text": "pierwsze takty utworu"
+    },
+    {
+      "start": 6366.61,
+      "end": 6369.57,
+      "text": "I am Death, otwierającego"
+    },
+    {
+      "start": 6369.57,
+      "end": 6371.56,
+      "text": "ich debiutanckie"
+    },
+    {
+      "start": 6371.56,
       "end": 6372.5,
-      "text": "Nie umiem tego wytłumaczyć, to się albo czuję, albo nie, a ja to czuję od momentu, kiedy w 1989 albo 1990 roku usłyszałem pierwsze takty utworu I am Death, otwierającego ich debiutanckie demo."
+      "text": "demo."
     },
     {
-      "start": 6373.5,
+      "start": 6373.44,
+      "end": 6374.42,
+      "text": "Prymitywne to było,"
+    },
+    {
+      "start": 6374.42,
+      "end": 6376.1,
+      "text": "nieudolne wręcz, no"
+    },
+    {
+      "start": 6376.1,
       "end": 6378.16,
-      "text": "Prymitywne to było, nieudolne wręcz, no ale właśnie cudowne."
+      "text": "ale właśnie cudowne."
     },
     {
-      "start": 6378.74,
+      "start": 6378.72,
+      "end": 6380.16,
+      "text": "Jeszcze w tym miesiącu"
+    },
+    {
+      "start": 6380.16,
+      "end": 6381.92,
+      "text": "dyskografia Nonslaughter"
+    },
+    {
+      "start": 6381.92,
+      "end": 6382.9,
+      "text": "powiększy się o"
+    },
+    {
+      "start": 6382.9,
+      "end": 6384.76,
+      "text": "kolejny album zatytułowany"
+    },
+    {
+      "start": 6384.76,
       "end": 6386.66,
-      "text": "Jeszcze w tym miesiącu dyskografia Nonslaughter powiększy się o kolejny album zatytułowany Satanic Chaos Legions."
+      "text": "Satanic Chaos Legions."
     },
     {
-      "start": 6387.58,
+      "start": 6387.56,
+      "end": 6388.62,
+      "text": "Wysłuchamy zatem utworu"
+    },
+    {
+      "start": 6388.62,
+      "end": 6389.95,
+      "text": "tytułowego z tej"
+    },
+    {
+      "start": 6389.95,
+      "end": 6391.16,
+      "text": "nowej płyty, a"
+    },
+    {
+      "start": 6391.16,
+      "end": 6392.39,
+      "text": "wcześniej coś z"
+    },
+    {
+      "start": 6392.39,
+      "end": 6394.66,
+      "text": "czasów prehistorycznych,"
+    },
+    {
+      "start": 6394.66,
+      "end": 6395.98,
+      "text": "czyli I am Death"
+    },
+    {
+      "start": 6395.98,
+      "end": 6397.06,
+      "text": "właśnie."
+    },
+    {
+      "start": 6397.06,
+      "end": 6398.76,
+      "text": "W wersji płytowej,"
+    },
+    {
+      "start": 6398.76,
       "end": 6400.56,
-      "text": "Wysłuchamy zatem utworu tytułowego z tej nowej płyty, a wcześniej coś z czasów prehistorycznych, czyli I am Death właśnie, w wersji płytowej, nie tej demówkowej."
+      "text": "nie tej demówkowej,"
     },
     {
-      "start": 6401.22,
-      "end": 6406.9,
-      "text": "Tamtej bym się nie ośmielił puścić w radiu, taka to była piwnica."
+      "start": 6400.56,
+      "end": 6402.06,
+      "text": "tamtej bym się nie"
     },
     {
-      "start": 6765.36,
-      "end": 6769.6,
-      "text": "Amerykański zespół Łada przyjeżdża do nas na jeden koncert."
+      "start": 6402.06,
+      "end": 6403.26,
+      "text": "ośmielił."
+    },
+    {
+      "start": 6403.26,
+      "end": 6405.18,
+      "text": "Puścić w radiu"
+    },
+    {
+      "start": 6405.18,
+      "end": 6407.46,
+      "text": "Taka to była piwnica"
+    },
+    {
+      "start": 6765.88,
+      "end": 6767.07,
+      "text": "Amerykański zespół"
+    },
+    {
+      "start": 6767.07,
+      "end": 6768.27,
+      "text": "Łada przyjeżdża do"
+    },
+    {
+      "start": 6768.27,
+      "end": 6769.58,
+      "text": "nas na jeden koncert."
     },
     {
       "start": 6770.22,
-      "end": 6774.8,
-      "text": "Zagrając 28 czerwca w Warszawie w Hydrozagadce."
+      "end": 6772.02,
+      "text": "Zagrając 28 czerwca"
     },
     {
-      "start": 6775.48,
+      "start": 6772.02,
+      "end": 6774.78,
+      "text": "w Warszawie w Hydrozagadce."
+    },
+    {
+      "start": 6774.78,
+      "end": 6776.27,
+      "text": "To zakapturzony"
+    },
+    {
+      "start": 6776.27,
+      "end": 6778.62,
+      "text": "black metal, poszukujący"
+    },
+    {
+      "start": 6778.62,
+      "end": 6780.46,
+      "text": "jednak, nieśmiało,"
+    },
+    {
+      "start": 6780.46,
       "end": 6780.96,
-      "text": "To zakapturzony black metal, poszukujący jednak, nieśmiało, ale zawsze,"
+      "text": "ale zawsze,"
     },
     {
       "start": 6781.42,
-      "end": 6786.26,
-      "text": "poza stricte czarnym kanonem, czego dowodem choćby ich najnowszy materiał,"
+      "end": 6782.32,
+      "text": "poza stricte czarnym"
+    },
+    {
+      "start": 6782.32,
+      "end": 6783.92,
+      "text": "kanonem, czego dowodem"
+    },
+    {
+      "start": 6783.92,
+      "end": 6785.28,
+      "text": "choćby ich najnowszy"
+    },
+    {
+      "start": 6785.28,
+      "end": 6786.28,
+      "text": "materiał,"
     },
     {
       "start": 6786.34,
-      "end": 6792.5,
-      "text": "na którym znalazły się m.in. kowery Rome i Nirwany."
+      "end": 6788.29,
+      "text": "na którym znalazły"
     },
     {
-      "start": 6793.6,
-      "end": 6799.46,
-      "text": "Bracia Kawalera otwierają u nas miesiąc i zamykają."
+      "start": 6788.29,
+      "end": 6790.66,
+      "text": "się m.in. kowery"
     },
     {
-      "start": 6800.1,
+      "start": 6790.66,
+      "end": 6792.54,
+      "text": "Rome i Nirwany."
+    },
+    {
+      "start": 6793.8,
+      "end": 6796.56,
+      "text": "Bracia Kawalera otwierają"
+    },
+    {
+      "start": 6796.56,
+      "end": 6799.44,
+      "text": "u nas miesiąc i zamykają."
+    },
+    {
+      "start": 6799.66,
+      "end": 6801,
+      "text": "Zagrają bowiem na"
+    },
+    {
+      "start": 6801,
+      "end": 6802.77,
+      "text": "Mystic Festiwalu,"
+    },
+    {
+      "start": 6802.77,
+      "end": 6804.44,
+      "text": "prezentując Chaos"
+    },
+    {
+      "start": 6804.44,
+      "end": 6806.08,
+      "text": "AD, kultową płytę"
+    },
+    {
+      "start": 6806.08,
       "end": 6807.36,
-      "text": "Zagrają bowiem na Mystic Festiwalu, prezentując Chaos AD, kultową płytę sepultury,"
+      "text": "sepultury,"
     },
     {
       "start": 6808.18,
-      "end": 6814.06,
-      "text": "ale wracają do Polski już 28 czerwca, do warszawskiej progresji,"
+      "end": 6808.53,
+      "text": "ale wracają do"
     },
     {
-      "start": 6814.06,
-      "end": 6823.06,
-      "text": "również z programem opartym przede wszystkim na tamtym albumie."
+      "start": 6808.53,
+      "end": 6810.87,
+      "text": "Polski już 28 czerwca,"
     },
     {
-      "start": 6823.14,
-      "end": 6834.1,
-      "text": "Niech będzie zatem pożegnamy się wspomnieniem sepultury z 1993 roku."
+      "start": 6810.87,
+      "end": 6813.44,
+      "text": "do warszawskiej progresji,"
     },
     {
-      "start": 6835.02,
-      "end": 6836,
-      "text": "Dobranoc Państwu."
+      "start": 6814.64,
+      "end": 6816.42,
+      "text": "również z programem"
+    },
+    {
+      "start": 6816.42,
+      "end": 6818.96,
+      "text": "opartym przede"
+    },
+    {
+      "start": 6818.96,
+      "end": 6821.67,
+      "text": "wszystkim na tamtym"
+    },
+    {
+      "start": 6821.67,
+      "end": 6823.5,
+      "text": "albumie."
+    },
+    {
+      "start": 6823.72,
+      "end": 6825.7,
+      "text": "Niech będzie zatem"
+    },
+    {
+      "start": 6825.7,
+      "end": 6828.08,
+      "text": "pożegnamy się wspomnieniem"
+    },
+    {
+      "start": 6828.08,
+      "end": 6832.23,
+      "text": "sepultury z 1993"
+    },
+    {
+      "start": 6832.23,
+      "end": 6834.04,
+      "text": "roku."
     }
   ],
   "stats": {
-    "windowCount": 18,
-    "transcribedAudioSec": 1938.94,
-    "segmentCount": 187,
-    "characterCount": 18231
-  },
-  "sourceId": "2026-06-03-czerwcowe-festiwale-ktore-warto-odwiedzic"
+    "windowCount": 19,
+    "transcribedAudioSec": 1730.46,
+    "segmentCount": 964,
+    "characterCount": 17251
+  }
 }
