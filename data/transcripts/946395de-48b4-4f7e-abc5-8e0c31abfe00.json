@@ -4,100 +4,126 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 114745781,
-  "fileMtimeMs": 1789150486466.5864,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
       "start": 0,
-      "end": 126.68
+      "end": 4.46
     },
     {
       "index": 1,
-      "start": 414.56,
-      "end": 591.45
+      "start": 8.72,
+      "end": 109.7
     },
     {
       "index": 2,
-      "start": 793.86,
-      "end": 832.7
+      "start": 115.48,
+      "end": 117.38
     },
     {
       "index": 3,
-      "start": 1240.64,
-      "end": 1327.2
+      "start": 415.52,
+      "end": 534.76
     },
     {
       "index": 4,
-      "start": 1723.59,
-      "end": 1879.58
+      "start": 794.81,
+      "end": 817.01
     },
     {
       "index": 5,
-      "start": 2195.72,
-      "end": 2261.79
+      "start": 1241.79,
+      "end": 1324.77
     },
     {
       "index": 6,
-      "start": 2955.97,
-      "end": 3033.05
+      "start": 1724.57,
+      "end": 1844.57
     },
     {
       "index": 7,
-      "start": 3492.58,
-      "end": 3590.62
+      "start": 1844.57,
+      "end": 1872.81
     },
     {
       "index": 8,
-      "start": 3835.59,
-      "end": 3933.82
+      "start": 2196.76,
+      "end": 2257.04
     },
     {
       "index": 9,
-      "start": 4172.23,
-      "end": 4273.37
+      "start": 2956.92,
+      "end": 3030.74
     },
     {
       "index": 10,
-      "start": 4859.33,
-      "end": 4919.58
+      "start": 3493.6,
+      "end": 3575.62
     },
     {
       "index": 11,
-      "start": 5166.56,
-      "end": 5219.07
+      "start": 3836.83,
+      "end": 3931.73
     },
     {
       "index": 12,
-      "start": 5451.36,
-      "end": 5537.69
+      "start": 4173.24,
+      "end": 4271.1
     },
     {
       "index": 13,
-      "start": 5693.73,
-      "end": 5793.37
+      "start": 4860.54,
+      "end": 4914.88
     },
     {
       "index": 14,
-      "start": 6046.72,
-      "end": 6078.49
+      "start": 5174.11,
+      "end": 5215.17
     },
     {
       "index": 15,
-      "start": 6329.67,
-      "end": 6407.42
+      "start": 5452.41,
+      "end": 5534.81
     },
     {
       "index": 16,
-      "start": 6810.95,
-      "end": 6933.85
+      "start": 5694.88,
+      "end": 5791.88
+    },
+    {
+      "index": 17,
+      "start": 6047.77,
+      "end": 6075.67
+    },
+    {
+      "index": 18,
+      "start": 6330.65,
+      "end": 6393.27
+    },
+    {
+      "index": 19,
+      "start": 6815.87,
+      "end": 6921.71
     }
   ],
   "segments": [
     {
       "start": 0,
+      "end": 2.46,
+      "text": "Trójka. Program Trzeci"
+    },
+    {
+      "start": 2.46,
       "end": 4.46,
-      "text": "Trójka. Program Trzeci Polskiego Radia."
+      "text": "Polskiego Radia."
     },
     {
       "start": 8.72,
@@ -106,825 +132,3884 @@
     },
     {
       "start": 12.18,
+      "end": 12.72,
+      "text": "Dobry wieczór. Wita"
+    },
+    {
+      "start": 12.72,
+      "end": 14.7,
+      "text": "Was Jarek Szubrycht,"
+    },
+    {
+      "start": 14.7,
       "end": 16.16,
-      "text": "Dobry wieczór. Wita Was Jarek Szubrycht, autor audycji,"
+      "text": "autor audycji,"
     },
     {
       "start": 16.72,
+      "end": 17.53,
+      "text": "która nie pozwoli"
+    },
+    {
+      "start": 17.53,
+      "end": 18.8,
+      "text": "Wam zasnąć przez"
+    },
+    {
+      "start": 18.8,
       "end": 20.9,
-      "text": "która nie pozwoli Wam zasnąć przez następne dwie godziny."
+      "text": "następne dwie godziny."
     },
     {
       "start": 21.52,
+      "end": 22.43,
+      "text": "Wita też Was Mariusz"
+    },
+    {
+      "start": 22.43,
       "end": 24.54,
-      "text": "Wita też Was Mariusz Owczarek, jej wydawca."
+      "text": "Owczarek, jej wydawca."
     },
     {
       "start": 24.54,
-      "end": 31.68,
-      "text": "Audycja nazywa się ciężko na sercu i nie bez powodu tak się nazywa."
+      "end": 26.5,
+      "text": "Audycja nazywa się"
     },
     {
-      "start": 32.3,
+      "start": 26.5,
+      "end": 28.21,
+      "text": "ciężko na sercu i"
+    },
+    {
+      "start": 28.21,
+      "end": 30.06,
+      "text": "nie bez powodu tak"
+    },
+    {
+      "start": 30.06,
+      "end": 31.68,
+      "text": "się nazywa."
+    },
+    {
+      "start": 32.14,
+      "end": 33.38,
+      "text": "Dzisiaj zacznę od"
+    },
+    {
+      "start": 33.38,
       "end": 34.66,
-      "text": "Dzisiaj zacznę od wyznania."
+      "text": "wyznania."
     },
     {
       "start": 35.2,
+      "end": 36.04,
+      "text": "Kocham koncerty,"
+    },
+    {
+      "start": 36.04,
+      "end": 37.34,
+      "text": "ale nie przepadam"
+    },
+    {
+      "start": 37.34,
       "end": 39.58,
-      "text": "Kocham koncerty, ale nie przepadam za płytami koncertowymi."
+      "text": "za płytami koncertowymi."
     },
     {
       "start": 40.22,
+      "end": 40.89,
+      "text": "Są bowiem tylko"
+    },
+    {
+      "start": 40.89,
+      "end": 42.9,
+      "text": "niedoskonałym zapisem"
+    },
+    {
+      "start": 42.9,
       "end": 44.52,
-      "text": "Są bowiem tylko niedoskonałym zapisem doświadczenia,"
+      "text": "doświadczenia,"
     },
     {
       "start": 44.68,
+      "end": 46.3,
+      "text": "które jest znacznie"
+    },
+    {
+      "start": 46.3,
+      "end": 48.6,
+      "text": "bardziej wielowymiarowe"
+    },
+    {
+      "start": 48.6,
       "end": 50.46,
-      "text": "które jest znacznie bardziej wielowymiarowe niż tylko dźwięk."
+      "text": "niż tylko dźwięk."
     },
     {
       "start": 50.78,
+      "end": 52.21,
+      "text": "Jeszcze mniej niż"
+    },
+    {
+      "start": 52.21,
+      "end": 53.63,
+      "text": "koncertowe płyty"
+    },
+    {
+      "start": 53.63,
+      "end": 55.25,
+      "text": "lubię te koncertowe"
+    },
+    {
+      "start": 55.25,
       "end": 56,
-      "text": "Jeszcze mniej niż koncertowe płyty lubię te koncertowe filmy,"
+      "text": "filmy,"
     },
     {
       "start": 56.54,
+      "end": 57.6,
+      "text": "bo dźwięk z obrazem"
+    },
+    {
+      "start": 57.6,
+      "end": 59.2,
+      "text": "tym bardziej, tym"
+    },
+    {
+      "start": 59.2,
+      "end": 61.25,
+      "text": "mocniej uświadamiają"
+    },
+    {
+      "start": 61.25,
       "end": 61.5,
-      "text": "bo dźwięk z obrazem tym bardziej, tym mocniej uświadamiają mi,"
+      "text": "mi,"
     },
     {
       "start": 61.86,
+      "end": 63.93,
+      "text": "jak totalnym i niepowtarzalnym"
+    },
+    {
+      "start": 63.93,
+      "end": 65.54,
+      "text": "doświadczeniem jest"
+    },
+    {
+      "start": 65.54,
+      "end": 67.2,
+      "text": "przeżywanie dobrego"
+    },
+    {
+      "start": 67.2,
       "end": 69.06,
-      "text": "jak totalnym i niepowtarzalnym doświadczeniem jest przeżywanie dobrego koncertu pod sceną."
+      "text": "koncertu pod sceną."
     },
     {
       "start": 70.32,
+      "end": 70.87,
+      "text": "Jest to jednak, od"
+    },
+    {
+      "start": 70.87,
+      "end": 73.24,
+      "text": "razu mówię, reguła,"
+    },
+    {
+      "start": 73.24,
       "end": 76,
-      "text": "Jest to jednak, od razu mówię, reguła, od której są wyjątki."
+      "text": "od której są wyjątki."
     },
     {
       "start": 76,
+      "end": 77.17,
+      "text": "I jak się nad tym"
+    },
+    {
+      "start": 77.17,
+      "end": 79.24,
+      "text": "zastanowiłem, to okazało"
+    },
+    {
+      "start": 79.24,
+      "end": 80.95,
+      "text": "się, że tych wyjątków"
+    },
+    {
+      "start": 80.95,
       "end": 82.16,
-      "text": "I jak się nad tym zastanowiłem, to okazało się, że tych wyjątków jest sporo."
+      "text": "jest sporo."
     },
     {
       "start": 82.34,
+      "end": 84.37,
+      "text": "Wystarczy, by wypełnić"
+    },
+    {
+      "start": 84.37,
       "end": 86.68,
-      "text": "Wystarczy by wypełnić dwugodzinną audycję."
+      "text": "dwugodzinną audycję."
     },
     {
       "start": 87.38,
+      "end": 88.3,
+      "text": "Dzisiaj, moi mili,"
+    },
+    {
+      "start": 88.3,
+      "end": 89.56,
+      "text": "będę grał tylko z"
+    },
+    {
+      "start": 89.56,
       "end": 91.2,
-      "text": "Dzisiaj, moi mili, będę grał tylko z płyt koncertowych,"
+      "text": "płyt koncertowych,"
     },
     {
       "start": 91.76,
+      "end": 92.5,
+      "text": "a pretekstem do"
+    },
+    {
+      "start": 92.5,
+      "end": 94.1,
+      "text": "tego jest premiera"
+    },
+    {
+      "start": 94.1,
+      "end": 95.91,
+      "text": "koncertowej właśnie"
+    },
+    {
+      "start": 95.91,
       "end": 98.46,
-      "text": "a pretekstem do tego jest premiera koncertowej właśnie płyty zespołu Imperator."
+      "text": "płyty zespołu Imperator."
     },
     {
       "start": 98.46,
+      "end": 99.9,
+      "text": "Duże wydarzenie, bo"
+    },
+    {
+      "start": 99.9,
+      "end": 101.83,
+      "text": "jak wszyscy zainteresowani"
+    },
+    {
+      "start": 101.83,
       "end": 103.14,
-      "text": "Duże wydarzenie, bo jak wszyscy zainteresowani doskonale wiedzą,"
+      "text": "doskonale wiedzą,"
     },
     {
       "start": 103.62,
-      "end": 108.32,
-      "text": "materiałami studyjnymi, Imperator nas nie rozpieszcza."
+      "end": 105.31,
+      "text": "materiałami studyjnymi"
     },
     {
-      "start": 108.32,
-      "end": 109.9,
-      "text": "Widzę was, Imperator!"
+      "start": 105.31,
+      "end": 106.86,
+      "text": "Imperator nas nie"
     },
     {
-      "start": 115.46,
-      "end": 116.74,
-      "text": "Necronomikor!"
+      "start": 106.86,
+      "end": 108.34,
+      "text": "rozpieszcza."
     },
     {
-      "start": 125.68,
-      "end": 126.68,
-      "text": "Uuuu!"
+      "start": 108.54,
+      "end": 109.7,
+      "text": "Widzę was Imperator!"
     },
     {
-      "start": 414.56,
+      "start": 115.48,
+      "end": 117.38,
+      "text": "Necronomicon!"
+    },
+    {
+      "start": 415.52,
+      "end": 417.23,
+      "text": "Słuchaliśmy Imperatora"
+    },
+    {
+      "start": 417.23,
+      "end": 418.78,
+      "text": "z płyty The Time"
+    },
+    {
+      "start": 418.78,
+      "end": 420.59,
+      "text": "After Time Live,"
+    },
+    {
+      "start": 420.59,
+      "end": 422.88,
+      "text": "nagranej w 2018"
+    },
+    {
+      "start": 422.88,
+      "end": 424.82,
+      "text": "roku w warszawskiej"
+    },
+    {
+      "start": 424.82,
+      "end": 427.08,
+      "text": "progresji, a wydanej"
+    },
+    {
+      "start": 427.08,
+      "end": 429.66,
+      "text": "przed kilkoma chwilami"
+    },
+    {
+      "start": 429.66,
+      "end": 431.54,
+      "text": "przez vintage vinyl"
+    },
+    {
+      "start": 431.54,
+      "end": 433.01,
+      "text": "i zawierającej"
+    },
+    {
+      "start": 433.01,
+      "end": 435.52,
+      "text": "materiał z zamierzchłych"
+    },
+    {
+      "start": 435.52,
+      "end": 437.81,
+      "text": "czasów, gdy hartowała"
+    },
+    {
+      "start": 437.81,
       "end": 439.04,
-      "text": "Słuchaliśmy Imperatora z płyty The Time After Time Live, nagranej w 2018 roku w warszawskiej progresji, a wydanej przed kilkoma chwilami przez vintage vinyl i zawierającej materiał z zamierzchłych czasów, gdy hartowała się stal."
+      "text": "się stal."
     },
     {
       "start": 439.04,
+      "end": 441.02,
+      "text": "Imperator bowiem"
+    },
+    {
+      "start": 441.02,
+      "end": 443.95,
+      "text": "powstał w 1984 roku"
+    },
+    {
+      "start": 443.95,
+      "end": 445.92,
+      "text": "w Łodzi i był jednym"
+    },
+    {
+      "start": 445.92,
+      "end": 447.3,
+      "text": "z czołowych"
+    },
+    {
+      "start": 447.3,
+      "end": 449.05,
+      "text": "przedstawicieli"
+    },
+    {
+      "start": 449.05,
+      "end": 451.42,
+      "text": "drugiej ekstremalnej"
+    },
+    {
+      "start": 451.42,
       "end": 454.38,
-      "text": "Imperator bowiem powstał w 1984 roku w Łodzi i był jednym z czołowych przedstawicieli drugiej ekstremalnej fali polskiego metalu."
+      "text": "fali polskiego metalu."
     },
     {
       "start": 454.38,
+      "end": 456.36,
+      "text": "Przez kilka lat zespół"
+    },
+    {
+      "start": 456.36,
+      "end": 458.1,
+      "text": "był bardzo aktywny,"
+    },
+    {
+      "start": 458.1,
+      "end": 459.74,
+      "text": "od Jarocina przez"
+    },
+    {
+      "start": 459.74,
+      "end": 461.22,
+      "text": "scenę teatralną po"
+    },
+    {
+      "start": 461.22,
+      "end": 462.06,
+      "text": "metalowy"
+    },
+    {
+      "start": 462.06,
+      "end": 463.25,
+      "text": "underground o"
+    },
+    {
+      "start": 463.25,
+      "end": 465.19,
+      "text": "właściwie globalnym"
+    },
+    {
+      "start": 465.19,
       "end": 466.26,
-      "text": "Przez kilka lat zespół był bardzo aktywny, od Jarocina przez scenę teatralną po metalowy underground o właściwie globalnym zasięgu."
+      "text": "zasięgu."
     },
     {
       "start": 466.26,
+      "end": 468.06,
+      "text": "Szybko zyskał"
+    },
+    {
+      "start": 468.06,
+      "end": 470.55,
+      "text": "status grupy wręcz"
+    },
+    {
+      "start": 470.55,
+      "end": 473.13,
+      "text": "kultowej. Wszyscy"
+    },
+    {
+      "start": 473.13,
+      "end": 476.12,
+      "text": "czekaliśmy niecierpliwie"
+    },
+    {
+      "start": 476.12,
+      "end": 478.61,
+      "text": "na ich płytowy debiut,"
+    },
+    {
+      "start": 478.61,
+      "end": 481.06,
+      "text": "ale niestety z jakichś"
+    },
+    {
+      "start": 481.06,
+      "end": 483.31,
+      "text": "względów Imperator"
+    },
+    {
+      "start": 483.31,
+      "end": 484.52,
+      "text": "nie był w stanie w"
+    },
+    {
+      "start": 484.52,
+      "end": 485.93,
+      "text": "pełni zrealizować"
+    },
+    {
+      "start": 485.93,
       "end": 487.6,
-      "text": "Szybko zyskał status grupy wręcz kultowej. Wszyscy czekaliśmy niecierpliwie na ich płytowy debiut, ale niestety z jakichś względów Imperator nie był w stanie w pełni zrealizować tego potencjału."
+      "text": "tego potencjału."
     },
     {
       "start": 487.6,
+      "end": 489.69,
+      "text": "To zresztą temat na"
+    },
+    {
+      "start": 489.69,
+      "end": 492.36,
+      "text": "inną długą opowieść."
+    },
+    {
+      "start": 492.36,
+      "end": 493.93,
+      "text": "Wydali wtedy tylko"
+    },
+    {
+      "start": 493.93,
+      "end": 495.58,
+      "text": "jeden album studyjny"
+    },
+    {
+      "start": 495.58,
+      "end": 498.73,
+      "text": "w 1991, The Time"
+    },
+    {
+      "start": 498.73,
       "end": 500.68,
-      "text": "To zresztą temat na inną długą opowieść. Wydali wtedy tylko jeden album studyjny w 1991, The Time Before Time."
+      "text": "Before Time."
     },
     {
       "start": 501.44,
-      "end": 510.52,
-      "text": "Album dobry, ale na pewno nie aż tak dobry jak zapowiadały to ich kultowe demówki i porywające koncerty."
+      "end": 502.49,
+      "text": "Album dobry, ale na"
     },
     {
-      "start": 511.08,
+      "start": 502.49,
+      "end": 503.96,
+      "text": "pewno nie aż tak"
+    },
+    {
+      "start": 503.96,
+      "end": 505.91,
+      "text": "dobry jak zapowiadały"
+    },
+    {
+      "start": 505.91,
+      "end": 507.93,
+      "text": "to ich kultowe demówki"
+    },
+    {
+      "start": 507.93,
+      "end": 510.52,
+      "text": "i porywające koncerty."
+    },
+    {
+      "start": 511.06,
+      "end": 512.52,
+      "text": "Potem Imperator się"
+    },
+    {
+      "start": 512.52,
+      "end": 513.89,
+      "text": "rozpadł, długo go"
+    },
+    {
+      "start": 513.89,
+      "end": 515.59,
+      "text": "nie było, a teraz znowu"
+    },
+    {
+      "start": 515.59,
+      "end": 516.7,
+      "text": "jest i kto wie,"
+    },
+    {
+      "start": 516.7,
+      "end": 518.4,
+      "text": "może jeszcze nadejdzie"
+    },
+    {
+      "start": 518.4,
       "end": 520.18,
-      "text": "Potem Imperator się rozpadł, długo go nie było, a teraz znowu jest i kto wie, może jeszcze nadejdzie czas ich panowania."
+      "text": "czas ich panowania."
     },
     {
       "start": 520.94,
-      "end": 531.5,
-      "text": "Póki co słuchamy The Time After Time Live, a więc płyty, z której niezbicie wynika, że to naprawdę znakomity zespół."
+      "end": 521.72,
+      "text": "Póki co słuchamy"
     },
     {
-      "start": 531.5,
-      "end": 533.7,
+      "start": 521.72,
+      "end": 523.48,
+      "text": "The Time After Time"
+    },
+    {
+      "start": 523.48,
+      "end": 525.46,
+      "text": "Live, a więc płyty,"
+    },
+    {
+      "start": 525.46,
+      "end": 527.22,
+      "text": "z której niezbicie"
+    },
+    {
+      "start": 527.22,
+      "end": 528.54,
+      "text": "wynika, że to"
+    },
+    {
+      "start": 528.54,
+      "end": 530.52,
+      "text": "naprawdę znakomity"
+    },
+    {
+      "start": 530.52,
+      "end": 531.52,
+      "text": "zespół."
+    },
+    {
+      "start": 531.52,
+      "end": 534.76,
       "text": "Endless sacrifice!"
     },
     {
-      "start": 541.08,
-      "end": 542.08,
-      "text": "Zobaczcie!"
+      "start": 794.81,
+      "end": 797.19,
+      "text": "Imperatorowi już dziękujemy"
     },
     {
-      "start": 571.08,
-      "end": 573.08,
-      "text": "Zobaczcie!"
+      "start": 797.19,
+      "end": 798.5,
+      "text": "i przechodzimy do"
     },
     {
-      "start": 793.86,
-      "end": 817.02,
-      "text": "Imperatorowi już dziękujemy i przechodzimy do koncertówek, które są ze mną znacznie dłużej. Niektóre z nich całe moje metalowe życie. Na przykład debiut TSA, czyli live, grzecznie na mnie czekał już od 1982 roku."
+      "start": 798.5,
+      "end": 800.07,
+      "text": "koncertówek, które"
     },
     {
-      "start": 823.86,
-      "end": 832.7,
-      "text": "Dziś już nie doda."
+      "start": 800.07,
+      "end": 801.33,
+      "text": "są ze mną znacznie"
     },
     {
-      "start": 1240.64,
-      "end": 1249.66,
-      "text": "Jako młody maniak uwielbiałem Turbo i ich płytę Alive poskładaną z dwóch koncertów."
+      "start": 801.33,
+      "end": 803.19,
+      "text": "dłużej. Niektóre z"
     },
     {
-      "start": 1249.66,
-      "end": 1261.84,
-      "text": "Jeden był z końcówki 1986 roku, drugi z początku 1987 i to był najlepszy czas dla zespołu."
+      "start": 803.19,
+      "end": 804.65,
+      "text": "nich całe moje"
     },
     {
-      "start": 1262.22,
-      "end": 1266.96,
-      "text": "Poznaniacy byli bez wątpienia na podium polskiej sceny metalowej."
+      "start": 804.65,
+      "end": 807.37,
+      "text": "metalowe życie. Na"
     },
     {
-      "start": 1267.66,
-      "end": 1273.46,
-      "text": "W tamtym czasie może nawet przez chwilę na miejscu pierwszym, bo gwiazda TSA już bladła."
+      "start": 807.37,
+      "end": 809.47,
+      "text": "przykład debiut TSA,"
     },
     {
-      "start": 1273.46,
-      "end": 1283.7,
-      "text": "Natomiast Cut miał dopiero za chwilę osiągnąć pełnię swoich mocy, dopiero za chwilę miał wydać oddech wymarłych światów."
+      "start": 809.47,
+      "end": 812.1,
+      "text": "czyli live, grzecznie"
     },
     {
-      "start": 1284.38,
-      "end": 1293.76,
-      "text": "Alive to turbo już trashowe, ale jeszcze oparte na solidnym speed metalowym i po prostu heavy metalowym fundamencie."
+      "start": 812.1,
+      "end": 814.17,
+      "text": "na mnie czekał już"
     },
     {
-      "start": 1294.52,
-      "end": 1306.62,
-      "text": "To zespół dobrze zgrany, ale nie rutyniarski z świetnie rozśpiewanym Grzegorzem Kupczykiem, którego roznosi tu energia."
+      "start": 814.17,
+      "end": 817.01,
+      "text": "od 1982 roku."
     },
     {
-      "start": 1306.82,
-      "end": 1316.6,
-      "text": "Wszystko się zgadza i aż dziw bierze, że tak łatwo, żeby nie powiedzieć koncertowo, to potem sprzeniewierzyli."
+      "start": 1241.79,
+      "end": 1243.29,
+      "text": "Jako młody maniak"
     },
     {
-      "start": 1316.82,
-      "end": 1325.62,
-      "text": "Ale dobrze, nie będę się czepiał, tym bardziej, że za dawne grzechy już odpokutowali."
+      "start": 1243.29,
+      "end": 1245.03,
+      "text": "uwielbiałem Turbo i"
     },
     {
-      "start": 1724.51,
+      "start": 1245.03,
+      "end": 1247.52,
+      "text": "ich płytę Alive poskładaną"
+    },
+    {
+      "start": 1247.52,
+      "end": 1249.65,
+      "text": "z dwóch koncertów."
+    },
+    {
+      "start": 1249.65,
+      "end": 1251.86,
+      "text": "Jeden był z końcówki"
+    },
+    {
+      "start": 1251.86,
+      "end": 1255.09,
+      "text": "1986 roku, drugi z"
+    },
+    {
+      "start": 1255.09,
+      "end": 1257.99,
+      "text": "początku 1987 i to"
+    },
+    {
+      "start": 1257.99,
+      "end": 1260.12,
+      "text": "był najlepszy czas"
+    },
+    {
+      "start": 1260.12,
+      "end": 1261.83,
+      "text": "dla zespołu."
+    },
+    {
+      "start": 1262.23,
+      "end": 1263.29,
+      "text": "Poznaniacy byli bez"
+    },
+    {
+      "start": 1263.29,
+      "end": 1264.74,
+      "text": "wątpienia na podium"
+    },
+    {
+      "start": 1264.74,
+      "end": 1265.88,
+      "text": "polskiej sceny"
+    },
+    {
+      "start": 1265.88,
+      "end": 1266.97,
+      "text": "metalowej."
+    },
+    {
+      "start": 1267.51,
+      "end": 1268.49,
+      "text": "W tamtym czasie"
+    },
+    {
+      "start": 1268.49,
+      "end": 1269.55,
+      "text": "może nawet przez"
+    },
+    {
+      "start": 1269.55,
+      "end": 1270.68,
+      "text": "chwilę na miejscu"
+    },
+    {
+      "start": 1270.68,
+      "end": 1272.2,
+      "text": "pierwszym, bo gwiazda"
+    },
+    {
+      "start": 1272.2,
+      "end": 1273.45,
+      "text": "TSA już bladła."
+    },
+    {
+      "start": 1273.45,
+      "end": 1275.08,
+      "text": "Natomiast Kat miał"
+    },
+    {
+      "start": 1275.08,
+      "end": 1276.42,
+      "text": "dopiero za chwilę"
+    },
+    {
+      "start": 1276.42,
+      "end": 1278.31,
+      "text": "osiągnąć pełnię swoich"
+    },
+    {
+      "start": 1278.31,
+      "end": 1279.72,
+      "text": "mocy, dopiero za"
+    },
+    {
+      "start": 1279.72,
+      "end": 1281.17,
+      "text": "chwilę miał wydać"
+    },
+    {
+      "start": 1281.17,
+      "end": 1282.6,
+      "text": "oddech wymarłych"
+    },
+    {
+      "start": 1282.6,
+      "end": 1283.71,
+      "text": "światów."
+    },
+    {
+      "start": 1284.39,
+      "end": 1285.16,
+      "text": "Alive to turbo już"
+    },
+    {
+      "start": 1285.16,
+      "end": 1286.42,
+      "text": "trashowe, ale"
+    },
+    {
+      "start": 1286.42,
+      "end": 1287.87,
+      "text": "jeszcze oparte na"
+    },
+    {
+      "start": 1287.87,
+      "end": 1289.14,
+      "text": "solidnym speed"
+    },
+    {
+      "start": 1289.14,
+      "end": 1290.3,
+      "text": "metalowym i po"
+    },
+    {
+      "start": 1290.3,
+      "end": 1292.33,
+      "text": "prostu heavy metalowym"
+    },
+    {
+      "start": 1292.33,
+      "end": 1293.75,
+      "text": "fundamencie."
+    },
+    {
+      "start": 1293.75,
+      "end": 1296.46,
+      "text": "To zespół dobrze zgrany,"
+    },
+    {
+      "start": 1296.46,
+      "end": 1298.29,
+      "text": "ale nie rutyniarski"
+    },
+    {
+      "start": 1298.29,
+      "end": 1300.73,
+      "text": "z świetnie rozśpiewanym"
+    },
+    {
+      "start": 1300.73,
+      "end": 1303.28,
+      "text": "Grzegorzem Kupczykiem,"
+    },
+    {
+      "start": 1303.28,
+      "end": 1305.15,
+      "text": "którego roznosi tu"
+    },
+    {
+      "start": 1305.15,
+      "end": 1306.63,
+      "text": "energia."
+    },
+    {
+      "start": 1306.81,
+      "end": 1308.26,
+      "text": "Wszystko się zgadza"
+    },
+    {
+      "start": 1308.26,
+      "end": 1309.63,
+      "text": "i aż dziw bierze,"
+    },
+    {
+      "start": 1309.63,
+      "end": 1311.14,
+      "text": "że tak łatwo, żeby"
+    },
+    {
+      "start": 1311.14,
+      "end": 1313.66,
+      "text": "nie powiedzieć koncertowo,"
+    },
+    {
+      "start": 1313.66,
+      "end": 1316.59,
+      "text": "to potem sprzeniewierzyli."
+    },
+    {
+      "start": 1316.69,
+      "end": 1318.32,
+      "text": "Ale dobrze, nie"
+    },
+    {
+      "start": 1318.32,
+      "end": 1320,
+      "text": "będę się czepiał,"
+    },
+    {
+      "start": 1320,
+      "end": 1321.88,
+      "text": "tym bardziej, że za"
+    },
+    {
+      "start": 1321.88,
+      "end": 1323.54,
+      "text": "dawne grzechy już"
+    },
+    {
+      "start": 1323.54,
+      "end": 1324.77,
+      "text": "odnieść."
+    },
+    {
+      "start": 1724.57,
+      "end": 1726.49,
+      "text": "Niewiele mamy nagrań"
+    },
+    {
+      "start": 1726.49,
+      "end": 1728.34,
+      "text": "z tamtych czasów,"
+    },
+    {
+      "start": 1728.34,
+      "end": 1730.59,
+      "text": "ale te, które mamy,"
+    },
+    {
+      "start": 1730.59,
+      "end": 1731.87,
+      "text": "to w dużej mierze"
+    },
+    {
+      "start": 1731.87,
       "end": 1733.89,
-      "text": "Niewiele mamy nagrań z tamtych czasów, ale te, które mamy, to w dużej mierze nagrania koncertowe."
+      "text": "nagrania koncertowe."
     },
     {
       "start": 1734.79,
-      "end": 1741.27,
-      "text": "Znacznie więcej ich niż przyzwoitych materiałów studyjnych, z prozaicznych powodów."
+      "end": 1735.48,
+      "text": "Znacznie więcej ich"
+    },
+    {
+      "start": 1735.48,
+      "end": 1736.89,
+      "text": "niż przyzwoitych"
+    },
+    {
+      "start": 1736.89,
+      "end": 1738.96,
+      "text": "materiałów studyjnych,"
+    },
+    {
+      "start": 1738.96,
+      "end": 1741.25,
+      "text": "z prozaicznych powodów."
     },
     {
       "start": 1741.39,
+      "end": 1742.89,
+      "text": "Na koncercie można"
+    },
+    {
+      "start": 1742.89,
+      "end": 1744.42,
+      "text": "było zgrać z konsolety,"
+    },
+    {
+      "start": 1744.42,
+      "end": 1745.54,
+      "text": "co tam się udało"
+    },
+    {
+      "start": 1745.54,
+      "end": 1747.23,
+      "text": "ustawić i co zespół"
+    },
+    {
+      "start": 1747.23,
+      "end": 1749.69,
+      "text": "zmobilizowany wycisnął"
+    },
+    {
+      "start": 1749.69,
       "end": 1751.47,
-      "text": "Na koncercie można było zgrać z konsolety, co tam się udało ustawić i co zespół zmobilizowany wycisnął z siebie na scenie."
+      "text": "z siebie na scenie."
     },
     {
       "start": 1751.47,
+      "end": 1753.03,
+      "text": "I nawet jeśli jakość"
+    },
+    {
+      "start": 1753.03,
+      "end": 1755.04,
+      "text": "była ledwie przyzwoita,"
+    },
+    {
+      "start": 1755.04,
+      "end": 1756.5,
+      "text": "to materiał zwykle"
+    },
+    {
+      "start": 1756.5,
+      "end": 1758.25,
+      "text": "bronił się koncertową"
+    },
+    {
+      "start": 1758.25,
       "end": 1759.31,
-      "text": "I nawet jeśli jakość była ledwie przyzwoita, to materiał zwykle bronił się koncertową energią."
+      "text": "energią."
     },
     {
       "start": 1759.95,
-      "end": 1777.13,
-      "text": "Natomiast studiów nagraniowych było niewiele, swoje kosztowały, a w dodatku łatwo było trafić w ręce kogoś, kto zupełnie nie kumał takiej muzyki i wmawiał młodocianym metalowcom, że tak się nie robi."
+      "end": 1760.68,
+      "text": "Natomiast studiów"
     },
     {
-      "start": 1777.35,
+      "start": 1760.68,
+      "end": 1762.05,
+      "text": "nagraniowych było"
+    },
+    {
+      "start": 1762.05,
+      "end": 1764.36,
+      "text": "niewiele, swoje kosztowały,"
+    },
+    {
+      "start": 1764.36,
+      "end": 1765.55,
+      "text": "a w dodatku łatwo"
+    },
+    {
+      "start": 1765.55,
+      "end": 1766.82,
+      "text": "było trafić w ręce"
+    },
+    {
+      "start": 1766.82,
+      "end": 1769.09,
+      "text": "kogoś, kto zupełnie"
+    },
+    {
+      "start": 1769.09,
+      "end": 1771.9,
+      "text": "nie kumał takiej muzyki"
+    },
+    {
+      "start": 1771.9,
+      "end": 1774.11,
+      "text": "i wmawiał młodocianym"
+    },
+    {
+      "start": 1774.11,
+      "end": 1775.68,
+      "text": "metalowcom, że tak"
+    },
+    {
+      "start": 1775.68,
+      "end": 1777.13,
+      "text": "się nie robi."
+    },
+    {
+      "start": 1777.31,
+      "end": 1778.81,
+      "text": "W tamtym czasie"
+    },
+    {
+      "start": 1778.81,
+      "end": 1780.34,
+      "text": "więc często zdarzało"
+    },
+    {
+      "start": 1780.34,
+      "end": 1781.46,
+      "text": "się, że wersje"
+    },
+    {
+      "start": 1781.46,
+      "end": 1783.24,
+      "text": "studyjne nie oddawały"
+    },
+    {
+      "start": 1783.24,
+      "end": 1785.03,
+      "text": "potencjału zespołu,"
+    },
+    {
+      "start": 1785.03,
+      "end": 1786.53,
+      "text": "który ujawniał się"
+    },
+    {
+      "start": 1786.53,
       "end": 1787.53,
-      "text": "W tamtym czasie więc często zdarzało się, że wersje studyjne nie oddawały potencjału zespołu, który ujawniał się na żywo."
+      "text": "na żywo."
     },
     {
       "start": 1787.87,
-      "end": 1797.27,
-      "text": "Odwrotnie niż teraz, kiedy nawet płyty domowe i roboty śmigają aż miło, ale nie zawsze zespoły potrafią zbliżyć się do tego na scenie."
+      "end": 1789.37,
+      "text": "Odwrotnie niż teraz,"
     },
     {
-      "start": 1797.83,
-      "end": 1808.25,
-      "text": "A zatem sporo z tego, co działo się w polskim metalu w latach osiemdziesiątych zostało oficjalnie zapisane na wydawnictwach koncertowych."
+      "start": 1789.37,
+      "end": 1790.3,
+      "text": "kiedy nawet płyty"
+    },
+    {
+      "start": 1790.3,
+      "end": 1792.02,
+      "text": "domowe i roboty śmigają"
+    },
+    {
+      "start": 1792.02,
+      "end": 1793.31,
+      "text": "aż miło, ale nie"
+    },
+    {
+      "start": 1793.31,
+      "end": 1794.81,
+      "text": "zawsze zespoły potrafią"
+    },
+    {
+      "start": 1794.81,
+      "end": 1796.17,
+      "text": "zbliżyć się do tego"
+    },
+    {
+      "start": 1796.17,
+      "end": 1797.27,
+      "text": "na scenie."
+    },
+    {
+      "start": 1797.79,
+      "end": 1798.79,
+      "text": "A zatem sporo z"
+    },
+    {
+      "start": 1798.79,
+      "end": 1800.23,
+      "text": "tego, co działo się"
+    },
+    {
+      "start": 1800.23,
+      "end": 1801.56,
+      "text": "w polskim metalu w"
+    },
+    {
+      "start": 1801.56,
+      "end": 1803.34,
+      "text": "latach osiemdziesiątych"
+    },
+    {
+      "start": 1803.34,
+      "end": 1804.78,
+      "text": "zostało oficjalnie"
+    },
+    {
+      "start": 1804.78,
+      "end": 1806.75,
+      "text": "zapisane na wydawnictwach"
+    },
+    {
+      "start": 1806.75,
+      "end": 1808.23,
+      "text": "koncertowych."
     },
     {
       "start": 1808.35,
-      "end": 1815.11,
-      "text": "Mieliśmy na przykład trzy płyty z nagraniami polskich grup z Metalmani 87."
+      "end": 1809.31,
+      "text": "Mieliśmy na"
     },
     {
-      "start": 1815.53,
-      "end": 1822.53,
-      "text": "To były tak zwane splity, czyli każdy miał tu dla siebie jedną stronę winyla, m.in. Stoss Dragon Destroyer."
+      "start": 1809.31,
+      "end": 1810.95,
+      "text": "przykład trzy płyty"
     },
     {
-      "start": 1822.53,
-      "end": 1837.45,
-      "text": "Ale było też wydawnictwo zatytułowane Trash Demo Live, które dokumentowało pierwszy okres działalności zespołu Testphobi, Testphobi Creon albo Creon,"
+      "start": 1810.95,
+      "end": 1812.78,
+      "text": "z nagraniami polskich"
     },
     {
-      "start": 1837.53,
-      "end": 1843.27,
-      "text": "bo ta nazwa po drodze się w ten sposób zmieniała, w ten sposób mutowała."
+      "start": 1812.78,
+      "end": 1815.09,
+      "text": "grup z Metalmani 87."
+    },
+    {
+      "start": 1815.51,
+      "end": 1816.13,
+      "text": "To były tak zwane"
+    },
+    {
+      "start": 1816.13,
+      "end": 1817.48,
+      "text": "splity, czyli każdy"
+    },
+    {
+      "start": 1817.48,
+      "end": 1818.6,
+      "text": "miał tu dla siebie"
+    },
+    {
+      "start": 1818.6,
+      "end": 1820.13,
+      "text": "jedną stronę winyla,"
+    },
+    {
+      "start": 1820.13,
+      "end": 1821.99,
+      "text": "m.in. Stoss Dragon"
+    },
+    {
+      "start": 1821.99,
+      "end": 1823.29,
+      "text": "Destroyer."
+    },
+    {
+      "start": 1824.07,
+      "end": 1826.67,
+      "text": "Ale było też wydawnictwo"
+    },
+    {
+      "start": 1826.67,
+      "end": 1828.25,
+      "text": "zatytułowane Trash"
+    },
+    {
+      "start": 1828.25,
+      "end": 1829.95,
+      "text": "Demo Live, które"
+    },
+    {
+      "start": 1829.95,
+      "end": 1831.19,
+      "text": "dokumentowało"
+    },
+    {
+      "start": 1831.19,
+      "end": 1832.45,
+      "text": "pierwszy okres"
+    },
+    {
+      "start": 1832.45,
+      "end": 1834.26,
+      "text": "działalności zespołu"
+    },
+    {
+      "start": 1834.26,
+      "end": 1835.98,
+      "text": "Testfobi, Testfobi"
+    },
+    {
+      "start": 1835.98,
+      "end": 1837.49,
+      "text": "Creon albo Creon,"
+    },
+    {
+      "start": 1837.49,
+      "end": 1838.99,
+      "text": "bo ta nazwa po drodze"
+    },
+    {
+      "start": 1838.99,
+      "end": 1841.1,
+      "text": "się w ten sposób zmieniała,"
+    },
+    {
+      "start": 1841.1,
+      "end": 1843.25,
+      "text": "w ten sposób mutowała."
     },
     {
       "start": 1843.93,
-      "end": 1846.77,
-      "text": "Kaseta ukazała się już pod szyldem Creon."
+      "end": 1844.57,
+      "text": "Kaseta ukazała..."
     },
     {
-      "start": 1847.39,
+      "start": 1844.57,
+      "end": 1845.73,
+      "text": "stała się już pod"
+    },
+    {
+      "start": 1845.73,
+      "end": 1847.57,
+      "text": "szyldem Creon, miała"
+    },
+    {
+      "start": 1847.57,
+      "end": 1849.15,
+      "text": "demo w tytule,"
+    },
+    {
+      "start": 1849.31,
+      "end": 1850.65,
+      "text": "bo jakość była demówkowa,"
+    },
+    {
+      "start": 1850.65,
+      "end": 1851.75,
+      "text": "co za chwilę zresztą"
+    },
+    {
+      "start": 1851.75,
       "end": 1852.65,
-      "text": "Miała demo w tytule, bo jakość była demówkowa, co za chwilę zresztą usłyszycie,"
+      "text": "usłyszycie,"
     },
     {
-      "start": 1853.23,
+      "start": 1853.21,
+      "end": 1853.77,
+      "text": "ale dystrybucja"
+    },
+    {
+      "start": 1853.77,
+      "end": 1854.98,
+      "text": "była oficjalna i"
+    },
+    {
+      "start": 1854.98,
+      "end": 1856.33,
+      "text": "wszyscy się w tym"
+    },
+    {
+      "start": 1856.33,
       "end": 1857.93,
-      "text": "ale dystrybucja była oficjalna i wszyscy się w tym zasłuchiwaliśmy."
+      "text": "zasłuchiwaliśmy."
     },
     {
       "start": 1858.73,
-      "end": 1863.19,
-      "text": "A ten miły pan, który twierdzi, że śmierć jest moją narzeczoną,"
+      "end": 1859.36,
+      "text": "A ten miły pan,"
     },
     {
-      "start": 1863.19,
-      "end": 1872.93,
-      "text": "to nikt inny jak Zbigniew Zaranek, niedawny zwycięzca telewizyjnego talent show The Voice Senior."
+      "start": 1859.36,
+      "end": 1861.2,
+      "text": "który twierdzi, że"
     },
     {
-      "start": 2195.72,
+      "start": 1861.2,
+      "end": 1862.47,
+      "text": "śmierć jest moją"
+    },
+    {
+      "start": 1862.47,
+      "end": 1863.17,
+      "text": "narzeczoną,"
+    },
+    {
+      "start": 1863.17,
+      "end": 1866.18,
+      "text": "to nikt inny jak Zbigniew"
+    },
+    {
+      "start": 1866.18,
+      "end": 1868.32,
+      "text": "Zaranek, niedawny"
+    },
+    {
+      "start": 1868.32,
+      "end": 1869.19,
+      "text": "zwycięzca"
+    },
+    {
+      "start": 1869.19,
+      "end": 1870.37,
+      "text": "telewizyjnego"
+    },
+    {
+      "start": 1870.37,
+      "end": 1871.96,
+      "text": "talent show The"
+    },
+    {
+      "start": 1871.96,
+      "end": 1872.81,
+      "text": "Voice Senior."
+    },
+    {
+      "start": 2196.76,
+      "end": 2197.88,
+      "text": "Najważniejszą dla"
+    },
+    {
+      "start": 2197.88,
+      "end": 2199.22,
+      "text": "mnie płytą koncertową"
+    },
+    {
+      "start": 2199.22,
+      "end": 2200.6,
+      "text": "polskiego zespołu z"
+    },
+    {
+      "start": 2200.6,
+      "end": 2201.8,
+      "text": "tamtych czasów, a"
+    },
+    {
+      "start": 2201.8,
+      "end": 2203.88,
+      "text": "może wszechczasów"
+    },
+    {
+      "start": 2203.88,
+      "end": 2205.92,
+      "text": "jest bez wątpienia"
+    },
+    {
+      "start": 2205.92,
+      "end": 2208.36,
+      "text": "38 minutes of life."
+    },
+    {
+      "start": 2208.36,
+      "end": 2209.37,
+      "text": "Bardzo dziwnie to"
+    },
+    {
+      "start": 2209.37,
+      "end": 2210.7,
+      "text": "brzmi jak tak z angielska"
+    },
+    {
+      "start": 2210.7,
+      "end": 2212.15,
+      "text": "wymawiam, bo mówiliśmy"
+    },
+    {
+      "start": 2212.15,
       "end": 2213.96,
-      "text": "Najważniejszą dla mnie płytą koncertową polskiego zespołu z tamtych czasów, a może wszechczasów, jest bez wątpienia 38 Minutes of Life. Bardzo dziwnie to brzmi jak tak z angielska wymawiam, bo mówiliśmy oczywiście 38 minut."
+      "text": "oczywiście 38 minut."
     },
     {
       "start": 2213.96,
+      "end": 2215.68,
+      "text": "Płyta zespołu Kat"
+    },
+    {
+      "start": 2215.68,
+      "end": 2217.43,
+      "text": "wydana pod koniec"
+    },
+    {
+      "start": 2217.43,
+      "end": 2220.11,
+      "text": "87 roku. Wchodziłem"
+    },
+    {
+      "start": 2220.11,
+      "end": 2222.21,
+      "text": "wtedy w 14. rok"
+    },
+    {
+      "start": 2222.21,
+      "end": 2225.08,
+      "text": "życia, więc skłamałbym,"
+    },
+    {
+      "start": 2225.08,
+      "end": 2226.99,
+      "text": "gdybym powiedział,"
+    },
+    {
+      "start": 2226.99,
+      "end": 2229.06,
+      "text": "że goła pupa z okładki"
+    },
+    {
+      "start": 2229.06,
+      "end": 2230.81,
+      "text": "nie robiła na mnie"
+    },
+    {
+      "start": 2230.81,
+      "end": 2232.55,
+      "text": "wrażenia, ale"
+    },
+    {
+      "start": 2232.55,
+      "end": 2233.79,
+      "text": "dzisiaj już tak"
+    },
+    {
+      "start": 2233.79,
+      "end": 2235.23,
+      "text": "bardzo się nią nie"
+    },
+    {
+      "start": 2235.23,
+      "end": 2236.94,
+      "text": "ekscytuje, a płyta"
+    },
+    {
+      "start": 2236.94,
+      "end": 2238.64,
+      "text": "nie przestaje mnie"
+    },
+    {
+      "start": 2238.64,
       "end": 2239.96,
-      "text": "Płyta zespołu Kat, wydana pod koniec 87 roku. Wchodziłem wtedy w 14. rok życia, więc skłamałbym, gdybym powiedział, że goła pupa z okładki nie robiła na mnie wrażenia, ale dzisiaj już tak bardzo się nią nie ekscytuje, a płyta nie przestaje mnie zachwycać."
+      "text": "zachwycać."
     },
     {
       "start": 2239.96,
-      "end": 2258.12,
-      "text": "Kat był wtedy nie do zatrzymania. Był potęgą, która co prawda potknęła się o własne nogi jeszcze bardziej efektownie i skutecznie niż turbo, ale cóż, cieszmy się muzyką, która nam została z tego ich najlepszego czasu."
+      "end": 2241.23,
+      "text": "Kat był wtedy nie"
     },
     {
-      "start": 2956.75,
-      "end": 2963.67,
-      "text": "Czym koncertówka Kata była w wymiarze lokalnym, tym w skali globalnej był dla nas podwójny album"
+      "start": 2241.23,
+      "end": 2242.86,
+      "text": "do zatrzymania, był"
     },
     {
-      "start": 2963.67,
-      "end": 2968.37,
-      "text": "Eine kleine Nachtmusik zespołu Venom."
+      "start": 2242.86,
+      "end": 2244.22,
+      "text": "potęgą, która co"
     },
     {
-      "start": 2968.89,
-      "end": 2978.59,
-      "text": "Wydany w Polsce na licencji, a zatem przemycający różne wszeteczne paskudstwa, podstrzechy późnego PRL-u,"
+      "start": 2244.22,
+      "end": 2245.76,
+      "text": "prawda potknęła się"
     },
     {
-      "start": 2978.99,
-      "end": 2987.51,
-      "text": "rozpalał naszą wyobraźnię nie tylko muzyką z piekła rodem, ale i niesamowitymi zdjęciami z wkładki."
+      "start": 2245.76,
+      "end": 2247.08,
+      "text": "o własne nogi"
     },
     {
-      "start": 2988.13,
-      "end": 2989.89,
-      "text": "Podobnie jak z Katem."
+      "start": 2247.08,
+      "end": 2249.04,
+      "text": "jeszcze bardziej efektownie"
     },
     {
-      "start": 2990.31,
-      "end": 2998.61,
-      "text": "Venom był wielki, ale na własne życzenie to stracił i teraz owszem, mamy do czynienia z jego różnymi mutacjami,"
+      "start": 2249.04,
+      "end": 2250.31,
+      "text": "i skutecznie niż"
     },
     {
-      "start": 2999.75,
-      "end": 3003.33,
-      "text": "czasem nie najgorszymi, ale nie ma się co oszukiwać."
+      "start": 2250.31,
+      "end": 2252.31,
+      "text": "turbo, ale cóż, cieszmy"
     },
     {
-      "start": 3003.45,
-      "end": 3006.33,
-      "text": "To są tylko wyroby Venomo podobne."
+      "start": 2252.31,
+      "end": 2253.81,
+      "text": "się muzyką, która"
     },
     {
-      "start": 3006.97,
-      "end": 3015.09,
-      "text": "Zanim posłuchamy, jak brzmiał ten potężny, prawdziwy Venom w połowie lat osiemdziesiątych"
+      "start": 2253.81,
+      "end": 2255.13,
+      "text": "nam została z tego"
     },
     {
-      "start": 3015.09,
-      "end": 3023.73,
-      "text": "uszczytu swoich możliwości, pochwalę się jeszcze tylko, że miałem okazję zobaczyć ich na scenie"
+      "start": 2255.13,
+      "end": 2257.04,
+      "text": "ich najlepszego."
     },
     {
-      "start": 3023.73,
-      "end": 3030.75,
-      "text": "w składzie i z Mantasem i z Kronosem i tak, to był jeden z koncertów życia."
+      "start": 2956.92,
+      "end": 2958.46,
+      "text": "Czym koncertówka Kata"
     },
     {
-      "start": 3030.75,
-      "end": 3033.05,
-      "text": "Muzyka"
+      "start": 2958.46,
+      "end": 2960.4,
+      "text": "była w wymiarze lokalnym,"
     },
     {
-      "start": 3492.58,
+      "start": 2960.4,
+      "end": 2961.98,
+      "text": "tym w skali globalnej"
+    },
+    {
+      "start": 2961.98,
+      "end": 2963.27,
+      "text": "był dla nas podwójny"
+    },
+    {
+      "start": 2963.27,
+      "end": 2965.01,
+      "text": "album Eine Kleine"
+    },
+    {
+      "start": 2965.01,
+      "end": 2967.25,
+      "text": "Nachtmusik zespołu"
+    },
+    {
+      "start": 2967.25,
+      "end": 2968.38,
+      "text": "Venom."
+    },
+    {
+      "start": 2968.38,
+      "end": 2969.92,
+      "text": "Wydany w Polsce na"
+    },
+    {
+      "start": 2969.92,
+      "end": 2971.54,
+      "text": "licencji, a zatem"
+    },
+    {
+      "start": 2971.54,
+      "end": 2973.28,
+      "text": "przemycający różne"
+    },
+    {
+      "start": 2973.28,
+      "end": 2975.51,
+      "text": "wszeteczne paskudstwa,"
+    },
+    {
+      "start": 2975.51,
+      "end": 2977.35,
+      "text": "podstrzechy późnego"
+    },
+    {
+      "start": 2977.35,
+      "end": 2979.38,
+      "text": "PRL-u, rozpalał naszą"
+    },
+    {
+      "start": 2979.38,
+      "end": 2980.71,
+      "text": "wyobraźnię nie"
+    },
+    {
+      "start": 2980.71,
+      "end": 2982.54,
+      "text": "tylko muzyką z piekła"
+    },
+    {
+      "start": 2982.54,
+      "end": 2985.26,
+      "text": "rodem, ale i niesamowitymi"
+    },
+    {
+      "start": 2985.26,
+      "end": 2987.5,
+      "text": "zdjęciami z wkładki."
+    },
+    {
+      "start": 2988,
+      "end": 2989.76,
+      "text": "Podobnie jak z Katem,"
+    },
+    {
+      "start": 2989.76,
+      "end": 2991.15,
+      "text": "Venom był wielki,"
+    },
+    {
+      "start": 2991.15,
+      "end": 2992.87,
+      "text": "ale na własne życzenie"
+    },
+    {
+      "start": 2992.87,
+      "end": 2994.23,
+      "text": "to stracił i teraz"
+    },
+    {
+      "start": 2994.23,
+      "end": 2996.31,
+      "text": "owszem, mamy do czynienia"
+    },
+    {
+      "start": 2996.31,
+      "end": 2998.84,
+      "text": "z jego różnymi mutacjami,"
+    },
+    {
+      "start": 2998.84,
+      "end": 3000.88,
+      "text": "czasem nie najgorszymi,"
+    },
+    {
+      "start": 3000.88,
+      "end": 3002.12,
+      "text": "ale nie ma się co"
+    },
+    {
+      "start": 3002.12,
+      "end": 3003.34,
+      "text": "oszukiwać."
+    },
+    {
+      "start": 3003.34,
+      "end": 3004.92,
+      "text": "To są tylko wyroby"
+    },
+    {
+      "start": 3004.92,
+      "end": 3006.34,
+      "text": "Venomopodobne."
+    },
+    {
+      "start": 3007.22,
+      "end": 3008.13,
+      "text": "Zanim posłuchamy,"
+    },
+    {
+      "start": 3008.13,
+      "end": 3010.44,
+      "text": "jak brzmiał ten potężny,"
+    },
+    {
+      "start": 3010.44,
+      "end": 3012.02,
+      "text": "prawdziwy Venom w"
+    },
+    {
+      "start": 3012.02,
+      "end": 3015.1,
+      "text": "połowie lat osiemdziesiątych,"
+    },
+    {
+      "start": 3015.1,
+      "end": 3016.35,
+      "text": "uszczytu swoich"
+    },
+    {
+      "start": 3016.35,
+      "end": 3018.27,
+      "text": "możliwości, pochwalę"
+    },
+    {
+      "start": 3018.27,
+      "end": 3019.94,
+      "text": "się jeszcze tylko,"
+    },
+    {
+      "start": 3019.94,
+      "end": 3021.52,
+      "text": "że miałem okazję"
+    },
+    {
+      "start": 3021.52,
+      "end": 3023,
+      "text": "zobaczyć ich na"
+    },
+    {
+      "start": 3023,
+      "end": 3025.06,
+      "text": "scenie w składzie i"
+    },
+    {
+      "start": 3025.06,
+      "end": 3027.68,
+      "text": "z Mantasem i z Kronosem"
+    },
+    {
+      "start": 3027.68,
+      "end": 3028.94,
+      "text": "i tak, to był jeden"
+    },
+    {
+      "start": 3028.94,
+      "end": 3030.74,
+      "text": "z koncertów życia."
+    },
+    {
+      "start": 3493.6,
+      "end": 3495.35,
+      "text": "Zasugerowałem przed"
+    },
+    {
+      "start": 3495.35,
+      "end": 3497.11,
+      "text": "chwilą, że koncertówka"
+    },
+    {
+      "start": 3497.11,
+      "end": 3498.9,
+      "text": "Venom była najważniejsza,"
+    },
+    {
+      "start": 3498.9,
+      "end": 3500.79,
+      "text": "ale chyba powinienem"
+    },
+    {
+      "start": 3500.79,
       "end": 3503.36,
-      "text": "Zasugerowałem przed chwilą, że koncertówka Venom była najważniejsza, ale chyba powinienem wprowadzić autopoprawkę."
+      "text": "wprowadzić autopoprawkę."
     },
     {
       "start": 3503.36,
+      "end": 3504.76,
+      "text": "Ona była dla mnie"
+    },
+    {
+      "start": 3504.76,
+      "end": 3506.56,
+      "text": "najważniejsza, nie"
+    },
+    {
+      "start": 3506.56,
+      "end": 3508.26,
+      "text": "dla wszystkich, bo"
+    },
+    {
+      "start": 3508.26,
+      "end": 3510.36,
+      "text": "jednak znacznie mocniej"
+    },
+    {
+      "start": 3510.36,
+      "end": 3512.47,
+      "text": "rezonował inny podwójny"
+    },
+    {
+      "start": 3512.47,
+      "end": 3513.72,
+      "text": "album wydany w"
+    },
+    {
+      "start": 3513.72,
+      "end": 3514.86,
+      "text": "Polsce na licencji"
+    },
+    {
+      "start": 3514.86,
+      "end": 3516.85,
+      "text": "i dostępny w księgarniach,"
+    },
+    {
+      "start": 3516.85,
+      "end": 3518.41,
+      "text": "czyli Life After"
+    },
+    {
+      "start": 3518.41,
       "end": 3520.78,
-      "text": "Ona była dla mnie najważniejsza, nie dla wszystkich, bo jednak znacznie mocniej rezonował inny podwójny album wydany w Polsce na licencji i dostępny w księgarniach, czyli Life After Death, Iron Maiden."
+      "text": "Death, Iron Maiden."
     },
     {
       "start": 3520.78,
-      "end": 3546.06,
-      "text": "Setki stron już zapisano o braterskiej przyjaźni Maiden z Polakami. Ich występ na poznańskim weselu urósł do metalowego ekwiwalentu remisu na Wembley, ale faktem jest, że to wielki zespół i że rzeczywiście regularnie u nas wtedy bywał, wtedy kiedy inni nas jeszcze omijali."
+      "end": 3522.75,
+      "text": "Setki stron już zapisano"
     },
     {
-      "start": 3546.48,
+      "start": 3522.75,
+      "end": 3524.68,
+      "text": "o braterskiej przyjaźni"
+    },
+    {
+      "start": 3524.68,
+      "end": 3526.48,
+      "text": "Maiden z Polakami."
+    },
+    {
+      "start": 3526.48,
+      "end": 3529.12,
+      "text": "Ich występ na poznańskim"
+    },
+    {
+      "start": 3529.12,
+      "end": 3531.14,
+      "text": "weselu urósł do"
+    },
+    {
+      "start": 3531.14,
+      "end": 3533.44,
+      "text": "metalowego ekwiwalentu"
+    },
+    {
+      "start": 3533.44,
+      "end": 3535.68,
+      "text": "remisu na Wembley,"
+    },
+    {
+      "start": 3535.68,
+      "end": 3537.25,
+      "text": "ale faktem jest, że"
+    },
+    {
+      "start": 3537.25,
+      "end": 3538.7,
+      "text": "to wielki zespół i"
+    },
+    {
+      "start": 3538.7,
+      "end": 3540.05,
+      "text": "że rzeczywiście"
+    },
+    {
+      "start": 3540.05,
+      "end": 3541.4,
+      "text": "regularnie u nas"
+    },
+    {
+      "start": 3541.4,
+      "end": 3543.16,
+      "text": "wtedy bywał, wtedy"
+    },
+    {
+      "start": 3543.16,
+      "end": 3544.42,
+      "text": "kiedy inni nas"
+    },
+    {
+      "start": 3544.42,
+      "end": 3546.04,
+      "text": "jeszcze omijali."
+    },
+    {
+      "start": 3546.04,
+      "end": 3547.64,
+      "text": "Life After Death to"
+    },
+    {
+      "start": 3547.64,
+      "end": 3550.14,
+      "text": "świetny materiał, pamiątka"
+    },
+    {
+      "start": 3550.14,
+      "end": 3551.54,
+      "text": "po World Slavery"
+    },
+    {
+      "start": 3551.54,
+      "end": 3552.84,
+      "text": "Tour, a więc po"
+    },
+    {
+      "start": 3552.84,
+      "end": 3554.94,
+      "text": "trasie, która wyniosła"
+    },
+    {
+      "start": 3554.94,
+      "end": 3556.41,
+      "text": "grupę na szczyt i"
+    },
+    {
+      "start": 3556.41,
+      "end": 3558.14,
+      "text": "zarazem ostatecznie"
+    },
+    {
+      "start": 3558.14,
+      "end": 3559.74,
+      "text": "przypieczętowała"
+    },
+    {
+      "start": 3559.74,
+      "end": 3562.14,
+      "text": "obecność Brusa Dickinson'a"
+    },
+    {
+      "start": 3562.14,
       "end": 3564.08,
-      "text": "Life After Death to świetny materiał, pamiątka po World Slavery Tour, a więc po trasie, która wyniosła grupę na szczyt i zarazem ostatecznie przypieczętowała obecność Brusa Dickinson'a przy mikrofonie."
+      "text": "przy mikrofonie."
     },
     {
-      "start": 3564.88,
+      "start": 3564.32,
+      "end": 3566.02,
+      "text": "No i piękny Eddie wstaje"
+    },
+    {
+      "start": 3566.02,
       "end": 3567.8,
-      "text": "No i piękny Eddie wstaje z grobu na okładce."
+      "text": "z grobu na okładce."
     },
     {
-      "start": 3568.52,
-      "end": 3576.14,
-      "text": "Jak tu nie kupić takiej płyty, jak jej nie kochać, nawet jak mama i tata trochę prychają."
+      "start": 3567.8,
+      "end": 3569.13,
+      "text": "Jak tu nie kupić"
     },
     {
-      "start": 3576.14,
-      "end": 3578.36,
-      "text": "We are, we are, we are!"
+      "start": 3569.13,
+      "end": 3570.76,
+      "text": "takiej płyty, jak"
     },
     {
-      "start": 3583.3,
-      "end": 3587.44,
-      "text": "Never let me sing your heart in the air!"
+      "start": 3570.76,
+      "end": 3572.19,
+      "text": "jej nie kochać,"
     },
     {
-      "start": 3588.64,
-      "end": 3589.04,
-      "text": "Hey!"
+      "start": 3572.19,
+      "end": 3573.96,
+      "text": "nawet jak mama i tata"
     },
     {
-      "start": 3590.04,
-      "end": 3590.62,
-      "text": "Hey!"
+      "start": 3573.96,
+      "end": 3575.62,
+      "text": "trochę pękują."
     },
     {
-      "start": 3836.21,
+      "start": 3836.83,
+      "end": 3838.47,
+      "text": "Był Venom, był Maiden,"
+    },
+    {
+      "start": 3838.47,
+      "end": 3839.99,
+      "text": "a niewiele później"
+    },
+    {
+      "start": 3839.99,
       "end": 3841.81,
-      "text": "Był Venom, był Maiden, a niewiele później w każdej polskiej księgarni"
+      "text": "w każdej polskiej księgarni"
     },
     {
       "start": 3841.81,
+      "end": 3843.67,
+      "text": "był też album Live"
+    },
+    {
+      "start": 3843.67,
       "end": 3845.47,
-      "text": "był też album Live Undead Slayera."
+      "text": "Undead Slayera."
     },
     {
       "start": 3846.75,
-      "end": 3849.27,
-      "text": "Dostrzegacie tu pewien wzór, prawda?"
+      "end": 3847.6,
+      "text": "Dostrzegacie tu pewien"
+    },
+    {
+      "start": 3847.6,
+      "end": 3849.29,
+      "text": "wzór, prawda?"
     },
     {
       "start": 3850.23,
+      "end": 3851.12,
+      "text": "Można się domyślać,"
+    },
+    {
+      "start": 3851.12,
+      "end": 3852.78,
+      "text": "że mieliśmy dostęp"
+    },
+    {
+      "start": 3852.78,
       "end": 3854.75,
-      "text": "Można się domyślać, że mieliśmy dostęp do płyt koncertowych"
+      "text": "do płyt koncertowych"
     },
     {
       "start": 3854.75,
+      "end": 3856.28,
+      "text": "największych gwiazd"
+    },
+    {
+      "start": 3856.28,
+      "end": 3858.47,
+      "text": "metalu, ale niekoniecznie"
+    },
+    {
+      "start": 3858.47,
       "end": 3859.29,
-      "text": "największych gwiazd metalu, ale niekoniecznie do ich materiałów"
+      "text": "do ich materiałów"
     },
     {
       "start": 3859.29,
+      "end": 3861.03,
+      "text": "studyjnych nie bez"
+    },
+    {
+      "start": 3861.03,
       "end": 3862.19,
-      "text": "studyjnych nie bez powodu."
+      "text": "powodu."
     },
     {
-      "start": 3862.19,
+      "start": 3862.35,
+      "end": 3863.94,
+      "text": "Otóż koncertówki"
+    },
+    {
+      "start": 3863.94,
+      "end": 3865.97,
+      "text": "były mniej poważane,"
+    },
+    {
+      "start": 3865.97,
       "end": 3868.47,
-      "text": "Otóż koncertówki były mniej poważane, sprzedawały się gorzej,"
+      "text": "sprzedawały się gorzej,"
     },
     {
-      "start": 3868.61,
+      "start": 3868.59,
+      "end": 3869.98,
+      "text": "a więc opłaty za"
+    },
+    {
+      "start": 3869.98,
       "end": 3872.77,
-      "text": "a więc opłaty za licencje były mniejsze."
+      "text": "licencje były mniejsze."
     },
     {
       "start": 3872.91,
-      "end": 3876.67,
-      "text": "Po prostu te licencje dało się kupić po taniości."
+      "end": 3874.39,
+      "text": "Po prostu te licencje"
     },
     {
-      "start": 3877.27,
+      "start": 3874.39,
+      "end": 3875.65,
+      "text": "dało się kupić po"
+    },
+    {
+      "start": 3875.65,
+      "end": 3876.67,
+      "text": "taniości."
+    },
+    {
+      "start": 3877.23,
+      "end": 3878.48,
+      "text": "Inna sprawa, że akurat"
+    },
+    {
+      "start": 3878.48,
+      "end": 3880.13,
+      "text": "Live Undead Slayera"
+    },
+    {
+      "start": 3880.13,
       "end": 3882.49,
-      "text": "Inna sprawa, że akurat Live Undead Slayera to koncertówka oszukana."
+      "text": "to koncertówka oszukana."
     },
     {
       "start": 3883.07,
+      "end": 3885.81,
+      "text": "Owszem, jest to nagranie"
+    },
+    {
+      "start": 3885.81,
+      "end": 3888.46,
+      "text": "live na setkę, zespół"
+    },
+    {
+      "start": 3888.46,
       "end": 3889.21,
-      "text": "Owszem, jest to nagranie live na setkę, zespół pędzi,"
+      "text": "pędzi,"
     },
     {
       "start": 3889.21,
-      "end": 3895.33,
-      "text": "wszyscy ze sobą grają, nie było to nagrywane ścieżka po ścieżce,"
+      "end": 3891.4,
+      "text": "wszyscy ze sobą grają,"
     },
     {
-      "start": 3895.89,
+      "start": 3891.4,
+      "end": 3893.26,
+      "text": "nie było to nagrywane"
+    },
+    {
+      "start": 3893.26,
+      "end": 3895.33,
+      "text": "ścieżka po ścieżce,"
+    },
+    {
+      "start": 3895.91,
+      "end": 3897.23,
+      "text": "ale rejestrowane"
+    },
+    {
+      "start": 3897.23,
+      "end": 3899.09,
+      "text": "było w studiu, do"
+    },
+    {
+      "start": 3899.09,
+      "end": 3900.25,
+      "text": "którego wcisnęło"
+    },
+    {
+      "start": 3900.25,
       "end": 3900.99,
-      "text": "ale rejestrowane było w studiu, do którego wcisnęło się raptem"
+      "text": "się raptem"
     },
     {
       "start": 3900.99,
+      "end": 3902.47,
+      "text": "paru szczęśliwców,"
+    },
+    {
+      "start": 3902.47,
+      "end": 3903.62,
+      "text": "chyba z jakiegoś"
+    },
+    {
+      "start": 3903.62,
       "end": 3905.35,
-      "text": "paru szczęśliwców, chyba z jakiegoś konkursu radiowego."
+      "text": "konkursu radiowego."
     },
     {
       "start": 3905.95,
-      "end": 3908.63,
-      "text": "Odgłosy znacznie liczniejszej publiczności,"
+      "end": 3906.58,
+      "text": "Odgłosy znacznie"
     },
     {
-      "start": 3908.89,
+      "start": 3906.58,
+      "end": 3908.63,
+      "text": "liczniejszej publiczności,"
+    },
+    {
+      "start": 3908.87,
+      "end": 3910.39,
+      "text": "Bill Mettoyer, inżynier"
+    },
+    {
+      "start": 3910.39,
+      "end": 3911.76,
+      "text": "dźwięku pracujący"
+    },
+    {
+      "start": 3911.76,
       "end": 3912.99,
-      "text": "Bill Mettoyer, inżynier dźwięku pracujący wtedy ze Slayerem,"
+      "text": "wtedy ze Slayerem,"
     },
     {
       "start": 3913.13,
-      "end": 3915.05,
+      "end": 3915.07,
       "text": "dorzucił post factum."
     },
     {
-      "start": 3916.03,
+      "start": 3916.01,
+      "end": 3918.64,
+      "text": "Oczywiście w 1990"
+    },
+    {
+      "start": 3918.64,
+      "end": 3920.25,
+      "text": "roku, kiedy Live"
+    },
+    {
+      "start": 3920.25,
+      "end": 3922.29,
+      "text": "Undead ukazała się"
+    },
+    {
+      "start": 3922.29,
       "end": 3923.45,
-      "text": "Oczywiście w 1990 roku, kiedy Live Undead ukazała się w Polsce,"
+      "text": "w Polsce,"
     },
     {
       "start": 3923.87,
-      "end": 3926.23,
-      "text": "nie mieliśmy o tym pojęcia."
+      "end": 3925.1,
+      "text": "nie mieliśmy o tym"
+    },
+    {
+      "start": 3925.1,
+      "end": 3926.21,
+      "text": "pojęcia."
     },
     {
       "start": 3927.11,
-      "end": 3932.25,
-      "text": "Slayer to Slayer, kto by tam wnikał, jak działa czarna magia."
+      "end": 3928.07,
+      "text": "Slayer to Slayer,"
     },
     {
-      "start": 4172.23,
-      "end": 4189.71,
-      "text": "A jeśli ktoś po Live and Dead miałby wątpliwości, czy Slayer, aby potrafi grać koncerty, ostatecznie rozwiał je podwójny album Decade of Aggression z 1991 roku."
+      "start": 3928.07,
+      "end": 3930.03,
+      "text": "kto by tam wnikał,"
     },
     {
-      "start": 4190.07,
-      "end": 4200.01,
-      "text": "Swoją drogą proszę zauważyć, że przez PRL-owskie zapóźnienie cywilizacyjne mieliśmy te dwa wydawnictwa rok po roku."
+      "start": 3930.03,
+      "end": 3931.73,
+      "text": "jak działa czarność."
     },
     {
-      "start": 4200.99,
-      "end": 4215.45,
-      "text": "Live and Dead wyszło u nas pięć lat po swojej oficjalnej premierze, a dekadę agresji mieliśmy od razu na piratach i różnica pomiędzy tymi dwoma materiałami była wstrząsająca."
+      "start": 4173.24,
+      "end": 4174.08,
+      "text": "A jeśli ktoś po"
     },
     {
-      "start": 4215.45,
-      "end": 4228.47,
-      "text": "Decade of Aggression jest albumem nagranym po Seasons in the Abyss, a więc po serii trzech najlepszych płyt Slayera i jednych z najlepszych płyt w historii metalu."
+      "start": 4174.08,
+      "end": 4175.27,
+      "text": "Live and Dead miałby"
     },
     {
-      "start": 4229.75,
-      "end": 4238.79,
-      "text": "Proszę bardzo, niech to wybrzmi, proszę się nad tym zastanowić i wyciągnąć wnioski, jakie tam już sobie chcecie."
+      "start": 4175.27,
+      "end": 4177.23,
+      "text": "wątpliwości, czy Slayer"
     },
     {
-      "start": 4239.23,
-      "end": 4243.11,
-      "text": "Ta koncertówka nie bez powodu ma dekadę w tytule."
+      "start": 4177.23,
+      "end": 4178.78,
+      "text": "Aby potrafi grać"
     },
     {
-      "start": 4243.67,
-      "end": 4265.79,
-      "text": "Slayer obchodził wtedy dziesięciolecie działalności i miał już w dorobku Rain in Blood, South of Heaven, Seasons in the Abyss, O Hell Awaits i Show No Mercy już litościwie nie wspomnę, choć przecież powinienem być bez litości."
+      "start": 4178.78,
+      "end": 4181.43,
+      "text": "koncerty, ostatecznie"
     },
     {
-      "start": 4266.91,
-      "end": 4271.11,
-      "text": "A co twój zespół zrobił przez pierwsze dziesięć lat istnienia?"
+      "start": 4181.43,
+      "end": 4183.73,
+      "text": "rozwiał je podwójny"
     },
     {
-      "start": 4271.11,
-      "end": 4273.37,
-      "text": "A co twój zespół zrobił przez pierwsze dziesięć lat istnienia?"
+      "start": 4183.73,
+      "end": 4186.87,
+      "text": "album Decade of Aggression"
     },
     {
-      "start": 4860.11,
-      "end": 4885.37,
-      "text": "Skoro był już Slayer, to czas na zespół, który w owym czasie nazywany był Polskim Slayerem i na koncert, na którym prawie byłem, bo mieszkałem nieopodal na miasteczku studenckim i widziałem z okna akademika groteskowo wielkie siły policyjne zgromadzone, by dać odpór groźnym metalowcom."
+      "start": 4186.87,
+      "end": 4189.72,
+      "text": "z 1991 roku."
     },
     {
-      "start": 4886.49,
-      "end": 4914.37,
-      "text": "Dlaczego się nie wybrałem? Nie pytajcie, bo nie wiem. Cóż, ominęła mnie historia. W Krakowie, w hali Wisły, 13 grudnia, Vader nagrał swoją pierwszą płytę koncertową, zatytułowaną The Darkest Age, Life 93. Doskonała nie była, ale jako dokument tamtych czasów i tamtego Vadera sprawdziła się znakomicie."
+      "start": 4190.44,
+      "end": 4191.27,
+      "text": "Swoją drogą proszę"
     },
     {
-      "start": 4915.65,
-      "end": 4919.59,
-      "text": "Wielkie prawa zastrzeżone."
+      "start": 4191.27,
+      "end": 4192.91,
+      "text": "zauważyć, że przez"
     },
     {
-      "start": 5167.34,
-      "end": 5172.9,
-      "text": "Cześć Kraków! Dzięki Wam! Dzięki za wszystko! Do następnego razu!"
+      "start": 4192.91,
+      "end": 4194.92,
+      "text": "PRL-owskie zapóźnienie"
     },
     {
-      "start": 5174.04,
-      "end": 5188.8,
-      "text": "Na tę swoją najważniejszą płytę koncertową Vader musiał poczekać jeszcze kilka lat, ale powiedzieć, że wydanie Live in Japan było wydarzeniem, to nic nie powiedzieć."
+      "start": 4194.92,
+      "end": 4197.02,
+      "text": "cywilizacyjne mieliśmy"
     },
     {
-      "start": 5189.26,
-      "end": 5202.5,
-      "text": "Nasi ludzie nie tylko pojechali z koncertami do kraju kwitnącej wiśni, ale jeszcze nagrali tam album Live, jak jakiś Deep Purple czy inny Judas Priest."
+      "start": 4197.02,
+      "end": 4198.51,
+      "text": "te dwa wydawnictwa"
     },
     {
-      "start": 5203.16,
-      "end": 5215.94,
-      "text": "Duma nas wszystkich rozpierała, jakbyśmy to my stali na scenie tokijskiego klubu Quattro 31 sierpnia 1998 roku."
+      "start": 4198.51,
+      "end": 4200,
+      "text": "rok po roku."
     },
     {
-      "start": 5451.36,
-      "end": 5471.04,
-      "text": "Nie byłoby pewnie Live in Japan i mogłoby nie być w ogóle Vadera, gdyby nie Judas Priest i ich album Unleashed in the East z 1979 roku z trasy promującej album Hellband for Leather."
+      "start": 4200.4,
+      "end": 4202.17,
+      "text": "Live and Dead wyszło"
     },
     {
-      "start": 5471.04,
-      "end": 5497.22,
-      "text": "Okładkę tego wydawnictwa w formie plakatu powiesił sobie nad łóżkiem nastoletni Piotrek Wiwczarek, później i wciąż znany nam jako Peter z Vadera, który wpatrywał się w tych odzianych w skóry metalowych herosów, spowitych dymem i skąpanych w świetle reflektorów."
+      "start": 4202.17,
+      "end": 4203.51,
+      "text": "u nas pięć lat po"
     },
     {
-      "start": 5497.22,
-      "end": 5502.1,
-      "text": "I marzył o tym, że też kiedyś tak będzie."
+      "start": 4203.51,
+      "end": 4205.17,
+      "text": "swojej oficjalnej"
     },
     {
-      "start": 5503.06,
-      "end": 5512.22,
-      "text": "Nie słuchałem Unleashed in the East, kiedy ta płyta wyszła, bo miałem pięć lat i słuchałem wtedy harcerskiego zespołu Gawenda."
+      "start": 4205.17,
+      "end": 4207.04,
+      "text": "premierze, a dekadę"
     },
     {
-      "start": 5512.96,
-      "end": 5524.26,
-      "text": "Też podobno jeździł z koncertami do Japonii, nie wiem czy nagrał tam koncertową płytę, ale już dawno nadrobiłem zaległości i tak potwierdzam."
+      "start": 4207.04,
+      "end": 4208.81,
+      "text": "agresji mieliśmy od"
     },
     {
-      "start": 5524.26,
-      "end": 5535.08,
-      "text": "Unleashed in the East to znakomity album koncertowy zresztą z czasów, kiedy Judas Priest po prostu był w mistrzowskiej formie."
+      "start": 4208.81,
+      "end": 4210.49,
+      "text": "razu na piratach i"
     },
     {
-      "start": 5694.73,
-      "end": 5709.13,
-      "text": "Zupełnie odrębną kategorią są metalowe płyty koncertowe nagrane w Polsce i kto wie, może warto im poświęcić osobną audycję, bo parę ciekawostek by się uzbierało."
+      "start": 4210.49,
+      "end": 4212.05,
+      "text": "różnica pomiędzy tymi"
     },
     {
-      "start": 5709.13,
-      "end": 5723.39,
-      "text": "Swojego czasu najważniejszą z nich, bo pierwszą lub jedną z pierwszych, ale ja wcześniejszych, prawdę mówiąc, nie pamiętam, był album Alive in Poland, włoskiej grupy Bulldozer."
+      "start": 4212.05,
+      "end": 4213.66,
+      "text": "dwoma materiałami"
     },
     {
-      "start": 5723.89,
-      "end": 5737.53,
-      "text": "Swojego czasu Włosi byli wielbieni nad Wisłą, pewnie głównie dlatego, że do nas jeździli i przez to stawiano ich na równi z Wenomami i z Leierami tego świata."
+      "start": 4213.66,
+      "end": 4215.48,
+      "text": "była wstrząsająca."
     },
     {
-      "start": 5738.57,
-      "end": 5751.67,
-      "text": "Zupełnie niezasłużenie, co jednak nie znaczy, że Bulldozer nie miał swoich wartościowych pięciu minut, owszem miał w drugiej połowie lat osiemdziesiątych."
+      "start": 4215.86,
+      "end": 4217.11,
+      "text": "Decade of Aggression"
     },
     {
-      "start": 5751.67,
-      "end": 5756.47,
-      "text": "I ta koncertówka z Polski była kropką nad i."
+      "start": 4217.11,
+      "end": 4218.92,
+      "text": "jest albumem nagranym"
     },
     {
-      "start": 5756.77,
-      "end": 5770.43,
-      "text": "Niewiele później zespół przestał istnieć i nie było go długie lata, potem powrócił, wciąż działa, no ale nie udało się odrobić zaległości."
+      "start": 4218.92,
+      "end": 4220.11,
+      "text": "po Seasons in the"
     },
     {
-      "start": 5770.43,
-      "end": 5781.31,
-      "text": "Przed nami Bulldozer ze swojego szczytowego okresu z koncertu z Zabrza z 1989 roku."
+      "start": 4220.11,
+      "end": 4221.37,
+      "text": "Abyss, a więc po"
     },
     {
-      "start": 5781.67,
-      "end": 5791.31,
-      "text": "Wnioskując z tego, co za chwilę usłyszymy, AC Milan miał wtedy sztamę z górnikiem Zabrze."
+      "start": 4221.37,
+      "end": 4223.43,
+      "text": "serii trzech najlepszych"
     },
     {
-      "start": 6047.72,
-      "end": 6056.16,
-      "text": "Słuchacie ciężko na sercu odcinka o tym, że co prawda nie słucham metalowych koncertówek, ale są wyjątki."
+      "start": 4223.43,
+      "end": 4225.11,
+      "text": "płyt Slayera i jednych"
     },
     {
-      "start": 6057.1,
-      "end": 6061.34,
-      "text": "Death metalowych koncertówek w ogóle nie słucham, poza tymi wejderami,"
+      "start": 4225.11,
+      "end": 4226.57,
+      "text": "z najlepszych płyt"
     },
     {
-      "start": 6062.14,
-      "end": 6065.92,
-      "text": "chociaż i tutaj oczywiście kilka przyzwoitych by się znalazło."
+      "start": 4226.57,
+      "end": 4228.46,
+      "text": "w historii metalu."
     },
     {
-      "start": 6066.02,
-      "end": 6069.54,
-      "text": "Morbid Angel, Death z Eindhoven czy Obituary."
+      "start": 4229.02,
+      "end": 4230.87,
+      "text": "Proszę bardzo, niech"
     },
     {
-      "start": 6070.4,
-      "end": 6075.66,
-      "text": "Ale dzisiaj zaproponuję Państwu odrobinę kanibalizmu na żywo."
+      "start": 4230.87,
+      "end": 4232.69,
+      "text": "to wybrzmi. Proszę"
     },
     {
-      "start": 6076.36,
-      "end": 6078.5,
-      "text": "Dziękuje za oglądanie!"
+      "start": 4232.69,
+      "end": 4234.45,
+      "text": "się nad tym zastanowić"
     },
     {
-      "start": 6329.67,
+      "start": 4234.45,
+      "end": 4236.33,
+      "text": "i wyciągnąć wnioski,"
+    },
+    {
+      "start": 4236.33,
+      "end": 4237.75,
+      "text": "jakie tam już sobie"
+    },
+    {
+      "start": 4237.75,
+      "end": 4238.8,
+      "text": "chcecie."
+    },
+    {
+      "start": 4239.22,
+      "end": 4240.37,
+      "text": "Ta koncertówka nie"
+    },
+    {
+      "start": 4240.37,
+      "end": 4242.04,
+      "text": "bez powodu ma dekadę"
+    },
+    {
+      "start": 4242.04,
+      "end": 4244.6,
+      "text": "w tytule. Slayer obchodził"
+    },
+    {
+      "start": 4244.6,
+      "end": 4246.6,
+      "text": "wtedy dziesięciolecie"
+    },
+    {
+      "start": 4246.6,
+      "end": 4248.14,
+      "text": "działalności."
+    },
+    {
+      "start": 4248.14,
+      "end": 4250.98,
+      "text": "I miał już w dorobku"
+    },
+    {
+      "start": 4250.98,
+      "end": 4252.55,
+      "text": "Rain in Blood,"
+    },
+    {
+      "start": 4252.55,
+      "end": 4254.87,
+      "text": "South of Heaven, Seasons"
+    },
+    {
+      "start": 4254.87,
+      "end": 4256.29,
+      "text": "in the Abyss, O"
+    },
+    {
+      "start": 4256.29,
+      "end": 4257.88,
+      "text": "Hell Awaits i Show"
+    },
+    {
+      "start": 4257.88,
+      "end": 4260.04,
+      "text": "No Mercy już litościwie"
+    },
+    {
+      "start": 4260.04,
+      "end": 4261.87,
+      "text": "nie wspomnę, choć"
+    },
+    {
+      "start": 4261.87,
+      "end": 4263.98,
+      "text": "przecież powinienem"
+    },
+    {
+      "start": 4263.98,
+      "end": 4265.78,
+      "text": "być bez litości."
+    },
+    {
+      "start": 4266.86,
+      "end": 4267.26,
+      "text": "A co twój zespół"
+    },
+    {
+      "start": 4267.26,
+      "end": 4268.05,
+      "text": "zrobił przez"
+    },
+    {
+      "start": 4268.05,
+      "end": 4269.57,
+      "text": "pierwsze dziesięć"
+    },
+    {
+      "start": 4269.57,
+      "end": 4271.1,
+      "text": "lat istnienia?"
+    },
+    {
+      "start": 4860.54,
+      "end": 4861.95,
+      "text": "Skoro był już Slayer,"
+    },
+    {
+      "start": 4861.95,
+      "end": 4863.25,
+      "text": "to czas na zespół,"
+    },
+    {
+      "start": 4863.25,
+      "end": 4864.68,
+      "text": "który w owym czasie"
+    },
+    {
+      "start": 4864.68,
+      "end": 4867.17,
+      "text": "nazywany był polskim"
+    },
+    {
+      "start": 4867.17,
+      "end": 4869.09,
+      "text": "Slayerem i na koncert,"
+    },
+    {
+      "start": 4869.09,
+      "end": 4871.08,
+      "text": "na którym prawie byłem,"
+    },
+    {
+      "start": 4871.08,
+      "end": 4873.32,
+      "text": "bo mieszkałem nieopodal"
+    },
+    {
+      "start": 4873.32,
+      "end": 4875.72,
+      "text": "na miasteczku studenckim"
+    },
+    {
+      "start": 4875.72,
+      "end": 4877.32,
+      "text": "i widziałem z okna"
+    },
+    {
+      "start": 4877.32,
+      "end": 4879.21,
+      "text": "akademika groteskowo"
+    },
+    {
+      "start": 4879.21,
+      "end": 4881.13,
+      "text": "wielkie siły policyjne"
+    },
+    {
+      "start": 4881.13,
+      "end": 4882.83,
+      "text": "zgromadzone, by dać"
+    },
+    {
+      "start": 4882.83,
+      "end": 4885.38,
+      "text": "odpór groźnym metalowcom."
+    },
+    {
+      "start": 4886.48,
+      "end": 4888.23,
+      "text": "Dlaczego się nie wybrałem?"
+    },
+    {
+      "start": 4888.23,
+      "end": 4889.32,
+      "text": "Nie pytajcie, bo"
+    },
+    {
+      "start": 4889.32,
+      "end": 4891.44,
+      "text": "nie wiem. Cóż, ominęła"
+    },
+    {
+      "start": 4891.44,
+      "end": 4893.3,
+      "text": "mnie historia."
+    },
+    {
+      "start": 4894.14,
+      "end": 4894.86,
+      "text": "W Krakowie, w hali"
+    },
+    {
+      "start": 4894.86,
+      "end": 4897.01,
+      "text": "Wisły, 13 grudnia,"
+    },
+    {
+      "start": 4897.01,
+      "end": 4898.82,
+      "text": "Vader nagrał swoją"
+    },
+    {
+      "start": 4898.82,
+      "end": 4901.16,
+      "text": "pierwszą płytę koncertową,"
+    },
+    {
+      "start": 4901.16,
+      "end": 4902.44,
+      "text": "zatytułowaną The"
+    },
+    {
+      "start": 4902.44,
+      "end": 4904.07,
+      "text": "Darkest Age, Life"
+    },
+    {
+      "start": 4904.07,
+      "end": 4905.2,
+      "text": "93."
+    },
+    {
+      "start": 4906.26,
+      "end": 4907.07,
+      "text": "Doskonała nie była,"
+    },
+    {
+      "start": 4907.07,
+      "end": 4908.75,
+      "text": "ale jako dokument"
+    },
+    {
+      "start": 4908.75,
+      "end": 4910.1,
+      "text": "tamtych czasów i"
+    },
+    {
+      "start": 4910.1,
+      "end": 4911.45,
+      "text": "tamtego Vadera"
+    },
+    {
+      "start": 4911.45,
+      "end": 4914.34,
+      "text": "sprawdziła się znakomicie."
+    },
+    {
+      "start": 4914.34,
+      "end": 4914.88,
+      "text": "Dlaczego się nie wybrałem?"
+    },
+    {
+      "start": 5174.11,
+      "end": 5175.93,
+      "text": "Na tę swoją najważniejszą"
+    },
+    {
+      "start": 5175.93,
+      "end": 5177.23,
+      "text": "płytę koncertową"
+    },
+    {
+      "start": 5177.23,
+      "end": 5178.77,
+      "text": "Vader musiał poczekać"
+    },
+    {
+      "start": 5178.77,
+      "end": 5180.69,
+      "text": "jeszcze kilka lat,"
+    },
+    {
+      "start": 5181.63,
+      "end": 5183.04,
+      "text": "ale powiedzieć, że"
+    },
+    {
+      "start": 5183.04,
+      "end": 5183.95,
+      "text": "wydanie"
+    },
+    {
+      "start": 5183.95,
+      "end": 5185.53,
+      "text": "Live in Japan było"
+    },
+    {
+      "start": 5185.53,
+      "end": 5186.71,
+      "text": "wydarzeniem,"
+    },
+    {
+      "start": 5187.27,
+      "end": 5187.54,
+      "text": "to nic nie"
+    },
+    {
+      "start": 5187.54,
+      "end": 5188.81,
+      "text": "powiedzieć."
+    },
+    {
+      "start": 5189.73,
+      "end": 5190.64,
+      "text": "Nasi ludzie nie"
+    },
+    {
+      "start": 5190.64,
+      "end": 5192.31,
+      "text": "tylko pojechali z"
+    },
+    {
+      "start": 5192.31,
+      "end": 5193.03,
+      "text": "koncertami"
+    },
+    {
+      "start": 5193.03,
+      "end": 5194.38,
+      "text": "do kraju kwitnącej"
+    },
+    {
+      "start": 5194.38,
+      "end": 5194.99,
+      "text": "wiśni,"
+    },
+    {
+      "start": 5194.99,
+      "end": 5196.53,
+      "text": "ale jeszcze nagrali"
+    },
+    {
+      "start": 5196.53,
+      "end": 5197.99,
+      "text": "tam album Live,"
+    },
+    {
+      "start": 5198.69,
+      "end": 5199.29,
+      "text": "jak jakiś Deep"
+    },
+    {
+      "start": 5199.29,
+      "end": 5201.17,
+      "text": "Purple czy inny"
+    },
+    {
+      "start": 5201.17,
+      "end": 5202.49,
+      "text": "Judas Priest."
+    },
+    {
+      "start": 5203.15,
+      "end": 5204.35,
+      "text": "Duma nas wszystkich"
+    },
+    {
+      "start": 5204.35,
+      "end": 5205.61,
+      "text": "rozpierała,"
+    },
+    {
+      "start": 5205.69,
+      "end": 5207.08,
+      "text": "jakbyśmy to my stali"
+    },
+    {
+      "start": 5207.08,
+      "end": 5207.85,
+      "text": "na scenie"
+    },
+    {
+      "start": 5207.85,
+      "end": 5209.13,
+      "text": "tokijskiego klubu"
+    },
+    {
+      "start": 5209.13,
+      "end": 5209.71,
+      "text": "Quattro"
+    },
+    {
+      "start": 5209.71,
+      "end": 5213.98,
+      "text": "31 sierpnia 1998"
+    },
+    {
+      "start": 5213.98,
+      "end": 5215.17,
+      "text": "roku."
+    },
+    {
+      "start": 5452.41,
+      "end": 5453.61,
+      "text": "Nie byłoby pewnie"
+    },
+    {
+      "start": 5453.61,
+      "end": 5455.31,
+      "text": "Live in Japan i mogłoby"
+    },
+    {
+      "start": 5455.31,
+      "end": 5457.17,
+      "text": "nie być w ogóle Vadera,"
+    },
+    {
+      "start": 5457.17,
+      "end": 5458.78,
+      "text": "gdyby nie Judas"
+    },
+    {
+      "start": 5458.78,
+      "end": 5460.5,
+      "text": "Priest i ich album"
+    },
+    {
+      "start": 5460.5,
+      "end": 5461.95,
+      "text": "Unleashed in the"
+    },
+    {
+      "start": 5461.95,
+      "end": 5466.39,
+      "text": "East z 1979 roku z"
+    },
+    {
+      "start": 5466.39,
+      "end": 5468.06,
+      "text": "trasy promującej"
+    },
+    {
+      "start": 5468.06,
+      "end": 5469.82,
+      "text": "album Hell Band for"
+    },
+    {
+      "start": 5469.82,
+      "end": 5471.03,
+      "text": "Leather."
+    },
+    {
+      "start": 5471.29,
+      "end": 5473.71,
+      "text": "Okładkę tego wydawnictwa"
+    },
+    {
+      "start": 5473.71,
+      "end": 5475.25,
+      "text": "w formie plakatu"
+    },
+    {
+      "start": 5475.25,
+      "end": 5477.01,
+      "text": "powiesił sobie nad"
+    },
+    {
+      "start": 5477.01,
+      "end": 5478.88,
+      "text": "łóżkiem nastoletni"
+    },
+    {
+      "start": 5478.88,
+      "end": 5480.92,
+      "text": "Piotrek Wiwczarek,"
+    },
+    {
+      "start": 5480.92,
+      "end": 5482.84,
+      "text": "później i wciąż znany"
+    },
+    {
+      "start": 5482.84,
+      "end": 5484.27,
+      "text": "nam jako Peter z"
+    },
+    {
+      "start": 5484.27,
+      "end": 5486.91,
+      "text": "Vadera, który wpatrywał"
+    },
+    {
+      "start": 5486.91,
+      "end": 5488.78,
+      "text": "się w tych odzianych"
+    },
+    {
+      "start": 5488.78,
+      "end": 5490.7,
+      "text": "w skóry metalowych"
+    },
+    {
+      "start": 5490.7,
+      "end": 5492.98,
+      "text": "herosów, spowitych"
+    },
+    {
+      "start": 5492.98,
+      "end": 5494.9,
+      "text": "dymem i skąpanych w"
+    },
+    {
+      "start": 5494.9,
+      "end": 5497.23,
+      "text": "świetle reflektorów."
+    },
+    {
+      "start": 5497.23,
+      "end": 5499.23,
+      "text": "I marzył o tym, że"
+    },
+    {
+      "start": 5499.23,
+      "end": 5500.83,
+      "text": "też kiedyś tak"
+    },
+    {
+      "start": 5500.83,
+      "end": 5502.11,
+      "text": "będzie."
+    },
+    {
+      "start": 5503.05,
+      "end": 5504,
+      "text": "Nie słuchałem Unleashed"
+    },
+    {
+      "start": 5504,
+      "end": 5505.44,
+      "text": "in the East, kiedy"
+    },
+    {
+      "start": 5505.44,
+      "end": 5506.97,
+      "text": "ta płyta wyszła, bo"
+    },
+    {
+      "start": 5506.97,
+      "end": 5508.39,
+      "text": "miałem pięć lat i"
+    },
+    {
+      "start": 5508.39,
+      "end": 5510.57,
+      "text": "słuchałem wtedy harterskiego"
+    },
+    {
+      "start": 5510.57,
+      "end": 5512.23,
+      "text": "zespołu Gawenda."
+    },
+    {
+      "start": 5512.95,
+      "end": 5513.76,
+      "text": "Też podobno jeździł"
+    },
+    {
+      "start": 5513.76,
+      "end": 5514.93,
+      "text": "z koncertami do"
+    },
+    {
+      "start": 5514.93,
+      "end": 5516.37,
+      "text": "Japonii, nie wiem"
+    },
+    {
+      "start": 5516.37,
+      "end": 5518.35,
+      "text": "czy nagrał tam koncertową"
+    },
+    {
+      "start": 5518.35,
+      "end": 5520.19,
+      "text": "płytę, ale już dawno"
+    },
+    {
+      "start": 5520.19,
+      "end": 5522.25,
+      "text": "nadrobiłem zaległości"
+    },
+    {
+      "start": 5522.25,
+      "end": 5524.25,
+      "text": "i tak potwierdzam."
+    },
+    {
+      "start": 5524.25,
+      "end": 5525.65,
+      "text": "Unleashed in the"
+    },
+    {
+      "start": 5525.65,
+      "end": 5527.15,
+      "text": "East to znakomity"
+    },
+    {
+      "start": 5527.15,
+      "end": 5529.25,
+      "text": "album koncertowy zresztą"
+    },
+    {
+      "start": 5529.25,
+      "end": 5530.56,
+      "text": "z czasów, kiedy"
+    },
+    {
+      "start": 5530.56,
+      "end": 5531.78,
+      "text": "Judas Priest po"
+    },
+    {
+      "start": 5531.78,
+      "end": 5533.92,
+      "text": "prostu był w mistrzowskiej"
+    },
+    {
+      "start": 5533.92,
+      "end": 5534.81,
+      "text": "folii."
+    },
+    {
+      "start": 5694.88,
+      "end": 5696.86,
+      "text": "Zupełnie odrębną kategorią"
+    },
+    {
+      "start": 5696.86,
+      "end": 5698.13,
+      "text": "są metalowe płyty"
+    },
+    {
+      "start": 5698.13,
+      "end": 5699.87,
+      "text": "koncertowe nagrane"
+    },
+    {
+      "start": 5699.87,
+      "end": 5702.62,
+      "text": "w Polsce i kto wie,"
+    },
+    {
+      "start": 5702.62,
+      "end": 5704.65,
+      "text": "może warto im poświęcić"
+    },
+    {
+      "start": 5704.65,
+      "end": 5706.15,
+      "text": "osobną audycję, bo"
+    },
+    {
+      "start": 5706.15,
+      "end": 5707.87,
+      "text": "parę ciekawostek by"
+    },
+    {
+      "start": 5707.87,
+      "end": 5709.14,
+      "text": "się uzbierało."
+    },
+    {
+      "start": 5709.82,
+      "end": 5710.91,
+      "text": "Swojego czasu najważniejszą"
+    },
+    {
+      "start": 5710.91,
+      "end": 5712.11,
+      "text": "z nich, bo pierwszą"
+    },
+    {
+      "start": 5712.11,
+      "end": 5712.74,
+      "text": "lub jedną z"
+    },
+    {
+      "start": 5712.74,
+      "end": 5713.94,
+      "text": "pierwszych, ale ja"
+    },
+    {
+      "start": 5713.94,
+      "end": 5715.07,
+      "text": "wcześniejszych,"
+    },
+    {
+      "start": 5715.07,
+      "end": 5716.6,
+      "text": "prawdę mówiąc, nie"
+    },
+    {
+      "start": 5716.6,
+      "end": 5718.53,
+      "text": "pamiętam, był album"
+    },
+    {
+      "start": 5718.53,
+      "end": 5721.73,
+      "text": "Alive in Poland, włoskiej"
+    },
+    {
+      "start": 5721.73,
+      "end": 5723.38,
+      "text": "grupy Bulldozer."
+    },
+    {
+      "start": 5723.82,
+      "end": 5725.52,
+      "text": "Swojego czasu Włosi"
+    },
+    {
+      "start": 5725.52,
+      "end": 5727.12,
+      "text": "byli wielbieni nad"
+    },
+    {
+      "start": 5727.12,
+      "end": 5729.12,
+      "text": "Wisłą, pewnie głównie"
+    },
+    {
+      "start": 5729.12,
+      "end": 5730.72,
+      "text": "dlatego, że do nas"
+    },
+    {
+      "start": 5730.72,
+      "end": 5732.32,
+      "text": "jeździli i przez to"
+    },
+    {
+      "start": 5732.32,
+      "end": 5734.12,
+      "text": "stawiano ich na równi"
+    },
+    {
+      "start": 5734.12,
+      "end": 5736.02,
+      "text": "z Wenomami i z Leyerami"
+    },
+    {
+      "start": 5736.02,
+      "end": 5737.52,
+      "text": "tego świata."
+    },
+    {
+      "start": 5738.58,
+      "end": 5739.87,
+      "text": "Zupełnie niezasłużenie,"
+    },
+    {
+      "start": 5739.87,
+      "end": 5741,
+      "text": "co jednak nie"
+    },
+    {
+      "start": 5741,
+      "end": 5743.23,
+      "text": "znaczy, że Bulldozer"
+    },
+    {
+      "start": 5743.23,
+      "end": 5744.28,
+      "text": "nie miał swoich"
+    },
+    {
+      "start": 5744.28,
+      "end": 5746.24,
+      "text": "wartościowych pięciu"
+    },
+    {
+      "start": 5746.24,
+      "end": 5748.07,
+      "text": "minut, owszem miał"
+    },
+    {
+      "start": 5748.07,
+      "end": 5749.5,
+      "text": "w drugiej połowie"
+    },
+    {
+      "start": 5749.5,
+      "end": 5751.68,
+      "text": "lat osiemdziesiątych."
+    },
+    {
+      "start": 5752.76,
+      "end": 5754.01,
+      "text": "Koncertówka z"
+    },
+    {
+      "start": 5754.01,
+      "end": 5755.68,
+      "text": "Polski była kropką"
+    },
+    {
+      "start": 5755.68,
+      "end": 5757.41,
+      "text": "nad I. Niewiele"
+    },
+    {
+      "start": 5757.41,
+      "end": 5759.55,
+      "text": "później zespół przestał"
+    },
+    {
+      "start": 5759.55,
+      "end": 5760.98,
+      "text": "istnieć i nie było"
+    },
+    {
+      "start": 5760.98,
+      "end": 5762.53,
+      "text": "go długie lata,"
+    },
+    {
+      "start": 5762.53,
+      "end": 5764.43,
+      "text": "potem powrócił, wciąż"
+    },
+    {
+      "start": 5764.43,
+      "end": 5766.55,
+      "text": "działa, no ale nie"
+    },
+    {
+      "start": 5766.55,
+      "end": 5768.59,
+      "text": "udało się odrobić"
+    },
+    {
+      "start": 5768.59,
+      "end": 5770.44,
+      "text": "zaległości."
+    },
+    {
+      "start": 5770.44,
+      "end": 5772.85,
+      "text": "Przed nami Bulldozer"
+    },
+    {
+      "start": 5772.85,
+      "end": 5775.54,
+      "text": "ze swojego szczytowego"
+    },
+    {
+      "start": 5775.54,
+      "end": 5777.67,
+      "text": "okresu z koncertu z"
+    },
+    {
+      "start": 5777.67,
+      "end": 5781.34,
+      "text": "Zabrza z 1989 roku."
+    },
+    {
+      "start": 5783.24,
+      "end": 5783.49,
+      "text": "Wnioskując z tego,"
+    },
+    {
+      "start": 5783.49,
+      "end": 5786.06,
+      "text": "co za chwilę usłyszymy,"
+    },
+    {
+      "start": 5786.06,
+      "end": 5788.07,
+      "text": "AC Milan miał wtedy"
+    },
+    {
+      "start": 5788.07,
+      "end": 5790.04,
+      "text": "sztamę z górnikiem"
+    },
+    {
+      "start": 5790.04,
+      "end": 5791.34,
+      "text": "Zabrze."
+    },
+    {
+      "start": 5791.34,
+      "end": 5791.88,
+      "text": "Muzyka"
+    },
+    {
+      "start": 6047.77,
+      "end": 6049.21,
+      "text": "Słuchacie ciężko na"
+    },
+    {
+      "start": 6049.21,
+      "end": 6051.13,
+      "text": "sercu odcinka o tym,"
+    },
+    {
+      "start": 6051.13,
+      "end": 6052.53,
+      "text": "że co prawda nie słucham"
+    },
+    {
+      "start": 6052.53,
+      "end": 6053.92,
+      "text": "metalowych koncertówek,"
+    },
+    {
+      "start": 6053.92,
+      "end": 6056.15,
+      "text": "ale są wyjątki."
+    },
+    {
+      "start": 6057.09,
+      "end": 6057.42,
+      "text": "Death metalowych"
+    },
+    {
+      "start": 6057.42,
+      "end": 6058.71,
+      "text": "koncertówek w ogóle"
+    },
+    {
+      "start": 6058.71,
+      "end": 6059.99,
+      "text": "nie słucham, poza"
+    },
+    {
+      "start": 6059.99,
+      "end": 6061.35,
+      "text": "tymi wejderami."
+    },
+    {
+      "start": 6062.13,
+      "end": 6062.46,
+      "text": "Chociaż i tutaj"
+    },
+    {
+      "start": 6062.46,
+      "end": 6063.59,
+      "text": "oczywiście kilka"
+    },
+    {
+      "start": 6063.59,
+      "end": 6064.96,
+      "text": "przyzwoitych by się"
+    },
+    {
+      "start": 6064.96,
+      "end": 6065.91,
+      "text": "znalazło."
+    },
+    {
+      "start": 6066.01,
+      "end": 6067.44,
+      "text": "Morbid Angel, Death"
+    },
+    {
+      "start": 6067.44,
+      "end": 6069.53,
+      "text": "z Eindhoven czy Obituary."
+    },
+    {
+      "start": 6070.41,
+      "end": 6071.78,
+      "text": "Ale dzisiaj zaproponuję"
+    },
+    {
+      "start": 6071.78,
+      "end": 6073.44,
+      "text": "Państwu odrobinę"
+    },
+    {
+      "start": 6073.44,
+      "end": 6075.67,
+      "text": "kanibalizmu na żywo."
+    },
+    {
+      "start": 6330.65,
+      "end": 6332.21,
+      "text": "Teraz czas na black"
+    },
+    {
+      "start": 6332.21,
+      "end": 6333.67,
+      "text": "metal, co"
+    },
+    {
+      "start": 6333.67,
+      "end": 6335.15,
+      "text": "oczywiście oznacza,"
+    },
+    {
+      "start": 6335.15,
+      "end": 6336.68,
+      "text": "że czas na life in"
+    },
+    {
+      "start": 6336.68,
       "end": 6337.73,
-      "text": "Teraz czas na black metal, co oczywiście oznacza, że czas na life in Leipzig."
+      "text": "Leipzig."
     },
     {
-      "start": 6338.07,
+      "start": 6338.65,
+      "end": 6340.11,
+      "text": "O ile bowiem w sporze"
+    },
+    {
+      "start": 6340.11,
+      "end": 6342.53,
+      "text": "mayhem kontra burzu"
+    },
+    {
+      "start": 6342.53,
+      "end": 6343.9,
+      "text": "można dyskutować o"
+    },
+    {
+      "start": 6343.9,
+      "end": 6346.71,
+      "text": "materiałach studyjnych,"
+    },
+    {
+      "start": 6346.71,
+      "end": 6348.27,
+      "text": "można porównywać, o"
+    },
+    {
+      "start": 6348.27,
+      "end": 6350.65,
+      "text": "tyle nikt nie ma wątpliwości,"
+    },
+    {
+      "start": 6350.65,
+      "end": 6352.84,
+      "text": "że koncertówki mayhem"
+    },
+    {
+      "start": 6352.84,
       "end": 6354.87,
-      "text": "O ile bowiem w sporze mayhem kontra burzu można dyskutować o materiałach studyjnych, można porównywać, o tyle nikt nie ma wątpliwości, że koncertówki mayhem są o niebo lepsze."
+      "text": "są o niebo lepsze."
     },
     {
       "start": 6355.59,
-      "end": 6371.97,
-      "text": "Mają ich kilka, niektóre naprawdę dobre, chociażby Mediolanum Capta Est, a że ten zespół się zmieniał, że zmieniał się skład, zmieniał się styl, to fajnie, że w ten sposób dokumentuje się różne postacie tej grupy."
+      "end": 6357.21,
+      "text": "Mają ich kilka, niektóre"
     },
     {
-      "start": 6372.45,
-      "end": 6382.69,
-      "text": "Ale ta najważniejsza koncertowa płyta mayhem to oczywiście life in Leipzig z 1990 roku."
+      "start": 6357.21,
+      "end": 6358.61,
+      "text": "naprawdę dobre,"
     },
     {
-      "start": 6383.27,
-      "end": 6391.15,
-      "text": "Wrzeszczy dead, na gitarze gra Euronymus i to jest właśnie prawdziwe, oryginalne mayhem."
+      "start": 6358.61,
+      "end": 6359.74,
+      "text": "chociażby Mediolanum"
+    },
+    {
+      "start": 6359.74,
+      "end": 6360.55,
+      "text": "Capta Est,"
+    },
+    {
+      "start": 6360.69,
+      "end": 6361.53,
+      "text": "a że ten zespół się"
+    },
+    {
+      "start": 6361.53,
+      "end": 6362.85,
+      "text": "zmieniał, że zmieniał"
+    },
+    {
+      "start": 6362.85,
+      "end": 6364.04,
+      "text": "się skład, zmieniał"
+    },
+    {
+      "start": 6364.04,
+      "end": 6364.77,
+      "text": "się styl,"
+    },
+    {
+      "start": 6364.95,
+      "end": 6366.65,
+      "text": "to fajnie, że w ten"
+    },
+    {
+      "start": 6366.65,
+      "end": 6368.66,
+      "text": "sposób dokumentuje"
+    },
+    {
+      "start": 6368.66,
+      "end": 6370.59,
+      "text": "się różne postacie"
+    },
+    {
+      "start": 6370.59,
+      "end": 6371.95,
+      "text": "tej grupy."
+    },
+    {
+      "start": 6372.53,
+      "end": 6374.04,
+      "text": "Ale ta najważniejsza"
+    },
+    {
+      "start": 6374.04,
+      "end": 6375.78,
+      "text": "koncertowa płyta"
+    },
+    {
+      "start": 6375.78,
+      "end": 6376.7,
+      "text": "mayhem to"
+    },
+    {
+      "start": 6376.7,
+      "end": 6378.66,
+      "text": "oczywiście live in"
+    },
+    {
+      "start": 6378.66,
+      "end": 6381.95,
+      "text": "Leipzig z 1990 roku."
+    },
+    {
+      "start": 6383.25,
+      "end": 6384.85,
+      "text": "Wrzeszczy Dead, na"
+    },
+    {
+      "start": 6384.85,
+      "end": 6386.69,
+      "text": "gitarze gra Euronymus"
+    },
+    {
+      "start": 6386.69,
+      "end": 6388.14,
+      "text": "i to jest właśnie"
+    },
+    {
+      "start": 6388.14,
+      "end": 6390.24,
+      "text": "prawdziwe, oryginalne"
+    },
+    {
+      "start": 6390.24,
+      "end": 6391.13,
+      "text": "mayhem."
     },
     {
       "start": 6391.65,
-      "end": 6393.75,
-      "text": "100% kultu w kulcie."
+      "end": 6393.27,
+      "text": "100% kultu w koncertu."
     },
     {
-      "start": 6394.45,
-      "end": 6407.43,
-      "text": "Kiedy jest kult, a kiedy jest cimno, a kiedy jest cimno, a przyzwychące mężczyzna może cię obszestować."
+      "start": 6815.87,
+      "end": 6818.22,
+      "text": "Zaczęliśmy od imperatora"
     },
     {
-      "start": 6810.95,
-      "end": 6812.81,
-      "text": "Are you dead?"
-    },
-    {
-      "start": 6815.77,
+      "start": 6818.22,
       "end": 6821.13,
-      "text": "Zaczęliśmy od imperatora i na imperatorze skończymy."
+      "text": "i na imperatorze skończymy."
     },
     {
-      "start": 6821.93,
-      "end": 6831.19,
-      "text": "Jestem bowiem przekonany, że norweski emperor wziął sobie imię zainspirowany naszym imperatorem."
+      "start": 6821.95,
+      "end": 6823.79,
+      "text": "Jestem bowiem przekonany,"
     },
     {
-      "start": 6831.19,
+      "start": 6823.79,
+      "end": 6825.75,
+      "text": "że norweski emperor"
+    },
+    {
+      "start": 6825.75,
+      "end": 6827.05,
+      "text": "wziął sobie imię"
+    },
+    {
+      "start": 6827.05,
+      "end": 6828.72,
+      "text": "zainspirowany"
+    },
+    {
+      "start": 6828.72,
+      "end": 6831.07,
+      "text": "naszym imperatorem,"
+    },
+    {
+      "start": 6831.07,
       "end": 6833.03,
-      "text": "Tak tym z Łodzi."
+      "text": "tak tym z Łodzi."
     },
     {
       "start": 6833.89,
-      "end": 6843.95,
-      "text": "Znali go bowiem i lubili, a Euronymus, lider Mayhem miał przecież wydawać imperatora w swojej wytwórni Deathlike Silence."
+      "end": 6834.76,
+      "text": "Znali go bowiem i"
     },
     {
-      "start": 6844.93,
-      "end": 6857.09,
-      "text": "Smarkaci muzycy emperora natomiast krążyli wtedy wokół Euronymusa jak ćma wokół świecy i nie wierzę, że to na przypadek."
+      "start": 6834.76,
+      "end": 6837.17,
+      "text": "lubili, a Euronymus,"
     },
     {
-      "start": 6857.09,
-      "end": 6863.97,
-      "text": "Po raz pierwszy emperora widziałem na żywo wiosną 1999 roku."
+      "start": 6837.17,
+      "end": 6838.61,
+      "text": "lider Mayhem,"
     },
     {
-      "start": 6864.21,
+      "start": 6838.73,
+      "end": 6840.02,
+      "text": "miał przecież wydawać"
+    },
+    {
+      "start": 6840.02,
+      "end": 6841.29,
+      "text": "imperatora w swojej"
+    },
+    {
+      "start": 6841.29,
+      "end": 6841.93,
+      "text": "wytwórni"
+    },
+    {
+      "start": 6841.93,
+      "end": 6843.97,
+      "text": "Death Like Silence."
+    },
+    {
+      "start": 6843.97,
+      "end": 6846.47,
+      "text": "Smarkaci muzycy emperora"
+    },
+    {
+      "start": 6846.47,
+      "end": 6847.01,
+      "text": "natomiast"
+    },
+    {
+      "start": 6847.01,
+      "end": 6848.61,
+      "text": "krążyli wtedy wokół"
+    },
+    {
+      "start": 6848.61,
+      "end": 6850.43,
+      "text": "Euronymusa jak ćma"
+    },
+    {
+      "start": 6850.43,
+      "end": 6852.51,
+      "text": "wokół świecy"
+    },
+    {
+      "start": 6852.51,
+      "end": 6854.92,
+      "text": "i nie wierzę, że to"
+    },
+    {
+      "start": 6854.92,
+      "end": 6857.11,
+      "text": "na przypadek."
+    },
+    {
+      "start": 6857.11,
+      "end": 6858.88,
+      "text": "Po raz pierwszy emperora"
+    },
+    {
+      "start": 6858.88,
+      "end": 6860.65,
+      "text": "widziałem na żywo wiosną"
+    },
+    {
+      "start": 6860.65,
+      "end": 6863.95,
+      "text": "1999 roku."
+    },
+    {
+      "start": 6864.19,
+      "end": 6865.67,
+      "text": "Było to w Wiedniu,"
+    },
+    {
+      "start": 6865.67,
+      "end": 6867.97,
+      "text": "kiedy Norwedzy otwierali"
+    },
+    {
+      "start": 6867.97,
+      "end": 6870.27,
+      "text": "koncert Morbid"
+    },
+    {
+      "start": 6870.27,
       "end": 6870.29,
-      "text": "Było to w Wiedniu, kiedy Norwedzy otwierali koncert Morbid Angel."
+      "text": "Angel."
     },
     {
       "start": 6871.37,
-      "end": 6877.09,
-      "text": "I to był jeden z tych historycznych momentów, kiedy support przyćmiewa gwiazdę."
+      "end": 6872.24,
+      "text": "I to był jeden z"
     },
     {
-      "start": 6878.55,
-      "end": 6891.71,
-      "text": "Nie muzycznie, Morbid moim zdaniem był wtedy niedościgniony, ale też nie było wątpliwości, że większość fanów przyszła właśnie na emperora, że to już była ich epoka."
+      "start": 6872.24,
+      "end": 6873.42,
+      "text": "tych historycznych"
     },
     {
-      "start": 6891.71,
+      "start": 6873.42,
+      "end": 6874.75,
+      "text": "momentów, kiedy"
+    },
+    {
+      "start": 6874.75,
+      "end": 6876.54,
+      "text": "support przyćmiewa"
+    },
+    {
+      "start": 6876.54,
+      "end": 6877.67,
+      "text": "gwiazdę."
+    },
+    {
+      "start": 6878.45,
+      "end": 6879.39,
+      "text": "Niemuzycznie, Morbid"
+    },
+    {
+      "start": 6879.39,
+      "end": 6880.6,
+      "text": "moim zdaniem był"
+    },
+    {
+      "start": 6880.6,
+      "end": 6882.55,
+      "text": "wtedy niedościgniony,"
+    },
+    {
+      "start": 6883.39,
+      "end": 6884.87,
+      "text": "ale też nie było wątpliwości,"
+    },
+    {
+      "start": 6884.87,
+      "end": 6886.33,
+      "text": "że większość fanów"
+    },
+    {
+      "start": 6886.33,
+      "end": 6887.77,
+      "text": "przyszła właśnie na"
+    },
+    {
+      "start": 6887.77,
+      "end": 6888.45,
+      "text": "emperora,"
+    },
+    {
+      "start": 6888.45,
+      "end": 6890.36,
+      "text": "że to już była ich"
+    },
+    {
+      "start": 6890.36,
+      "end": 6891.49,
+      "text": "epoka."
+    },
+    {
+      "start": 6891.49,
+      "end": 6893.53,
+      "text": "A niewiele później,"
+    },
+    {
+      "start": 6893.53,
+      "end": 6895.42,
+      "text": "bo 9 października"
+    },
+    {
+      "start": 6895.42,
+      "end": 6897.59,
+      "text": "tego samego roku emperor"
+    },
+    {
+      "start": 6897.59,
+      "end": 6899.63,
+      "text": "był gwiazdą pierwszej"
+    },
+    {
+      "start": 6899.63,
+      "end": 6901.87,
+      "text": "edycji mystic festiwalu,"
+    },
+    {
+      "start": 6901.87,
+      "end": 6903.59,
+      "text": "wtedy jednodniowego,"
+    },
+    {
+      "start": 6903.59,
+      "end": 6905.75,
+      "text": "odbywającego się w"
+    },
+    {
+      "start": 6905.75,
+      "end": 6907.96,
+      "text": "krakowskiej hali"
+    },
+    {
+      "start": 6907.96,
       "end": 6908.95,
-      "text": "Niewiele później, bo 9 października tego samego roku emperor był gwiazdą pierwszej edycji Mystic Festiwalu, wtedy jednodniowego, odbywającego się w krakowskiej hali Wisły."
+      "text": "Wisły."
     },
     {
-      "start": 6909.83,
+      "start": 6909.53,
+      "end": 6912.09,
+      "text": "Oddam się wspomnieniom"
+    },
+    {
+      "start": 6912.09,
+      "end": 6913.27,
+      "text": "słuchując się w"
+    },
+    {
+      "start": 6913.27,
+      "end": 6914.9,
+      "text": "album Imperial Life"
+    },
+    {
+      "start": 6914.9,
       "end": 6915.71,
-      "text": "Oddam się wspomnieniom słuchując się w album Imperial Life Ceremony."
+      "text": "Ceremony"
     },
     {
-      "start": 6916.37,
-      "end": 6921.97,
-      "text": "Z tamtego właśnie czasu wydany w 2000 roku."
+      "start": 6915.71,
+      "end": 6917.77,
+      "text": "z tamtego właśnie"
     },
     {
-      "start": 6922.69,
-      "end": 6923.29,
-      "text": "Dobranoc."
+      "start": 6917.77,
+      "end": 6921.1,
+      "text": "czasu wydany w 2000"
     },
     {
-      "start": 6923.29,
-      "end": 6924.47,
-      "text": "Dzień dobry."
+      "start": 6921.1,
+      "end": 6921.71,
+      "text": "roku."
     }
   ],
   "stats": {
-    "windowCount": 17,
-    "transcribedAudioSec": 1556.67,
-    "segmentCount": 165,
-    "characterCount": 15016
-  },
-  "sourceId": "2026-05-20-koncertowki-wszech-czasow"
+    "windowCount": 20,
+    "transcribedAudioSec": 1360.04,
+    "segmentCount": 778,
+    "characterCount": 13974
+  }
 }
