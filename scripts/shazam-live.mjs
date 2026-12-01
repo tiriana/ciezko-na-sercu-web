@@ -1,22 +1,22 @@
 #!/usr/bin/env node
 /**
- * Rozpoznawanie utworów na żywo ze strumienia radia. Każdy gotowy segment nagrania
- * idzie do Shazama — bez czekania na mp3 i bez zapisywania czegokolwiek w `data/`.
+ * Rozpoznawanie utworów na żywo ze strumienia radia. Nagrywa krótką próbkę tylko
+ * na czas zapytania, więc między sondami nie dzieje się nic — bez czekania na mp3
+ * i bez zapisywania czegokolwiek w `data/`.
  *
  * Shazam to nieoficjalny endpoint i po serii zapytań odpowiada 429, dlatego tempo
  * jest jednym parametrem (domyślnie 20 s między zapytaniami), a po 429 odstęp rośnie.
- * Bez VAD mowa marnuje zapytania: przy audycji z przewagą rozmowy lepiej zwiększyć
- * `--interval` niż palić limit.
+ * Po trafieniu pauza 60 s, bo w tym czasie leci ten sam utwór.
  *
  * Użycie:
- *   node scripts/shazam-live.mjs [--url <m3u8>] [--segment 20] [--interval 20]
+ *   node scripts/shazam-live.mjs [--url <m3u8>] [--probe 14] [--interval 20]
  *                                [--limit 0] [--out plik.txt] [--verbose]
  */
-import { spawnSync } from 'node:child_process';
-import { appendFile } from 'node:fs/promises';
+import { spawn, spawnSync } from 'node:child_process';
+import { appendFile, mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
 import { Shazam } from 'node-shazam';
-
-import { liveSegments } from './lib/live-segments.mjs';
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -27,7 +27,7 @@ const flag = (name, fallback) => {
 };
 
 const url = flag('url', 'https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8');
-const segmentSec = Number.parseInt(flag('segment', '20'), 10) || 20;
+const probeSec = Number.parseInt(flag('probe', '14'), 10) || 14;
 const minInterval = Number.parseInt(flag('interval', '20'), 10) || 20;
 const limit = Number.parseInt(flag('limit', '0'), 10) || 0;
 const outFile = flag('out');
@@ -47,6 +47,7 @@ if (spawnSync('ffmpeg', ['-version'], { stdio: 'ignore' }).status !== 0) {
 const stamp = () =>
   new Intl.DateTimeFormat('pl-PL', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit', second: '2-digit' }).format(new Date());
 
+const work = await mkdtemp(path.join(tmpdir(), 'cns-live-shazam-'));
 const shazam = new Shazam();
 let interval = minInterval * 1000;
 let nextAt = 0;
@@ -55,8 +56,34 @@ let hits = 0;
 let calm = 0;
 let skipUntil = 0;
 const seen = new Set();
+let current = null;
+let stopped = false;
 
-const ask = async (file) =>
+for (const signal of ['SIGINT', 'SIGTERM']) {
+  process.on(signal, () => {
+    stopped = true;
+    current?.kill('SIGKILL');
+  });
+}
+
+const record = (file) =>
+  new Promise((resolve, reject) => {
+    current = spawn(
+      'ffmpeg',
+      ['-hide_banner', '-loglevel', 'error', '-y', '-i', url, '-t', String(probeSec), '-vn',
+       '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k', file],
+      { stdio: ['ignore', 'ignore', 'pipe'] }
+    );
+    let stderr = '';
+    current.stderr.on('data', (chunk) => { stderr = `${stderr}${chunk}`.slice(-400); });
+    current.on('exit', (code) => {
+      current = null;
+      if (code === 0) resolve();
+      else reject(new Error(stderr.trim() || `ffmpeg zakończył się kodem ${code}`));
+    });
+  });
+
+const ask = (file) =>
   Promise.race([
     shazam.recognise(file, 'en-US'),
     sleep(RECOGNIZE_TIMEOUT_MS).then(() => {
@@ -102,26 +129,32 @@ const slowDown = () => {
   calm = 0;
 };
 
-let stopped = false;
-for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { stopped = true; });
+console.log(`Słucham ${url}\nPróbka ${probeSec} s, zapytanie co ${minInterval} s. Ctrl+C kończy.`);
 
-console.log(`Słucham ${url}\nSegment ${segmentSec} s, zapytanie co ${minInterval} s. Ctrl+C kończy.`);
-
-for await (const file of liveSegments({ url, seconds: segmentSec, format: 'mp3', onStatus: (text) => text && console.error(text) })) {
-  if (stopped) break;
-  const wait = nextAt - Date.now();
-  if (wait > 0) await sleep(wait);
-  if (skipUntil > Date.now()) continue;
-
-  asked += 1;
-  try {
-    await handleResult(await ask(file));
-    nextAt = Date.now() + interval;
-    slowDown();
-  } catch (error) {
-    handleError(error);
+while (!stopped) {
+  if (skipUntil > Date.now()) {
+    await sleep(Math.min(skipUntil - Date.now(), 5000));
+    continue;
   }
   if (limit > 0 && asked >= limit) break;
+
+  const file = path.join(work, `probe_${asked + 1}.mp3`);
+  const startedAt = Date.now();
+  try {
+    await record(file);
+    asked += 1;
+    await handleResult(await ask(file));
+    slowDown();
+    nextAt = startedAt + Math.max(interval, probeSec * 1000);
+  } catch (error) {
+    handleError(error);
+  } finally {
+    await rm(file, { force: true });
+  }
+
+  const wait = nextAt - Date.now();
+  if (wait > 0) await sleep(wait);
 }
 
+await rm(work, { recursive: true, force: true });
 console.log(`Zapytań: ${asked}, utworów: ${hits}.`);

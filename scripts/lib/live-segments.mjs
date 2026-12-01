@@ -4,7 +4,7 @@
  * więc nagrywanie jest wznawiane z rosnącym odstępem i kolejnymi numerami plików.
  */
 import { spawn } from 'node:child_process';
-import { mkdtemp, readdir, rm, stat } from 'node:fs/promises';
+import { mkdir, mkdtemp, readdir, rm, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
@@ -24,34 +24,36 @@ export async function* liveSegments({ url, seconds, format = 'wav', onStatus = (
   const { ext, args, bytesPerSecond } = FORMATS[format];
   const minBytes = Math.round(seconds * bytesPerSecond * 0.5);
   const work = await mkdtemp(path.join(tmpdir(), 'cns-live-'));
-  const pattern = path.join(work, `seg_%05d.${ext}`);
   let session = 0;
   let child = null;
   let startedAt = 0;
   let delay = FIRST_RESTART_MS;
 
-  const start = () => {
+  const start = async () => {
+    // Katalog mógł zniknąć, jeśli ktoś go wyczyścił w trakcie — bez tego ffmpeg
+    // odmawia zapisu („Failed to open segment”) i restartuje się w kółko.
+    await mkdir(work, { recursive: true });
     session += 1;
     startedAt = Date.now();
-    child = spawn(
+    const proc = spawn(
       'ffmpeg',
       ['-hide_banner', '-loglevel', 'error', '-y', '-i', url, '-vn', ...args, '-t', String(SESSION_SEC),
        '-f', 'segment', '-segment_time', String(seconds), '-reset_timestamps', '1',
-       '-segment_start_number', String(session * 100000), pattern],
+       '-segment_start_number', String(session * 100000), path.join(work, `seg_%05d.${ext}`)],
       { stdio: ['ignore', 'ignore', 'pipe'] }
     );
-    child.stderr.on('data', (chunk) => onStatus(String(chunk).trim()));
-    child.on('exit', (code, signal) => {
-      if (child.stopped) return;
+    child = proc;
+    proc.stderr.on('data', (chunk) => onStatus(String(chunk).trim()));
+    proc.on('exit', (code, signal) => {
+      if (proc.stopped) return;
       if (Date.now() - startedAt > 60_000) delay = FIRST_RESTART_MS;
       onStatus(`nagrywanie padło (${signal ?? code}), wznawiam za ${Math.round(delay / 1000)} s`);
-      setTimeout(start, delay);
+      setTimeout(() => { void start(); }, delay);
       delay = Math.min(delay * 2, MAX_RESTART_MS);
     });
-    return child;
   };
 
-  start();
+  await start();
   try {
     for (;;) {
       const files = (await readdir(work).catch(() => [])).filter((name) => name.endsWith(`.${ext}`)).sort();
