@@ -60,6 +60,7 @@ const recorder = spawn(
   { stdio: ['ignore', 'ignore', 'pipe'] }
 );
 recorder.stderr.on('data', (chunk) => process.stderr.write(chunk));
+process.on('exit', () => recorder.kill('SIGKILL'));
 
 const stamp = () =>
   new Intl.DateTimeFormat('pl-PL', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit', second: '2-digit' }).format(new Date());
@@ -81,7 +82,7 @@ let stopped = false;
 const stop = async (code = 0) => {
   if (stopped) return;
   stopped = true;
-  recorder.kill('SIGTERM');
+  recorder.kill('SIGKILL');
   await rm(work, { recursive: true, force: true });
   process.exit(code);
 };
