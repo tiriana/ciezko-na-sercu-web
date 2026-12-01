@@ -1,0 +1,73 @@
+/**
+ * Ciągłe segmenty ze strumienia HLS: `ffmpeg` nagrywa, a konsument dostaje gotowe
+ * pliki w kolejności. Wowza potrafi ubić sesję (token `chunklist` się zmienia),
+ * więc nagrywanie jest wznawiane z rosnącym odstępem i kolejnymi numerami plików.
+ */
+import { spawn } from 'node:child_process';
+import { mkdtemp, readdir, rm, stat } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const FIRST_RESTART_MS = 3000;
+const MAX_RESTART_MS = 60_000;
+// Sesja jest ograniczona w czasie: gdyby proces-rodzic zginął bez sprzątania
+// (np. restart serwera), osierocony ffmpeg nie ciągnie strumienia w nieskończoność.
+const SESSION_SEC = 600;
+
+const FORMATS = {
+  wav: { ext: 'wav', args: ['-ac', '1', '-ar', '16000', '-c:a', 'pcm_s16le'], bytesPerSecond: 32_000 },
+  mp3: { ext: 'mp3', args: ['-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k'], bytesPerSecond: 16_000 },
+};
+
+export async function* liveSegments({ url, seconds, format = 'wav', onStatus = () => {} }) {
+  const { ext, args, bytesPerSecond } = FORMATS[format];
+  const minBytes = Math.round(seconds * bytesPerSecond * 0.5);
+  const work = await mkdtemp(path.join(tmpdir(), 'cns-live-'));
+  const pattern = path.join(work, `seg_%05d.${ext}`);
+  let session = 0;
+  let child = null;
+  let startedAt = 0;
+  let delay = FIRST_RESTART_MS;
+
+  const start = () => {
+    session += 1;
+    startedAt = Date.now();
+    child = spawn(
+      'ffmpeg',
+      ['-hide_banner', '-loglevel', 'error', '-y', '-i', url, '-vn', ...args, '-t', String(SESSION_SEC),
+       '-f', 'segment', '-segment_time', String(seconds), '-reset_timestamps', '1',
+       '-segment_start_number', String(session * 100000), pattern],
+      { stdio: ['ignore', 'ignore', 'pipe'] }
+    );
+    child.stderr.on('data', (chunk) => onStatus(String(chunk).trim()));
+    child.on('exit', (code, signal) => {
+      if (child.stopped) return;
+      if (Date.now() - startedAt > 60_000) delay = FIRST_RESTART_MS;
+      onStatus(`nagrywanie padło (${signal ?? code}), wznawiam za ${Math.round(delay / 1000)} s`);
+      setTimeout(start, delay);
+      delay = Math.min(delay * 2, MAX_RESTART_MS);
+    });
+    return child;
+  };
+
+  start();
+  try {
+    for (;;) {
+      const files = (await readdir(work).catch(() => [])).filter((name) => name.endsWith(`.${ext}`)).sort();
+      for (const name of files.slice(0, -1)) {
+        const file = path.join(work, name);
+        const size = await stat(file).then((info) => info.size).catch(() => 0);
+        if (size >= minBytes) yield file;
+        await rm(file, { force: true });
+      }
+      await sleep(1000);
+    }
+  } finally {
+    if (child) {
+      child.stopped = true;
+      child.kill('SIGKILL');
+    }
+    await rm(work, { recursive: true, force: true });
+  }
+}

@@ -5,24 +5,20 @@
  * jakości modelu, nie do produkcji — pełny pipeline tnie po blokach mowy (VAD)
  * i rozpoznaje utwory osobno.
  *
- * `ffmpeg` nagrywa strumień HLS ciągłymi segmentami, więc między kawałkami nie ma
- * dziur; transkrybujemy wszystko poza ostatnim, jeszcze dopisywanym plikiem.
- *
  * Użycie:
  *   node scripts/transcribe-live.mjs [--url <m3u8>] [--segment 20] [--lang pl]
  *                                    [--out plik.txt] [--threads 8]
  *
  * Zmienne: WHISPER_BIN, WHISPER_MODEL (jak w `transcribe.mjs`).
  */
-import { execFile, spawn, spawnSync } from 'node:child_process';
+import { execFile, spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
-import { appendFile, mkdtemp, readdir, rm } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
-import path from 'node:path';
+import { appendFile } from 'node:fs/promises';
 import { promisify } from 'node:util';
 
+import { liveSegments } from './lib/live-segments.mjs';
+
 const run = promisify(execFile);
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 const argv = process.argv.slice(2);
 const flag = (name, fallback) => {
@@ -51,17 +47,6 @@ if (spawnSync('ffmpeg', ['-version'], { stdio: 'ignore' }).status !== 0) {
   process.exit(1);
 }
 
-const work = await mkdtemp(path.join(tmpdir(), 'cns-live-'));
-const pattern = path.join(work, 'seg_%05d.wav');
-const recorder = spawn(
-  'ffmpeg',
-  ['-hide_banner', '-loglevel', 'error', '-y', '-i', url, '-vn', '-ac', '1', '-ar', '16000',
-   '-c:a', 'pcm_s16le', '-f', 'segment', '-segment_time', String(segmentSec), '-reset_timestamps', '1', pattern],
-  { stdio: ['ignore', 'ignore', 'pipe'] }
-);
-recorder.stderr.on('data', (chunk) => process.stderr.write(chunk));
-process.on('exit', () => recorder.kill('SIGKILL'));
-
 const stamp = () =>
   new Intl.DateTimeFormat('pl-PL', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit', second: '2-digit' }).format(new Date());
 
@@ -79,32 +64,15 @@ const transcribe = async (file) => {
 };
 
 let stopped = false;
-const stop = async (code = 0) => {
-  if (stopped) return;
-  stopped = true;
-  recorder.kill('SIGKILL');
-  await rm(work, { recursive: true, force: true });
-  process.exit(code);
-};
-process.on('SIGINT', () => stop(0));
-process.on('SIGTERM', () => stop(0));
-recorder.on('exit', (code) => {
-  if (!stopped) console.error(`Nagrywanie przerwane (ffmpeg: ${code}).`);
-  stop(code ? 1 : 0);
-});
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { stopped = true; });
 
-console.log(`Nagrywam ${url}\nSegment ${segmentSec} s, model ${whisperModel}, język ${lang}. Ctrl+C kończy.`);
+console.log(`Słucham ${url}\nSegment ${segmentSec} s, model ${whisperModel}, język ${lang}. Ctrl+C kończy.`);
 
-while (!stopped) {
-  const files = (await readdir(work).catch(() => [])).filter((name) => name.endsWith('.wav')).sort();
-  for (const name of files.slice(0, -1)) {
-    const file = path.join(work, name);
-    try {
-      await transcribe(file);
-    } catch (error) {
-      console.error(`Nie udało się przetworzyć ${name}: ${error.message}`);
-    }
-    await rm(file, { force: true });
+for await (const file of liveSegments({ url, seconds: segmentSec, format: 'wav', onStatus: (text) => text && console.error(text) })) {
+  if (stopped) break;
+  try {
+    await transcribe(file);
+  } catch (error) {
+    console.error(`Nie udało się przetworzyć ${file}: ${error.message}`);
   }
-  await sleep(1000);
 }
