@@ -4,735 +4,2791 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 115277952,
-  "fileMtimeMs": 1789150616901.442,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0,
-      "end": 13.44
+      "start": 0.48,
+      "end": 10.9
     },
     {
       "index": 1,
-      "start": 202.31,
-      "end": 390.04
+      "start": 204.57,
+      "end": 361.19
     },
     {
       "index": 2,
-      "start": 613.83,
-      "end": 736.83
+      "start": 371.58,
+      "end": 389.9
     },
     {
       "index": 3,
-      "start": 999.2,
-      "end": 1038.11
+      "start": 615.1,
+      "end": 735.92
     },
     {
       "index": 4,
-      "start": 1276.26,
-      "end": 1373.72
+      "start": 1000.16,
+      "end": 1035.78
     },
     {
       "index": 5,
-      "start": 1547.84,
-      "end": 1564.86
+      "start": 1277.34,
+      "end": 1372.04
     },
     {
       "index": 6,
-      "start": 1775.46,
-      "end": 1877.4
+      "start": 1549.76,
+      "end": 1562.84
     },
     {
       "index": 7,
-      "start": 2045.54,
-      "end": 2084.09
+      "start": 1776.38,
+      "end": 1866.26
     },
     {
       "index": 8,
-      "start": 2411.56,
-      "end": 2471.1
+      "start": 2046.49,
+      "end": 2079.91
     },
     {
       "index": 9,
-      "start": 2697.64,
-      "end": 2753.4
+      "start": 2412.6,
+      "end": 2468.54
     },
     {
       "index": 10,
-      "start": 2806.63,
-      "end": 2810.04
+      "start": 2698.78,
+      "end": 2727.56
     },
     {
       "index": 11,
-      "start": 2924.32,
-      "end": 3005.6
+      "start": 2926.46,
+      "end": 3000.2
     },
     {
       "index": 12,
-      "start": 3262.82,
-      "end": 3295.26
+      "start": 3267.45,
+      "end": 3282.61
     },
     {
       "index": 13,
-      "start": 3475.14,
-      "end": 3570.33
+      "start": 3476.16,
+      "end": 3568.12
     },
     {
       "index": 14,
-      "start": 3745,
-      "end": 3895.84
+      "start": 3746.3,
+      "end": 3868.72
     },
     {
       "index": 15,
-      "start": 4075.78,
-      "end": 4195.64
+      "start": 4077.69,
+      "end": 4194.07
     },
     {
       "index": 16,
-      "start": 4668.9,
-      "end": 4702.49
+      "start": 4670.11,
+      "end": 4701.51
     },
     {
       "index": 17,
-      "start": 5042.95,
-      "end": 5121.08
+      "start": 5044.76,
+      "end": 5118.18
     },
     {
       "index": 18,
-      "start": 5307.52,
-      "end": 5352.96
+      "start": 5308.7,
+      "end": 5351.36
     },
     {
       "index": 19,
-      "start": 5578.79,
-      "end": 5653.31
+      "start": 5580.67,
+      "end": 5651.73
     },
     {
       "index": 20,
-      "start": 6097.41,
-      "end": 6127.64
+      "start": 6098.33,
+      "end": 6126.07
     },
     {
       "index": 21,
-      "start": 6263.49,
-      "end": 6302.3
+      "start": 6264.32,
+      "end": 6299.52
     },
     {
       "index": 22,
-      "start": 6427.97,
-      "end": 6499.52
+      "start": 6429.24,
+      "end": 6497.86
     },
     {
       "index": 23,
-      "start": 6702.66,
-      "end": 6751.84
+      "start": 6703.58,
+      "end": 6750.02
     }
   ],
   "segments": [
     {
-      "start": 0,
-      "end": 1.52,
-      "text": "Trójka"
+      "start": 0.48,
+      "end": 1.48,
+      "text": "TRÓJKA"
     },
     {
-      "start": 1.52,
-      "end": 5.04,
-      "text": "Program Trzeci Polskiego Radia"
+      "start": 1.48,
+      "end": 4.23,
+      "text": "PROGRAM TRZECI POLSKIEGO"
     },
     {
-      "start": 5.04,
-      "end": 10.92,
+      "start": 4.23,
+      "end": 4.98,
+      "text": "RADIA"
+    },
+    {
+      "start": 4.98,
+      "end": 10.9,
       "text": "Ciężko na sercu"
     },
     {
-      "start": 202.97,
-      "end": 208.29,
-      "text": "Dobry wieczór. Powitał Was estoński zespół Evestus."
+      "start": 204.57,
+      "end": 206.51,
+      "text": "Powitał Was estoński"
+    },
+    {
+      "start": 206.51,
+      "end": 208.31,
+      "text": "zespół Evestus."
     },
     {
       "start": 209.03,
-      "end": 214.03,
-      "text": "Witam Was i ja, Jarek Szubrycht, w imieniu własnym oraz Mariusza Owczarka,"
+      "end": 209.93,
+      "text": "Witam Was i ja, Jarek"
+    },
+    {
+      "start": 209.93,
+      "end": 211.73,
+      "text": "Szubrycht, w imieniu"
+    },
+    {
+      "start": 211.73,
+      "end": 213.47,
+      "text": "własnym oraz Mariusza"
+    },
+    {
+      "start": 213.47,
+      "end": 214.05,
+      "text": "Owczarka,"
     },
     {
       "start": 214.11,
-      "end": 219.05,
-      "text": "wydawcę odycji, która nazywa się Ciężko na sercu."
+      "end": 215.74,
+      "text": "wydawcę audycji,"
+    },
+    {
+      "start": 215.74,
+      "end": 217.86,
+      "text": "która nazywa się Ciężko"
+    },
+    {
+      "start": 217.86,
+      "end": 219.07,
+      "text": "na sercu."
     },
     {
       "start": 220.07,
+      "end": 220.97,
+      "text": "Evestus dla nas grał,"
+    },
+    {
+      "start": 220.97,
+      "end": 222.67,
+      "text": "bo właśnie wróciłem"
+    },
+    {
+      "start": 222.67,
       "end": 223.61,
-      "text": "Evestus dla nas grał, bo właśnie wróciłem z Talina,"
+      "text": "z Talina,"
     },
     {
       "start": 224.35,
-      "end": 231.21,
-      "text": "gdzie lider tej grupy, niejaki OIT, dowodzi organizacją Heavy Music Estonia."
+      "end": 224.9,
+      "text": "gdzie lider tej"
     },
     {
-      "start": 231.21,
+      "start": 224.9,
+      "end": 226.47,
+      "text": "grupy, niejaki OIT,"
+    },
+    {
+      "start": 226.47,
+      "end": 228.93,
+      "text": "dowodzi organizacją"
+    },
+    {
+      "start": 228.93,
+      "end": 231.21,
+      "text": "Heavy Music Estonia."
+    },
+    {
+      "start": 231.59,
+      "end": 232.82,
+      "text": "Organizacja ta ma,"
+    },
+    {
+      "start": 232.82,
+      "end": 234.29,
+      "text": "co prawda, oryginalne"
+    },
+    {
+      "start": 234.29,
       "end": 235.49,
-      "text": "Organizacja ta ma, co prawda, oryginalne estońskie imię,"
+      "text": "estońskie imię,"
     },
     {
       "start": 235.67,
+      "end": 236.49,
+      "text": "ale nie ośmielę się"
+    },
+    {
+      "start": 236.49,
+      "end": 237.39,
+      "text": "go wypowiedzieć"
+    },
+    {
+      "start": 237.39,
       "end": 238.29,
-      "text": "ale nie ośmielę się go wypowiedzieć publicznie."
+      "text": "publicznie."
     },
     {
       "start": 238.71,
+      "end": 239.73,
+      "text": "Jest to nieformalne"
+    },
+    {
+      "start": 239.73,
+      "end": 241.84,
+      "text": "stowarzyszenie lokalnych,"
+    },
+    {
+      "start": 241.84,
+      "end": 243.26,
+      "text": "krajowych zespołów"
+    },
+    {
+      "start": 243.26,
       "end": 244.39,
-      "text": "Jest to nieformalne stowarzyszenie lokalnych, krajowych zespołów metalowych,"
+      "text": "metalowych,"
     },
     {
       "start": 245.05,
-      "end": 250.43,
-      "text": "w ramach którego muzycy organizują sobie granie przy różnych okazjach,"
+      "end": 246.31,
+      "text": "w ramach którego muzycy"
+    },
+    {
+      "start": 246.31,
+      "end": 248.34,
+      "text": "organizują sobie granie"
+    },
+    {
+      "start": 248.34,
+      "end": 250.45,
+      "text": "przy różnych okazjach,"
     },
     {
       "start": 250.55,
+      "end": 251.59,
+      "text": "wspierają się nawzajem"
+    },
+    {
+      "start": 251.59,
       "end": 252.31,
-      "text": "wspierają się nawzajem i promują."
+      "text": "i promują."
     },
     {
-      "start": 252.41,
-      "end": 260.11,
-      "text": "Przede wszystkim widzą się nawzajem, co jest bardzo ważne dla ukonstytuowania się"
+      "start": 252.43,
+      "end": 253.85,
+      "text": "Przede wszystkim"
     },
     {
-      "start": 260.11,
-      "end": 263.27,
-      "text": "i rozwoju sceny."
+      "start": 253.85,
+      "end": 255.63,
+      "text": "widzą się nawzajem,"
     },
     {
-      "start": 263.27,
-      "end": 271.33,
-      "text": "W Minion Weekend taką okazją do spotkania i do świętowania sukcesów Heavy Music Estonia"
+      "start": 255.63,
+      "end": 257.22,
+      "text": "co jest bardzo"
     },
     {
-      "start": 271.33,
+      "start": 257.22,
+      "end": 257.91,
+      "text": "ważne"
+    },
+    {
+      "start": 257.91,
+      "end": 260.51,
+      "text": "dla ukonstytuowania"
+    },
+    {
+      "start": 260.51,
+      "end": 263.29,
+      "text": "się i rozwoju sceny."
+    },
+    {
+      "start": 263.99,
+      "end": 264.9,
+      "text": "W miniony weekend"
+    },
+    {
+      "start": 264.9,
+      "end": 267.21,
+      "text": "taką okazją do spotkania"
+    },
+    {
+      "start": 267.21,
+      "end": 268.53,
+      "text": "i do świętowania"
+    },
+    {
+      "start": 268.53,
+      "end": 269.87,
+      "text": "sukcesów"
+    },
+    {
+      "start": 269.87,
+      "end": 271.29,
+      "text": "Heavy Music Estonia"
+    },
+    {
+      "start": 271.29,
+      "end": 272.43,
+      "text": "był Tallinn Music"
+    },
+    {
+      "start": 272.43,
       "end": 273.03,
-      "text": "był Tallinn Music Week."
+      "text": "Week."
     },
     {
-      "start": 273.17,
-      "end": 278.87,
-      "text": "To jest największy festiwal showcase'owy w krajach bałtyckich."
+      "start": 273.15,
+      "end": 274.64,
+      "text": "To jest największy"
+    },
+    {
+      "start": 274.64,
+      "end": 276.63,
+      "text": "festiwal showcase'owy"
+    },
+    {
+      "start": 276.63,
+      "end": 278.85,
+      "text": "w krajach bałtyckich."
     },
     {
       "start": 279.43,
-      "end": 283.47,
-      "text": "Świetna impreza dla wielbicieli różnych rodzajów muzyki,"
+      "end": 280.15,
+      "text": "Świetna impreza dla"
     },
     {
-      "start": 283.57,
-      "end": 290.73,
-      "text": "od klasyki i jazzu, przez folk i pop, po ciężary właśnie."
+      "start": 280.15,
+      "end": 281.54,
+      "text": "wielbicieli różnych"
+    },
+    {
+      "start": 281.54,
+      "end": 282.91,
+      "text": "rodzajów muzyki,"
+    },
+    {
+      "start": 282.91,
+      "end": 285.39,
+      "text": "od klasyki i jazzu"
+    },
+    {
+      "start": 285.39,
+      "end": 287.85,
+      "text": "przez folk i pop po"
+    },
+    {
+      "start": 287.85,
+      "end": 290.75,
+      "text": "ciężary właśnie."
     },
     {
       "start": 291.37,
+      "end": 292.51,
+      "text": "Opowiem wam dziś co"
+    },
+    {
+      "start": 292.51,
+      "end": 294.36,
+      "text": "nieco o wszystkich"
+    },
+    {
+      "start": 294.36,
       "end": 296.31,
-      "text": "Opowiem Wam dziś co nieco o wszystkich trzech wieczorach,"
+      "text": "trzech wieczorach,"
     },
     {
-      "start": 296.41,
-      "end": 298.73,
-      "text": "które spędziłem w Tallinie na koncertach."
+      "start": 296.45,
+      "end": 297.43,
+      "text": "które spędziłem w"
     },
     {
-      "start": 298.73,
-      "end": 301.89,
-      "text": "O tym co widziałem, co słyszałem,"
+      "start": 297.43,
+      "end": 299.29,
+      "text": "Tallinnie na koncertach."
     },
     {
-      "start": 301.89,
+      "start": 299.77,
+      "end": 300.93,
+      "text": "O tym, co widziałem,"
+    },
+    {
+      "start": 300.93,
+      "end": 302.13,
+      "text": "co słyszałem,"
+    },
+    {
+      "start": 302.23,
+      "end": 303.57,
+      "text": "ale zacznę od tego,"
+    },
+    {
+      "start": 303.57,
+      "end": 305.09,
+      "text": "co najważniejsze,"
+    },
+    {
+      "start": 305.25,
+      "end": 306.48,
+      "text": "na pewno z mojej"
+    },
+    {
+      "start": 306.48,
       "end": 307.75,
-      "text": "ale zacznę od tego, co najważniejsze, na pewno z mojej perspektywy."
+      "text": "perspektywy,"
     },
     {
-      "start": 308.49,
+      "start": 308.43,
+      "end": 309.69,
+      "text": "w sobotę miało"
+    },
+    {
+      "start": 309.69,
+      "end": 311.93,
+      "text": "miejsce wydarzenie,"
+    },
+    {
+      "start": 312.07,
+      "end": 314,
+      "text": "podczas którego prezentowały"
+    },
+    {
+      "start": 314,
       "end": 314.75,
-      "text": "W sobotę miało miejsce wydarzenie, podczas którego prezentowały się zespoły"
+      "text": "się zespoły"
     },
     {
       "start": 314.75,
+      "end": 316.56,
+      "text": "startujące w bałtyckiej"
+    },
+    {
+      "start": 316.56,
+      "end": 318.43,
+      "text": "mutacji konkursu"
+    },
+    {
+      "start": 318.43,
       "end": 319.97,
-      "text": "startujące w bałtyckiej mutacji konkursu Road to Mystic."
+      "text": "Road to Mystic."
     },
     {
-      "start": 321.05,
+      "start": 320.73,
+      "end": 322.39,
+      "text": "Zagrały cztery zespoły"
+    },
+    {
+      "start": 322.39,
+      "end": 323.71,
+      "text": "z Estonii,"
+    },
+    {
+      "start": 323.95,
+      "end": 324.57,
+      "text": "jeden zespoły,"
+    },
+    {
+      "start": 324.57,
       "end": 327.47,
-      "text": "Zagrały cztery zespoły z Estonii, jeden z Litwy i jeden z Łotwy."
+      "text": "z Litwy i jeden z Łotwy."
     },
     {
-      "start": 328.09,
+      "start": 328.07,
+      "end": 330.05,
+      "text": "Decyzją międzynarodowego"
+    },
+    {
+      "start": 330.05,
+      "end": 331.55,
+      "text": "jury, w skład"
+    },
+    {
+      "start": 331.55,
       "end": 332.39,
-      "text": "Decyzją międzynarodowego jury, w skład którego wchodzili"
+      "text": "którego wchodzili"
     },
     {
       "start": 332.39,
+      "end": 334.49,
+      "text": "m.in. dziennikarz brytyjskiego"
+    },
+    {
+      "start": 334.49,
       "end": 335.49,
-      "text": "m.in. dziennikarz brytyjskiego Metalhammera,"
+      "text": "Metalhammera,"
     },
     {
       "start": 336.01,
-      "end": 338.77,
-      "text": "przedstawicielka niemieckiej wytwórni Century Media,"
+      "end": 336.54,
+      "text": "przedstawicielka"
     },
     {
-      "start": 339.45,
+      "start": 336.54,
+      "end": 337.98,
+      "text": "niemieckiej wytwórni"
+    },
+    {
+      "start": 337.98,
+      "end": 338.75,
+      "text": "Century Media,"
+    },
+    {
+      "start": 339.47,
+      "end": 340.56,
+      "text": "amerykański muzyki,"
+    },
+    {
+      "start": 340.56,
+      "end": 342.29,
+      "text": "menadżer, promotor"
+    },
+    {
+      "start": 342.29,
       "end": 343.63,
-      "text": "amerykański muzyki, menadżer, promotor z Australii,"
+      "text": "z Australii,"
     },
     {
       "start": 343.69,
+      "end": 344.97,
+      "text": "a więc naprawdę"
+    },
+    {
+      "start": 344.97,
+      "end": 346.19,
+      "text": "było to zacne i"
+    },
+    {
+      "start": 346.19,
       "end": 348.53,
-      "text": "a więc naprawdę było to zacne i bardzo szerokie grono."
+      "text": "bardzo szerokie grono."
     },
     {
-      "start": 348.93,
-      "end": 353.71,
-      "text": "Decyzją międzynarodowego jury, zaproszenie na Mystic Festival"
+      "start": 349.31,
+      "end": 350.48,
+      "text": "Decyzją międzynarodowego"
     },
     {
-      "start": 353.71,
+      "start": 350.48,
+      "end": 352.79,
+      "text": "jury zaproszenie na"
+    },
+    {
+      "start": 352.79,
+      "end": 353.69,
+      "text": "Mystic Festival"
+    },
+    {
+      "start": 353.69,
+      "end": 355.67,
+      "text": "otrzymały zespoły"
+    },
+    {
+      "start": 355.67,
+      "end": 357.17,
+      "text": "Blood Feather i"
+    },
+    {
+      "start": 357.17,
       "end": 358.11,
-      "text": "otrzymały zespoły Bloodfeather i Sever."
+      "text": "Sever."
     },
     {
       "start": 358.69,
+      "end": 359.56,
+      "text": "Zacznijmy od Blood"
+    },
+    {
+      "start": 359.56,
       "end": 360.51,
-      "text": "Zacznijmy od Bloodfeather."
+      "text": "Feather."
     },
     {
-      "start": 378.93,
-      "end": 380.93,
-      "text": "Zacznijmy odchodzące, niemieckiej odwodziewać."
-    },
-    {
-      "start": 380.93,
-      "end": 381.79,
-      "text": "Zacznijmy odwodziewać."
-    },
-    {
-      "start": 381.79,
-      "end": 382.79,
-      "text": "Zacznijmy odwodziewać."
-    },
-    {
-      "start": 382.79,
-      "end": 383.71,
-      "text": "Zacznijmy odwodziewać."
-    },
-    {
-      "start": 383.71,
-      "end": 385.77,
-      "text": "Zacznijmy odwodziewać."
-    },
-    {
-      "start": 385.77,
-      "end": 387.71,
-      "text": "Zacznijmy odwodziewać."
-    },
-    {
-      "start": 387.71,
-      "end": 388.71,
-      "text": "Zacznijmy odwodziewać."
-    },
-    {
-      "start": 388.71,
-      "end": 390.05,
-      "text": "Zacznijmy odwodziewać."
-    },
-    {
-      "start": 613.83,
-      "end": 622.97,
-      "text": "To była piosenka o zignorowanych grzechach, ale Blood Feather w sobotę nie dało się ignorować."
-    },
-    {
-      "start": 623.73,
-      "end": 636.27,
-      "text": "Zabrzmieli ciężej niż w nagraniach studyjnych, a więc ciężej niż to, co przed chwilą usłyszeliście, a przy tym bez straty na przebojowości i energii."
-    },
-    {
-      "start": 636.27,
-      "end": 647.97,
-      "text": "Muzycy nawet na sekundę nie zatrzymywali się na scenie. Wokalista nawiązał świetny kontakt z publicznością. Pewnie miał łatwiej, bo Blood Feather jest lokalną gwiazdą."
-    },
-    {
-      "start": 647.97,
-      "end": 667.91,
-      "text": "W telefonie mam dowód na to, że był to bardzo porywający występ. Otóż kiedy rozkręcił się szybko solidny młyn pod sceną i jeden z jego uczestników po dosłownie kilku sekundach tańca dostał z łokcia w nos."
-    },
-    {
-      "start": 668.97,
-      "end": 683.49,
-      "text": "Zalał się krwią i jakaś dziewczyna stojąca z boku, obserwująca całą tę sytuację, poratowała tego kontuzjowanego nieszczęśnika chusteczką higieniczną, którą on przyłożył sobie do nosa."
-    },
-    {
-      "start": 684.07,
-      "end": 696.27,
-      "text": "Zatamował krwotok mniej więcej, po czym natychmiast zaczął nowu skakać i machać łbem, jedną ręką cały czas trzymając się za ten rozkwaszony kinol."
-    },
-    {
-      "start": 696.27,
-      "end": 708.85,
-      "text": "Bardzo szanuję takie zaangażowanie i to najlepiej świadczy o tym, że przy muzyce Blood Feather trudno jest ustać w miejscu. I tak byli tego wieczoru najlepsi."
-    },
-    {
-      "start": 709.51,
-      "end": 721.27,
-      "text": "Kwartet pochodzi z Tartu, drugiego co do wielkości miasta Estonii. Jak już wspomniałem, cieszy się tam niemałą popularnością, nie tylko u siebie, zresztą w ogóle w krajach bałtyckich."
-    },
-    {
-      "start": 721.27,
-      "end": 728.43,
-      "text": "A oprócz grania własnych piosenek organizuje cykl koncertowy o nazwie Emo Night."
-    },
-    {
-      "start": 729.13,
-      "end": 735.23,
-      "text": "Niedawno Blood Feather wydali epkę i z niej dzisiaj wam gramy."
-    },
-    {
-      "start": 735.87,
-      "end": 736.83,
+      "start": 360.51,
+      "end": 361.19,
       "text": "Muzyka"
     },
     {
-      "start": 1000.14,
+      "start": 371.58,
+      "end": 389.9,
+      "text": "*muzyka*"
+    },
+    {
+      "start": 615.1,
+      "end": 616.29,
+      "text": "To była piosenka o"
+    },
+    {
+      "start": 616.29,
+      "end": 618.2,
+      "text": "zignorowanych grzechach,"
+    },
+    {
+      "start": 618.2,
+      "end": 620.01,
+      "text": "ale Blood Feather w"
+    },
+    {
+      "start": 620.01,
+      "end": 622.15,
+      "text": "sobotę nie dało się"
+    },
+    {
+      "start": 622.15,
+      "end": 622.96,
+      "text": "ignorować."
+    },
+    {
+      "start": 623.76,
+      "end": 624.31,
+      "text": "Zabrzmieli ciężej"
+    },
+    {
+      "start": 624.31,
+      "end": 625.43,
+      "text": "niż w nagraniach"
+    },
+    {
+      "start": 625.43,
+      "end": 626.83,
+      "text": "studyjnych, a więc"
+    },
+    {
+      "start": 626.83,
+      "end": 628.06,
+      "text": "ciężej niż to, co"
+    },
+    {
+      "start": 628.06,
+      "end": 630.38,
+      "text": "przed chwilą usłyszeliście,"
+    },
+    {
+      "start": 630.88,
+      "end": 632.69,
+      "text": "a przy tym bez straty"
+    },
+    {
+      "start": 632.69,
+      "end": 634.85,
+      "text": "na przebojowości i"
+    },
+    {
+      "start": 634.85,
+      "end": 636.28,
+      "text": "energii."
+    },
+    {
+      "start": 636.86,
+      "end": 637.72,
+      "text": "Muzycy nawet na sekundę"
+    },
+    {
+      "start": 637.72,
+      "end": 638.81,
+      "text": "nie zatrzymywali"
+    },
+    {
+      "start": 638.81,
+      "end": 639.94,
+      "text": "się na scenie."
+    },
+    {
+      "start": 640.66,
+      "end": 641.37,
+      "text": "Wokalista nawiązał"
+    },
+    {
+      "start": 641.37,
+      "end": 642.63,
+      "text": "świetny kontakt z"
+    },
+    {
+      "start": 642.63,
+      "end": 644.06,
+      "text": "publicznością."
+    },
+    {
+      "start": 644.06,
+      "end": 645.4,
+      "text": "Pewnie miał łatwiej,"
+    },
+    {
+      "start": 645.4,
+      "end": 646.4,
+      "text": "bo Blood Feather"
+    },
+    {
+      "start": 646.4,
+      "end": 647.98,
+      "text": "jest lokalną gwiazdą."
+    },
+    {
+      "start": 648.52,
+      "end": 650.01,
+      "text": "W telefonie mam dowód"
+    },
+    {
+      "start": 650.01,
+      "end": 651.45,
+      "text": "na to, że był to"
+    },
+    {
+      "start": 651.45,
+      "end": 653.26,
+      "text": "bardzo porywający"
+    },
+    {
+      "start": 653.26,
+      "end": 654.4,
+      "text": "występ."
+    },
+    {
+      "start": 654.6,
+      "end": 656.6,
+      "text": "Otóż, kiedy rozkręcił"
+    },
+    {
+      "start": 656.6,
+      "end": 658.58,
+      "text": "się szybko, solidny"
+    },
+    {
+      "start": 658.58,
+      "end": 660.14,
+      "text": "młyn pod sceną i"
+    },
+    {
+      "start": 660.14,
+      "end": 662.4,
+      "text": "jeden z jego uczestników"
+    },
+    {
+      "start": 662.4,
+      "end": 664.16,
+      "text": "po dosłownie kilku"
+    },
+    {
+      "start": 664.16,
+      "end": 666.36,
+      "text": "sekundach tańca dostał"
+    },
+    {
+      "start": 666.36,
+      "end": 668.74,
+      "text": "z łokcia w nos, zalał"
+    },
+    {
+      "start": 668.74,
+      "end": 670.14,
+      "text": "się krwią"
+    },
+    {
+      "start": 670.14,
+      "end": 671.45,
+      "text": "i jakaś dziewczyna"
+    },
+    {
+      "start": 671.45,
+      "end": 672.59,
+      "text": "stojąca z boku,"
+    },
+    {
+      "start": 672.59,
+      "end": 673.98,
+      "text": "obserwująca całą tę"
+    },
+    {
+      "start": 673.98,
+      "end": 674.78,
+      "text": "sytuację,"
+    },
+    {
+      "start": 675.42,
+      "end": 675.97,
+      "text": "poratowała tego"
+    },
+    {
+      "start": 675.97,
+      "end": 678.15,
+      "text": "kontuzjowanego nieszczęśnika"
+    },
+    {
+      "start": 678.15,
+      "end": 680.14,
+      "text": "chusteczką higieniczną,"
+    },
+    {
+      "start": 681.14,
+      "end": 681.97,
+      "text": "którą on przyłożył"
+    },
+    {
+      "start": 681.97,
+      "end": 684.5,
+      "text": "sobie do nosa, zatamował"
+    },
+    {
+      "start": 684.5,
+      "end": 685.88,
+      "text": "krwotok mniej"
+    },
+    {
+      "start": 685.88,
+      "end": 686.82,
+      "text": "więcej,"
+    },
+    {
+      "start": 687.32,
+      "end": 688.96,
+      "text": "po czym natychmiast"
+    },
+    {
+      "start": 688.96,
+      "end": 690.49,
+      "text": "zaczął nowu skakać"
+    },
+    {
+      "start": 690.49,
+      "end": 691.66,
+      "text": "i machać łbem,"
+    },
+    {
+      "start": 692.16,
+      "end": 692.76,
+      "text": "jedną ręką cały"
+    },
+    {
+      "start": 692.76,
+      "end": 694.11,
+      "text": "czas trzymając się"
+    },
+    {
+      "start": 694.11,
+      "end": 695.44,
+      "text": "za ten rozkwaszony"
+    },
+    {
+      "start": 695.44,
+      "end": 696.24,
+      "text": "kinol."
+    },
+    {
+      "start": 696.36,
+      "end": 697.28,
+      "text": "Bardzo szanuję"
+    },
+    {
+      "start": 697.28,
+      "end": 698.74,
+      "text": "takie zaangażowanie"
+    },
+    {
+      "start": 698.74,
+      "end": 699.78,
+      "text": "i to najlepiej świadczy"
+    },
+    {
+      "start": 699.78,
+      "end": 700.14,
+      "text": "o tym,"
+    },
+    {
+      "start": 700.28,
+      "end": 701.34,
+      "text": "że przy muzyce"
+    },
+    {
+      "start": 701.34,
+      "end": 703.14,
+      "text": "Blood Feather trudno"
+    },
+    {
+      "start": 703.14,
+      "end": 704.92,
+      "text": "jest ustać w miejscu."
+    },
+    {
+      "start": 705.64,
+      "end": 707.68,
+      "text": "I tak byli tego wieczoru"
+    },
+    {
+      "start": 707.68,
+      "end": 708.86,
+      "text": "najlepsi."
+    },
+    {
+      "start": 709.5,
+      "end": 710.54,
+      "text": "Kwartet pochodzi z"
+    },
+    {
+      "start": 710.54,
+      "end": 711.99,
+      "text": "Tartu, drugiego co"
+    },
+    {
+      "start": 711.99,
+      "end": 713.26,
+      "text": "do wielkości miasta"
+    },
+    {
+      "start": 713.26,
+      "end": 713.9,
+      "text": "Estonii."
+    },
+    {
+      "start": 714.36,
+      "end": 714.98,
+      "text": "Jak już wspomniałem,"
+    },
+    {
+      "start": 714.98,
+      "end": 716.04,
+      "text": "cieszy się tam niemałą"
+    },
+    {
+      "start": 716.04,
+      "end": 717.02,
+      "text": "popularnością,"
+    },
+    {
+      "start": 717.46,
+      "end": 718.45,
+      "text": "nie tylko u siebie,"
+    },
+    {
+      "start": 718.45,
+      "end": 719.61,
+      "text": "zresztą w ogóle w"
+    },
+    {
+      "start": 719.61,
+      "end": 721.28,
+      "text": "krajach bałtyckich,"
+    },
+    {
+      "start": 721.9,
+      "end": 722.45,
+      "text": "a oprócz grania"
+    },
+    {
+      "start": 722.45,
+      "end": 723.79,
+      "text": "własnych piosenek"
+    },
+    {
+      "start": 723.79,
+      "end": 726.04,
+      "text": "organizuje cykl koncertowy"
+    },
+    {
+      "start": 726.04,
+      "end": 728.4,
+      "text": "o nazwie Emo Night."
+    },
+    {
+      "start": 729.12,
+      "end": 730.8,
+      "text": "Niedawno Blood Feather"
+    },
+    {
+      "start": 730.8,
+      "end": 732.89,
+      "text": "wydali epkę i z niej"
+    },
+    {
+      "start": 732.89,
+      "end": 735.1,
+      "text": "dzisiaj wam grammy."
+    },
+    {
+      "start": 735.1,
+      "end": 735.92,
+      "text": "Dzień dobry."
+    },
+    {
+      "start": 1000.16,
+      "end": 1002.1,
+      "text": "Jurorzy nie mieli wątpliwości,"
+    },
+    {
+      "start": 1002.1,
+      "end": 1003.36,
+      "text": "że Blood Feather"
+    },
+    {
+      "start": 1003.36,
+      "end": 1005.74,
+      "text": "powinien dostać zaproszenie"
+    },
+    {
+      "start": 1005.74,
       "end": 1007.68,
-      "text": "Jurorzy nie mieli wątpliwości, że Blood Feather powinien dostać zaproszenie na Gdański Festiwal."
+      "text": "na Gdański Festiwal."
     },
     {
       "start": 1007.8,
-      "end": 1010.7,
-      "text": "Za to o drugi zespół toczyły się zażarte dyskusje."
+      "end": 1008.72,
+      "text": "Za to o drugi zespół"
+    },
+    {
+      "start": 1008.72,
+      "end": 1009.84,
+      "text": "toczyły się zażarte"
+    },
+    {
+      "start": 1009.84,
+      "end": 1010.68,
+      "text": "dyskusje."
     },
     {
       "start": 1011.4,
+      "end": 1012.45,
+      "text": "Poziom konkursu był"
+    },
+    {
+      "start": 1012.45,
+      "end": 1014.22,
+      "text": "wysoki i chyba każda"
+    },
+    {
+      "start": 1014.22,
+      "end": 1015.9,
+      "text": "z grup była brana"
+    },
+    {
+      "start": 1015.9,
       "end": 1016.94,
-      "text": "Poziom konkursu był wysoki i chyba każda z grup była brana pod uwagę."
+      "text": "pod uwagę."
     },
     {
       "start": 1017.84,
+      "end": 1018.62,
+      "text": "W końcu udało nam"
+    },
+    {
+      "start": 1018.62,
+      "end": 1020.51,
+      "text": "się zawęzić wybór"
+    },
+    {
+      "start": 1020.51,
       "end": 1021.66,
-      "text": "W końcu udało nam się zawęzić wybór do dwóch."
+      "text": "do dwóch."
     },
     {
-      "start": 1021.8,
-      "end": 1028.48,
-      "text": "Tu na chwilę utknęliśmy, aż w końcu udało nam się osiągnąć kompromis."
+      "start": 1021.66,
+      "end": 1024.09,
+      "text": "Tu na chwilę utknęliśmy,"
     },
     {
-      "start": 1028.48,
+      "start": 1024.09,
+      "end": 1025.51,
+      "text": "aż w końcu udało"
+    },
+    {
+      "start": 1025.51,
+      "end": 1027.06,
+      "text": "nam się osiągnąć"
+    },
+    {
+      "start": 1027.06,
+      "end": 1028.5,
+      "text": "kompromis."
+    },
+    {
+      "start": 1029.06,
+      "end": 1029.95,
+      "text": "Drugą, choć"
+    },
+    {
+      "start": 1029.95,
+      "end": 1031.73,
+      "text": "właściwie równorzędną,"
+    },
+    {
+      "start": 1031.73,
+      "end": 1033.56,
+      "text": "nagrodę otrzymał zespół"
+    },
+    {
+      "start": 1033.56,
+      "end": 1034.94,
+      "text": "Sewer z Rygi, stolicy"
+    },
+    {
+      "start": 1034.94,
       "end": 1035.78,
-      "text": "Drugą, choć właściwie równorzędną, nagrodę otrzymał zespół Sewer z Rygi, stolicy Łotwy."
+      "text": "Łotwy."
     },
     {
-      "start": 1276.68,
+      "start": 1277.34,
+      "end": 1278.18,
+      "text": "Jak doskonale"
+    },
+    {
+      "start": 1278.18,
+      "end": 1279.54,
+      "text": "Państwo słyszą, oba"
+    },
+    {
+      "start": 1279.54,
+      "end": 1281.56,
+      "text": "zespoły, które zwyciężyły"
+    },
+    {
+      "start": 1281.56,
+      "end": 1283.04,
+      "text": "w tym roku bałtycką"
+    },
+    {
+      "start": 1283.04,
+      "end": 1283.86,
+      "text": "mutację Road to"
+    },
+    {
+      "start": 1283.86,
+      "end": 1285.28,
+      "text": "Mystic prezentują"
+    },
+    {
+      "start": 1285.28,
       "end": 1286.68,
-      "text": "Jak doskonale Państwo słyszą, oba zespoły, które zwyciężyły w tym roku bałtycką mutację Road to Mystic prezentują podobną estetykę."
+      "text": "podobną estetykę."
     },
     {
       "start": 1286.84,
-      "end": 1297.58,
-      "text": "To granie nowoczesne, metal-korowe, a więc trochę jest w tym oczywiście metalu, trochę hardcora, trochę emo."
+      "end": 1288.8,
+      "text": "To granie nowoczesne,"
     },
     {
-      "start": 1297.58,
+      "start": 1288.8,
+      "end": 1290.39,
+      "text": "metal-korowe, a"
+    },
+    {
+      "start": 1290.39,
+      "end": 1292,
+      "text": "więc trochę jest w"
+    },
+    {
+      "start": 1292,
+      "end": 1294.57,
+      "text": "tym oczywiście metalu,"
+    },
+    {
+      "start": 1294.57,
+      "end": 1296.09,
+      "text": "trochę hard-kora,"
+    },
+    {
+      "start": 1296.09,
+      "end": 1297.56,
+      "text": "trochę emo."
+    },
+    {
+      "start": 1297.56,
+      "end": 1299.5,
+      "text": "Do tego bombastyczne,"
+    },
+    {
+      "start": 1299.5,
+      "end": 1302.29,
+      "text": "rockowe refreny. Wytłumaczono"
+    },
+    {
+      "start": 1302.29,
+      "end": 1304.27,
+      "text": "mi, że takie brzmienia"
+    },
+    {
+      "start": 1304.27,
+      "end": 1305.68,
+      "text": "są obecnie bardzo"
+    },
+    {
+      "start": 1305.68,
+      "end": 1307.17,
+      "text": "popularne w tamtym"
+    },
+    {
+      "start": 1307.17,
+      "end": 1309.2,
+      "text": "regionie, szczególnie"
+    },
+    {
+      "start": 1309.2,
       "end": 1310.48,
-      "text": "Do tego bombastyczne, rockowe refreny. Wytłumaczono mi, że takie brzmienia są obecnie bardzo popularne w tamtym regionie, szczególnie w Estonii."
+      "text": "w Estonii."
     },
     {
       "start": 1310.48,
-      "end": 1327.66,
-      "text": "No i muszę przyznać, że nie tylko sporo kapel gra taką muzykę, ale w dodatku wiele z nich grają na wysokim światowym poziomie i na koncerty ciągną za nimi niemałe statka fanów."
+      "end": 1312.38,
+      "text": "No i muszę przyznać,"
     },
     {
-      "start": 1328.14,
+      "start": 1312.38,
+      "end": 1313.98,
+      "text": "że nie tylko sporo"
+    },
+    {
+      "start": 1313.98,
+      "end": 1316.25,
+      "text": "kapel gra taką muzykę,"
+    },
+    {
+      "start": 1316.25,
+      "end": 1317.76,
+      "text": "ale w dodatku wiele"
+    },
+    {
+      "start": 1317.76,
+      "end": 1319.81,
+      "text": "z nich grają na wysokim"
+    },
+    {
+      "start": 1319.81,
+      "end": 1321.94,
+      "text": "światowym poziomie"
+    },
+    {
+      "start": 1321.94,
+      "end": 1324.02,
+      "text": "i na koncerty ciągną"
+    },
+    {
+      "start": 1324.02,
+      "end": 1325.73,
+      "text": "za nimi niemałe"
+    },
+    {
+      "start": 1325.73,
+      "end": 1327.48,
+      "text": "statka fanów."
+    },
+    {
+      "start": 1327.56,
+      "end": 1329.09,
+      "text": "Sever akurat miał"
+    },
+    {
+      "start": 1329.09,
+      "end": 1330.96,
+      "text": "trudniej niż większość"
+    },
+    {
+      "start": 1330.96,
+      "end": 1332.7,
+      "text": "grup tego wieczoru,"
+    },
+    {
+      "start": 1332.7,
+      "end": 1334.27,
+      "text": "bo nie występowali"
+    },
+    {
+      "start": 1334.27,
+      "end": 1335.32,
+      "text": "u siebie."
+    },
+    {
+      "start": 1335.32,
+      "end": 1337.21,
+      "text": "To jednak kraj ościenny,"
+    },
+    {
+      "start": 1337.21,
+      "end": 1338.59,
+      "text": "ale w dodatku mieli"
+    },
+    {
+      "start": 1338.59,
+      "end": 1340.06,
+      "text": "ostatnią pozycję,"
+    },
+    {
+      "start": 1340.06,
+      "end": 1341.69,
+      "text": "grali około północy,"
+    },
+    {
+      "start": 1341.69,
+      "end": 1343.49,
+      "text": "no ale mimo to zatrzymali"
+    },
+    {
+      "start": 1343.49,
+      "end": 1344.8,
+      "text": "publiczność pod"
+    },
+    {
+      "start": 1344.8,
       "end": 1345.76,
-      "text": "Sever akurat miał trudniej niż większość grup tego wieczoru, bo nie występowali u siebie, to jednak kraj ościenny, ale w dodatku mieli ostatnią pozycję, grali około północy, no ale mimo to zatrzymali publiczność pod sceną."
+      "text": "sceną."
     },
     {
-      "start": 1345.76,
+      "start": 1345.84,
+      "end": 1348.02,
+      "text": "Nie tylko ją zatrzymali,"
+    },
+    {
+      "start": 1348.02,
+      "end": 1349.32,
+      "text": "ale też wprawili w"
+    },
+    {
+      "start": 1349.32,
+      "end": 1350.95,
+      "text": "ruch, a to znaczy,"
+    },
+    {
+      "start": 1350.95,
+      "end": 1352.58,
+      "text": "że coś potrafią, że"
+    },
+    {
+      "start": 1352.58,
       "end": 1354.64,
-      "text": "Nie tylko ją zatrzymali, ale też wprawili w ruch, a to znaczy, że coś potrafią, że coś tam zadziałało."
+      "text": "coś tam zadziałało."
     },
     {
-      "start": 1355.06,
-      "end": 1372.06,
-      "text": "Posłuchajmy jeszcze jednej piosenki Sever. Zespoł, który buduje swoją lokalną pozycję już od dekady, a ich najnowsze dzieło, album Another Nightmare, to rzecz z lutego bieżącego roku i brzmi mniej więcej tak."
+      "start": 1355.18,
+      "end": 1355.94,
+      "text": "Posłuchajmy jeszcze"
     },
     {
-      "start": 1372.06,
-      "end": 1373.72,
-      "text": "Muzyka"
+      "start": 1355.94,
+      "end": 1356.53,
+      "text": "jednej piosenki"
     },
     {
-      "start": 1548.72,
+      "start": 1356.53,
+      "end": 1357.64,
+      "text": "Sever. Zespoł,"
+    },
+    {
+      "start": 1357.64,
+      "end": 1359.14,
+      "text": "który buduje swoją"
+    },
+    {
+      "start": 1359.14,
+      "end": 1360.89,
+      "text": "lokalną pozycję już"
+    },
+    {
+      "start": 1360.89,
+      "end": 1361.99,
+      "text": "od dekady, a ich"
+    },
+    {
+      "start": 1361.99,
+      "end": 1363.72,
+      "text": "najnowsze dzieło,"
+    },
+    {
+      "start": 1363.72,
+      "end": 1366.4,
+      "text": "album Another Nightmare,"
+    },
+    {
+      "start": 1366.4,
+      "end": 1369.24,
+      "text": "to rzecz z lutego bieżącego"
+    },
+    {
+      "start": 1369.24,
+      "end": 1370.61,
+      "text": "roku i brzmi mniej"
+    },
+    {
+      "start": 1370.61,
+      "end": 1372.04,
+      "text": "więcej tak."
+    },
+    {
+      "start": 1549.76,
+      "end": 1551.63,
+      "text": "Wstęp w sobotę zaliczył"
+    },
+    {
+      "start": 1551.63,
+      "end": 1553.62,
+      "text": "też estoński zespół,"
+    },
+    {
+      "start": 1553.62,
+      "end": 1554.46,
+      "text": "czy raczej projekt"
+    },
+    {
+      "start": 1554.46,
+      "end": 1556.34,
+      "text": "o nazwie OLI w"
+    },
+    {
+      "start": 1556.34,
+      "end": 1557.77,
+      "text": "podobnych klimatach,"
+    },
+    {
+      "start": 1557.77,
+      "end": 1559.37,
+      "text": "choć jeszcze bliżej"
+    },
+    {
+      "start": 1559.37,
+      "end": 1560.92,
+      "text": "list przebojów."
+    },
+    {
+      "start": 1560.92,
       "end": 1562.84,
-      "text": "Świetny występ w sobotę zaliczył też estoński zespół, czy raczej projekt o nazwie Oli w podobnych klimatach, choć jeszcze bliżej list przebojów. Sami zresztą posłuchajcie."
+      "text": "Sami zresztą posłuchajcie."
     },
     {
-      "start": 1562.84,
-      "end": 1564.86,
-      "text": "Muzyka"
+      "start": 1776.38,
+      "end": 1777.87,
+      "text": "Dzieląc się wrażeniami"
     },
     {
-      "start": 1776.3,
+      "start": 1777.87,
+      "end": 1779.22,
+      "text": "po koncercie Oliego"
+    },
+    {
+      "start": 1779.22,
+      "end": 1780.41,
+      "text": "z moim estońskim"
+    },
+    {
+      "start": 1780.41,
+      "end": 1782.47,
+      "text": "przyjacielem, który"
+    },
+    {
+      "start": 1782.47,
+      "end": 1783.49,
+      "text": "organizował ten"
+    },
+    {
+      "start": 1783.49,
+      "end": 1785.11,
+      "text": "konkurs, powiedziałem,"
+    },
+    {
+      "start": 1785.11,
+      "end": 1786.37,
+      "text": "że oczywiście świetne"
+    },
+    {
+      "start": 1786.37,
+      "end": 1787.7,
+      "text": "to było, wokalista"
+    },
+    {
+      "start": 1787.7,
+      "end": 1789.4,
+      "text": "bardzo dobrze śpiewa,"
+    },
+    {
+      "start": 1789.4,
+      "end": 1790.66,
+      "text": "równie dobrze"
+    },
+    {
+      "start": 1790.66,
+      "end": 1793.15,
+      "text": "wygląda piosenki zgrabne,"
+    },
+    {
+      "start": 1793.15,
+      "end": 1795.2,
+      "text": "brzmienie zawodowe,"
+    },
+    {
+      "start": 1795.2,
+      "end": 1797.11,
+      "text": "ale nie jestem pewien,"
+    },
+    {
+      "start": 1797.11,
+      "end": 1798.54,
+      "text": "czy to propozycja"
+    },
+    {
+      "start": 1798.54,
+      "end": 1800.43,
+      "text": "dla Mystic Festiwalu,"
+    },
+    {
+      "start": 1800.43,
       "end": 1802.74,
-      "text": "Dzieląc się wrażeniami po koncercie Oliego z moim estońskim przyjacielem, który organizował ten konkurs, powiedziałem, że oczywiście świetne to było, wokalista bardzo dobrze śpiewa, równie dobrze wygląda piosenki zgrabne, brzmienie zawodowe, ale nie jestem pewien, czy to propozycja dla Mystic Festiwalu, czy raczej na Eurowizję."
+      "text": "czy raczej na Eurowizję."
     },
     {
       "start": 1802.74,
-      "end": 1812.52,
-      "text": "A kolega mi na to mówi, że tak, to prawda, Oli trzykrotnie już startował w estońskich preselekcjach i zawsze prawie wygrywał."
+      "end": 1803.86,
+      "text": "A kolega mi na to"
     },
     {
-      "start": 1813.18,
+      "start": 1803.86,
+      "end": 1805.14,
+      "text": "mówi, że tak, to"
+    },
+    {
+      "start": 1805.14,
+      "end": 1807.04,
+      "text": "prawda, Oli trzykrotnie"
+    },
+    {
+      "start": 1807.04,
+      "end": 1808.17,
+      "text": "już startował w"
+    },
+    {
+      "start": 1808.17,
+      "end": 1810.16,
+      "text": "estońskich preselekcjach"
+    },
+    {
+      "start": 1810.16,
+      "end": 1812.52,
+      "text": "i zawsze prawie wygrywał."
+    },
+    {
+      "start": 1813.2,
+      "end": 1815.16,
+      "text": "Oli to Oliver Mazurczak,"
+    },
+    {
+      "start": 1815.16,
+      "end": 1817.08,
+      "text": "nazwisko brzmiące"
+    },
+    {
+      "start": 1817.08,
+      "end": 1820.68,
+      "text": "swojsko, śpiewak, gitarzysta,"
+    },
+    {
+      "start": 1820.68,
       "end": 1823.58,
-      "text": "Oli to Oliver Mazurczak, nazwisko brzmiące swojsko, śpiewak, gitarzysta, kompozytor i producent."
+      "text": "kompozytor i producent."
     },
     {
       "start": 1823.58,
+      "end": 1825.73,
+      "text": "W jego muzyce metalcore"
+    },
+    {
+      "start": 1825.73,
+      "end": 1827.24,
+      "text": "i grunge w wersji"
+    },
+    {
+      "start": 1827.24,
+      "end": 1829.06,
+      "text": "light spotykają się"
+    },
+    {
+      "start": 1829.06,
+      "end": 1830.56,
+      "text": "z Linkin Park, a"
+    },
+    {
+      "start": 1830.56,
+      "end": 1832.09,
+      "text": "więc jest tam też"
+    },
+    {
+      "start": 1832.09,
+      "end": 1833.28,
+      "text": "trochę rapu i"
+    },
+    {
+      "start": 1833.28,
+      "end": 1834.69,
+      "text": "jeszcze pewnie"
+    },
+    {
+      "start": 1834.69,
+      "end": 1836.31,
+      "text": "trochę pop rocka w"
+    },
+    {
+      "start": 1836.31,
+      "end": 1837.82,
+      "text": "stylu chociażby"
+    },
+    {
+      "start": 1837.82,
       "end": 1839.96,
-      "text": "W jego muzyce metalcore i grunge w wersji light spotykają się z Linkin Park, a więc jest tam też trochę rapu i jeszcze pewnie trochę pop rocka w stylu chociażby Imagine Dragons."
+      "text": "Imagine Dragons."
     },
     {
       "start": 1840.36,
-      "end": 1850.14,
-      "text": "Jestem pewien, że gość zrobi karierę, choć może niekoniecznie w tym środowisku, które reprezentowane było na sobotnim koncercie."
+      "end": 1841.72,
+      "text": "Jestem pewien, że"
     },
     {
-      "start": 1850.8,
-      "end": 1857.92,
-      "text": "I jeżeli go usłyszycie ponownie w trójce, to pewnie też niekoniecznie w ciężko na sercu."
+      "start": 1841.72,
+      "end": 1843.25,
+      "text": "gość zrobi karierę,"
     },
     {
-      "start": 1857.92,
-      "end": 1868.14,
-      "text": "Ale póki co posłuchajmy piosenki, z którą Oli chciał się dostać na tegoroczną Eurowizję, czyli Slave."
+      "start": 1843.25,
+      "end": 1845.04,
+      "text": "choć może niekoniecznie"
     },
     {
-      "start": 1868.14,
-      "end": 1877.4,
-      "text": "Muzyka"
+      "start": 1845.04,
+      "end": 1846.45,
+      "text": "w tym środowisku,"
     },
     {
-      "start": 2045.54,
-      "end": 2059.98,
-      "text": "Jeszcze do nowoczesnych brzmień i melodii wrócimy, ale dam wam i sobie na chwilę od nich odpocząć, bo fani ekstremy od początku audycji czekają już na swoje pięć minut."
+      "start": 1846.45,
+      "end": 1848.03,
+      "text": "które reprezentowane"
     },
     {
-      "start": 2059.98,
-      "end": 2081.3,
-      "text": "Proszę bardzo, specjalnie dla was cmentarne bramy uchyla litewski zespół Grieve God. Specjalizują się w ponurym death metalu, nie bez zerkania w stronę grobowego dłumu czy kroczących pancernych riffów w stylu Bolt Tower."
+      "start": 1848.03,
+      "end": 1849.22,
+      "text": "było na sobotnim"
     },
     {
-      "start": 2411.56,
-      "end": 2424.4,
-      "text": "Wysłuchaliśmy piosenki 45 Years of Tremor, w której Grieve God podsumowali 45 lat sowieckiego panowania na Litwie."
+      "start": 1849.22,
+      "end": 1850.89,
+      "text": "koncercie i jeżeli"
+    },
+    {
+      "start": 1850.89,
+      "end": 1853.03,
+      "text": "go usłyszycie ponownie"
+    },
+    {
+      "start": 1853.03,
+      "end": 1854.73,
+      "text": "w trójce, to pewnie"
+    },
+    {
+      "start": 1854.73,
+      "end": 1856.41,
+      "text": "też niekoniecznie w"
+    },
+    {
+      "start": 1856.41,
+      "end": 1858.04,
+      "text": "ciężko na sercu,"
+    },
+    {
+      "start": 1858.04,
+      "end": 1859.34,
+      "text": "ale póki co posłuchajmy"
+    },
+    {
+      "start": 1859.34,
+      "end": 1861.69,
+      "text": "piosenki, z którą Oli"
+    },
+    {
+      "start": 1861.69,
+      "end": 1863.28,
+      "text": "chciał się dostać"
+    },
+    {
+      "start": 1863.28,
+      "end": 1866.26,
+      "text": "na tegoroczną Eurowizję."
+    },
+    {
+      "start": 2046.49,
+      "end": 2048.15,
+      "text": "Jeszcze do nowoczesnych"
+    },
+    {
+      "start": 2048.15,
+      "end": 2049.36,
+      "text": "brzmień i melodii"
+    },
+    {
+      "start": 2049.36,
+      "end": 2051.17,
+      "text": "wrócimy, ale dam"
+    },
+    {
+      "start": 2051.17,
+      "end": 2052.9,
+      "text": "wam i sobie na"
+    },
+    {
+      "start": 2052.9,
+      "end": 2054.35,
+      "text": "chwilę od nich odpocząć,"
+    },
+    {
+      "start": 2054.35,
+      "end": 2055.81,
+      "text": "bo fani ekstremy od"
+    },
+    {
+      "start": 2055.81,
+      "end": 2057.85,
+      "text": "początku audycji czekają"
+    },
+    {
+      "start": 2057.85,
+      "end": 2059.15,
+      "text": "już na swoje pięć"
+    },
+    {
+      "start": 2059.15,
+      "end": 2059.99,
+      "text": "minut."
+    },
+    {
+      "start": 2059.99,
+      "end": 2061.49,
+      "text": "Proszę bardzo,"
+    },
+    {
+      "start": 2061.49,
+      "end": 2063.15,
+      "text": "specjalnie dla was"
+    },
+    {
+      "start": 2063.15,
+      "end": 2065.23,
+      "text": "cmentarne bramy uchyla"
+    },
+    {
+      "start": 2065.23,
+      "end": 2067.32,
+      "text": "litewski zespół Grieve"
+    },
+    {
+      "start": 2067.32,
+      "end": 2069.43,
+      "text": "God. Specjalizują"
+    },
+    {
+      "start": 2069.43,
+      "end": 2072.05,
+      "text": "się w ponurym deathmetalu,"
+    },
+    {
+      "start": 2072.05,
+      "end": 2074.04,
+      "text": "nie bez zerkania w"
+    },
+    {
+      "start": 2074.04,
+      "end": 2075.9,
+      "text": "stronę grobowego dłumu"
+    },
+    {
+      "start": 2075.9,
+      "end": 2078.5,
+      "text": "czy kroczących pancernych"
+    },
+    {
+      "start": 2078.5,
+      "end": 2079.91,
+      "text": "riffów w stylu..."
+    },
+    {
+      "start": 2412.6,
+      "end": 2414.38,
+      "text": "Wysłuchaliśmy piosenki"
+    },
+    {
+      "start": 2414.38,
+      "end": 2416.29,
+      "text": "45 Years of Tremor,"
+    },
+    {
+      "start": 2416.29,
+      "end": 2418.23,
+      "text": "w której Grieve God"
+    },
+    {
+      "start": 2418.23,
+      "end": 2420.22,
+      "text": "podsumowali 45 lat"
+    },
+    {
+      "start": 2420.22,
+      "end": 2422.88,
+      "text": "sowieckiego panowania"
+    },
+    {
+      "start": 2422.88,
+      "end": 2424.38,
+      "text": "na Litwie."
     },
     {
       "start": 2424.54,
+      "end": 2425.58,
+      "text": "Tak, o tym też"
+    },
+    {
+      "start": 2425.58,
+      "end": 2427.28,
+      "text": "można w deathmetalu"
+    },
+    {
+      "start": 2427.28,
       "end": 2428.34,
-      "text": "Tak, o tym też można w death metalu śpiewać."
+      "text": "śpiewać."
     },
     {
       "start": 2429.1,
+      "end": 2429.77,
+      "text": "Utwór pochodzi z"
+    },
+    {
+      "start": 2429.77,
+      "end": 2431.88,
+      "text": "albumu Deterioration,"
+    },
+    {
+      "start": 2431.88,
+      "end": 2433.48,
+      "text": "jedynej jak dotąd"
+    },
+    {
+      "start": 2433.48,
+      "end": 2435.1,
+      "text": "dużej płyty Grieve"
+    },
+    {
+      "start": 2435.1,
       "end": 2435.66,
-      "text": "Utwór pochodzi z albumu Deterioration, jedynej jak dotąd dużej płyty Grieve God,"
+      "text": "God,"
     },
     {
       "start": 2435.66,
-      "end": 2447.04,
-      "text": "bo zespół z Wilna nie ma długiej historii, funkcjonuje pod tym szyldem zaledwie od 2023 roku, od trzech lat,"
+      "end": 2437.2,
+      "text": "bo zespół z Wilna"
     },
     {
-      "start": 2447.8,
+      "start": 2437.2,
+      "end": 2438.51,
+      "text": "nie ma długiej"
+    },
+    {
+      "start": 2438.51,
+      "end": 2440.84,
+      "text": "historii, funkcjonuje"
+    },
+    {
+      "start": 2440.84,
+      "end": 2443.15,
+      "text": "pod tym szyldem zaledwie"
+    },
+    {
+      "start": 2443.15,
+      "end": 2446.58,
+      "text": "od 2023 roku, od trzech"
+    },
+    {
+      "start": 2446.58,
+      "end": 2447.04,
+      "text": "lat,"
+    },
+    {
+      "start": 2447.78,
+      "end": 2448.53,
+      "text": "ale już mówi się o"
+    },
+    {
+      "start": 2448.53,
+      "end": 2450.06,
+      "text": "nich nie tylko na"
+    },
+    {
+      "start": 2450.06,
+      "end": 2451.76,
+      "text": "lokalnej scenie,"
+    },
+    {
+      "start": 2451.76,
+      "end": 2453.2,
+      "text": "mówi się dobrze i"
+    },
+    {
+      "start": 2453.2,
+      "end": 2455.78,
+      "text": "zasłużenie, bo to zespół"
+    },
+    {
+      "start": 2455.78,
       "end": 2457.88,
-      "text": "ale już mówi się o nich nie tylko na lokalnej scenie, mówi się dobrze i zasłużenie, bo to zespół z dużym potencjałem"
+      "text": "z dużym potencjałem"
     },
     {
       "start": 2457.88,
-      "end": 2463.46,
-      "text": "i na pewno zapamiętam tę nazwę, na pewno będę śledził ich dalsze losy"
+      "end": 2459.58,
+      "text": "i na pewno zapamiętam"
     },
     {
-      "start": 2463.46,
-      "end": 2468.86,
-      "text": "i wynikami tego dziennikarskiego śledztwa z wami dzielił."
+      "start": 2459.58,
+      "end": 2461.14,
+      "text": "tę nazwę, na pewno"
     },
     {
-      "start": 2468.86,
-      "end": 2471.1,
-      "text": "Muzyka"
+      "start": 2461.14,
+      "end": 2462.95,
+      "text": "będę śledził ich dalsze"
     },
     {
-      "start": 2698.64,
+      "start": 2462.95,
+      "end": 2464.23,
+      "text": "losy i wynikami"
+    },
+    {
+      "start": 2464.23,
+      "end": 2466.05,
+      "text": "tego dziennikarskiego"
+    },
+    {
+      "start": 2466.05,
+      "end": 2467.38,
+      "text": "śledztwa z wami"
+    },
+    {
+      "start": 2467.38,
+      "end": 2468.54,
+      "text": "dzieję."
+    },
+    {
+      "start": 2698.78,
+      "end": 2700.43,
+      "text": "Wracamy do refrenów,"
+    },
+    {
+      "start": 2700.43,
+      "end": 2701.28,
+      "text": "które da się nie"
+    },
+    {
+      "start": 2701.28,
+      "end": 2704.36,
+      "text": "tylko zagwizdać i zanucić,"
+    },
+    {
+      "start": 2704.36,
+      "end": 2706.82,
+      "text": "ale również wyklaskać"
+    },
+    {
+      "start": 2706.82,
       "end": 2708.14,
-      "text": "Wracamy do refrenów, które da się nie tylko zagwizdać i zanucić, ale również wyklaskać i wyśpiewać."
+      "text": "i wyśpiewać."
     },
     {
-      "start": 2708.66,
+      "start": 2708.68,
+      "end": 2709.48,
+      "text": "Kolejni finaliści"
+    },
+    {
+      "start": 2709.48,
+      "end": 2710.99,
+      "text": "sobotniego koncertu"
+    },
+    {
+      "start": 2710.99,
+      "end": 2712.33,
+      "text": "to estoński zespół"
+    },
+    {
+      "start": 2712.33,
+      "end": 2714.82,
+      "text": "Artifer, który twierdzi,"
+    },
+    {
+      "start": 2714.82,
+      "end": 2716.16,
+      "text": "że ich muzyka jest"
+    },
+    {
+      "start": 2716.16,
+      "end": 2718.58,
+      "text": "pocieszeniem dla złamanych"
+    },
+    {
+      "start": 2718.58,
       "end": 2719.38,
-      "text": "Kolejni finaliści sobotniego koncertu to estoński zespół Artifer, który twierdzi, że ich muzyka jest pocieszeniem dla złamanych serc."
+      "text": "serc."
     },
     {
       "start": 2719.98,
-      "end": 2727.02,
-      "text": "Sprawdźmy zatem, jeśli ktoś z Państwa ma złamane serce, proszę dać znać, czy pomogło."
+      "end": 2721.05,
+      "text": "Sprawdźmy zatem,"
     },
     {
-      "start": 2728.32,
-      "end": 2734.06,
-      "text": "Twoje słowa są niemieckie, niemieckie, niemieckie, niemieckie, niemieckie, niemieckie, niemieckie."
+      "start": 2721.05,
+      "end": 2722.84,
+      "text": "jeśli ktoś z Państwa"
     },
     {
-      "start": 2743.5,
-      "end": 2748.48,
-      "text": "Zabierze, zabierze, niemieckie, niemieckie, niemieckie, niemieckie, niemieckie."
+      "start": 2722.84,
+      "end": 2724.5,
+      "text": "ma złamane serce,"
     },
     {
-      "start": 2748.48,
-      "end": 2753.4,
-      "text": "Właśnie z powrotem, niemieckie, niemieckie, niemieckie."
+      "start": 2724.5,
+      "end": 2726.13,
+      "text": "proszę dać znać,"
     },
     {
-      "start": 2806.63,
-      "end": 2810.03,
-      "text": "*MUZIEK*"
+      "start": 2726.13,
+      "end": 2727.56,
+      "text": "czy pomogło."
     },
     {
-      "start": 2925.06,
-      "end": 2933.92,
-      "text": "Grupa Artifer pochodzi z Talina i ma w swojej muzyce trochę nowego metalu, trochę pop-punka."
+      "start": 2926.46,
+      "end": 2927.59,
+      "text": "Artifer pochodzi z"
+    },
+    {
+      "start": 2927.59,
+      "end": 2929.07,
+      "text": "Talina i ma w swojej"
+    },
+    {
+      "start": 2929.07,
+      "end": 2931.01,
+      "text": "muzyce trochę nowego"
+    },
+    {
+      "start": 2931.01,
+      "end": 2933.9,
+      "text": "metalu, trochę pop-punka."
     },
     {
       "start": 2934.7,
+      "end": 2935.5,
+      "text": "Na pewno potrafi"
+    },
+    {
+      "start": 2935.5,
+      "end": 2937.62,
+      "text": "zagrać przekonujący"
+    },
+    {
+      "start": 2937.62,
+      "end": 2939.51,
+      "text": "koncert, m.in. za"
+    },
+    {
+      "start": 2939.51,
+      "end": 2941.17,
+      "text": "sprawą zaangażowanego,"
+    },
+    {
+      "start": 2941.17,
+      "end": 2942.91,
+      "text": "dobrze prezentującego"
+    },
+    {
+      "start": 2942.91,
       "end": 2944.28,
-      "text": "Na pewno potrafi zagrać przekonujący koncert, m.in. za sprawą zaangażowanego, dobrze prezentującego się wokalisty."
+      "text": "się wokalisty."
     },
     {
-      "start": 2944.48,
-      "end": 2952.22,
-      "text": "Zresztą na tym konkursie muszę powiedzieć, że dobrych, przyciągających uwagę frontmenów było pod dostatkiem."
+      "start": 2944.28,
+      "end": 2945.99,
+      "text": "Zresztą na tym konkursie"
     },
     {
-      "start": 2952.62,
-      "end": 2966.88,
-      "text": "Najnowsze wydawnictwo Artifer, czyli wypuszczona w styczniu tego roku epka The End is Only the Beginning, może być ostatnim materiałem wydanym przez kwartet własnym sumptem,"
+      "start": 2945.99,
+      "end": 2947.32,
+      "text": "muszę powiedzieć,"
     },
     {
-      "start": 2967.56,
+      "start": 2947.32,
+      "end": 2949.42,
+      "text": "że dobrych, przyciągających"
+    },
+    {
+      "start": 2949.42,
+      "end": 2950.6,
+      "text": "uwagę frontmenów"
+    },
+    {
+      "start": 2950.6,
+      "end": 2952.24,
+      "text": "było pod dostatkiem."
+    },
+    {
+      "start": 2953.02,
+      "end": 2954.63,
+      "text": "Najnowsze wydawnictwo"
+    },
+    {
+      "start": 2954.63,
+      "end": 2956.67,
+      "text": "Artifer, czyli wypuszczona"
+    },
+    {
+      "start": 2956.67,
+      "end": 2957.75,
+      "text": "w styczniu tego"
+    },
+    {
+      "start": 2957.75,
+      "end": 2959.25,
+      "text": "roku EPKA, The End"
+    },
+    {
+      "start": 2959.25,
+      "end": 2959.9,
+      "text": "is Only the"
+    },
+    {
+      "start": 2959.9,
+      "end": 2960.64,
+      "text": "Beginning,"
+    },
+    {
+      "start": 2961.66,
+      "end": 2962.19,
+      "text": "może być ostatnim"
+    },
+    {
+      "start": 2962.19,
+      "end": 2963.95,
+      "text": "materiałem wydanym"
+    },
+    {
+      "start": 2963.95,
+      "end": 2965.89,
+      "text": "przez kwartet własnym"
+    },
+    {
+      "start": 2965.89,
+      "end": 2967.87,
+      "text": "sumptem, bo coś mi"
+    },
+    {
+      "start": 2967.87,
+      "end": 2970.02,
+      "text": "mówi, że kontrakt z"
+    },
+    {
+      "start": 2970.02,
+      "end": 2971.88,
+      "text": "porządną wytwórnią"
+    },
+    {
+      "start": 2971.88,
+      "end": 2973.52,
+      "text": "to kwestia czasu i"
+    },
+    {
+      "start": 2973.52,
       "end": 2975.4,
-      "text": "bo coś mi mówi, że kontrakt z porządną wytwórnią to kwestia czasu i to najbliższego."
+      "text": "to najbliższego."
     },
     {
-      "start": 2975.74,
-      "end": 2985.62,
-      "text": "Niczego. I tej grupie nie brakowało. Też są gotowi, żeby grać na dużych festiwalach, ale cóż, musieliśmy wybierać."
+      "start": 2975.4,
+      "end": 2977.25,
+      "text": "Niczego. I tej grupie"
     },
     {
-      "start": 2986.24,
-      "end": 3000.52,
-      "text": "Swoją drogą mówili mi muzycy Artifer, że jesienią mają już zaplanowane dwa koncerty w Polsce, o czym już dziś informuję, polecam, ale co jeszcze pewnie w odpowiednim czasie przypomnę."
+      "start": 2977.25,
+      "end": 2978.59,
+      "text": "nie brakowało, też"
     },
     {
-      "start": 3002.44,
-      "end": 3005.6,
-      "text": "As the days get brighter, I'm starting to"
+      "start": 2978.59,
+      "end": 2980.18,
+      "text": "są gotowi, żeby grać"
     },
     {
-      "start": 3263.08,
-      "end": 3283.86,
-      "text": "Pale Ellison pochodzą z Narwy, miasta położonego na granicy Estonii i Rosji i jest to autorski projekt dwóch wokalistek, Eweliny, która pięknie śpiewa i Elizawety, która nie tylko śpiewa, ale i groźnie porykuje."
+      "start": 2980.18,
+      "end": 2982.28,
+      "text": "na dużych festiwalach,"
     },
     {
-      "start": 3292.82,
-      "end": 3295.26,
-      "text": "Dziękuje za oglądanie!"
+      "start": 2982.38,
+      "end": 2984.19,
+      "text": "ale cóż, musieliśmy"
     },
     {
-      "start": 3475.14,
+      "start": 2984.19,
+      "end": 2986.94,
+      "text": "wybierać. Swoją drogą"
+    },
+    {
+      "start": 2986.94,
+      "end": 2988.57,
+      "text": "mówili mi muzycy"
+    },
+    {
+      "start": 2988.57,
+      "end": 2990.26,
+      "text": "Artifer, że jesienią"
+    },
+    {
+      "start": 2990.26,
+      "end": 2991.53,
+      "text": "mają już zaplanowane"
+    },
+    {
+      "start": 2991.53,
+      "end": 2992.49,
+      "text": "dwa koncerty w"
+    },
+    {
+      "start": 2992.49,
+      "end": 2993.48,
+      "text": "Polsce,"
+    },
+    {
+      "start": 2993.76,
+      "end": 2994.44,
+      "text": "o czym już dziś"
+    },
+    {
+      "start": 2994.44,
+      "end": 2996.05,
+      "text": "informuję, polecam,"
+    },
+    {
+      "start": 2996.05,
+      "end": 2997.54,
+      "text": "ale co jeszcze pewnie"
+    },
+    {
+      "start": 2997.54,
+      "end": 2998.49,
+      "text": "w odpowiednim"
+    },
+    {
+      "start": 2998.49,
+      "end": 3000.2,
+      "text": "czasie przypominam."
+    },
+    {
+      "start": 3267.45,
+      "end": 3268.79,
+      "text": "położonego na granicy"
+    },
+    {
+      "start": 3268.79,
+      "end": 3271.83,
+      "text": "Estonii i Rosji i"
+    },
+    {
+      "start": 3271.83,
+      "end": 3273.29,
+      "text": "jest to autorski"
+    },
+    {
+      "start": 3273.29,
+      "end": 3275.69,
+      "text": "projekt dwóch wokalistek,"
+    },
+    {
+      "start": 3275.69,
+      "end": 3277.61,
+      "text": "Eweliny, która pięknie"
+    },
+    {
+      "start": 3277.61,
+      "end": 3279.53,
+      "text": "śpiewa i Elizawety,"
+    },
+    {
+      "start": 3279.53,
+      "end": 3281.47,
+      "text": "która nie tylko śpiewa,"
+    },
+    {
+      "start": 3281.47,
+      "end": 3282.61,
+      "text": "ale i groźnie."
+    },
+    {
+      "start": 3476.16,
+      "end": 3478.36,
+      "text": "Nie ma się co oszukiwać"
+    },
+    {
+      "start": 3478.36,
+      "end": 3479.88,
+      "text": "w muzyce, szczególnie"
+    },
+    {
+      "start": 3479.88,
+      "end": 3480.96,
+      "text": "w wydaniu koncertowym"
+    },
+    {
+      "start": 3480.96,
+      "end": 3482.83,
+      "text": "opakowanie też jest"
+    },
+    {
+      "start": 3482.83,
+      "end": 3484.33,
+      "text": "ważne i Pale Ellison"
+    },
+    {
+      "start": 3484.33,
+      "end": 3485.89,
+      "text": "na scenie fantastycznie"
+    },
+    {
+      "start": 3485.89,
       "end": 3486.88,
-      "text": "Nie ma się co oszukiwać w muzyce, szczególnie w wydaniu koncertowym opakowanie też jest ważne i Pale Ellison na scenie fantastycznie wyglądali."
+      "text": "wyglądali."
     },
     {
       "start": 3486.88,
-      "end": 3508.8,
-      "text": "Wszyscy ubrani od stóp do głów na biało, wokalistki do tego zwracały uwagę bardziej fantazyjnymi strojami, fryzurami i makijażem, ale też zaangażowaniem, energią tym jak się wymieniały na scenie, jak czasem śpiewały do siebie, to znów zwracały się do publiczności."
+      "end": 3488.43,
+      "text": "Wszyscy ubrani od"
     },
     {
-      "start": 3508.8,
+      "start": 3488.43,
+      "end": 3490.62,
+      "text": "stóp do głów na biało."
+    },
+    {
+      "start": 3490.62,
+      "end": 3492.13,
+      "text": "Wokalistki do tego"
+    },
+    {
+      "start": 3492.13,
+      "end": 3493.48,
+      "text": "zwracały uwagę"
+    },
+    {
+      "start": 3493.48,
+      "end": 3495.27,
+      "text": "bardziej fantazyjnymi"
+    },
+    {
+      "start": 3495.27,
+      "end": 3497.06,
+      "text": "strojami, fryzurami"
+    },
+    {
+      "start": 3497.06,
+      "end": 3498.62,
+      "text": "i makijażem, ale"
+    },
+    {
+      "start": 3498.62,
+      "end": 3500.42,
+      "text": "też zaangażowaniem,"
+    },
+    {
+      "start": 3500.42,
+      "end": 3501.75,
+      "text": "energią tym jak się"
+    },
+    {
+      "start": 3501.75,
+      "end": 3503.35,
+      "text": "wymieniały na scenie,"
+    },
+    {
+      "start": 3503.35,
+      "end": 3504.92,
+      "text": "jak czasem śpiewały"
+    },
+    {
+      "start": 3504.92,
+      "end": 3506.16,
+      "text": "do siebie, to znów"
+    },
+    {
+      "start": 3506.16,
+      "end": 3507.29,
+      "text": "zwracały się do"
+    },
+    {
+      "start": 3507.29,
+      "end": 3508.78,
+      "text": "publiczności."
+    },
+    {
+      "start": 3508.78,
+      "end": 3510.39,
+      "text": "Koncert jednak nie"
+    },
+    {
+      "start": 3510.39,
+      "end": 3512.49,
+      "text": "był szczególnie udany,"
+    },
+    {
+      "start": 3512.49,
+      "end": 3514.29,
+      "text": "bo przez jego większą"
+    },
+    {
+      "start": 3514.29,
+      "end": 3515.89,
+      "text": "część gitarzyście"
+    },
+    {
+      "start": 3515.89,
+      "end": 3517.59,
+      "text": "nie działała gitara"
+    },
+    {
+      "start": 3517.59,
+      "end": 3519.38,
+      "text": "i co ciekawe niewiele"
+    },
+    {
+      "start": 3519.38,
+      "end": 3521.39,
+      "text": "to zmieniło, bo prawie"
+    },
+    {
+      "start": 3521.39,
       "end": 3524.12,
-      "text": "Koncert jednak nie był szczególnie udany, bo przez jego większą część gitarzyście nie działała gitara i co ciekawe niewiele to zmieniło, bo prawie wszystko szło z podkładów."
+      "text": "wszystko szło z podkładów."
     },
     {
       "start": 3524.12,
+      "end": 3525.34,
+      "text": "No ale cóż, tak się"
+    },
+    {
+      "start": 3525.34,
+      "end": 3526.78,
+      "text": "teraz gra te nowoczesne"
+    },
+    {
+      "start": 3526.78,
+      "end": 3527.82,
+      "text": "rzeczy i nie chce"
+    },
+    {
+      "start": 3527.82,
+      "end": 3529,
+      "text": "tu robić za starego"
+    },
+    {
+      "start": 3529,
+      "end": 3530.49,
+      "text": "człowieka krzyczącego"
+    },
+    {
+      "start": 3530.49,
+      "end": 3531.44,
+      "text": "na chmurę."
+    },
+    {
+      "start": 3531.6,
+      "end": 3532.82,
+      "text": "Tym bardziej, że z"
+    },
+    {
+      "start": 3532.82,
+      "end": 3534.32,
+      "text": "kolei na plus zespołu"
+    },
+    {
+      "start": 3534.32,
+      "end": 3535.84,
+      "text": "trzeba oddać się to,"
+    },
+    {
+      "start": 3535.84,
+      "end": 3537.27,
+      "text": "że nie zdeprymowały"
+    },
+    {
+      "start": 3537.27,
+      "end": 3538.27,
+      "text": "ich te kłopoty"
+    },
+    {
+      "start": 3538.27,
+      "end": 3540.58,
+      "text": "techniczne, nie zatrzymywali"
+    },
+    {
+      "start": 3540.58,
+      "end": 3542.22,
+      "text": "się, nie rozglądali,"
+    },
+    {
+      "start": 3542.22,
       "end": 3544.14,
-      "text": "No ale cóż, tak się teraz gra te nowoczesne rzeczy i nie chce tu robić za starego człowieka krzyczącego na chmurę, tym bardziej, że z kolei na plus zespołu trzeba oddać się to, że nie zdeprymowały ich te kłopoty techniczne, nie zatrzymywali się, nie rozglądali, nie szukali pomocy."
+      "text": "nie szukali pomocy."
     },
     {
       "start": 3544.14,
+      "end": 3545.34,
+      "text": "Tylko ci, którym"
+    },
+    {
+      "start": 3545.34,
+      "end": 3547.09,
+      "text": "wszystko działał oparli"
+    },
+    {
+      "start": 3547.09,
+      "end": 3548.76,
+      "text": "do przodu, a gitarzysta"
+    },
+    {
+      "start": 3548.76,
+      "end": 3550.28,
+      "text": "przy pomocy technika"
+    },
+    {
+      "start": 3550.28,
+      "end": 3551.59,
+      "text": "próbował uruchomić"
+    },
+    {
+      "start": 3551.59,
+      "end": 3553.37,
+      "text": "swój instrument i zresztą"
+    },
+    {
+      "start": 3553.37,
+      "end": 3554.6,
+      "text": "w pewnym momencie"
+    },
+    {
+      "start": 3554.6,
       "end": 3556.08,
-      "text": "Tylko ci, którym wszystko działał oparli do przodu, a gitarzysta przy pomocy technika próbował uruchomić swój instrument i zresztą w pewnym momencie mu się to udało."
+      "text": "mu się to udało."
     },
     {
       "start": 3556.54,
+      "end": 3557.51,
+      "text": "Podobno lada moment"
+    },
+    {
+      "start": 3557.51,
+      "end": 3559.1,
+      "text": "ukaże się debiutancki"
+    },
+    {
+      "start": 3559.1,
+      "end": 3560.46,
+      "text": "album Pale Ellison"
+    },
+    {
+      "start": 3560.46,
+      "end": 3562.06,
+      "text": "wydany przez szwedzką"
+    },
+    {
+      "start": 3562.06,
+      "end": 3563.56,
+      "text": "wytwórnię i kto wie,"
+    },
+    {
+      "start": 3563.56,
+      "end": 3564.64,
+      "text": "czy nie będzie z"
+    },
+    {
+      "start": 3564.64,
+      "end": 3566.69,
+      "text": "tego kariery na miarę,"
+    },
+    {
+      "start": 3566.69,
       "end": 3568.12,
-      "text": "Podobno lada moment ukaże się debiutancki album Pale Ellison wydany przez szwedzką wytwórnię i kto wie, czy nie będzie z tego kariery na miarę, chociażby Ginger."
+      "text": "chociażby Ginger."
     },
     {
-      "start": 3745.44,
-      "end": 3750.32,
-      "text": "Za nami prezentacja wszystkich zespołów z estońskiego konkursu."
+      "start": 3746.3,
+      "end": 3747.28,
+      "text": "Nami prezentacja"
     },
     {
-      "start": 3751.02,
+      "start": 3747.28,
+      "end": 3748.54,
+      "text": "wszystkich zespołów"
+    },
+    {
+      "start": 3748.54,
+      "end": 3750.3,
+      "text": "z estońskiego konkursu."
+    },
+    {
+      "start": 3751.1,
+      "end": 3751.59,
+      "text": "Przypominam, na"
+    },
+    {
+      "start": 3751.59,
+      "end": 3753.49,
+      "text": "Mystic Festival w czerwcu"
+    },
+    {
+      "start": 3753.49,
       "end": 3754.3,
-      "text": "Przypominam, na Mystic Festival w czerwcu przyjadą"
+      "text": "przyjadą"
     },
     {
       "start": 3754.3,
-      "end": 3758.26,
-      "text": "estończycy z Blood Feather i Łotysze z Sever."
+      "end": 3755.85,
+      "text": "Estończycy z Blood"
+    },
+    {
+      "start": 3755.85,
+      "end": 3757.43,
+      "text": "Feather i Łotysze z"
+    },
+    {
+      "start": 3757.43,
+      "end": 3758.28,
+      "text": "Sever."
     },
     {
       "start": 3758.8,
+      "end": 3759.61,
+      "text": "Ale sobota nie była"
+    },
+    {
+      "start": 3759.61,
+      "end": 3761.15,
+      "text": "jedynym dniem, podczas"
+    },
+    {
+      "start": 3761.15,
       "end": 3762.14,
-      "text": "Ale sobota nie była jedynym dniem, podczas którego można było"
+      "text": "którego można było"
     },
     {
       "start": 3762.14,
+      "end": 3763.74,
+      "text": "na tegorocznym Tallinn"
+    },
+    {
+      "start": 3763.74,
+      "end": 3765.1,
+      "text": "Music Week usłyszeć"
+    },
+    {
+      "start": 3765.1,
       "end": 3766.64,
-      "text": "na tegorocznym Tallinn Music Week usłyszeć ciężkie brzmienia."
+      "text": "ciężkie brzmienia."
     },
     {
       "start": 3766.84,
+      "end": 3768.04,
+      "text": "Prawdę mówiąc, mało"
+    },
+    {
+      "start": 3768.04,
+      "end": 3769.45,
+      "text": "jest showcase'owych"
+    },
+    {
+      "start": 3769.45,
       "end": 3770.4,
-      "text": "Prawdę mówiąc, mało jest showcase'owych festiwali,"
+      "text": "festiwali,"
     },
     {
       "start": 3770.4,
-      "end": 3774.8,
-      "text": "takich, które zainteresowane są teoretycznie wszystkimi gatunkami"
+      "end": 3772.37,
+      "text": "takich, które zainteresowane"
     },
     {
-      "start": 3774.8,
-      "end": 3780.76,
-      "text": "muzyki, gdzie tak silna byłaby reprezentacja ciężarów."
+      "start": 3772.37,
+      "end": 3773.44,
+      "text": "są teoretycznie"
+    },
+    {
+      "start": 3773.44,
+      "end": 3775.48,
+      "text": "wszystkimi gatunkami"
+    },
+    {
+      "start": 3775.48,
+      "end": 3776.16,
+      "text": "muzyki."
+    },
+    {
+      "start": 3776.3,
+      "end": 3778.25,
+      "text": "Gdzie tak silna byłaby"
+    },
+    {
+      "start": 3778.25,
+      "end": 3780.78,
+      "text": "reprezentacja ciężarów."
     },
     {
       "start": 3780.96,
-      "end": 3785.68,
-      "text": "Zwykle metal i okolice traktowane są po macoszemu,"
+      "end": 3782.81,
+      "text": "Zwykle metal i okolice"
+    },
+    {
+      "start": 3782.81,
+      "end": 3784.31,
+      "text": "traktowane są po"
+    },
+    {
+      "start": 3784.31,
+      "end": 3785.7,
+      "text": "macoszemu."
     },
     {
       "start": 3786.2,
+      "end": 3787.55,
+      "text": "A więc wyrazy szacunku"
+    },
+    {
+      "start": 3787.55,
       "end": 3789.18,
-      "text": "a więc wyrazy szacunku dla estończyków."
+      "text": "dla Estończyków."
     },
     {
       "start": 3789.32,
@@ -741,360 +2797,1769 @@
     },
     {
       "start": 3791.54,
+      "end": 3792.89,
+      "text": "W czwartkowy wieczór,"
+    },
+    {
+      "start": 3792.89,
       "end": 3795.2,
-      "text": "W czwartkowy wieczór, pierwszego dnia imprezy,"
+      "text": "pierwszego dnia imprezy,"
     },
     {
-      "start": 3795.28,
+      "start": 3795.2,
+      "end": 3796.43,
+      "text": "również pod egidą"
+    },
+    {
+      "start": 3796.43,
       "end": 3797.88,
-      "text": "również pod egidą Heavy Music Estonia"
+      "text": "Heavy Music Estonia,"
     },
     {
-      "start": 3798.6,
-      "end": 3803.02,
-      "text": "zaprezentowało się kilka bardzo ciekawych zespołów,"
+      "start": 3798.52,
+      "end": 3799.37,
+      "text": "zaprezentowało się"
+    },
+    {
+      "start": 3799.37,
+      "end": 3801.2,
+      "text": "kilka bardzo ciekawych"
+    },
+    {
+      "start": 3801.2,
+      "end": 3802.2,
+      "text": "zespołów."
     },
     {
       "start": 3803.12,
+      "end": 3803.26,
+      "text": "Między innymi"
+    },
+    {
+      "start": 3803.26,
+      "end": 3805.16,
+      "text": "industrialny Evestus,"
+    },
+    {
+      "start": 3805.22,
+      "end": 3806.99,
+      "text": "od którego zacząłem"
+    },
+    {
+      "start": 3806.99,
       "end": 3808.38,
-      "text": "między innymi industrialny Ewestus, od którego zacząłem dziś audycję."
+      "text": "dziś audycję."
     },
     {
       "start": 3808.5,
+      "end": 3809.6,
+      "text": "Jeżeli ktoś lubi"
+    },
+    {
+      "start": 3809.6,
+      "end": 3810.84,
+      "text": "klimaty w stylu"
+    },
+    {
+      "start": 3810.84,
       "end": 3812.88,
-      "text": "Jeżeli ktoś lubi klimaty w stylu starego Nine Inch Nails,"
+      "text": "starego Nine Inch Nails,"
     },
     {
-      "start": 3813,
-      "end": 3816.76,
-      "text": "czy ministry, również wizualnie, również w kontekście tego,"
+      "start": 3813.04,
+      "end": 3814.42,
+      "text": "czy ministry,"
     },
     {
-      "start": 3816.88,
+      "start": 3814.42,
+      "end": 3815.54,
+      "text": "również wizualnie,"
+    },
+    {
+      "start": 3815.62,
+      "end": 3816.44,
+      "text": "również w kontekście"
+    },
+    {
+      "start": 3816.44,
+      "end": 3817.39,
+      "text": "tego, co się na"
+    },
+    {
+      "start": 3817.39,
       "end": 3818.86,
-      "text": "co się na scenie wyprawia,"
+      "text": "scenie wyprawia,"
     },
     {
       "start": 3819.54,
+      "end": 3820.97,
+      "text": "no to powinien Evestusem"
+    },
+    {
+      "start": 3820.97,
       "end": 3822.96,
-      "text": "no to powinien Ewestusem się zainteresować."
+      "text": "się zainteresować."
     },
     {
       "start": 3822.96,
-      "end": 3826.78,
-      "text": "Ale grali tam też na przykład Surgeon."
+      "end": 3824.54,
+      "text": "Ale grali tam też"
     },
     {
-      "start": 3827.18,
-      "end": 3833.44,
-      "text": "To zespół bardzo sprawnie wykonujący techniczny, progresywny death metal."
+      "start": 3824.54,
+      "end": 3826.84,
+      "text": "na przykład Surgeon."
+    },
+    {
+      "start": 3827.06,
+      "end": 3829.39,
+      "text": "To zespół bardzo sprawnie"
+    },
+    {
+      "start": 3829.39,
+      "end": 3831.36,
+      "text": "wykonujący techniczny,"
+    },
+    {
+      "start": 3831.68,
+      "end": 3832.8,
+      "text": "progresywny death"
+    },
+    {
+      "start": 3832.8,
+      "end": 3833.4,
+      "text": "metal."
     },
     {
       "start": 3833.96,
-      "end": 3838.74,
-      "text": "Surgeon zadebiutowali w 2022 roku płytą,"
+      "end": 3836.02,
+      "text": "Surgeons zadebiutowali"
+    },
+    {
+      "start": 3836.02,
+      "end": 3838.76,
+      "text": "w 2022 roku płytą,"
     },
     {
       "start": 3839.3,
-      "end": 3844.62,
-      "text": "która od razu dostała nagrodę dla najlepszej metalowej płyty roku,"
+      "end": 3840.65,
+      "text": "która od razu dostała"
     },
     {
-      "start": 3844.84,
+      "start": 3840.65,
+      "end": 3842.74,
+      "text": "nagrodę dla najlepszej"
+    },
+    {
+      "start": 3842.74,
+      "end": 3843.94,
+      "text": "metalowej płyty"
+    },
+    {
+      "start": 3843.94,
+      "end": 3844.64,
+      "text": "roku,"
+    },
+    {
+      "start": 3844.76,
+      "end": 3846.53,
+      "text": "takiego ich niego"
+    },
+    {
+      "start": 3846.53,
+      "end": 3847.92,
+      "text": "Fryderyka,"
+    },
+    {
+      "start": 3848.08,
+      "end": 3849.43,
+      "text": "co jest o tyle fajne"
+    },
+    {
+      "start": 3849.43,
       "end": 3850.28,
-      "text": "takiego ich niego Fryderyka, co jest o tyle fajne i ciekawe,"
+      "text": "i ciekawe,"
     },
     {
-      "start": 3850.44,
+      "start": 3850.46,
+      "end": 3851.48,
+      "text": "że u nas na podobne"
+    },
+    {
+      "start": 3851.48,
       "end": 3852.38,
-      "text": "że u nas na podobne wyróżnienie"
+      "text": "wyróżnienie"
     },
     {
       "start": 3852.38,
-      "end": 3857.32,
-      "text": "debiutanci, nawet najlepsi raczej szans, nie mają."
+      "end": 3854.29,
+      "text": "debiutanci, nawet"
     },
     {
-      "start": 3858.06,
+      "start": 3854.29,
+      "end": 3855.94,
+      "text": "najlepsi raczej szans"
+    },
+    {
+      "start": 3855.94,
+      "end": 3857.36,
+      "text": "nie mają."
+    },
+    {
+      "start": 3858.04,
       "end": 3859.1,
       "text": "Później były koncerty,"
     },
     {
       "start": 3859.32,
-      "end": 3861.98,
-      "text": "między innymi u boku naszego Decapitated,"
+      "end": 3860.2,
+      "text": "między innymi u boku"
+    },
+    {
+      "start": 3860.2,
+      "end": 3862,
+      "text": "naszego Decapitated,"
     },
     {
       "start": 3862.22,
+      "end": 3863.33,
+      "text": "a obecnie Surgeon"
+    },
+    {
+      "start": 3863.33,
+      "end": 3865.17,
+      "text": "pracuje nad kolejną"
+    },
+    {
+      "start": 3865.17,
       "end": 3866.06,
-      "text": "a obecnie Surgeon pracuje nad kolejną płytą,"
+      "text": "płytą,"
     },
     {
-      "start": 3866.18,
+      "start": 3866.16,
+      "end": 3866.3,
+      "text": "która,"
+    },
+    {
+      "start": 3866.3,
+      "end": 3867.18,
+      "text": "ma być gotowa"
+    },
+    {
+      "start": 3867.18,
       "end": 3868.72,
-      "text": "która ma być gotowa jeszcze w tym roku."
+      "text": "jeszcze w tym roku."
     },
     {
-      "start": 3895.52,
-      "end": 3895.84,
-      "text": "Muzyka"
+      "start": 4077.69,
+      "end": 4079.13,
+      "text": "Zespółem jest fińskie"
     },
     {
-      "start": 4075.78,
-      "end": 4096.68,
-      "text": "Ciekawym zespołem jest fińskie Numento, w swoim kraju już dość popularne. Niby mamy do czynienia z dość powszechnym w Finlandii melodyjnym death metalem, o lekko folkowym posmaku z jednej strony i progresywnym zacięciu z drugiej."
+      "start": 4079.13,
+      "end": 4080.44,
+      "text": "Numento, w swoim"
     },
     {
-      "start": 4096.68,
-      "end": 4114.12,
-      "text": "A jednak zespół wyróżnia się z tłumu. Po pierwsze dlatego, że cały skład świetnie gra i koncert szczególnie to dowodzi, a po drugie dlatego, że dobrze mają wymyślone i jeszcze lepiej wykonane te numery."
+      "start": 4080.44,
+      "end": 4081.73,
+      "text": "kraju już dość"
     },
     {
-      "start": 4115.12,
-      "end": 4134.78,
-      "text": "Wreszcie wokalistka o imieniu Katri nie tylko potrafi śpiewać, jeszcze fajniej growluje, ale do tego panuje i nad sceną i nad publicznością, a w dodatku, i to już jest kropka nad i, wspomniana Katri sięga też czasem po instrument,"
+      "start": 4081.73,
+      "end": 4082.81,
+      "text": "popularne."
     },
     {
-      "start": 4134.78,
-      "end": 4149.96,
-      "text": "Co zwie się kantele i jest jednym z najstarszych europejskich instrumentów. Jego powstanie, czy właściwie mit o jego powstaniu opisuje epopeja Kalevala."
+      "start": 4083.55,
+      "end": 4085.31,
+      "text": "Niby mamy do czynienia"
     },
     {
-      "start": 4150.5,
+      "start": 4085.31,
+      "end": 4087.59,
+      "text": "z dość powszechnym"
+    },
+    {
+      "start": 4087.59,
+      "end": 4089.61,
+      "text": "w Finlandii melodyjnym"
+    },
+    {
+      "start": 4089.61,
+      "end": 4090.57,
+      "text": "death metalem"
+    },
+    {
+      "start": 4090.57,
+      "end": 4091.86,
+      "text": "o lekko folkowym"
+    },
+    {
+      "start": 4091.86,
+      "end": 4093.17,
+      "text": "posmaku z jednej"
+    },
+    {
+      "start": 4093.17,
+      "end": 4094.91,
+      "text": "strony i progresywnym"
+    },
+    {
+      "start": 4094.91,
+      "end": 4096.69,
+      "text": "zacięciu z drugiej,"
+    },
+    {
+      "start": 4097.29,
+      "end": 4098.9,
+      "text": "a jednak zespół wyróżnia"
+    },
+    {
+      "start": 4098.9,
+      "end": 4100.25,
+      "text": "się z tłumu."
+    },
+    {
+      "start": 4100.91,
+      "end": 4102.09,
+      "text": "Po pierwsze dlatego,"
+    },
+    {
+      "start": 4102.09,
+      "end": 4103.89,
+      "text": "że cały skład świetnie"
+    },
+    {
+      "start": 4103.89,
+      "end": 4104.95,
+      "text": "gra i koncert"
+    },
+    {
+      "start": 4104.95,
+      "end": 4106.97,
+      "text": "szczególnie to dowodzi."
+    },
+    {
+      "start": 4106.97,
+      "end": 4108.72,
+      "text": "A po drugie dlatego,"
+    },
+    {
+      "start": 4108.72,
+      "end": 4110.78,
+      "text": "że dobrze mają wymyślone"
+    },
+    {
+      "start": 4110.78,
+      "end": 4112.12,
+      "text": "i jeszcze lepiej"
+    },
+    {
+      "start": 4112.12,
+      "end": 4114.13,
+      "text": "wykonane te numery."
+    },
+    {
+      "start": 4115.13,
+      "end": 4116.17,
+      "text": "Wreszcie wokalistka"
+    },
+    {
+      "start": 4116.17,
+      "end": 4118.01,
+      "text": "o imieniu Katri nie"
+    },
+    {
+      "start": 4118.01,
+      "end": 4120.7,
+      "text": "tylko potrafi śpiewać,"
+    },
+    {
+      "start": 4120.7,
+      "end": 4122.25,
+      "text": "jeszcze fajniej"
+    },
+    {
+      "start": 4122.25,
+      "end": 4123.33,
+      "text": "growluje,"
+    },
+    {
+      "start": 4123.93,
+      "end": 4124.83,
+      "text": "ale do tego panuje"
+    },
+    {
+      "start": 4124.83,
+      "end": 4126.21,
+      "text": "i nad sceną i nad"
+    },
+    {
+      "start": 4126.21,
+      "end": 4127.77,
+      "text": "publicznością."
+    },
+    {
+      "start": 4128.53,
+      "end": 4129.04,
+      "text": "A w dodatku, i to"
+    },
+    {
+      "start": 4129.04,
+      "end": 4130.54,
+      "text": "już jest kropka nad"
+    },
+    {
+      "start": 4130.54,
+      "end": 4132.14,
+      "text": "i, wspomniana Katri"
+    },
+    {
+      "start": 4132.14,
+      "end": 4133.65,
+      "text": "sięga też czasem po"
+    },
+    {
+      "start": 4133.65,
+      "end": 4134.91,
+      "text": "instrument,"
+    },
+    {
+      "start": 4134.91,
+      "end": 4136.51,
+      "text": "co zwiesie kantele"
+    },
+    {
+      "start": 4136.51,
+      "end": 4138.95,
+      "text": "i jest jednym z najstarszych"
+    },
+    {
+      "start": 4138.95,
+      "end": 4140.48,
+      "text": "europejskich"
+    },
+    {
+      "start": 4140.48,
+      "end": 4141.65,
+      "text": "instrumentów."
+    },
+    {
+      "start": 4142.07,
+      "end": 4143.45,
+      "text": "Jego powstanie, czy"
+    },
+    {
+      "start": 4143.45,
+      "end": 4144.75,
+      "text": "właściwie mit o"
+    },
+    {
+      "start": 4144.75,
+      "end": 4147.21,
+      "text": "jego powstaniu opisuje"
+    },
+    {
+      "start": 4147.21,
+      "end": 4149.97,
+      "text": "epopeja Kalevala."
+    },
+    {
+      "start": 4150.49,
+      "end": 4151.34,
+      "text": "Kantele to jest"
+    },
+    {
+      "start": 4151.34,
+      "end": 4153.11,
+      "text": "instrument fiński,"
+    },
+    {
+      "start": 4153.11,
+      "end": 4155,
+      "text": "choć estończycy się"
+    },
+    {
+      "start": 4155,
+      "end": 4157.03,
+      "text": "do niego przyznają,"
+    },
+    {
+      "start": 4157.07,
+      "end": 4157.98,
+      "text": "no ale przecież nie"
+    },
+    {
+      "start": 4157.98,
       "end": 4159.08,
-      "text": "Kantele to jest instrument fiński, choć estończycy się do niego przyznają, no ale przecież nie ma tu żadnego błędu,"
+      "text": "ma tu żadnego błędu,"
     },
     {
       "start": 4159.08,
-      "end": 4176.24,
-      "text": "Bo te dzisiejsze granice państw w czasie, kiedy na kantele pierwsi minstrele, ciekawe jak się nazywali minstrele w tej starożytnej przed Finlandii i przed Estonii grali, granic jeszcze nie było."
+      "end": 4160.55,
+      "text": "bo te dzisiejsze"
     },
     {
-      "start": 4176.24,
-      "end": 4194.08,
-      "text": "Tak czy owak zespół metalowy z takim instrumentem w składzie dobrze wygląda i w tych rzadkich chwilach, kiedy słychać co się wydobywa spod palców Katri również ciekawie brzmi."
+      "start": 4160.55,
+      "end": 4162.09,
+      "text": "granice państw w"
     },
     {
-      "start": 4668.9,
-      "end": 4680.52,
-      "text": "Słuchamy fińskiego Numento z ich ostatniego póki co albumu The Antimatter Fantasy, wydanego w 2024 roku."
+      "start": 4162.09,
+      "end": 4162.73,
+      "text": "czasie,"
     },
     {
-      "start": 4680.86,
-      "end": 4692.88,
-      "text": "Zespół chwali się, że dzielił już scenę m.in. z Gojirą, Opet, Ginger i Spirit Box i uważam, że to dla nich najlepsze towarzystwo."
+      "start": 4162.93,
+      "end": 4164.55,
+      "text": "kiedy na kantele"
     },
     {
-      "start": 4693.64,
-      "end": 4700.92,
-      "text": "Jeszcze jakby Katri mniej śpiewała, a więcej krzyczała, no to pewnie zostałbym fanem."
+      "start": 4164.55,
+      "end": 4166.97,
+      "text": "pierwsi minstrele,"
     },
     {
-      "start": 5042.95,
-      "end": 5065.27,
-      "text": "A skoro już o śpiewaniu mowa, tego samego wieczoru zaprezentował się na scenie Antsud Metal Project, czyli wspólne dzieło zespołu Antsud, znanego i cenionego na estońskiej scenie folkowej oraz producenta Emanuela Hermano Celepisa."
+      "start": 4166.97,
+      "end": 4168.56,
+      "text": "ciekawe jak się nazwali"
     },
     {
-      "start": 5065.27,
-      "end": 5085.25,
-      "text": "Specjalisty od znacznie cięższych brzmień. Myślicie sobie pewnie wyszedł z tego folkmetal. I tak, tak jest w istocie, choć od razu muszę podkreślić, że mało słyszałem równie przekonujących muzycznie projektów folkmetalowych."
+      "start": 4168.56,
+      "end": 4170.05,
+      "text": "minstrele w tej"
     },
     {
-      "start": 5085.25,
-      "end": 5098.25,
-      "text": "Być może dlatego, że zwykle odbywa się to tak, że metalowcy przy okazji gdzieś tam trochę interesują się tym folkiem i wplatają go w swoją muzykę."
+      "start": 4170.05,
+      "end": 4171.36,
+      "text": "starożytnej przed"
     },
     {
-      "start": 5098.25,
-      "end": 5117.25,
-      "text": "No a tu mamy muzyków jednak bardzo kompetentnych w zakresie muzyki źródeł, muzyki tradycyjnej, którzy swoje zainteresowania przy pomocy pana Hermano odpowiednio opancerzyli i dociążyli."
+      "start": 4171.36,
+      "end": 4172.31,
+      "text": "Finlandii i przed"
     },
     {
-      "start": 5307.52,
+      "start": 4172.31,
+      "end": 4172.73,
+      "text": "Estonii,"
+    },
+    {
+      "start": 4173.23,
+      "end": 4174.5,
+      "text": "grali, granic"
+    },
+    {
+      "start": 4174.5,
+      "end": 4176.23,
+      "text": "jeszcze nie było."
+    },
+    {
+      "start": 4177.01,
+      "end": 4178.69,
+      "text": "Tak czy owak zespół"
+    },
+    {
+      "start": 4178.69,
+      "end": 4180.43,
+      "text": "metalowy z takim"
+    },
+    {
+      "start": 4180.43,
+      "end": 4182.09,
+      "text": "instrumentem w składzie"
+    },
+    {
+      "start": 4182.09,
+      "end": 4183.19,
+      "text": "dobrze wygląda"
+    },
+    {
+      "start": 4183.19,
+      "end": 4184.75,
+      "text": "i w tych rzadkich"
+    },
+    {
+      "start": 4184.75,
+      "end": 4187.45,
+      "text": "chwilach, kiedy słychać,"
+    },
+    {
+      "start": 4187.45,
+      "end": 4189.73,
+      "text": "co się wydobywa spod"
+    },
+    {
+      "start": 4189.73,
+      "end": 4191.67,
+      "text": "palców Katri,"
+    },
+    {
+      "start": 4192.31,
+      "end": 4194.07,
+      "text": "również ciekawie brzmi."
+    },
+    {
+      "start": 4670.11,
+      "end": 4671.52,
+      "text": "Słuchamy fińskiego"
+    },
+    {
+      "start": 4671.52,
+      "end": 4673.16,
+      "text": "Numento z ich ostatniego"
+    },
+    {
+      "start": 4673.16,
+      "end": 4674.61,
+      "text": "póki co albumu The"
+    },
+    {
+      "start": 4674.61,
+      "end": 4676.96,
+      "text": "Antimatter Fantasy,"
+    },
+    {
+      "start": 4676.96,
+      "end": 4679.99,
+      "text": "wydanego w 2024"
+    },
+    {
+      "start": 4679.99,
+      "end": 4680.53,
+      "text": "roku."
+    },
+    {
+      "start": 4681.29,
+      "end": 4682.23,
+      "text": "Zespół chwali się,"
+    },
+    {
+      "start": 4682.23,
+      "end": 4683.99,
+      "text": "że dzielił już scenę"
+    },
+    {
+      "start": 4683.99,
+      "end": 4686.35,
+      "text": "m.in. z Gojirą, Opet,"
+    },
+    {
+      "start": 4686.35,
+      "end": 4688.11,
+      "text": "Ginger i Spirit Box"
+    },
+    {
+      "start": 4688.11,
+      "end": 4690.3,
+      "text": "i uważam, że to dla"
+    },
+    {
+      "start": 4690.3,
+      "end": 4692.87,
+      "text": "nich najlepsze towarzystwo."
+    },
+    {
+      "start": 4692.87,
+      "end": 4694.63,
+      "text": "Jeszcze jakby Katri"
+    },
+    {
+      "start": 4694.63,
+      "end": 4696.18,
+      "text": "mniej śpiewała,"
+    },
+    {
+      "start": 4696.18,
+      "end": 4697.95,
+      "text": "więcej krzyczała,"
+    },
+    {
+      "start": 4697.95,
+      "end": 4699.94,
+      "text": "no to pewnie zostałbym"
+    },
+    {
+      "start": 4699.94,
+      "end": 4700.91,
+      "text": "fanem."
+    },
+    {
+      "start": 4700.91,
+      "end": 4701.51,
+      "text": "Muzyka"
+    },
+    {
+      "start": 5044.76,
+      "end": 5046.82,
+      "text": "Przy ośpiewaniu mowa"
+    },
+    {
+      "start": 5046.82,
+      "end": 5048.22,
+      "text": "tego samego wieczoru"
+    },
+    {
+      "start": 5048.22,
+      "end": 5049.24,
+      "text": "zaprezentował się"
+    },
+    {
+      "start": 5049.24,
+      "end": 5051.54,
+      "text": "na scenie Antsud"
+    },
+    {
+      "start": 5051.54,
+      "end": 5053.24,
+      "text": "Metal Project,"
+    },
+    {
+      "start": 5053.46,
+      "end": 5054.6,
+      "text": "czyli wspólne dzieło"
+    },
+    {
+      "start": 5054.6,
+      "end": 5056.59,
+      "text": "zespołu Antsud, znanego"
+    },
+    {
+      "start": 5056.59,
+      "end": 5058.57,
+      "text": "i cenionego na estońskiej"
+    },
+    {
+      "start": 5058.57,
+      "end": 5059.86,
+      "text": "scenie folkowej"
+    },
+    {
+      "start": 5059.86,
+      "end": 5062.87,
+      "text": "oraz producenta Emanuela"
+    },
+    {
+      "start": 5062.87,
+      "end": 5065.26,
+      "text": "Hermano Celepisa,"
+    },
+    {
+      "start": 5065.26,
+      "end": 5067.29,
+      "text": "specjalisty od znacznie"
+    },
+    {
+      "start": 5067.29,
+      "end": 5069.2,
+      "text": "cięższych brzmień."
+    },
+    {
+      "start": 5069.9,
+      "end": 5072.19,
+      "text": "Myślicie sobie pewnie"
+    },
+    {
+      "start": 5072.19,
+      "end": 5074.1,
+      "text": "wyszedł z tego folk"
+    },
+    {
+      "start": 5074.1,
+      "end": 5075.08,
+      "text": "metal."
+    },
+    {
+      "start": 5075.72,
+      "end": 5076.37,
+      "text": "I tak, tak jest w"
+    },
+    {
+      "start": 5076.37,
+      "end": 5078.11,
+      "text": "istocie, choć od razu"
+    },
+    {
+      "start": 5078.11,
+      "end": 5079.78,
+      "text": "muszę podkreślić,"
+    },
+    {
+      "start": 5079.78,
+      "end": 5081.83,
+      "text": "że mało słyszałem"
+    },
+    {
+      "start": 5081.83,
+      "end": 5083.12,
+      "text": "równie przekonujących"
+    },
+    {
+      "start": 5083.12,
+      "end": 5084.28,
+      "text": "muzycznie projektów"
+    },
+    {
+      "start": 5084.28,
+      "end": 5085.24,
+      "text": "folk metalowych."
+    },
+    {
+      "start": 5085.92,
+      "end": 5086.81,
+      "text": "Być może dlatego,"
+    },
+    {
+      "start": 5086.81,
+      "end": 5088.19,
+      "text": "że zwykle odbywa"
+    },
+    {
+      "start": 5088.19,
+      "end": 5089.37,
+      "text": "się to tak, że"
+    },
+    {
+      "start": 5089.37,
+      "end": 5091.22,
+      "text": "metalowcy przy okazji"
+    },
+    {
+      "start": 5091.22,
+      "end": 5092.7,
+      "text": "gdzieś tam trochę"
+    },
+    {
+      "start": 5092.7,
+      "end": 5094.36,
+      "text": "interesują się tym"
+    },
+    {
+      "start": 5094.36,
+      "end": 5095.14,
+      "text": "folkiem"
+    },
+    {
+      "start": 5095.14,
+      "end": 5096.85,
+      "text": "i wplatają go w"
+    },
+    {
+      "start": 5096.85,
+      "end": 5098.9,
+      "text": "swoją muzykę."
+    },
+    {
+      "start": 5099.32,
+      "end": 5100.88,
+      "text": "No a tu mamy muzyków"
+    },
+    {
+      "start": 5100.88,
+      "end": 5102.85,
+      "text": "jednak bardzo kompetentnych"
+    },
+    {
+      "start": 5102.85,
+      "end": 5105.03,
+      "text": "w zakresie muzyki źródeł,"
+    },
+    {
+      "start": 5105.03,
+      "end": 5107.02,
+      "text": "muzyki tradycyjnej,"
+    },
+    {
+      "start": 5107.58,
+      "end": 5110.52,
+      "text": "którzy swoje zainteresowania"
+    },
+    {
+      "start": 5110.52,
+      "end": 5112.58,
+      "text": "przy pomocy pana"
+    },
+    {
+      "start": 5112.58,
+      "end": 5114.82,
+      "text": "Hermano odpowiednio"
+    },
+    {
+      "start": 5114.82,
+      "end": 5118.18,
+      "text": "opancerzyli i dociążyli."
+    },
+    {
+      "start": 5308.7,
+      "end": 5309.7,
+      "text": "Na scenie Ansud"
+    },
+    {
+      "start": 5309.7,
+      "end": 5311.66,
+      "text": "Metal Project to zespół"
+    },
+    {
+      "start": 5311.66,
+      "end": 5313.8,
+      "text": "w pełnym składzie,"
+    },
+    {
+      "start": 5313.8,
+      "end": 5316.22,
+      "text": "na froncie dwie wokalistki"
+    },
+    {
+      "start": 5316.22,
+      "end": 5318.58,
+      "text": "znakomicie śpiewające,"
+    },
+    {
+      "start": 5318.58,
+      "end": 5320.04,
+      "text": "no i co ważne ich"
+    },
+    {
+      "start": 5320.04,
+      "end": 5322.15,
+      "text": "pomysły wychodzą poza"
+    },
+    {
+      "start": 5322.15,
+      "end": 5324.44,
+      "text": "zgraną folkmetalową"
+    },
+    {
+      "start": 5324.44,
+      "end": 5326.1,
+      "text": "formułę, co jednak"
+    },
+    {
+      "start": 5326.1,
+      "end": 5327.71,
+      "text": "najważniejsze jest"
+    },
+    {
+      "start": 5327.71,
       "end": 5329,
-      "text": "Na scenie Ansud Metal Project to zespół w pełnym składzie, na froncie dwie wokalistki znakomicie śpiewające, no i co ważne ich pomysły wychodzą poza zgraną folkmetalową formułę, co jednak najważniejsze jest w tym jakość."
+      "text": "w tym jakość."
     },
     {
       "start": 5329,
+      "end": 5330.38,
+      "text": "To nie są amatorzy,"
+    },
+    {
+      "start": 5330.38,
+      "end": 5332.11,
+      "text": "to bardzo kompetentni,"
+    },
+    {
+      "start": 5332.11,
+      "end": 5333.65,
+      "text": "świadomi muzycy."
+    },
+    {
+      "start": 5333.65,
+      "end": 5336.43,
+      "text": "Lubię tak być zaskakiwany,"
+    },
+    {
+      "start": 5336.43,
+      "end": 5337.89,
+      "text": "bo w życiu nie"
+    },
+    {
+      "start": 5337.89,
+      "end": 5339.89,
+      "text": "przypuszczałbym, że"
+    },
+    {
+      "start": 5339.89,
+      "end": 5341.76,
+      "text": "to może być muzyka"
+    },
+    {
+      "start": 5341.76,
+      "end": 5343.06,
+      "text": "dla mnie, ale"
+    },
+    {
+      "start": 5343.06,
+      "end": 5344.76,
+      "text": "jednak nie mogłem"
+    },
+    {
+      "start": 5344.76,
       "end": 5346.5,
-      "text": "To nie są amatorzy, to bardzo kompetentni, świadomi muzycy. Lubię tak być zaskakiwany, bo w życiu nie przypuszczałbym, że to może być muzyka dla mnie, ale jednak nie mogłem oderwać oczu."
+      "text": "oderwać oczu."
     },
     {
       "start": 5347.3,
-      "end": 5350.7,
-      "text": "Właśnie mówi się, że oderwać uszu."
+      "end": 5348.59,
+      "text": "I właśnie mówi się,"
     },
     {
-      "start": 5350.7,
-      "end": 5352.96,
-      "text": "Muzyka"
+      "start": 5348.59,
+      "end": 5351.36,
+      "text": "że oderwać uszu..."
     },
     {
-      "start": 5579.21,
-      "end": 5584.91,
-      "text": "Było już o czwartku, było o sobocie, to teraz wspomnienie z piątku."
+      "start": 5580.67,
+      "end": 5581.3,
+      "text": "W przypadku było o"
     },
     {
-      "start": 5585.43,
+      "start": 5581.3,
+      "end": 5582.49,
+      "text": "sobocie, to teraz"
+    },
+    {
+      "start": 5582.49,
+      "end": 5584.89,
+      "text": "wspomnienie z piątku."
+    },
+    {
+      "start": 5584.89,
+      "end": 5586.27,
+      "text": "Piątkowy wieczór na"
+    },
+    {
+      "start": 5586.27,
+      "end": 5587.56,
+      "text": "Tallinn Music Week"
+    },
+    {
+      "start": 5587.56,
+      "end": 5589,
+      "text": "spędziłem w klubie,"
+    },
+    {
+      "start": 5589,
+      "end": 5590.14,
+      "text": "którego program"
+    },
+    {
+      "start": 5590.14,
+      "end": 5591.5,
+      "text": "tego dnia wymyślony"
+    },
+    {
+      "start": 5591.5,
+      "end": 5592.79,
+      "text": "został i wcielony w"
+    },
+    {
+      "start": 5592.79,
+      "end": 5594.1,
+      "text": "życie przez ludzi z"
+    },
+    {
+      "start": 5594.1,
+      "end": 5595.54,
+      "text": "fińskiego festiwalu"
+    },
+    {
+      "start": 5595.54,
       "end": 5596.49,
-      "text": "Piątkowy wieczór na Tallinn Music Week spędziłem w klubie, którego program tego dnia wymyślony został i wcielony w życie przez ludzi z fińskiego festiwalu Blow Up."
+      "text": "Blow Up."
     },
     {
-      "start": 5597.19,
-      "end": 5600.17,
-      "text": "I muszę przyznać, że zrobili to dobrze."
+      "start": 5596.49,
+      "end": 5598.28,
+      "text": "I muszę przyznać,"
     },
     {
-      "start": 5600.63,
+      "start": 5598.28,
+      "end": 5599.51,
+      "text": "że zrobili to"
+    },
+    {
+      "start": 5599.51,
+      "end": 5601.55,
+      "text": "dobrze. Dominował"
+    },
+    {
+      "start": 5601.55,
+      "end": 5603.06,
+      "text": "metal, raczej"
+    },
+    {
+      "start": 5603.06,
+      "end": 5605.38,
+      "text": "alternatywny. Punk,"
+    },
+    {
+      "start": 5605.38,
+      "end": 5607.08,
+      "text": "post-punk był też"
+    },
+    {
+      "start": 5607.08,
+      "end": 5610.04,
+      "text": "grind, było mroczno-jazzowe"
+    },
+    {
+      "start": 5610.04,
+      "end": 5612.29,
+      "text": "dziwactwo, same fajne"
+    },
+    {
+      "start": 5612.29,
       "end": 5613.49,
-      "text": "Dominował metal, raczej alternatywny, punk, post-punk, był też grind, było mroczno-jazzowe dziwactwo, same fajne rzeczy."
+      "text": "rzeczy."
     },
     {
-      "start": 5614.19,
-      "end": 5621.41,
-      "text": "A kiedy wchodziłem do klubu, na dzień dobry dostałem cios w nos od fińskiego zespołu Sunniva."
+      "start": 5613.49,
+      "end": 5615.11,
+      "text": "A kiedy wchodziłem"
     },
     {
-      "start": 5621.71,
-      "end": 5636.57,
-      "text": "Świetne, potężne brzmienie, a w piosenkach ołtarzyk budowany Neurosis, choć zarazem słychać było, że Sunniva to zespół raczej z północy Europy niż z Ameryki."
+      "start": 5615.11,
+      "end": 5616.54,
+      "text": "do klubu, na dzień"
     },
     {
-      "start": 5637.17,
-      "end": 5648.05,
-      "text": "Zagrali koncert tak dobry, że kiedy tylko skończyli, potruchtałem na stoisko z merchem, by kupić ich ubiegłoroczną płytę Hypostasis."
+      "start": 5616.54,
+      "end": 5618.26,
+      "text": "dobry dostałem cios"
     },
     {
-      "start": 5648.05,
-      "end": 5651.75,
-      "text": "I jej fragment za chwilę Wam zaprezentuję."
+      "start": 5618.26,
+      "end": 5619.61,
+      "text": "w nos od fińskiego"
     },
     {
-      "start": 5651.75,
-      "end": 5653.31,
-      "text": "Muzyka"
+      "start": 5619.61,
+      "end": 5622.18,
+      "text": "zespołu Sunniva. Świetne,"
     },
     {
-      "start": 6097.41,
-      "end": 6104.49,
-      "text": "Przypominam, zespół nazywa się Sunniva i warto tę nazwę zapamiętać."
+      "start": 5622.18,
+      "end": 5623.71,
+      "text": "potężne brzmienie,"
     },
     {
-      "start": 6104.49,
+      "start": 5623.71,
+      "end": 5625.42,
+      "text": "a w piosenkach ołtarzyk"
+    },
+    {
+      "start": 5625.42,
+      "end": 5627.13,
+      "text": "budowany New Roses,"
+    },
+    {
+      "start": 5627.13,
+      "end": 5629.35,
+      "text": "choć zarazem słychać"
+    },
+    {
+      "start": 5629.35,
+      "end": 5631.46,
+      "text": "było, że Sunniva to"
+    },
+    {
+      "start": 5631.46,
+      "end": 5633.92,
+      "text": "zespół raczej z północy"
+    },
+    {
+      "start": 5633.92,
+      "end": 5636.55,
+      "text": "Europy niż z Ameryki."
+    },
+    {
+      "start": 5637.25,
+      "end": 5638.87,
+      "text": "Zagrali koncert tak"
+    },
+    {
+      "start": 5638.87,
+      "end": 5640.12,
+      "text": "dobry, że kiedy"
+    },
+    {
+      "start": 5640.12,
+      "end": 5641.59,
+      "text": "tylko skończyli,"
+    },
+    {
+      "start": 5641.59,
+      "end": 5643.52,
+      "text": "potruchtałem na stoisko"
+    },
+    {
+      "start": 5643.52,
+      "end": 5645.08,
+      "text": "z merchem, by kupić"
+    },
+    {
+      "start": 5645.08,
+      "end": 5646.55,
+      "text": "ich ubiegłoroczną"
+    },
+    {
+      "start": 5646.55,
+      "end": 5648,
+      "text": "płytę Hypostasis i"
+    },
+    {
+      "start": 5648,
+      "end": 5649.21,
+      "text": "jej fragment za"
+    },
+    {
+      "start": 5649.21,
+      "end": 5651.73,
+      "text": "chwilę wam zaprezentuję."
+    },
+    {
+      "start": 6098.33,
+      "end": 6099.93,
+      "text": "Przypominam, zespół"
+    },
+    {
+      "start": 6099.93,
+      "end": 6101.35,
+      "text": "nazywa się Sunniva"
+    },
+    {
+      "start": 6101.35,
+      "end": 6102.89,
+      "text": "i warto tę nazwę"
+    },
+    {
+      "start": 6102.89,
+      "end": 6104.47,
+      "text": "zapamiętać."
+    },
+    {
+      "start": 6105.27,
+      "end": 6105.77,
+      "text": "Innym koncertem,"
+    },
+    {
+      "start": 6105.77,
+      "end": 6106.65,
+      "text": "który zrobił na"
+    },
+    {
+      "start": 6106.65,
+      "end": 6108.47,
+      "text": "mnie wrażenie podczas"
+    },
+    {
+      "start": 6108.47,
+      "end": 6110.39,
+      "text": "wieczoru przygotowanego"
+    },
+    {
+      "start": 6110.39,
+      "end": 6111.64,
+      "text": "przez festiwal Blow"
+    },
+    {
+      "start": 6111.64,
+      "end": 6111.85,
+      "text": "Up"
+    },
+    {
+      "start": 6111.85,
+      "end": 6113.72,
+      "text": "był popis lokalnych"
+    },
+    {
+      "start": 6113.72,
+      "end": 6115.61,
+      "text": "gwiazd Grind Cora,"
+    },
+    {
+      "start": 6115.61,
       "end": 6117.81,
-      "text": "Innym koncertem, który zrobił na mnie wrażenie podczas wieczoru przygotowanego przez festiwal Blow Up był popis lokalnych gwiazd Grind Cora, grupy Sosha Zailum."
+      "text": "grupy Sosha Zailum."
     },
     {
       "start": 6118.41,
-      "end": 6125.49,
-      "text": "Niewielka salka wypełniona po brzegi, zbyt głośno ustawiony sprzęt i taki oto repertuar."
+      "end": 6120.21,
+      "text": "Niewielka salka wypełniona"
     },
     {
-      "start": 6127.41,
-      "end": 6127.61,
-      "text": "Dziękuje za oglądanie!"
+      "start": 6120.21,
+      "end": 6122.21,
+      "text": "po brzegi, zbyt głośno"
     },
     {
-      "start": 6263.49,
-      "end": 6278.45,
-      "text": "Piosenka, która właśnie się przetoczyła przez wasz układ nerwowy pochodzi z płyty Crossroads, jedynego jak dotąd albumu estońskiej grupy wydanego w 2018 roku."
+      "start": 6122.21,
+      "end": 6123.89,
+      "text": "ustawiony sprzęt i"
     },
     {
-      "start": 6278.45,
-      "end": 6299.91,
-      "text": "Jak się później dowiedziałem, Sos Asylum grają już od 2011 i obecnie pracują nad drugą płytą. Nie mogę się doczekać, a to doświadczenie wyraźnie słychać i też widać było po tym, jak zespół zachowuje się na scenie."
+      "start": 6123.89,
+      "end": 6126.07,
+      "text": "taki oto repertuar."
     },
     {
-      "start": 6428.73,
-      "end": 6442.37,
-      "text": "Koniec audycji. Pozwolę sobie zagospodarować gruzem, który dostarczył mi na płytach mój młody estoński przyjaciel Martin, gitarzysta grup Humanity i Nihilisty Crypt."
+      "start": 6264.32,
+      "end": 6265.42,
+      "text": "Piosenka, która"
     },
     {
-      "start": 6443.01,
-      "end": 6453.35,
-      "text": "Nie widziałem ich tym razem na koncertach. Widziałem oba zespoły rok wcześniej, oba mi się podobały, ale skoro mam te płyty pod ręką, to zrobię z nich pożytek."
+      "start": 6265.42,
+      "end": 6266.89,
+      "text": "właśnie się przetoczyła"
     },
     {
-      "start": 6453.99,
-      "end": 6479.99,
-      "text": "Humanity to taki trochę odpowiednik decapitated sprzed ćwierćwiecza. Młodzi doskonali technicznie gorące głowy. Póki co mają na koncie tylko jeden album, Out of Structure z 2024 roku, ale jak się debiutuje takim materiałem w wieku nastu lat, to można śmiało zakładać, że dalej będzie tylko lepiej."
+      "start": 6266.89,
+      "end": 6267.86,
+      "text": "przez wasz układ"
     },
     {
-      "start": 6480.01,
-      "end": 6497.01,
-      "text": "Chociaż jak się dowiedziałem, zespół zakłada niebawem chwilową przerwę w działalności, bo o muzyków Humanity upomni się estońska armia. A tam nie ma przebacz, wszyscy młodzi mężczyźni muszą swoje odsłużyć."
+      "start": 6267.86,
+      "end": 6269.2,
+      "text": "nerwowy pochodzi z"
     },
     {
-      "start": 6703.22,
+      "start": 6269.2,
+      "end": 6270.74,
+      "text": "płyty Crossroads,"
+    },
+    {
+      "start": 6270.74,
+      "end": 6272.65,
+      "text": "jedynego jak dotąd"
+    },
+    {
+      "start": 6272.65,
+      "end": 6274.5,
+      "text": "albumu estońskiej"
+    },
+    {
+      "start": 6274.5,
+      "end": 6276.09,
+      "text": "grupy wydanego w"
+    },
+    {
+      "start": 6276.09,
+      "end": 6278.44,
+      "text": "2018 roku."
+    },
+    {
+      "start": 6278.44,
+      "end": 6281.62,
+      "text": "Jak się później dowiedziałem,"
+    },
+    {
+      "start": 6281.62,
+      "end": 6283.54,
+      "text": "Social Asylum grają"
+    },
+    {
+      "start": 6283.54,
+      "end": 6286.42,
+      "text": "już od 2011 i obecnie"
+    },
+    {
+      "start": 6286.42,
+      "end": 6288.14,
+      "text": "pracują nad drugą"
+    },
+    {
+      "start": 6288.14,
+      "end": 6290.15,
+      "text": "płytą. Nie mogę się"
+    },
+    {
+      "start": 6290.15,
+      "end": 6291.4,
+      "text": "doczekać, a to"
+    },
+    {
+      "start": 6291.4,
+      "end": 6293.44,
+      "text": "doświadczenie wyraźnie"
+    },
+    {
+      "start": 6293.44,
+      "end": 6295.06,
+      "text": "słychać i też widać"
+    },
+    {
+      "start": 6295.06,
+      "end": 6296.91,
+      "text": "było po tym, jak zespół"
+    },
+    {
+      "start": 6296.91,
+      "end": 6298.08,
+      "text": "zachowuje się"
+    },
+    {
+      "start": 6298.08,
+      "end": 6299.52,
+      "text": "następnie."
+    },
+    {
+      "start": 6429.24,
+      "end": 6430.47,
+      "text": "Z audycji pozwolę"
+    },
+    {
+      "start": 6430.47,
+      "end": 6432.05,
+      "text": "sobie zagospodarować"
+    },
+    {
+      "start": 6432.05,
+      "end": 6433.83,
+      "text": "gruzem, który dostarczył"
+    },
+    {
+      "start": 6433.83,
+      "end": 6435.45,
+      "text": "mi na płytach mój"
+    },
+    {
+      "start": 6435.45,
+      "end": 6437.06,
+      "text": "młody estoński przyjaciel"
+    },
+    {
+      "start": 6437.06,
+      "end": 6438.85,
+      "text": "Martin, gitarzysta"
+    },
+    {
+      "start": 6438.85,
+      "end": 6441.37,
+      "text": "grup Humanity i Nihilisty"
+    },
+    {
+      "start": 6441.37,
+      "end": 6442.36,
+      "text": "Crypt."
+    },
+    {
+      "start": 6443,
+      "end": 6443.52,
+      "text": "Nie widziałem ich"
+    },
+    {
+      "start": 6443.52,
+      "end": 6445.21,
+      "text": "tym razem na koncertach,"
+    },
+    {
+      "start": 6445.21,
+      "end": 6446.71,
+      "text": "widziałem oba zespoły"
+    },
+    {
+      "start": 6446.71,
+      "end": 6447.97,
+      "text": "rok wcześniej, oba"
+    },
+    {
+      "start": 6447.97,
+      "end": 6449.11,
+      "text": "mi się podobały,"
+    },
+    {
+      "start": 6449.11,
+      "end": 6450.49,
+      "text": "ale skoro mam te płyty"
+    },
+    {
+      "start": 6450.49,
+      "end": 6451.77,
+      "text": "pod ręką, to zrobię"
+    },
+    {
+      "start": 6451.77,
+      "end": 6453.36,
+      "text": "z nich pożytek."
+    },
+    {
+      "start": 6454.04,
+      "end": 6455.4,
+      "text": "Humanity to taki"
+    },
+    {
+      "start": 6455.4,
+      "end": 6457.06,
+      "text": "trochę odpowiednik"
+    },
+    {
+      "start": 6457.06,
+      "end": 6458.71,
+      "text": "Decapitated sprzed"
+    },
+    {
+      "start": 6458.71,
+      "end": 6460.63,
+      "text": "ćwierćwiecza, młodzi"
+    },
+    {
+      "start": 6460.63,
+      "end": 6462.57,
+      "text": "doskonali technicznie"
+    },
+    {
+      "start": 6462.57,
+      "end": 6464.1,
+      "text": "gorące głowy."
+    },
+    {
+      "start": 6464.64,
+      "end": 6465.82,
+      "text": "Póki co mają na koncie"
+    },
+    {
+      "start": 6465.82,
+      "end": 6467.48,
+      "text": "tylko jeden album,"
+    },
+    {
+      "start": 6467.48,
+      "end": 6468.99,
+      "text": "Out of Structure z"
+    },
+    {
+      "start": 6468.99,
+      "end": 6471.27,
+      "text": "2024 roku, ale jak"
+    },
+    {
+      "start": 6471.27,
+      "end": 6472.94,
+      "text": "się debiutuje takim"
+    },
+    {
+      "start": 6472.94,
+      "end": 6474.46,
+      "text": "materiałem w wieku"
+    },
+    {
+      "start": 6474.46,
+      "end": 6476.33,
+      "text": "nastu lat, to można"
+    },
+    {
+      "start": 6476.33,
+      "end": 6478.39,
+      "text": "śmiało zakładać, że"
+    },
+    {
+      "start": 6478.39,
+      "end": 6479.58,
+      "text": "dalej będzie tylko"
+    },
+    {
+      "start": 6479.58,
+      "end": 6480.52,
+      "text": "lepiej."
+    },
+    {
+      "start": 6480.84,
+      "end": 6483.38,
+      "text": "Chociaż jak się dowiedziałem,"
+    },
+    {
+      "start": 6483.38,
+      "end": 6485.35,
+      "text": "zespół zakłada niebawem"
+    },
+    {
+      "start": 6485.35,
+      "end": 6486.87,
+      "text": "chwilową przerwę w"
+    },
+    {
+      "start": 6486.87,
+      "end": 6488.44,
+      "text": "działalności, bo o"
+    },
+    {
+      "start": 6488.44,
+      "end": 6490.42,
+      "text": "muzyków Humanity upomni"
+    },
+    {
+      "start": 6490.42,
+      "end": 6492.41,
+      "text": "się estońska armia,"
+    },
+    {
+      "start": 6492.41,
+      "end": 6493.96,
+      "text": "a tam nie ma przebacz,"
+    },
+    {
+      "start": 6493.96,
+      "end": 6495.85,
+      "text": "wszyscy młodzi mężczyźni"
+    },
+    {
+      "start": 6495.85,
+      "end": 6497.86,
+      "text": "muszą swoje odsłużyć."
+    },
+    {
+      "start": 6703.58,
+      "end": 6705.05,
+      "text": "Na dobranoc utuli"
+    },
+    {
+      "start": 6705.05,
       "end": 6707.08,
-      "text": "Na dobranoc utuli was Nihilisty Crypt."
+      "text": "was Nihilisti Crypt."
     },
     {
-      "start": 6707.74,
+      "start": 6707.72,
+      "end": 6709.38,
+      "text": "Martins Humanity od"
+    },
+    {
+      "start": 6709.38,
+      "end": 6710.93,
+      "text": "niedawna gra w tym"
+    },
+    {
+      "start": 6710.93,
       "end": 6711.88,
-      "text": "Martin z Humanity od niedawna gra w tym zespole,"
+      "text": "zespole,"
     },
     {
       "start": 6712.24,
+      "end": 6713.93,
+      "text": "bo grupa chyba dłużej"
+    },
+    {
+      "start": 6713.93,
       "end": 6716.04,
-      "text": "bo grupa chyba dłużej działa niż on żyje."
+      "text": "działa niż on żyje."
     },
     {
       "start": 6716.64,
+      "end": 6718.12,
+      "text": "Nihilisti Crypt to"
+    },
+    {
+      "start": 6718.12,
+      "end": 6720.14,
+      "text": "weterani estońskiego"
+    },
+    {
+      "start": 6720.14,
       "end": 6721.12,
-      "text": "Nihilisty Crypt to weterani estońskiego death metalu"
+      "text": "death metalu"
     },
     {
       "start": 6721.12,
+      "end": 6722.52,
+      "text": "ponad dwie dekady"
+    },
+    {
+      "start": 6722.52,
       "end": 6723.62,
-      "text": "ponad dwie dekady na scenie."
+      "text": "na scenie."
     },
     {
       "start": 6724.12,
+      "end": 6725.24,
+      "text": "Też świetny zespół,"
+    },
+    {
+      "start": 6725.24,
+      "end": 6726.46,
+      "text": "o czym za chwilę"
+    },
+    {
+      "start": 6726.46,
       "end": 6728.04,
-      "text": "Też świetny zespół, o czym za chwilę się przekonacie."
+      "text": "się przekonacie."
     },
     {
-      "start": 6728.74,
-      "end": 6731.94,
-      "text": "Lider zespołu, z którym przez chwilę miałem okazję"
+      "start": 6728.78,
+      "end": 6729.21,
+      "text": "Lider zespołu, z"
     },
     {
-      "start": 6731.94,
-      "end": 6733.96,
-      "text": "w Miniony Weekend pogawędzić."
+      "start": 6729.21,
+      "end": 6730.46,
+      "text": "którym przez chwilę"
     },
     {
-      "start": 6734.56,
+      "start": 6730.46,
+      "end": 6731.96,
+      "text": "miałem okazję"
+    },
+    {
+      "start": 6731.96,
+      "end": 6733.05,
+      "text": "w Miniony Weekend"
+    },
+    {
+      "start": 6733.05,
+      "end": 6733.98,
+      "text": "pogawędzić,"
+    },
+    {
+      "start": 6733.98,
+      "end": 6735.24,
+      "text": "powiedział mi,"
+    },
+    {
+      "start": 6735.4,
+      "end": 6736.9,
+      "text": "że najbardziej lubi"
+    },
+    {
+      "start": 6736.9,
+      "end": 6738.84,
+      "text": "płytę z gościem w słoiku"
+    },
+    {
+      "start": 6738.84,
       "end": 6740.02,
-      "text": "Powiedział mi, że najbardziej lubi płytę z gościem w słoiku na okładce,"
+      "text": "na okładce,"
     },
     {
       "start": 6740.54,
+      "end": 6741.97,
+      "text": "ale zagram też coś"
+    },
+    {
+      "start": 6741.97,
       "end": 6744.76,
-      "text": "ale zagram też coś z tej z operacją mózgu."
+      "text": "z tej z operacją mózgu."
     },
     {
-      "start": 6745.3,
-      "end": 6749.2,
-      "text": "Dobranoc Państwu, czy jak to mówią w Estonii,"
+      "start": 6745.28,
+      "end": 6746.68,
+      "text": "Dobranoc Państwu,"
     },
     {
-      "start": 6749.8,
-      "end": 6750.18,
-      "text": "Hedud."
+      "start": 6746.68,
+      "end": 6748.17,
+      "text": "czy jak to mówią w"
     },
     {
-      "start": 6750.18,
-      "end": 6751.84,
-      "text": "Hedud."
+      "start": 6748.17,
+      "end": 6749.18,
+      "text": "Estonii,"
+    },
+    {
+      "start": 6749.78,
+      "end": 6750.02,
+      "text": "Heddy."
     }
   ],
   "stats": {
     "windowCount": 24,
-    "transcribedAudioSec": 1637.82,
-    "segmentCount": 192,
-    "characterCount": 17194
-  },
-  "sourceId": "2026-04-15-heavy-music-estonia"
+    "transcribedAudioSec": 1473.8,
+    "segmentCount": 884,
+    "characterCount": 15822
+  }
 }
