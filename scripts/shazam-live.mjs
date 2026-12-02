@@ -8,15 +8,15 @@
  * jest jednym parametrem (domyślnie 20 s między zapytaniami), a po 429 odstęp rośnie.
  * Po trafieniu pauza 60 s, bo w tym czasie leci ten sam utwór.
  *
- * `--once` próbkuje bez przerw, aż do rozpoznania albo `--timeout` (domyślnie 45 s),
+ * `--once` próbkuje bez przerw, aż do rozpoznania albo `--timeout` (domyślnie 90 s),
  * potem wypisuje wynik i kończy (0 = rozpoznano, 1 = nie). Bez przerw między
  * próbami, bo przy zapowiedziach lektora trafienie zależy od tego, czy w oknie
  * próbki leci muzyka — im więcej okien, tym większa szansa.
  *
  * Użycie:
- *   node scripts/shazam-live.mjs [--url <m3u8>] [--probe 20] [--interval 20]
+ *   node scripts/shazam-live.mjs [--url <m3u8>] [--probe 30] [--interval 20]
  *                                [--limit 0] [--out plik.txt] [--verbose] [--once]
- *                                [--timeout 45] [--attempts 3]
+ *                                [--timeout 90] [--attempts 3]
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { appendFile, mkdtemp, rm } from 'node:fs/promises';
@@ -33,16 +33,16 @@ const flag = (name, fallback) => {
 };
 
 const url = flag('url', 'https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8');
-// 20 s, bo 14 s to za mało dla spokojniejszych fragmentów: na tym samym nagraniu
-// Shazam trafiał 20- i 30-sekundowe okna, a 14-sekundowe odrzucał.
-const probeSec = Number.parseInt(flag('probe', '20'), 10) || 20;
+// 30 s, bo krótsze okna gubią część materiału: na tym samym nagraniu 14- i 20-sekundowe
+// fragmenty nie trafiały, a 30-sekundowe rozpoznawały się za każdym razem.
+const probeSec = Number.parseInt(flag('probe', '30'), 10) || 30;
 const minInterval = Number.parseInt(flag('interval', '20'), 10) || 20;
 const limit = Number.parseInt(flag('limit', '0'), 10) || 0;
 const outFile = flag('out');
 const verbose = argv.includes('--verbose');
 const once = argv.includes('--once');
 const attempts = Number.parseInt(flag('attempts', '3'), 10) || 3;
-const timeoutSec = Number.parseInt(flag('timeout', '45'), 10) || 0;
+const timeoutSec = Number.parseInt(flag('timeout', '90'), 10) || 0;
 
 const RECOGNIZE_TIMEOUT_MS = 25_000;
 const LIMIT_BACKOFF = 1.6;
