@@ -28,6 +28,8 @@ export async function* liveSegments({ url, seconds, format = 'wav', onStatus = (
   let child = null;
   let startedAt = 0;
   let delay = FIRST_RESTART_MS;
+  let closed = false;
+  let restartTimer = null;
 
   const start = async () => {
     // Katalog mógł zniknąć, jeśli ktoś go wyczyścił w trakcie — bez tego ffmpeg
@@ -45,10 +47,12 @@ export async function* liveSegments({ url, seconds, format = 'wav', onStatus = (
     child = proc;
     proc.stderr.on('data', (chunk) => onStatus(String(chunk).trim()));
     proc.on('exit', (code, signal) => {
-      if (proc.stopped) return;
+      // Po zamknięciu generatora żaden zaplanowany restart nie może już wystartować:
+      // inaczej po Ctrl+C powstaje nowy ffmpeg, który pisze do skasowanego katalogu.
+      if (proc.stopped || closed) return;
       if (Date.now() - startedAt > 60_000) delay = FIRST_RESTART_MS;
       onStatus(`nagrywanie padło (${signal ?? code}), wznawiam za ${Math.round(delay / 1000)} s`);
-      setTimeout(() => { void start(); }, delay);
+      restartTimer = setTimeout(() => { void start(); }, delay);
       delay = Math.min(delay * 2, MAX_RESTART_MS);
     });
   };
@@ -66,6 +70,8 @@ export async function* liveSegments({ url, seconds, format = 'wav', onStatus = (
       await sleep(1000);
     }
   } finally {
+    closed = true;
+    if (restartTimer) clearTimeout(restartTimer);
     if (child) {
       child.stopped = true;
       child.kill('SIGKILL');

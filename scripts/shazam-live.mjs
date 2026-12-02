@@ -8,9 +8,13 @@
  * jest jednym parametrem (domyślnie 20 s między zapytaniami), a po 429 odstęp rośnie.
  * Po trafieniu pauza 60 s, bo w tym czasie leci ten sam utwór.
  *
+ * `--once` robi jedno rozpoznanie i kończy: próby po 15 s, aż do `--timeout`
+ * (domyślnie 30 s), wypis i wyjście (0 = rozpoznano, 1 = nie).
+ *
  * Użycie:
  *   node scripts/shazam-live.mjs [--url <m3u8>] [--probe 14] [--interval 20]
- *                                [--limit 0] [--out plik.txt] [--verbose]
+ *                                [--limit 0] [--out plik.txt] [--verbose] [--once]
+ *                                [--timeout 30] [--attempts 3]
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { appendFile, mkdtemp, rm } from 'node:fs/promises';
@@ -32,12 +36,16 @@ const minInterval = Number.parseInt(flag('interval', '20'), 10) || 20;
 const limit = Number.parseInt(flag('limit', '0'), 10) || 0;
 const outFile = flag('out');
 const verbose = argv.includes('--verbose');
+const once = argv.includes('--once');
+const attempts = Number.parseInt(flag('attempts', '3'), 10) || 3;
+const timeoutSec = Number.parseInt(flag('timeout', '30'), 10) || 0;
 
 const RECOGNIZE_TIMEOUT_MS = 25_000;
 const LIMIT_BACKOFF = 1.6;
 const MAX_INTERVAL = 180_000;
 const RESET_AFTER = 5;
 const SKIP_AFTER_HIT_MS = 60_000;
+const ONCE_RETRY_MS = 15_000;
 
 if (spawnSync('ffmpeg', ['-version'], { stdio: 'ignore' }).status !== 0) {
   console.error('Brak ffmpeg w PATH.');
@@ -66,12 +74,14 @@ for (const signal of ['SIGINT', 'SIGTERM']) {
   });
 }
 
-const record = (file) =>
+const record = (file, seconds = probeSec) =>
   new Promise((resolve, reject) => {
     current = spawn(
       'ffmpeg',
-      ['-hide_banner', '-loglevel', 'error', '-y', '-i', url, '-t', String(probeSec), '-vn',
-       '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k', file],
+      // `-live_start_index -1` bierze ostatni segment okna zamiast najstarszego:
+      // bez tego sonda gra dźwięk sprzed ~40 s, a przeglądarka — teraźniejszość.
+      ['-hide_banner', '-loglevel', 'error', '-y', '-live_start_index', '-1', '-i', url,
+       '-t', String(seconds), '-vn', '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k', file],
       { stdio: ['ignore', 'ignore', 'pipe'] }
     );
     let stderr = '';
@@ -128,6 +138,37 @@ const slowDown = () => {
   interval = Math.max(minInterval * 1000, Math.round(interval / LIMIT_BACKOFF));
   calm = 0;
 };
+
+const runOnce = async () => {
+  const deadline = timeoutSec > 0 ? Date.now() + timeoutSec * 1000 : Infinity;
+  for (let attempt = 1; attempt <= attempts && !stopped; attempt += 1) {
+    const left = deadline - Date.now();
+    if (left < 6000) break;
+    const file = path.join(work, `probe_${attempt}.mp3`);
+    try {
+      await record(file, Math.min(probeSec, Math.floor(left / 1000)));
+      asked += 1;
+      const result = await ask(file);
+      if (result?.track?.title) {
+        await handleResult(result);
+        return;
+      }
+      if (verbose) console.log(`[${stamp()}] brak trafienia (${attempt}/${attempts})`);
+    } catch (error) {
+      handleError(error);
+    } finally {
+      await rm(file, { force: true });
+    }
+    if (attempt < attempts) await sleep(Math.min(ONCE_RETRY_MS, Math.max(0, deadline - Date.now())));
+  }
+  console.error('Nie rozpoznano utworu.');
+};
+
+if (once) {
+  await runOnce();
+  await rm(work, { recursive: true, force: true });
+  process.exit(hits > 0 ? 0 : 1);
+}
 
 console.log(`Słucham ${url}\nPróbka ${probeSec} s, zapytanie co ${minInterval} s. Ctrl+C kończy.`);
 
