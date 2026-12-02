@@ -128,6 +128,25 @@ jobs:
             *) echo "::notice::Nowego wpisu na stronie jeszcze nie ma." ;;
           esac
 
+      # Dosyłka jest ostatnią szansą: brak wpisu albo brak pliku audio znaczy, że
+      # odcinek nie powstanie, a cichy zielony przebieg byłby tu najgorszy. Porażka
+      # trafia do joba `alert`, który zakłada issue.
+      - name: Strażnik publikacji
+        if: github.event.schedule == '17 4 * * 3' && (steps.check.outputs.state != 'new' || steps.audio.outputs.ready != 'true')
+        env:
+          READY: ${{ steps.audio.outputs.ready }}
+        run: |
+          today=$(TZ=Europe/Warsaw date +%F)
+          if ! node -e 'const list = JSON.parse(require("node:fs").readFileSync(".cache/episodes.json", "utf8")); process.exit((Array.isArray(list) ? list : list.episodes).some((e) => e.date === process.argv[1]) ? 0 : 1)' "$today"; then
+            echo "::error::Brak wpisu odcinka z ${today} na stronie audycji — radio nie opublikowało."
+            exit 1
+          fi
+          if [ "$READY" != "true" ]; then
+            echo "::error::Wpis z ${today} jest, ale plik audio nie jest jeszcze udostępniony."
+            exit 1
+          fi
+          echo "::notice::Wpis i plik audio z ${today} są gotowe."
+
       - name: Odśwież katalog, opublikuj wpis i zamów transkrypcję
         if: steps.check.outputs.state == 'new' && steps.audio.outputs.ready == 'true'
         env:
