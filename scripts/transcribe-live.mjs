@@ -11,14 +11,11 @@
  *
  * Zmienne: WHISPER_BIN, WHISPER_MODEL (jak w `transcribe.mjs`).
  */
-import { execFile, spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { appendFile } from 'node:fs/promises';
-import { promisify } from 'node:util';
 
 import { liveSegments } from './lib/live-segments.mjs';
-
-const run = promisify(execFile);
 
 const argv = process.argv.slice(2);
 const flag = (name, fallback) => {
@@ -50,12 +47,27 @@ if (spawnSync('ffmpeg', ['-version'], { stdio: 'ignore' }).status !== 0) {
 const stamp = () =>
   new Intl.DateTimeFormat('pl-PL', { timeZone: 'Europe/Warsaw', hour: '2-digit', minute: '2-digit', second: '2-digit' }).format(new Date());
 
-const transcribe = async (file) => {
-  const { stdout } = await run(
-    whisperBin,
-    ['-m', whisperModel, '-f', file, '-l', lang, '-t', threads, '-bs', '1', '-np', '-nt'],
-    { timeout: 300_000, maxBuffer: 8 * 1024 * 1024 }
-  );
+let whisper = null;
+
+const transcribe = async (file) =>
+  new Promise((resolve, reject) => {
+    const proc = spawn(
+      whisperBin,
+      ['-m', whisperModel, '-f', file, '-l', lang, '-t', threads, '-bs', '1', '-np', '-nt'],
+      { stdio: ['ignore', 'pipe', 'ignore'] }
+    );
+    whisper = proc;
+    let output = '';
+    proc.stdout.on('data', (chunk) => { output += chunk; });
+    proc.on('error', reject);
+    proc.on('exit', (code, signal) => {
+      whisper = null;
+      if (code === 0) resolve(output);
+      else reject(new Error(`whisper zakończył się (${signal ?? code})`));
+    });
+  });
+
+const emit = async (stdout) => {
   const text = stdout.replace(/\s+/g, ' ').trim();
   if (!text) return;
   const line = `[${stamp()}] ${text}`;
@@ -64,15 +76,24 @@ const transcribe = async (file) => {
 };
 
 let stopped = false;
-for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { stopped = true; });
+for (const signal of ['SIGINT', 'SIGTERM']) {
+  process.on(signal, () => {
+    stopped = true;
+    // Ubijamy model w połowie zdania i wychodzimy od razu: bez tego Ctrl+C czekał
+    // kilkadziesiąt sekund, aż whisper dokończy bieżący segment. Osierocony ffmpeg
+    // sprząta hook `exit` z `liveSegments`.
+    whisper?.kill('SIGKILL');
+    process.exit(130);
+  });
+}
 
 console.log(`Słucham ${url}\nSegment ${segmentSec} s, model ${whisperModel}, język ${lang}. Ctrl+C kończy.`);
 
 for await (const file of liveSegments({ url, seconds: segmentSec, format: 'wav', onStatus: (text) => text && console.error(text) })) {
   if (stopped) break;
   try {
-    await transcribe(file);
+    await emit(await transcribe(file));
   } catch (error) {
-    console.error(`Nie udało się przetworzyć ${file}: ${error.message}`);
+    if (!stopped) console.error(`Nie udało się przetworzyć ${file}: ${error.message}`);
   }
 }

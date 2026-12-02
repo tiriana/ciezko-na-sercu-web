@@ -4,6 +4,7 @@
  * więc nagrywanie jest wznawiane z rosnącym odstępem i kolejnymi numerami plików.
  */
 import { spawn } from 'node:child_process';
+import { rmSync } from 'node:fs';
 import { mkdir, mkdtemp, readdir, rm, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
@@ -56,6 +57,14 @@ export async function* liveSegments({ url, seconds, format = 'wav', onStatus = (
       delay = Math.min(delay * 2, MAX_RESTART_MS);
     });
   };
+
+  // Niezależnie od tego, jak proces kończy pracę (także `process.exit` z handlera
+  // sygnału), ffmpeg nie może zostać osierocony, a katalog tymczasowy nie może
+  // przeżyć wyjścia.
+  process.once('exit', () => {
+    child?.kill('SIGKILL');
+    rmSync(work, { recursive: true, force: true });
+  });
 
   await start();
   try {

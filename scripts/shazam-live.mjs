@@ -19,6 +19,7 @@
  *                                [--timeout 90] [--attempts 3]
  */
 import { spawn, spawnSync } from 'node:child_process';
+import { rmSync } from 'node:fs';
 import { appendFile, mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
@@ -70,12 +71,15 @@ const seen = new Set();
 let current = null;
 let stopped = false;
 
-for (const signal of ['SIGINT', 'SIGTERM']) {
-  process.on(signal, () => {
-    stopped = true;
-    current?.kill('SIGKILL');
-  });
-}
+// Ctrl+C ma kończyć natychmiast, także w trakcie nagrywania próbki: bez tego
+// proces czekał do końca sondy i wyglądał, jakby ignorował sygnał.
+const shutdown = () => {
+  stopped = true;
+  current?.kill('SIGKILL');
+  rmSync(work, { recursive: true, force: true });
+  process.exit(130);
+};
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, shutdown);
 
 const record = (file, seconds = probeSec) =>
   new Promise((resolve, reject) => {
