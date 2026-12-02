@@ -8,13 +8,15 @@
  * jest jednym parametrem (domyślnie 20 s między zapytaniami), a po 429 odstęp rośnie.
  * Po trafieniu pauza 60 s, bo w tym czasie leci ten sam utwór.
  *
- * `--once` robi jedno rozpoznanie i kończy: próby po 15 s, aż do `--timeout`
- * (domyślnie 30 s), wypis i wyjście (0 = rozpoznano, 1 = nie).
+ * `--once` próbkuje bez przerw, aż do rozpoznania albo `--timeout` (domyślnie 45 s),
+ * potem wypisuje wynik i kończy (0 = rozpoznano, 1 = nie). Bez przerw między
+ * próbami, bo przy zapowiedziach lektora trafienie zależy od tego, czy w oknie
+ * próbki leci muzyka — im więcej okien, tym większa szansa.
  *
  * Użycie:
- *   node scripts/shazam-live.mjs [--url <m3u8>] [--probe 14] [--interval 20]
+ *   node scripts/shazam-live.mjs [--url <m3u8>] [--probe 20] [--interval 20]
  *                                [--limit 0] [--out plik.txt] [--verbose] [--once]
- *                                [--timeout 30] [--attempts 3]
+ *                                [--timeout 45] [--attempts 3]
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { appendFile, mkdtemp, rm } from 'node:fs/promises';
@@ -31,21 +33,22 @@ const flag = (name, fallback) => {
 };
 
 const url = flag('url', 'https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8');
-const probeSec = Number.parseInt(flag('probe', '14'), 10) || 14;
+// 20 s, bo 14 s to za mało dla spokojniejszych fragmentów: na tym samym nagraniu
+// Shazam trafiał 20- i 30-sekundowe okna, a 14-sekundowe odrzucał.
+const probeSec = Number.parseInt(flag('probe', '20'), 10) || 20;
 const minInterval = Number.parseInt(flag('interval', '20'), 10) || 20;
 const limit = Number.parseInt(flag('limit', '0'), 10) || 0;
 const outFile = flag('out');
 const verbose = argv.includes('--verbose');
 const once = argv.includes('--once');
 const attempts = Number.parseInt(flag('attempts', '3'), 10) || 3;
-const timeoutSec = Number.parseInt(flag('timeout', '30'), 10) || 0;
+const timeoutSec = Number.parseInt(flag('timeout', '45'), 10) || 0;
 
 const RECOGNIZE_TIMEOUT_MS = 25_000;
 const LIMIT_BACKOFF = 1.6;
 const MAX_INTERVAL = 180_000;
 const RESET_AFTER = 5;
 const SKIP_AFTER_HIT_MS = 60_000;
-const ONCE_RETRY_MS = 15_000;
 
 if (spawnSync('ffmpeg', ['-version'], { stdio: 'ignore' }).status !== 0) {
   console.error('Brak ffmpeg w PATH.');
@@ -153,13 +156,13 @@ const runOnce = async () => {
         await handleResult(result);
         return;
       }
-      if (verbose) console.log(`[${stamp()}] brak trafienia (${attempt}/${attempts})`);
+      if (verbose) console.log(`[${stamp()}] brak trafienia (próba ${attempt}/${attempts})`);
     } catch (error) {
       handleError(error);
     } finally {
       await rm(file, { force: true });
     }
-    if (attempt < attempts) await sleep(Math.min(ONCE_RETRY_MS, Math.max(0, deadline - Date.now())));
+    if (verbose) console.log(`[${stamp()}] następna próba`);
   }
   console.error('Nie rozpoznano utworu.');
 };
