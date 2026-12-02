@@ -111,8 +111,23 @@ const lastDeploy = (() => {
   }
 })();
 
+// Audycja jest cotygodniowa, więc po środzie w katalogu powinien być odcinek z datą
+// ostatniej środy. Brak takiego wpisu nie widać w `gaps` — te liczą tylko odcinki,
+// które już są w katalogu — więc wykrywanie dostaje drugą szansę tutaj, po nocnej
+// dosyłce.
+const missingEpisode = (() => {
+  const format = (options) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw', ...options });
+  const today = format({ year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  const weekday = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 0 }[format({ weekday: 'short' }).format(new Date())];
+  const expected = new Date(`${today}T12:00:00Z`);
+  expected.setUTCDate(expected.getUTCDate() - ((weekday - 3 + 7) % 7));
+  const expectedDate = expected.toISOString().slice(0, 10);
+  return (rows[0]?.date ?? '') < expectedDate ? expectedDate : null;
+})();
+
 const deployStale = !lastDeploy || (lastData && lastData > lastDeploy);
 lines.push('', `Ostatnia zmiana danych: ${lastData ?? '?'}`, `Ostatni udany deploy: ${lastDeploy ?? '?'}`);
+if (missingEpisode) lines.push(`  odcinek: brak wpisu z ${missingEpisode} — zamawiam wykrycie`);
 if (deployStale) lines.push('  deploy: zaległy');
 
 console.log(lines.join('\n'));
@@ -124,6 +139,10 @@ if (dispatch) {
     const args = build(list);
     console.log(`→ ${workflow} ${args.join(' ')}`);
     execFileSync('gh', ['workflow', 'run', workflow, '--ref', 'main', ...args], { stdio: 'inherit' });
+  }
+  if (missingEpisode) {
+    console.log('→ detect-episode.yml (brak odcinka w katalogu)');
+    execFileSync('gh', ['workflow', 'run', 'detect-episode.yml', '--ref', 'main'], { stdio: 'inherit' });
   }
   if (deployStale) {
     console.log(`→ deploy.yml v${version}`);
@@ -142,6 +161,7 @@ if (summary) {
     `- Streszczenia: ${rows.length - gaps.enrich.length}/${rows.length}`,
     `- Profil głosu: ${rows.length - gaps.voiceprint.length}/${rows.length}`,
     `- Deploy: ${deployStale ? 'zaległy' : 'aktualny'}`,
+    `- Odcinek bieżącego tygodnia: ${missingEpisode ? 'brak' : 'jest'}`,
     '',
   ].join('\n');
   const { appendFileSync } = await import('node:fs');
