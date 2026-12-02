@@ -20,7 +20,7 @@
  */
 import { spawn, spawnSync } from 'node:child_process';
 import { rmSync } from 'node:fs';
-import { appendFile, mkdtemp, rm } from 'node:fs/promises';
+import { appendFile, mkdir, mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { Shazam } from 'node-shazam';
@@ -81,8 +81,11 @@ const shutdown = () => {
 };
 for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, shutdown);
 
-const record = (file, seconds = probeSec) =>
-  new Promise((resolve, reject) => {
+const record = async (file, seconds = probeSec) => {
+  // Katalog tymczasowy mógł zniknąć (sprzątanie w trakcie przebiegu) — bez tego
+  // ffmpeg zgłasza „No such file or directory” przy każdym zapytaniu.
+  await mkdir(work, { recursive: true });
+  return new Promise((resolve, reject) => {
     current = spawn(
       'ffmpeg',
       // `-live_start_index -1` bierze ostatni segment okna zamiast najstarszego:
@@ -99,6 +102,7 @@ const record = (file, seconds = probeSec) =>
       else reject(new Error(stderr.trim() || `ffmpeg zakończył się kodem ${code}`));
     });
   });
+};
 
 const ask = (file) =>
   Promise.race([
@@ -127,7 +131,14 @@ const handleResult = async (result) => {
   skipUntil = Date.now() + SKIP_AFTER_HIT_MS;
 };
 
-const handleError = (error) => {
+const handleError = async (error) => {
+  // Zniknięty katalog (np. sprzątanie w trakcie przebiegu) nie jest awarią:
+  // odtwarzamy go i próbujemy od razu, bez zaśmiecania wyjścia.
+  if (/ENOENT|No such file/i.test(error.message)) {
+    await mkdir(work, { recursive: true });
+    nextAt = Date.now();
+    return;
+  }
   if (/429|Too Many|<!doctype/i.test(error.message)) {
     interval = Math.min(MAX_INTERVAL, Math.round(interval * LIMIT_BACKOFF));
     calm = 0;
@@ -162,7 +173,7 @@ const runOnce = async () => {
       }
       if (verbose) console.log(`[${stamp()}] brak trafienia (próba ${attempt}/${attempts})`);
     } catch (error) {
-      handleError(error);
+      await handleError(error);
     } finally {
       await rm(file, { force: true });
     }
@@ -195,7 +206,7 @@ while (!stopped) {
     slowDown();
     nextAt = startedAt + Math.max(interval, probeSec * 1000);
   } catch (error) {
-    handleError(error);
+    await handleError(error);
   } finally {
     await rm(file, { force: true });
   }
