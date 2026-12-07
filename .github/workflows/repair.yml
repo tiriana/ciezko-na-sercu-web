@@ -41,7 +41,7 @@ jobs:
       matrix: ${{ steps.find.outputs.matrix }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5
+      - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5
         with:
           cache: true
 
@@ -87,7 +87,7 @@ jobs:
       - name: Zainstaluj ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
-      - uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5
+      - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5
         with:
           cache: true
 
@@ -140,7 +140,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5
+      - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5
         with:
           cache: true
 
