@@ -4,997 +4,4237 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109972799,
-  "fileMtimeMs": 1789150683198.661,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0,
-      "end": 53.76
+      "start": 0.03,
+      "end": 4.81
     },
     {
       "index": 1,
-      "start": 123.46,
-      "end": 290.17
+      "start": 8.63,
+      "end": 15.21
     },
     {
       "index": 2,
-      "start": 418.44,
-      "end": 544.19
+      "start": 167.64,
+      "end": 259.24
     },
     {
       "index": 3,
-      "start": 721.38,
-      "end": 829.34
+      "start": 419.36,
+      "end": 534.66
     },
     {
       "index": 4,
-      "start": 1033.89,
-      "end": 1104
+      "start": 722.43,
+      "end": 826.63
     },
     {
       "index": 5,
-      "start": 1328.39,
-      "end": 1405.6
+      "start": 1034.88,
+      "end": 1102.04
     },
     {
       "index": 6,
-      "start": 1548.61,
-      "end": 1586.49
+      "start": 1329.37,
+      "end": 1404.29
     },
     {
       "index": 7,
-      "start": 1926.02,
-      "end": 2003.77
+      "start": 1549.82,
+      "end": 1584.3
     },
     {
       "index": 8,
-      "start": 2290.85,
-      "end": 2370.59
+      "start": 1927.04,
+      "end": 2000.88
     },
     {
       "index": 9,
-      "start": 2542.76,
-      "end": 2603.04
+      "start": 2292.06,
+      "end": 2367.94
     },
     {
       "index": 10,
-      "start": 2646.21,
-      "end": 2651.68
+      "start": 2543.8,
+      "end": 2592.78
     },
     {
       "index": 11,
-      "start": 2787.33,
-      "end": 2829.85
+      "start": 2788.35,
+      "end": 2826.17
     },
     {
       "index": 12,
-      "start": 3009.67,
-      "end": 3067.36
+      "start": 3010.91,
+      "end": 3065.27
     },
     {
       "index": 13,
-      "start": 3330.6,
-      "end": 3421.85
+      "start": 3331.71,
+      "end": 3420.23
     },
     {
       "index": 14,
-      "start": 3642.18,
-      "end": 3692.7
+      "start": 3643.23,
+      "end": 3690.69
     },
     {
       "index": 15,
-      "start": 3860.16,
-      "end": 3914.46
+      "start": 3861.05,
+      "end": 3912.85
     },
     {
       "index": 16,
-      "start": 4260.84,
-      "end": 4302.08
+      "start": 4261.76,
+      "end": 4299.98
     },
     {
       "index": 17,
-      "start": 4327.84,
-      "end": 4334.01
+      "start": 4447.04,
+      "end": 4515.82
     },
     {
       "index": 18,
-      "start": 4446.08,
-      "end": 4517.4
+      "start": 4683.52,
+      "end": 4771.28
     },
     {
       "index": 19,
-      "start": 4682.5,
-      "end": 4772.25
+      "start": 5013.18,
+      "end": 5053.64
     },
     {
       "index": 20,
-      "start": 5012.16,
-      "end": 5062.75
+      "start": 5311.23,
+      "end": 5369.51
     },
     {
       "index": 21,
-      "start": 5309.99,
-      "end": 5371.16
+      "start": 5757.15,
+      "end": 5810.57
     },
     {
       "index": 22,
-      "start": 5756.23,
-      "end": 5812.86
-    },
-    {
-      "index": 23,
-      "start": 6243.27,
-      "end": 6316.89
+      "start": 6244.19,
+      "end": 6314.83
     }
   ],
   "segments": [
     {
-      "start": 0,
-      "end": 4,
-      "text": "Trójka. Program trzeci Polskiego Radia."
+      "start": 0.03,
+      "end": 1.03,
+      "text": "Trójka."
     },
     {
-      "start": 8,
-      "end": 10,
+      "start": 2.81,
+      "end": 3.89,
+      "text": "Program trzeci Polskiego"
+    },
+    {
+      "start": 3.89,
+      "end": 4.81,
+      "text": "Radia."
+    },
+    {
+      "start": 8.63,
+      "end": 10.63,
       "text": "Ciężko na sercu."
     },
     {
-      "start": 30,
-      "end": 39.82,
-      "text": "Ciężko na sercu."
+      "start": 13.13,
+      "end": 15.21,
+      "text": "Let me stop!"
     },
     {
-      "start": 39.82,
-      "end": 41.74,
-      "text": "Ciężko na sercu."
+      "start": 167.64,
+      "end": 169.21,
+      "text": "Dajcie mi spać,"
     },
     {
-      "start": 41.74,
-      "end": 46.82,
-      "text": "Ciężko na sercu."
+      "start": 169.21,
+      "end": 171.86,
+      "text": "prosił grzecznie szwajcarski"
     },
     {
-      "start": 46.82,
-      "end": 51.68,
-      "text": "Ciężko na sercu."
+      "start": 171.86,
+      "end": 173.09,
+      "text": "zespół Pale Fest"
     },
     {
-      "start": 51.68,
-      "end": 53.76,
-      "text": "Ciężko na sercu."
+      "start": 173.09,
+      "end": 174.27,
+      "text": "Swee z utworem z"
     },
     {
-      "start": 123.46,
-      "end": 128.5,
-      "text": "PLEASE LET ME SIEP! PLEASE LET ME SIEP!"
+      "start": 174.27,
+      "end": 176.09,
+      "text": "ich nowej epki The"
     },
     {
-      "start": 135.5,
-      "end": 137.66,
-      "text": "PLEASE SIT BACK YOU FUCK!"
+      "start": 176.09,
+      "end": 177.28,
+      "text": "Wilted."
     },
     {
-      "start": 137.66,
-      "end": 141.46,
-      "text": "I'm wide awake, please let me sleep!"
+      "start": 177.94,
+      "end": 178.54,
+      "text": "Przykro mi, nie"
     },
     {
-      "start": 141.46,
-      "end": 146.06,
-      "text": "I'm wide awake, please let me sleep!"
+      "start": 178.54,
+      "end": 179.85,
+      "text": "będzie spania,"
     },
     {
-      "start": 146.06,
-      "end": 149.26,
-      "text": "TAKE THIS FUCKING NIGHT NOW!"
+      "start": 179.85,
+      "end": 181.06,
+      "text": "będzie ciężko na"
     },
     {
-      "start": 149.26,
-      "end": 151.26,
-      "text": "SUT IT OUT!"
+      "start": 181.06,
+      "end": 182.34,
+      "text": "sercu audycja,"
     },
     {
-      "start": 153.46,
-      "end": 177.46,
-      "text": "\"Dajcie mi spać\" - prosił grzecznie szwajcarski zespół PaleFest Suisse utworem z ich nowej epki The Wilted."
+      "start": 182.34,
+      "end": 183.68,
+      "text": "którą poprowadzi"
     },
     {
-      "start": 177.46,
-      "end": 181.46,
-      "text": "Przykro mi, nie będzie spania, będzie ciężko na sercu."
+      "start": 183.68,
+      "end": 185.06,
+      "text": "dla Was znowu Jarek"
     },
     {
-      "start": 181.46,
-      "end": 189.46,
-      "text": "Audycja, którą poprowadzi dla was znowu Jarek Szubrycht, a której wydawcą jest Mariusz Owczarek."
+      "start": 185.06,
+      "end": 186.72,
+      "text": "Szubrycht, a której"
     },
     {
-      "start": 189.46,
-      "end": 195.46,
-      "text": "Dzisiaj ani słowa o decapitated, żadnych wspomnień, same nowości."
+      "start": 186.72,
+      "end": 188.2,
+      "text": "wydawcą jest Mariusz"
+    },
+    {
+      "start": 188.2,
+      "end": 189.14,
+      "text": "Owczarek."
+    },
+    {
+      "start": 189.14,
+      "end": 190.6,
+      "text": "Dzisiaj ani słowa o"
+    },
+    {
+      "start": 190.6,
+      "end": 192.43,
+      "text": "Decapitated, żadnych"
+    },
+    {
+      "start": 192.43,
+      "end": 194.84,
+      "text": "wspomnień, same nowości."
     },
     {
       "start": 195.46,
-      "end": 205.46,
-      "text": "Dzisiaj podsumowanie wydawnictw styczniowych i już wam mogę powiedzieć, że bardzo pięknie nam się zaczął ten nowy rok."
+      "end": 197.13,
+      "text": "Dzisiaj podsumowanie"
     },
     {
-      "start": 205.46,
-      "end": 211.46,
-      "text": "Tekst \"Let Me Sleep\", utworu, którego wysłuchaliśmy na wstępie, to poważna sprawa."
+      "start": 197.13,
+      "end": 199.03,
+      "text": "wydawnictw styczniowych"
     },
     {
-      "start": 211.46,
-      "end": 217.46,
-      "text": "Opis zmagań z Eliego, wokalisty PaleFest Suisse z bezsennością."
+      "start": 199.03,
+      "end": 200.12,
+      "text": "i już Wam mogę"
     },
     {
-      "start": 217.46,
-      "end": 225.46,
-      "text": "Ale skoro już o tym mowa, pozwólmy podjąć temat Japończykom z grupy Crystal Lake."
+      "start": 200.12,
+      "end": 201.21,
+      "text": "powiedzieć, że"
     },
     {
-      "start": 225.46,
-      "end": 239.46,
-      "text": "Ich siódmy album, The Weight of Sound, właśnie się ukazał i jest bardzo sycącą dawką metalcore'a w wydaniu raczej siłowym niż płaczliwym i melodyjnym."
+      "start": 201.21,
+      "end": 202.67,
+      "text": "bardzo pięknie nam"
     },
     {
-      "start": 239.46,
-      "end": 241.46,
+      "start": 202.67,
+      "end": 204,
+      "text": "się zaczął ten nowy"
+    },
+    {
+      "start": 204,
+      "end": 204.8,
+      "text": "rok."
+    },
+    {
+      "start": 205.44,
+      "end": 206.36,
+      "text": "Tekst Let Me Sleep,"
+    },
+    {
+      "start": 206.36,
+      "end": 208.95,
+      "text": "utworu, którego wysłuchaliśmy"
+    },
+    {
+      "start": 208.95,
+      "end": 210.77,
+      "text": "na wstępie, to poważna"
+    },
+    {
+      "start": 210.77,
+      "end": 211.72,
+      "text": "sprawa."
+    },
+    {
+      "start": 212.34,
+      "end": 213.37,
+      "text": "Opis zmagań z jego"
+    },
+    {
+      "start": 213.37,
+      "end": 215.24,
+      "text": "wokalisty Pale Fest"
+    },
+    {
+      "start": 215.24,
+      "end": 217.48,
+      "text": "Swee z bezsennością."
+    },
+    {
+      "start": 217.48,
+      "end": 219.06,
+      "text": "Ale skoro już o tym"
+    },
+    {
+      "start": 219.06,
+      "end": 221.04,
+      "text": "mowa, pozwólmy podjąć"
+    },
+    {
+      "start": 221.04,
+      "end": 222.75,
+      "text": "temat Japończykom z"
+    },
+    {
+      "start": 222.75,
+      "end": 224.82,
+      "text": "grupy Crystal Lake."
+    },
+    {
+      "start": 225.28,
+      "end": 226.96,
+      "text": "Ich siódmy album,"
+    },
+    {
+      "start": 226.96,
+      "end": 228.85,
+      "text": "The Weight of Sound,"
+    },
+    {
+      "start": 228.85,
+      "end": 230.9,
+      "text": "właśnie się ukazał."
+    },
+    {
+      "start": 231,
+      "end": 232.5,
+      "text": "Jest bardzo sycącą"
+    },
+    {
+      "start": 232.5,
+      "end": 234.34,
+      "text": "dawką metalcore'a,"
+    },
+    {
+      "start": 234.34,
+      "end": 236.65,
+      "text": "w wydaniu raczej siłowym"
+    },
+    {
+      "start": 236.65,
+      "end": 238.22,
+      "text": "niż płaczliwym i"
+    },
+    {
+      "start": 238.22,
+      "end": 239.74,
+      "text": "melodyjnym."
+    },
+    {
+      "start": 240.58,
+      "end": 241.18,
       "text": "Takie lubię."
     },
     {
-      "start": 241.46,
-      "end": 247.46,
-      "text": "Wybrałem dla was utwór \"Never Sleep\", bo jak już mówiłem, nie ma spania."
+      "start": 241.74,
+      "end": 242.96,
+      "text": "Wybrałem dla Was utwór"
     },
     {
-      "start": 247.46,
-      "end": 249.46,
-      "text": "Nie da się zasnąć machając łbem."
+      "start": 242.96,
+      "end": 244.56,
+      "text": "Never Sleep, bo jak"
     },
     {
-      "start": 249.46,
-      "end": 251.46,
-      "text": "Wybrałem dla was u BEM."
+      "start": 244.56,
+      "end": 246.16,
+      "text": "już mówiłem, nie ma"
     },
     {
-      "start": 279.46,
-      "end": 282.46,
-      "text": "Wybrałem dla was u BEM."
+      "start": 246.16,
+      "end": 247.12,
+      "text": "spania."
     },
     {
-      "start": 282.46,
-      "end": 285.46,
-      "text": "Wybrałem dla was, jak już u BEM."
+      "start": 247.62,
+      "end": 248.42,
+      "text": "Nie da się zasnąć"
     },
     {
-      "start": 285.46,
-      "end": 286.46,
-      "text": "Wybrałem dla was."
+      "start": 248.42,
+      "end": 249.9,
+      "text": "machając łbem."
     },
     {
-      "start": 286.46,
-      "end": 289.46,
-      "text": "Wybrałem dla was."
+      "start": 249.9,
+      "end": 259.24,
+      "text": "Wybrałem dla Was."
     },
     {
-      "start": 289.46,
-      "end": 290.18,
-      "text": "Wybrałem dla was."
+      "start": 419.36,
+      "end": 420.55,
+      "text": "Słuchacie ciężko na"
     },
     {
-      "start": 419.22,
+      "start": 420.55,
+      "end": 421.55,
+      "text": "sercu, przeglądu"
+    },
+    {
+      "start": 421.55,
+      "end": 422.34,
+      "text": "styczniowych"
+    },
+    {
+      "start": 422.34,
+      "end": 423.4,
+      "text": "premier i od razu"
+    },
+    {
+      "start": 423.4,
+      "end": 424.87,
+      "text": "miejmy za sobą te"
+    },
+    {
+      "start": 424.87,
+      "end": 426.42,
+      "text": "najważniejsze, a"
+    },
+    {
+      "start": 426.42,
       "end": 428.3,
-      "text": "Słuchacie ciężko na sercu, przeglądu styczniowych premier i od razu miejmy za sobą te najważniejsze, a już na pewno najgłośniejsze."
+      "text": "już na pewno najgłośniejsze."
     },
     {
-      "start": 428.76,
+      "start": 428.82,
+      "end": 430.1,
+      "text": "Megadev, amerykańscy"
+    },
+    {
+      "start": 430.1,
+      "end": 431.45,
+      "text": "pionierzy thrash"
+    },
+    {
+      "start": 431.45,
+      "end": 432.74,
+      "text": "metalu wydali"
+    },
+    {
+      "start": 432.74,
+      "end": 434.22,
+      "text": "właśnie siedemnasty"
+    },
+    {
+      "start": 434.22,
+      "end": 435.69,
+      "text": "album zatytułowany"
+    },
+    {
+      "start": 435.69,
+      "end": 437.41,
+      "text": "po prostu Megadev,"
+    },
+    {
+      "start": 437.41,
+      "end": 439.53,
+      "text": "który zapowiadany"
+    },
+    {
+      "start": 439.53,
+      "end": 441.25,
+      "text": "jest jako ostatni w"
+    },
+    {
+      "start": 441.25,
       "end": 443.18,
-      "text": "Megadev, amerykańscy pionierzy thrash metalu wydali właśnie siedemnasty album zatytułowany po prostu Megadev, który zapowiadany jest jako ostatni w historii grupy."
+      "text": "historii grupy."
     },
     {
-      "start": 443.38,
-      "end": 453.14,
-      "text": "Przed nami jeszcze trochę koncertów na pożegnanie, m.in. występ na Mystic Festiwalu w Gdańsku i Megadev ma przejść do historii."
+      "start": 443.18,
+      "end": 444.56,
+      "text": "Przed nami jeszcze"
+    },
+    {
+      "start": 444.56,
+      "end": 445.97,
+      "text": "trochę koncertów na"
+    },
+    {
+      "start": 445.97,
+      "end": 447.73,
+      "text": "pożegnanie, m.in."
+    },
+    {
+      "start": 447.73,
+      "end": 448.96,
+      "text": "występ na Mystic"
+    },
+    {
+      "start": 448.96,
+      "end": 450.33,
+      "text": "Festiwalu w Gdańsku"
+    },
+    {
+      "start": 450.33,
+      "end": 451.77,
+      "text": "i Megadev ma przejść"
+    },
+    {
+      "start": 451.77,
+      "end": 453.12,
+      "text": "do historii."
     },
     {
       "start": 454.06,
-      "end": 468.02,
-      "text": "Wygląda na to, że Dave Mostain nie żartuje, nie stosuje strategii promocyjnej a la Kiss czy Scorpions, nie będzie tego ciągnął dekadami, bo tu podobno w grę wchodzą kwestie zdrowotne."
+      "end": 454.46,
+      "text": "Wygląda na to, że"
     },
     {
-      "start": 468.32,
-      "end": 484.04,
-      "text": "Raka pokonał, nic nie zagraża póki co na szczęście jego życiu, ale muzyk zmaga się teraz z czymś, co nazywa się przykurczem dupujtrena i charakteryzuje się,"
+      "start": 454.46,
+      "end": 456.16,
+      "text": "Dave Mostain nie żartuje,"
     },
     {
-      "start": 484.04,
+      "start": 456.16,
+      "end": 457.98,
+      "text": "nie stosuje strategii"
+    },
+    {
+      "start": 457.98,
+      "end": 458.81,
+      "text": "promocyjnej à la"
+    },
+    {
+      "start": 458.81,
+      "end": 460.25,
+      "text": "Kiss czy Scorpions,"
+    },
+    {
+      "start": 460.25,
+      "end": 461.89,
+      "text": "nie będzie tego ciągnął"
+    },
+    {
+      "start": 461.89,
+      "end": 462.84,
+      "text": "dekadami,"
+    },
+    {
+      "start": 463.36,
+      "end": 465.09,
+      "text": "bo tu podobno w grę"
+    },
+    {
+      "start": 465.09,
+      "end": 466.71,
+      "text": "wchodzą kwestie"
+    },
+    {
+      "start": 466.71,
+      "end": 469.5,
+      "text": "zdrowotne, raka pokonał,"
+    },
+    {
+      "start": 469.5,
+      "end": 471.47,
+      "text": "nic nie zagraża póki"
+    },
+    {
+      "start": 471.47,
+      "end": 472.98,
+      "text": "co na szczęście"
+    },
+    {
+      "start": 472.98,
+      "end": 474.52,
+      "text": "jego życiu,"
+    },
+    {
+      "start": 475.14,
+      "end": 476.28,
+      "text": "ale muzyk zmaga się"
+    },
+    {
+      "start": 476.28,
+      "end": 477.93,
+      "text": "teraz z czymś, co"
+    },
+    {
+      "start": 477.93,
+      "end": 480.12,
+      "text": "nazywa się przykurczem"
+    },
+    {
+      "start": 480.12,
+      "end": 483.34,
+      "text": "dupujtrena i charakteryzuje"
+    },
+    {
+      "start": 483.34,
+      "end": 485.55,
+      "text": "się, tu cytuję fachową"
+    },
+    {
+      "start": 485.55,
+      "end": 487.36,
+      "text": "medyczną literaturę,"
+    },
+    {
+      "start": 488.24,
+      "end": 490.16,
+      "text": "zanowaceniem rozciągna"
+    },
+    {
+      "start": 490.16,
+      "end": 492.16,
+      "text": "dłoniowego z następczym"
+    },
+    {
+      "start": 492.16,
+      "end": 494.19,
+      "text": "przykurczem zgięciowym"
+    },
+    {
+      "start": 494.19,
       "end": 495.08,
-      "text": "Tu cytuję fachową medyczną literaturę, bliznowaceniem rozciągna dłoniowego z następczym przykurczem zgięciowym palców."
+      "text": "palców."
     },
     {
       "start": 495.88,
+      "end": 497.53,
+      "text": "Nie trzeba być lekarzem,"
+    },
+    {
+      "start": 497.53,
+      "end": 499.22,
+      "text": "żeby się domyślić,"
+    },
+    {
+      "start": 499.22,
+      "end": 501.02,
+      "text": "że to dla gitarzysty"
+    },
+    {
+      "start": 501.02,
       "end": 503.08,
-      "text": "Nie trzeba być lekarzem, żeby się domyślić, że to dla gitarzysty fatalna diagnoza."
+      "text": "fatalna diagnoza."
     },
     {
       "start": 503.74,
+      "end": 504.29,
+      "text": "Na pożegnanie Dave"
+    },
+    {
+      "start": 504.29,
+      "end": 505.9,
+      "text": "przygotował nam płytę,"
+    },
+    {
+      "start": 505.9,
+      "end": 507.67,
+      "text": "która ma być podsumowaniem"
+    },
+    {
+      "start": 507.67,
+      "end": 509.86,
+      "text": "dorobku zespołu, głośną"
+    },
+    {
+      "start": 509.86,
       "end": 511.64,
-      "text": "Na pożegnanie Dave przygotował nam płytę, która ma być podsumowaniem dorobku zespołu, głośną kropką nad i."
+      "text": "kropką nad i."
     },
     {
-      "start": 512.32,
-      "end": 521.3,
-      "text": "I tak bardzo się do tego podsumowania przyłożył, że nawet nagrał cover Metallica, Ride the Lightning, czyli utworu, który współkomponował."
+      "start": 511.64,
+      "end": 512.83,
+      "text": "I tak bardzo się do"
     },
     {
-      "start": 521.72,
-      "end": 534.68,
-      "text": "Ale ja wybrałem dla Państwa inną piosenkę, prostą, poza solówkami oczywiście, bo te w Megadef nigdy proste nie były i konkretną, czysta, trashowa przyjemność."
+      "start": 512.83,
+      "end": 514.1,
+      "text": "tego podsumowania"
     },
     {
-      "start": 721.38,
-      "end": 732.22,
-      "text": "Jeśli wierzyć tekstowi I don't care, Dave ma gdzieś, co o nim myślimy i słusznie nie trzeba przejmować się tym, co ludzie powiedzą."
+      "start": 514.1,
+      "end": 515.56,
+      "text": "przyłożył, że nawet"
     },
     {
-      "start": 732.86,
-      "end": 746.72,
-      "text": "Ciekawe, czy podobną postawę prezentuje Mile Petroza i czy dochodzą do niego w ogóle echa opinii fanów trashu o Crushers of the World, nowym dziele kreatora."
+      "start": 515.56,
+      "end": 517.38,
+      "text": "nagrał cover Metallica,"
     },
     {
-      "start": 747.44,
-      "end": 760.5,
-      "text": "Mam wrażenie, że ci, co pokochali niemiecki zespół jeszcze w latach osiemdziesiątych, ja się do tego grona zaliczam, nie są szczególnie przekonani do jego współczesnej muzyki,"
+      "start": 517.38,
+      "end": 518.22,
+      "text": "Ride the Lightning,"
     },
     {
-      "start": 761.06,
-      "end": 768.58,
-      "text": "ale młodsi fani, a tych jest sporo, chyba nawet coraz więcej, wydają się zachwyceni."
+      "start": 518.42,
+      "end": 519.8,
+      "text": "czyli utworu, który"
     },
     {
-      "start": 769.74,
-      "end": 778.96,
-      "text": "Czy ja właśnie zasugerowałem, że należę do tych, co uważają, że Crushers of the World to płyta niedobra?"
+      "start": 519.8,
+      "end": 521.25,
+      "text": "współkomponował,"
     },
     {
-      "start": 779.68,
-      "end": 784.02,
-      "text": "Na wszelki wypadek się poprawię, powiem, że stoję mniej więcej po środku."
+      "start": 521.25,
+      "end": 522.63,
+      "text": "ale ja wybrałem dla"
     },
     {
-      "start": 784.54,
-      "end": 785.68,
+      "start": 522.63,
+      "end": 524.6,
+      "text": "Państwa inną piosenkę,"
+    },
+    {
+      "start": 525.18,
+      "end": 526.41,
+      "text": "prostą, poza solówkami"
+    },
+    {
+      "start": 526.41,
+      "end": 527.88,
+      "text": "oczywiście, bo te w"
+    },
+    {
+      "start": 527.88,
+      "end": 529.43,
+      "text": "Megadef nigdy proste"
+    },
+    {
+      "start": 529.43,
+      "end": 530.2,
+      "text": "nie były,"
+    },
+    {
+      "start": 530.8,
+      "end": 532.29,
+      "text": "i konkretną, czysta,"
+    },
+    {
+      "start": 532.29,
+      "end": 534.66,
+      "text": "trashowa przyjemność."
+    },
+    {
+      "start": 722.43,
+      "end": 724.07,
+      "text": "Jeśli wierzyć tekstowi,"
+    },
+    {
+      "start": 724.07,
+      "end": 725.09,
+      "text": "I don't care, Dave"
+    },
+    {
+      "start": 725.09,
+      "end": 726.62,
+      "text": "ma gdzieś, co o nim"
+    },
+    {
+      "start": 726.62,
+      "end": 727.98,
+      "text": "myślimy i słusznie"
+    },
+    {
+      "start": 727.98,
+      "end": 729.69,
+      "text": "nie trzeba przejmować"
+    },
+    {
+      "start": 729.69,
+      "end": 731.3,
+      "text": "się tym, co ludzie"
+    },
+    {
+      "start": 731.3,
+      "end": 732.21,
+      "text": "powiedzą."
+    },
+    {
+      "start": 732.99,
+      "end": 734.16,
+      "text": "Ciekawe, czy podobną"
+    },
+    {
+      "start": 734.16,
+      "end": 735.89,
+      "text": "postawę prezentuje"
+    },
+    {
+      "start": 735.89,
+      "end": 737.43,
+      "text": "Mile Petroza i czy"
+    },
+    {
+      "start": 737.43,
+      "end": 739.09,
+      "text": "dochodzą do niego w"
+    },
+    {
+      "start": 739.09,
+      "end": 740.73,
+      "text": "ogóle echa opinii"
+    },
+    {
+      "start": 740.73,
+      "end": 741.94,
+      "text": "fanów traszu o"
+    },
+    {
+      "start": 741.94,
+      "end": 743.48,
+      "text": "Crushers of the"
+    },
+    {
+      "start": 743.48,
+      "end": 745.48,
+      "text": "World, nowym dziele"
+    },
+    {
+      "start": 745.48,
+      "end": 746.71,
+      "text": "kreatora."
+    },
+    {
+      "start": 747.45,
+      "end": 748.78,
+      "text": "Mam wrażenie, że ci,"
+    },
+    {
+      "start": 748.78,
+      "end": 750.18,
+      "text": "co pokochali niemiecki"
+    },
+    {
+      "start": 750.18,
+      "end": 751.17,
+      "text": "zespół jeszcze w"
+    },
+    {
+      "start": 751.17,
+      "end": 752.85,
+      "text": "latach osiemdziesiątych,"
+    },
+    {
+      "start": 752.85,
+      "end": 753.97,
+      "text": "ja się do tego grona"
+    },
+    {
+      "start": 753.97,
+      "end": 755.34,
+      "text": "zaliczam, nie są"
+    },
+    {
+      "start": 755.34,
+      "end": 757.59,
+      "text": "szczególnie przekonani"
+    },
+    {
+      "start": 757.59,
+      "end": 759.52,
+      "text": "do jego współczesnej"
+    },
+    {
+      "start": 759.52,
+      "end": 760.51,
+      "text": "muzyki,"
+    },
+    {
+      "start": 761.05,
+      "end": 762.17,
+      "text": "ale młodsi fani, a"
+    },
+    {
+      "start": 762.17,
+      "end": 763.74,
+      "text": "tych jest sporo,"
+    },
+    {
+      "start": 763.74,
+      "end": 765.33,
+      "text": "chyba nawet coraz"
+    },
+    {
+      "start": 765.33,
+      "end": 767.1,
+      "text": "więcej, wydają się"
+    },
+    {
+      "start": 767.1,
+      "end": 768.57,
+      "text": "zachwyceni."
+    },
+    {
+      "start": 769.71,
+      "end": 772.41,
+      "text": "Czy ja właśnie zasugerowałem,"
+    },
+    {
+      "start": 772.41,
+      "end": 774.01,
+      "text": "że należę do tych,"
+    },
+    {
+      "start": 774.01,
+      "end": 775.31,
+      "text": "co uważają, że"
+    },
+    {
+      "start": 775.31,
+      "end": 776.61,
+      "text": "Crushers of the"
+    },
+    {
+      "start": 776.61,
+      "end": 778.97,
+      "text": "World to płyta niedobra?"
+    },
+    {
+      "start": 779.65,
+      "end": 780.15,
+      "text": "Na wszelki wypadek"
+    },
+    {
+      "start": 780.15,
+      "end": 781.7,
+      "text": "się poprawię, powiem,"
+    },
+    {
+      "start": 781.7,
+      "end": 782.6,
+      "text": "że stoję mniej"
+    },
+    {
+      "start": 782.6,
+      "end": 784.01,
+      "text": "więcej po środku."
+    },
+    {
+      "start": 784.55,
+      "end": 785.67,
       "text": "Nie jestem zachwycony."
     },
     {
-      "start": 786,
-      "end": 792.14,
-      "text": "Uważam w ogóle, że najlepsze rzeczy kreator nagrał do Comma of Souls, włącznie moje fanatyczne uwielbienie."
+      "start": 786.01,
+      "end": 786.63,
+      "text": "Uważam w ogóle, że"
     },
     {
-      "start": 792.36,
-      "end": 804.88,
-      "text": "Dlatego zespołu dotyczy właściwie tylko trzech pierwszych płyt, ale też daleki jestem od wieszania psów na grupie i ich obecnym obliczu."
+      "start": 786.63,
+      "end": 787.95,
+      "text": "najlepsze rzeczy kreator"
     },
     {
-      "start": 804.88,
-      "end": 815.16,
-      "text": "Znalazłem na szesnastej płycie Niemców sporo więcej niż przyzwoitych utworów, choćby takie Satanic Anarchy,"
+      "start": 787.95,
+      "end": 788.85,
+      "text": "nagrał do Comma of"
     },
     {
-      "start": 815.96,
-      "end": 826.2,
-      "text": "które w dodatku dostaje dodatkowy punkt za nawiązania do kultowego horroru Hellraiser, Clive'a Barkera."
+      "start": 788.85,
+      "end": 789.99,
+      "text": "Souls, włącznie"
     },
     {
-      "start": 828.2,
-      "end": 829.34,
-      "text": "DZIENNIKARZ"
+      "start": 789.99,
+      "end": 792.15,
+      "text": "moje fanatyczne uwielbienie,"
     },
     {
-      "start": 1034.65,
-      "end": 1049.97,
-      "text": "Nawet jeśli kreator nie nagrywa obecnie rzeczy wybitnych, należy im się wieczny szacunek za to, co zrobili w pionierskich czasach, za te ścieżki, które wykarczowali swoim bezlitosnym traszem."
+      "start": 792.15,
+      "end": 794.13,
+      "text": "dlatego zespołu dotyczy"
     },
     {
-      "start": 1050.67,
-      "end": 1061.97,
-      "text": "Dzisiaj tymi ścieżkami już poszerzonymi i utwardzonymi niczym autostrady pędzą całe tabuny ich mniej lub bardziej zdolnych uczniów."
+      "start": 794.13,
+      "end": 796.03,
+      "text": "właściwie tylko trzech"
     },
     {
-      "start": 1061.97,
-      "end": 1076.25,
-      "text": "Do tych bardziej zdolnych zaliczyłbym na przykład szwajcarską grupę Total Annihilation, która gra co prawda death metal, ale bardzo mocno osadzony na starotraszowym fundamencie."
+      "start": 796.03,
+      "end": 797.61,
+      "text": "pierwszych płyt,"
     },
     {
-      "start": 1076.67,
-      "end": 1083.41,
-      "text": "Zespół wydał właśnie czwarty album, Mountains of Madness, tak jest, nigdy dość Lovecrafta w metalu."
+      "start": 797.61,
+      "end": 799.01,
+      "text": "ale też daleki"
     },
     {
-      "start": 1084.11,
-      "end": 1093.57,
-      "text": "I jest to płyta, w której może nie ma ani jednej oryginalnej nutki, za to wszystkie dźwięki są na swoim miejscu."
+      "start": 799.01,
+      "end": 801.04,
+      "text": "jestem od wieszania"
     },
     {
-      "start": 1094.01,
-      "end": 1097.51,
-      "text": "Świetny, soczysty, krwisty kawał mięcha."
+      "start": 801.04,
+      "end": 802.64,
+      "text": "psów na grupie i"
     },
     {
-      "start": 1097.91,
-      "end": 1102.03,
-      "text": "Zgodnie z nazwą zespołu Totalne Zniszczenie."
+      "start": 802.64,
+      "end": 804.89,
+      "text": "ich obecnym obliczu."
     },
     {
-      "start": 1102.03,
-      "end": 1104.01,
-      "text": "muzyka"
+      "start": 805.43,
+      "end": 807.74,
+      "text": "Znalazłem na szesnastej"
     },
     {
-      "start": 1329.13,
+      "start": 807.74,
+      "end": 809.54,
+      "text": "płycie Niemców sporo"
+    },
+    {
+      "start": 809.54,
+      "end": 811.79,
+      "text": "więcej niż przyzwoitych"
+    },
+    {
+      "start": 811.79,
+      "end": 813.44,
+      "text": "utworów, choćby"
+    },
+    {
+      "start": 813.44,
+      "end": 815.17,
+      "text": "takie Satanic Anarchy,"
+    },
+    {
+      "start": 815.97,
+      "end": 816.67,
+      "text": "które w dodatku"
+    },
+    {
+      "start": 816.67,
+      "end": 818.65,
+      "text": "dostaje dodatkowy"
+    },
+    {
+      "start": 818.65,
+      "end": 820.46,
+      "text": "punkt za nawiązania"
+    },
+    {
+      "start": 820.46,
+      "end": 822.53,
+      "text": "do kultowego horroru"
+    },
+    {
+      "start": 822.53,
+      "end": 825.1,
+      "text": "Hellraiser, Clive'a"
+    },
+    {
+      "start": 825.1,
+      "end": 826.63,
+      "text": "Barkera."
+    },
+    {
+      "start": 1034.88,
+      "end": 1036.07,
+      "text": "Nawet jeśli kreator"
+    },
+    {
+      "start": 1036.07,
+      "end": 1037.26,
+      "text": "nie nagrywa obecnie"
+    },
+    {
+      "start": 1037.26,
+      "end": 1039.06,
+      "text": "rzeczy wybitnych, należy"
+    },
+    {
+      "start": 1039.06,
+      "end": 1040.96,
+      "text": "im się wieczny szacunek"
+    },
+    {
+      "start": 1040.96,
+      "end": 1042.56,
+      "text": "za to, co zrobili w"
+    },
+    {
+      "start": 1042.56,
+      "end": 1043.89,
+      "text": "pionierskich czasach,"
+    },
+    {
+      "start": 1043.89,
+      "end": 1045.27,
+      "text": "za te ścieżki,"
+    },
+    {
+      "start": 1045.27,
+      "end": 1047.08,
+      "text": "które wykarczowali"
+    },
+    {
+      "start": 1047.08,
+      "end": 1048.78,
+      "text": "swoim bezlitosnym"
+    },
+    {
+      "start": 1048.78,
+      "end": 1049.96,
+      "text": "traszem."
+    },
+    {
+      "start": 1050.36,
+      "end": 1051.99,
+      "text": "Dzisiaj tymi ścieżkami"
+    },
+    {
+      "start": 1051.99,
+      "end": 1053.63,
+      "text": "już poszerzonymi i"
+    },
+    {
+      "start": 1053.63,
+      "end": 1055.47,
+      "text": "utwardzonymi niczym"
+    },
+    {
+      "start": 1055.47,
+      "end": 1057,
+      "text": "autostrady pędzą"
+    },
+    {
+      "start": 1057,
+      "end": 1058.33,
+      "text": "całe tabuny ich"
+    },
+    {
+      "start": 1058.33,
+      "end": 1059.97,
+      "text": "mniej lub bardziej"
+    },
+    {
+      "start": 1059.97,
+      "end": 1061.98,
+      "text": "zdolnych uczniów."
+    },
+    {
+      "start": 1061.98,
+      "end": 1063.96,
+      "text": "Do tych bardziej zdolnych"
+    },
+    {
+      "start": 1063.96,
+      "end": 1065.12,
+      "text": "zaliczyłbym na"
+    },
+    {
+      "start": 1065.12,
+      "end": 1066.84,
+      "text": "przykład szwajcarską"
+    },
+    {
+      "start": 1066.84,
+      "end": 1069,
+      "text": "grupę Total Annihilation,"
+    },
+    {
+      "start": 1069,
+      "end": 1070.46,
+      "text": "która gra co prawda"
+    },
+    {
+      "start": 1070.46,
+      "end": 1071.79,
+      "text": "death metal, ale"
+    },
+    {
+      "start": 1071.79,
+      "end": 1073.48,
+      "text": "bardzo mocno osadzony"
+    },
+    {
+      "start": 1073.48,
+      "end": 1074.94,
+      "text": "na starotrushowym"
+    },
+    {
+      "start": 1074.94,
+      "end": 1076.24,
+      "text": "fundamencie."
+    },
+    {
+      "start": 1077.08,
+      "end": 1077.45,
+      "text": "Zespół wydał"
+    },
+    {
+      "start": 1077.45,
+      "end": 1078.19,
+      "text": "właśnie czwarty"
+    },
+    {
+      "start": 1078.19,
+      "end": 1079.55,
+      "text": "album, Mountains of"
+    },
+    {
+      "start": 1079.55,
+      "end": 1081.15,
+      "text": "Madness, tak jest,"
+    },
+    {
+      "start": 1081.15,
+      "end": 1082.39,
+      "text": "nigdy dość Lovecrafta"
+    },
+    {
+      "start": 1082.39,
+      "end": 1083.4,
+      "text": "w metalu."
+    },
+    {
+      "start": 1083.4,
+      "end": 1084.96,
+      "text": "I jest to płyta, w"
+    },
+    {
+      "start": 1084.96,
+      "end": 1086.53,
+      "text": "której może nie ma"
+    },
+    {
+      "start": 1086.53,
+      "end": 1088.6,
+      "text": "ani jednej oryginalnej"
+    },
+    {
+      "start": 1088.6,
+      "end": 1089.99,
+      "text": "nutki, za to"
+    },
+    {
+      "start": 1089.99,
+      "end": 1091.42,
+      "text": "wszystkie dźwięki"
+    },
+    {
+      "start": 1091.42,
+      "end": 1093.58,
+      "text": "są na swoim miejscu."
+    },
+    {
+      "start": 1094,
+      "end": 1095.4,
+      "text": "Świetny, soczysty,"
+    },
+    {
+      "start": 1095.4,
+      "end": 1097.52,
+      "text": "krwisty kawał mięcha."
+    },
+    {
+      "start": 1097.92,
+      "end": 1099.72,
+      "text": "Zgodnie z nazwą zespołu"
+    },
+    {
+      "start": 1099.72,
+      "end": 1102.04,
+      "text": "Totalne Zniszczenie."
+    },
+    {
+      "start": 1329.37,
+      "end": 1331.29,
+      "text": "Skoro już zajrzeliśmy"
+    },
+    {
+      "start": 1331.29,
+      "end": 1332.45,
+      "text": "do krainy death metalu,"
+    },
+    {
+      "start": 1332.45,
+      "end": 1334.37,
+      "text": "zapuśćmy się w nią"
+    },
+    {
+      "start": 1334.37,
+      "end": 1337.03,
+      "text": "na głębiej i na dłużej,"
+    },
+    {
+      "start": 1337.03,
+      "end": 1338.13,
+      "text": "bo to gatunek,"
+    },
+    {
+      "start": 1338.13,
+      "end": 1339.91,
+      "text": "który ostatnio przeżywa"
+    },
+    {
+      "start": 1339.91,
       "end": 1340.87,
-      "text": "Skoro już zajrzeliśmy do krainy death metalu, zapuśćmy się w nią na głębiej i na dłużej, bo to gatunek, który ostatnio przeżywa renesans."
+      "text": "renesans."
     },
     {
       "start": 1340.87,
+      "end": 1342.3,
+      "text": "Jeśli nawet nie"
+    },
+    {
+      "start": 1342.3,
+      "end": 1344.44,
+      "text": "popularności, to na"
+    },
+    {
+      "start": 1344.44,
+      "end": 1346.74,
+      "text": "pewno jakości. Starzy"
+    },
+    {
+      "start": 1346.74,
+      "end": 1349.6,
+      "text": "mistrzowie wydają świetne"
+    },
+    {
+      "start": 1349.6,
+      "end": 1351.95,
+      "text": "płyty, ale po piętach"
+    },
+    {
+      "start": 1351.95,
+      "end": 1354.43,
+      "text": "depczą już im legiony,"
+    },
+    {
+      "start": 1354.43,
+      "end": 1357.42,
+      "text": "pretendentów, dotronów,"
+    },
+    {
+      "start": 1357.42,
+      "end": 1360.01,
+      "text": "foteli i choćby zydelków"
+    },
+    {
+      "start": 1360.01,
+      "end": 1362.05,
+      "text": "w death metalowych"
+    },
+    {
+      "start": 1362.05,
       "end": 1365.39,
-      "text": "Jeśli nawet nie popularności, to na pewno jakości. Starzy mistrzowie wydają świetne płyty, ale po piętach depczą już im legiony, pretendentów, dotronów, foteli i choćby zydelków w death metalowych królestwach i księstwach."
+      "text": "królestwach i księstwach."
     },
     {
       "start": 1365.39,
+      "end": 1368.51,
+      "text": "Jest się czym torturować."
+    },
+    {
+      "start": 1368.51,
+      "end": 1370.85,
+      "text": "Żeby daleko nie szukać,"
+    },
+    {
+      "start": 1370.85,
+      "end": 1372.28,
+      "text": "sprawdzimy co słychać"
+    },
+    {
+      "start": 1372.28,
+      "end": 1374.85,
+      "text": "u rodaków Total Annihilation,"
+    },
+    {
+      "start": 1374.85,
+      "end": 1376.65,
+      "text": "czyli grupy Defaced,"
+    },
+    {
+      "start": 1376.65,
+      "end": 1378.47,
+      "text": "która 30 stycznia"
+    },
+    {
+      "start": 1378.47,
+      "end": 1379.84,
+      "text": "wyda swój trzeci"
+    },
+    {
+      "start": 1379.84,
+      "end": 1381.47,
+      "text": "album zatytułowany"
+    },
+    {
+      "start": 1381.47,
       "end": 1382.33,
-      "text": "Jest się czym torturować. Żeby daleko nie szukać, sprawdzimy co słychać u rodaków Total Annihilation, czyli grupy Defaced, która 30 stycznia wyda swój trzeci album zatytułowany Icon."
+      "text": "Icon."
     },
     {
       "start": 1382.67,
+      "end": 1384.44,
+      "text": "Płyta porusza jakże"
+    },
+    {
+      "start": 1384.44,
+      "end": 1386.24,
+      "text": "aktualną tematykę"
+    },
+    {
+      "start": 1386.24,
+      "end": 1388.38,
+      "text": "autorytaryzmu, masowej"
+    },
+    {
+      "start": 1388.38,
+      "end": 1390.77,
+      "text": "kontroli i manipulacji"
+    },
+    {
+      "start": 1390.77,
       "end": 1392.49,
-      "text": "Płyta porusza jakże aktualną tematykę autorytaryzmu, masowej kontroli i manipulacji psychologicznej."
+      "text": "psychologicznej."
     },
     {
       "start": 1393.33,
+      "end": 1393.68,
+      "text": "Opowiada o tym"
+    },
+    {
+      "start": 1393.68,
+      "end": 1395.47,
+      "text": "wszystkim z perspektywy"
+    },
+    {
+      "start": 1395.47,
+      "end": 1397.18,
+      "text": "tych, co nam mieszają"
+    },
+    {
+      "start": 1397.18,
+      "end": 1398.56,
+      "text": "w głowach, by nami"
+    },
+    {
+      "start": 1398.56,
       "end": 1399.61,
-      "text": "Opowiada o tym wszystkim z perspektywy tych, co nam mieszają w głowach, by nami rządzić."
+      "text": "rządzić."
     },
     {
       "start": 1400.29,
+      "end": 1402.14,
+      "text": "Muzycznie, bez niuansów,"
+    },
+    {
+      "start": 1402.14,
       "end": 1403.57,
-      "text": "Muzycznie, bez niuansów, sam konkret."
+      "text": "sam konkret."
     },
     {
-      "start": 1548.61,
-      "end": 1567.95,
-      "text": "Teraz wykonamy skok na drugą stronę globu, czyli zespół Oraculum. Ma za sobą serię epic, którymi przygotował nas na przyjęcie nokautującego ciosu w postaci debiutanckiej dużej płyty zatytułowanej Hebris Divina."
+      "start": 1403.57,
+      "end": 1404.29,
+      "text": "Muzyka"
     },
     {
-      "start": 1568.25,
-      "end": 1584.31,
-      "text": "Podoba mi się brzmienie tego materiału, bulgoczące, surowe, piwniczne, ale bez cienizny jest brutalność i ciężar. Fani defmetalowych pierwocin będą mieli ucztę."
+      "start": 1549.82,
+      "end": 1551.13,
+      "text": "Teraz wykonamy skok"
     },
     {
-      "start": 1926.86,
-      "end": 1928.84,
-      "text": "Ładne teorekulum, prawda?"
+      "start": 1551.13,
+      "end": 1553.04,
+      "text": "na drugą stronę globu,"
     },
     {
-      "start": 1929.54,
-      "end": 1932.24,
-      "text": "Pozostańmy zatem w podobnych rejestrach."
+      "start": 1553.04,
+      "end": 1555.3,
+      "text": "czyli zespół Oraculum"
     },
     {
-      "start": 1932.82,
-      "end": 1936.82,
-      "text": "Grupa nazywa się Kasket, czyli Trumna,"
+      "start": 1555.3,
+      "end": 1557.32,
+      "text": "ma za sobą serię epek,"
     },
     {
-      "start": 1937.3,
-      "end": 1939.46,
-      "text": "a ich najnowszy album nosi tytuł"
+      "start": 1557.32,
+      "end": 1558.93,
+      "text": "którymi przygotował"
     },
     {
-      "start": 1939.46,
+      "start": 1558.93,
+      "end": 1560.2,
+      "text": "nas na przyjęcie"
+    },
+    {
+      "start": 1560.2,
+      "end": 1561.94,
+      "text": "nokautującego ciosu"
+    },
+    {
+      "start": 1561.94,
+      "end": 1563.99,
+      "text": "w postaci debiutanckiej"
+    },
+    {
+      "start": 1563.99,
+      "end": 1566.4,
+      "text": "dużej płyty zatytułowanej"
+    },
+    {
+      "start": 1566.4,
+      "end": 1567.96,
+      "text": "Hebris Divina."
+    },
+    {
+      "start": 1568.26,
+      "end": 1570.21,
+      "text": "Podoba mi się brzmienie"
+    },
+    {
+      "start": 1570.21,
+      "end": 1573.03,
+      "text": "tego materiału, bulgoczące,"
+    },
+    {
+      "start": 1573.03,
+      "end": 1575.02,
+      "text": "surowe, piwniczne,"
+    },
+    {
+      "start": 1575.02,
+      "end": 1576.53,
+      "text": "ale bez cienizny"
+    },
+    {
+      "start": 1576.53,
+      "end": 1578.15,
+      "text": "jest brutalność i"
+    },
+    {
+      "start": 1578.15,
+      "end": 1579.38,
+      "text": "ciężar."
+    },
+    {
+      "start": 1579.82,
+      "end": 1581.64,
+      "text": "Fani defmetalowych"
+    },
+    {
+      "start": 1581.64,
+      "end": 1583.03,
+      "text": "pierwocin będą"
+    },
+    {
+      "start": 1583.03,
+      "end": 1584.3,
+      "text": "mieli ucztę."
+    },
+    {
+      "start": 1927.04,
+      "end": 1928.16,
+      "text": "Ładne to rekulum,"
+    },
+    {
+      "start": 1928.16,
+      "end": 1929.68,
+      "text": "prawda? Pozostańmy"
+    },
+    {
+      "start": 1929.68,
+      "end": 1931.01,
+      "text": "zatem w podobnych"
+    },
+    {
+      "start": 1931.01,
+      "end": 1932.89,
+      "text": "rejestrach. Grupa"
+    },
+    {
+      "start": 1932.89,
+      "end": 1935.14,
+      "text": "nazywa się Kasket,"
+    },
+    {
+      "start": 1935.14,
+      "end": 1937.29,
+      "text": "czyli Trumna, a ich"
+    },
+    {
+      "start": 1937.29,
+      "end": 1938.92,
+      "text": "najnowszy album nosi"
+    },
+    {
+      "start": 1938.92,
+      "end": 1940.36,
+      "text": "tytuł W dłuższym"
+    },
+    {
+      "start": 1940.36,
+      "end": 1942.16,
+      "text": "rozrachunku Wszyscy"
+    },
+    {
+      "start": 1942.16,
       "end": 1943.9,
-      "text": "W dłuższym rozrachunku wszyscy jesteśmy martwi."
+      "text": "Jesteśmy Martwi."
     },
     {
-      "start": 1944.8,
-      "end": 1947.4,
-      "text": "Z tak postawioną sprawą trudno się nie zgodzić,"
+      "start": 1943.9,
+      "end": 1945.16,
+      "text": "Z tak postawioną"
     },
     {
-      "start": 1947.48,
-      "end": 1953.08,
-      "text": "choć akurat Kasket wykazują się godną podziwu żywotnością."
+      "start": 1945.16,
+      "end": 1946.51,
+      "text": "sprawą trudno się"
     },
     {
-      "start": 1953.08,
-      "end": 1959.68,
-      "text": "Powstali w 1990 roku i choć nigdy nie osiągnęli wielkiego sukcesu,"
+      "start": 1946.51,
+      "end": 1947.95,
+      "text": "nie zgodzić, choć"
     },
     {
-      "start": 1959.72,
-      "end": 1962.38,
-      "text": "nawet średniego, prawda mówiąc, nie osiągnęli,"
+      "start": 1947.95,
+      "end": 1949.75,
+      "text": "akurat Kasket wykazują"
     },
     {
-      "start": 1963.04,
-      "end": 1969.06,
-      "text": "grają ten swój śmiertelny metal z podziwugodnym entuzjazmem."
+      "start": 1949.75,
+      "end": 1951.28,
+      "text": "się godną podziwu"
     },
     {
-      "start": 1969.58,
-      "end": 1973.58,
-      "text": "Wszyscy troje, bo na basie szyje tu niejaka suzi,"
+      "start": 1951.28,
+      "end": 1953.15,
+      "text": "żywotnością. Powstali"
     },
     {
-      "start": 1974.4,
-      "end": 1978.98,
-      "text": "od początku są w zespole niezmiennie wierni,"
+      "start": 1953.15,
+      "end": 1955.11,
+      "text": "w 1990 roku i choć"
     },
     {
-      "start": 1978.98,
-      "end": 1984.4,
-      "text": "raz wymyślonej, surowej, brutalnej, wręcz prymitywnej formule."
+      "start": 1955.11,
+      "end": 1956.87,
+      "text": "nigdy nie osiągnęli"
     },
     {
-      "start": 1984.5,
-      "end": 1986.9,
-      "text": "Nie da się ich nie kochać."
+      "start": 1956.87,
+      "end": 1958.22,
+      "text": "wielkiego sukcesu,"
     },
     {
-      "start": 1987.44,
+      "start": 1958.22,
+      "end": 1959.66,
+      "text": "nawet średniego,"
+    },
+    {
+      "start": 1959.66,
+      "end": 1961.19,
+      "text": "prawda mówiąc, nie"
+    },
+    {
+      "start": 1961.19,
+      "end": 1962.98,
+      "text": "osiągnęli, grają"
+    },
+    {
+      "start": 1962.98,
+      "end": 1965.02,
+      "text": "ten swój śmiertelny"
+    },
+    {
+      "start": 1965.02,
+      "end": 1967.38,
+      "text": "metal z podziwu godnym"
+    },
+    {
+      "start": 1967.38,
+      "end": 1969.04,
+      "text": "entuzjazmem."
+    },
+    {
+      "start": 1969.04,
+      "end": 1970.71,
+      "text": "Wszyscy troje, bo"
+    },
+    {
+      "start": 1970.71,
+      "end": 1972.17,
+      "text": "na basie szyje tu"
+    },
+    {
+      "start": 1972.17,
+      "end": 1973.73,
+      "text": "niejaka suzi, od"
+    },
+    {
+      "start": 1973.73,
+      "end": 1975.82,
+      "text": "początku są w zespole,"
+    },
+    {
+      "start": 1975.82,
+      "end": 1977.79,
+      "text": "niezmiennie wierni,"
+    },
+    {
+      "start": 1977.79,
+      "end": 1979.49,
+      "text": "raz w wymyślonej,"
+    },
+    {
+      "start": 1979.49,
+      "end": 1981.5,
+      "text": "surowej, brutalnej,"
+    },
+    {
+      "start": 1981.5,
+      "end": 1983.2,
+      "text": "wręcz prymitywnej"
+    },
+    {
+      "start": 1983.2,
+      "end": 1985.25,
+      "text": "formule. Nie da się"
+    },
+    {
+      "start": 1985.25,
+      "end": 1986.88,
+      "text": "ich nie kochać."
+    },
+    {
+      "start": 1986.88,
+      "end": 1988.48,
+      "text": "Słuchamy piosenki"
+    },
+    {
+      "start": 1988.48,
       "end": 1989.78,
-      "text": "Słuchamy piosenki zatytułowanej"
+      "text": "zatytułowanej"
     },
     {
       "start": 1989.78,
-      "end": 1992.12,
+      "end": 1992.18,
       "text": "Hammer, Knife, Spade."
     },
     {
-      "start": 1992.72,
-      "end": 1995.06,
+      "start": 1992.18,
+      "end": 1994.52,
       "text": "Młot, nóż, szpada."
     },
     {
-      "start": 1995.94,
-      "end": 1997.8,
-      "text": "Cóż, nie wiem jak państwo,"
+      "start": 1994.52,
+      "end": 1996.32,
+      "text": "Cóż, nie wiem jak"
     },
     {
-      "start": 1998.06,
-      "end": 2001.8,
-      "text": "ale ja tu słyszę głównie pracę młotem."
+      "start": 1996.32,
+      "end": 1998.25,
+      "text": "państwo, ale ja tu"
     },
     {
-      "start": 2290.85,
-      "end": 2297.43,
-      "text": "Było o nożu, to teraz będzie zespół o nazwie Stabbing, czyli Dźganie."
+      "start": 1998.25,
+      "end": 2000.88,
+      "text": "słyszę głównie prace."
     },
     {
-      "start": 2298.33,
-      "end": 2304.41,
-      "text": "Swoją drogą, popatrzcie państwo, jaka piękna polska nazwa do wzięcia."
+      "start": 2292.06,
+      "end": 2292.78,
+      "text": "Nożu to teraz"
     },
     {
-      "start": 2304.81,
-      "end": 2305.45,
+      "start": 2292.78,
+      "end": 2294.99,
+      "text": "będzie zespół o nazwie"
+    },
+    {
+      "start": 2294.99,
+      "end": 2297.42,
+      "text": "Stabbing, czyli Dźganie."
+    },
+    {
+      "start": 2298.34,
+      "end": 2300.61,
+      "text": "Swoją drogą, popatrzcie"
+    },
+    {
+      "start": 2300.61,
+      "end": 2302.8,
+      "text": "państwo, jaka piękna"
+    },
+    {
+      "start": 2302.8,
+      "end": 2304.42,
+      "text": "polska nazwa do wzięcia."
+    },
+    {
+      "start": 2304.82,
+      "end": 2305.46,
       "text": "Dźganie."
     },
     {
-      "start": 2306.59,
-      "end": 2308.83,
+      "start": 2306.6,
+      "end": 2308.84,
       "text": "A wy nazywamy się Dźganie."
     },
     {
-      "start": 2309.35,
-      "end": 2312.41,
-      "text": "Jesteśmy z Działdowa i gramy brutal death metal."
+      "start": 2309.36,
+      "end": 2310.29,
+      "text": "Jesteśmy z Działdowa"
     },
     {
-      "start": 2313.51,
-      "end": 2314.87,
+      "start": 2310.29,
+      "end": 2311.26,
+      "text": "i gramy brutal"
+    },
+    {
+      "start": 2311.26,
+      "end": 2312.4,
+      "text": "death metal."
+    },
+    {
+      "start": 2313.6,
+      "end": 2314.86,
       "text": "Stabbing nie jest."
     },
     {
-      "start": 2314.87,
-      "end": 2318.67,
-      "text": "Z Działdowa jest z Teksasu, ale poza tym wszystko się zgadza."
+      "start": 2315.14,
+      "end": 2315.91,
+      "text": "Z Działdowa jest z"
     },
     {
-      "start": 2319.59,
-      "end": 2328.43,
-      "text": "Zespół istnieje od pięciu lat i siłą toruje sobie miejsce na coraz bardziej zatłoczonej amerykańskiej scenie death metalowej."
+      "start": 2315.91,
+      "end": 2317.03,
+      "text": "Teksasu, ale poza"
     },
     {
-      "start": 2329.03,
-      "end": 2336.23,
-      "text": "I po takiej płycie jak Eon of Obscenity, to ich drugi album, w dodatku wydanej przez Century Media,"
+      "start": 2317.03,
+      "end": 2318.66,
+      "text": "tym wszystko się zgadza."
     },
     {
-      "start": 2336.41,
-      "end": 2341.93,
-      "text": "a więc dużą wytwórnię na pewno czeka ich środowiskowy awans."
+      "start": 2319.6,
+      "end": 2320.29,
+      "text": "Zespół istnieje od"
     },
     {
-      "start": 2342.37,
-      "end": 2343.65,
+      "start": 2320.29,
+      "end": 2321.56,
+      "text": "pięciu lat."
+    },
+    {
+      "start": 2322.06,
+      "end": 2323.02,
+      "text": "I siłą toruje sobie"
+    },
+    {
+      "start": 2323.02,
+      "end": 2323.86,
+      "text": "miejsce na coraz"
+    },
+    {
+      "start": 2323.86,
+      "end": 2325.06,
+      "text": "bardziej zatłoczonej"
+    },
+    {
+      "start": 2325.06,
+      "end": 2326.83,
+      "text": "amerykańskiej scenie"
+    },
+    {
+      "start": 2326.83,
+      "end": 2328.44,
+      "text": "death metalowej."
+    },
+    {
+      "start": 2329.02,
+      "end": 2329.87,
+      "text": "I po takiej płycie"
+    },
+    {
+      "start": 2329.87,
+      "end": 2331.69,
+      "text": "jak Eon of Obscenity,"
+    },
+    {
+      "start": 2331.69,
+      "end": 2333.44,
+      "text": "to ich drugi album,"
+    },
+    {
+      "start": 2334.04,
+      "end": 2334.64,
+      "text": "w dodatku wydanej"
+    },
+    {
+      "start": 2334.64,
+      "end": 2336.31,
+      "text": "przez Century Media,"
+    },
+    {
+      "start": 2336.31,
+      "end": 2337.72,
+      "text": "a więc dużą wytwórnię,"
+    },
+    {
+      "start": 2337.84,
+      "end": 2339.51,
+      "text": "na pewno czeka ich"
+    },
+    {
+      "start": 2339.51,
+      "end": 2341.92,
+      "text": "środowiskowy awans."
+    },
+    {
+      "start": 2342.32,
+      "end": 2343.64,
       "text": "Zasłużony, a jakże."
     },
     {
-      "start": 2344.47,
-      "end": 2352.07,
-      "text": "Może jeszcze warto wspomnieć, że ten słodki śpiew, który za chwilę usłyszycie, wydobywa się z kobiecego gardła."
+      "start": 2344.4,
+      "end": 2345.11,
+      "text": "Może jeszcze warto"
     },
     {
-      "start": 2352.59,
-      "end": 2357.93,
-      "text": "To niejaka Bridget Lynch, która doskonale wie o co chodzi w tej grze."
+      "start": 2345.11,
+      "end": 2346.67,
+      "text": "wspomnieć, że ten"
     },
     {
-      "start": 2358.11,
-      "end": 2363.15,
-      "text": "Zresztą przewinęła się przez koncertowy skład Suffocation, kiedy byli w potrzebie,"
+      "start": 2346.67,
+      "end": 2348.17,
+      "text": "słodki śpiew, który"
     },
     {
-      "start": 2363.71,
-      "end": 2368.13,
-      "text": "a to oznacza, że operuje growlem na poziomie master."
+      "start": 2348.17,
+      "end": 2349.6,
+      "text": "za chwilę usłyszycie,"
     },
     {
-      "start": 2369.63,
-      "end": 2370.59,
-      "text": "Muzyka"
+      "start": 2349.6,
+      "end": 2351.28,
+      "text": "wydobywa się z kobiecego"
     },
     {
-      "start": 2543.6,
+      "start": 2351.28,
+      "end": 2352.06,
+      "text": "gardła."
+    },
+    {
+      "start": 2352.58,
+      "end": 2353.61,
+      "text": "To niejaka Bridget"
+    },
+    {
+      "start": 2353.61,
+      "end": 2354.36,
+      "text": "Lynch,"
+    },
+    {
+      "start": 2354.92,
+      "end": 2356.22,
+      "text": "która doskonale wie"
+    },
+    {
+      "start": 2356.22,
+      "end": 2357,
+      "text": "o co chodzi w tej"
+    },
+    {
+      "start": 2357,
+      "end": 2357.94,
+      "text": "grze,"
+    },
+    {
+      "start": 2358.12,
+      "end": 2359.07,
+      "text": "zresztą przewinęła"
+    },
+    {
+      "start": 2359.07,
+      "end": 2360.2,
+      "text": "się przez koncertowy"
+    },
+    {
+      "start": 2360.2,
+      "end": 2360.56,
+      "text": "skład"
+    },
+    {
+      "start": 2360.56,
+      "end": 2361.84,
+      "text": "z Suffocation,"
+    },
+    {
+      "start": 2361.98,
+      "end": 2363.16,
+      "text": "kiedy byli w potrzebie,"
+    },
+    {
+      "start": 2363.7,
+      "end": 2365.04,
+      "text": "a to oznacza, że"
+    },
+    {
+      "start": 2365.04,
+      "end": 2366.16,
+      "text": "operuje growlem"
+    },
+    {
+      "start": 2366.16,
+      "end": 2367.94,
+      "text": "na poziomie masowym."
+    },
+    {
+      "start": 2543.8,
+      "end": 2545.27,
+      "text": "Polacy nie gęsi i"
+    },
+    {
+      "start": 2545.27,
+      "end": 2546.62,
+      "text": "swój death metal"
+    },
+    {
+      "start": 2546.62,
+      "end": 2548.82,
+      "text": "mają. Excavated Graves"
+    },
+    {
+      "start": 2548.82,
+      "end": 2550.38,
+      "text": "to nowa nazwa, ale"
+    },
+    {
+      "start": 2550.38,
+      "end": 2551.23,
+      "text": "kryją się za nią"
+    },
+    {
+      "start": 2551.23,
+      "end": 2552.75,
+      "text": "panowie, co już z"
+    },
+    {
+      "start": 2552.75,
+      "end": 2554.25,
+      "text": "niejednego grobu"
+    },
+    {
+      "start": 2554.25,
       "end": 2556.36,
-      "text": "Polacy nie gęsi i swój death metal mają, Excavated Graves, to nowa nazwa, ale kryją się za nią panowie, co już z niejednego grobu death metal jedli."
+      "text": "death metal jedli."
     },
     {
-      "start": 2557.02,
-      "end": 2567.8,
-      "text": "Przede wszystkim Piotr Sabarański, gitarzysta znany z Parasite, a także muzycy, którzy zdobywali doświadczenie m.in. w Dissenter, Azarat, Squash Bowels,"
+      "start": 2556.36,
+      "end": 2558.01,
+      "text": "Przede wszystkim Piotr"
     },
     {
-      "start": 2567.8,
+      "start": 2558.01,
+      "end": 2559.85,
+      "text": "Sabarański, gitarzysta"
+    },
+    {
+      "start": 2559.85,
+      "end": 2561.22,
+      "text": "znany z Parasite, a"
+    },
+    {
+      "start": 2561.22,
+      "end": 2562.28,
+      "text": "także muzycy,"
+    },
+    {
+      "start": 2562.28,
+      "end": 2563.54,
+      "text": "którzy zdobywali"
+    },
+    {
+      "start": 2563.54,
+      "end": 2565.34,
+      "text": "doświadczenie m.in."
+    },
+    {
+      "start": 2565.34,
+      "end": 2566.98,
+      "text": "w Dissenter, Azarat,"
+    },
+    {
+      "start": 2566.98,
+      "end": 2568.88,
+      "text": "Squash Bowers, Dumbnable"
+    },
+    {
+      "start": 2568.88,
+      "end": 2570.65,
+      "text": "i Nuclear Vomit, co"
+    },
+    {
+      "start": 2570.65,
+      "end": 2572.62,
+      "text": "po pierwsze znaczy,"
+    },
+    {
+      "start": 2572.62,
+      "end": 2574.29,
+      "text": "że potrafią, a po"
+    },
+    {
+      "start": 2574.29,
       "end": 2577.08,
-      "text": "Damnable Nuclear Vomit, co po pierwsze znaczy, że potrafią, a po drugie, że nie ma litości."
+      "text": "drugie, że nie ma litości."
     },
     {
-      "start": 2577.64,
+      "start": 2577.08,
+      "end": 2579.3,
+      "text": "Debiutanski mini-album"
+    },
+    {
+      "start": 2579.3,
+      "end": 2581.01,
+      "text": "zespołu Excavated"
+    },
+    {
+      "start": 2581.01,
+      "end": 2582.89,
+      "text": "Graves zatytułowany"
+    },
+    {
+      "start": 2582.89,
+      "end": 2584.18,
+      "text": "Life Isn't For"
+    },
+    {
+      "start": 2584.18,
+      "end": 2586.73,
+      "text": "Everyone zawiera m.in."
+    },
+    {
+      "start": 2586.73,
+      "end": 2589.05,
+      "text": "tę piosenkę opowiadającą"
+    },
+    {
+      "start": 2589.05,
+      "end": 2590.42,
+      "text": "o tym, jak to na"
+    },
+    {
+      "start": 2590.42,
       "end": 2592.78,
-      "text": "Debiutanski mini-album zespołu Excavated Graves zatytułowany Life Isn't For Everyone zawiera m.in. tę piosenkę opowiadającą o tym, jak to na wojence nieładnie."
+      "text": "wojence nieładnie."
     },
     {
-      "start": 2597.8,
-      "end": 2603.04,
-      "text": "Dibyutanski mini-album zespołu Excavated Graves"
+      "start": 2788.35,
+      "end": 2789.41,
+      "text": "Inną wizję swojej"
     },
     {
-      "start": 2646.21,
-      "end": 2651.61,
-      "text": "Dziękuje za oglądanie!"
+      "start": 2789.41,
+      "end": 2790.64,
+      "text": "muzyki, inną wizję"
     },
     {
-      "start": 2787.33,
-      "end": 2802.53,
-      "text": "Inną wizję swojej muzyki, inną wizję metalu, a to przecież teoretycznie wciąż jest ten sam gatunek, a nawet podgatunek brutalny death metal, ma Rzeszowski Banisher."
+      "start": 2790.64,
+      "end": 2792.83,
+      "text": "metalu, a to przecież"
     },
     {
-      "start": 2802.53,
-      "end": 2816.53,
-      "text": "Płyta, która ukazuje się 30 stycznia i nosi tytuł Metamorphosis, zawiera bezkompromisową, ale brzmiącą współcześnie i technicznie zaawansowaną jazdę."
+      "start": 2792.83,
+      "end": 2793.83,
+      "text": "teoretycznie wciąż"
     },
     {
-      "start": 2816.53,
-      "end": 2826.15,
-      "text": "O co dba przede wszystkim lider zespołu Hubert Wiancek, gitarzysta znany m.in. z Decapitated i Death."
+      "start": 2793.83,
+      "end": 2796.57,
+      "text": "jest ten sam gatunek,"
     },
     {
-      "start": 2829.15,
-      "end": 2829.85,
-      "text": "Muzyka"
+      "start": 2796.57,
+      "end": 2797.91,
+      "text": "a nawet podgatunek"
     },
     {
-      "start": 3009.67,
+      "start": 2797.91,
+      "end": 2799.07,
+      "text": "brutalny death"
+    },
+    {
+      "start": 2799.07,
+      "end": 2799.51,
+      "text": "metal."
+    },
+    {
+      "start": 2799.51,
+      "end": 2801.93,
+      "text": "Ma Rzeszowski Banisher,"
+    },
+    {
+      "start": 2801.93,
+      "end": 2804.02,
+      "text": "płyta, która ukazuje"
+    },
+    {
+      "start": 2804.02,
+      "end": 2806.01,
+      "text": "się 30 stycznia i"
+    },
+    {
+      "start": 2806.01,
+      "end": 2808.79,
+      "text": "nosi tytuł Metamorphosis,"
+    },
+    {
+      "start": 2808.79,
+      "end": 2811.43,
+      "text": "zawiera bezkompromisową,"
+    },
+    {
+      "start": 2811.43,
+      "end": 2813.09,
+      "text": "ale brzmiącą współcześnie"
+    },
+    {
+      "start": 2813.09,
+      "end": 2814.87,
+      "text": "i technicznie zaawansowaną"
+    },
+    {
+      "start": 2814.87,
+      "end": 2815.51,
+      "text": "jazdę."
+    },
+    {
+      "start": 2816.79,
+      "end": 2818.01,
+      "text": "O co dba przede"
+    },
+    {
+      "start": 2818.01,
+      "end": 2820.26,
+      "text": "wszystkim lider zespołu"
+    },
+    {
+      "start": 2820.26,
+      "end": 2822.72,
+      "text": "Hubert Wiancek, gitarzysta"
+    },
+    {
+      "start": 2822.72,
+      "end": 2825.4,
+      "text": "znany m.in. z Decapitated"
+    },
+    {
+      "start": 2825.4,
+      "end": 2826.17,
+      "text": "i Death."
+    },
+    {
+      "start": 3010.91,
+      "end": 3011.57,
+      "text": "Pozostajemy w"
+    },
+    {
+      "start": 3011.57,
+      "end": 3013.1,
+      "text": "Polsce, choć zmieniamy"
+    },
+    {
+      "start": 3013.1,
+      "end": 3014.59,
+      "text": "styl muzyczny Smoke"
+    },
+    {
+      "start": 3014.59,
+      "end": 3015.63,
+      "text": "Rides."
+    },
+    {
+      "start": 3016.33,
+      "end": 3017.78,
+      "text": "Już sama nazwa wskazuje,"
+    },
+    {
+      "start": 3017.78,
+      "end": 3018.97,
+      "text": "że mniej im się"
+    },
+    {
+      "start": 3018.97,
+      "end": 3021.12,
+      "text": "spieszy, że więcej"
+    },
+    {
+      "start": 3021.12,
+      "end": 3024.09,
+      "text": "w tej muzyce ciężaru"
+    },
+    {
+      "start": 3024.09,
+      "end": 3026.71,
+      "text": "budowania atmosfery"
+    },
+    {
+      "start": 3026.71,
       "end": 3028.75,
-      "text": "Pozostajemy w Polsce, choć zmieniamy styl muzyczny. Smoke Rides. Już sama nazwa wskazuje, że mniej im się spieszy, że więcej w tej muzyce ciężaru budowania atmosfery niż brutalnej przemocy."
+      "text": "niż brutalnej przemocy."
     },
     {
-      "start": 3029.29,
+      "start": 3029.27,
+      "end": 3031.69,
+      "text": "Warszawska grupa czerpie"
+    },
+    {
+      "start": 3031.69,
+      "end": 3033.56,
+      "text": "inspiracje z sludge"
+    },
+    {
+      "start": 3033.56,
+      "end": 3035.21,
+      "text": "metalu, z dumu i z"
+    },
+    {
+      "start": 3035.21,
+      "end": 3037.19,
+      "text": "tonera, a w tekstach"
+    },
+    {
+      "start": 3037.19,
+      "end": 3038.95,
+      "text": "zajmuje się takimi"
+    },
+    {
+      "start": 3038.95,
+      "end": 3041.07,
+      "text": "tematami jak trauma,"
+    },
+    {
+      "start": 3041.07,
+      "end": 3043.38,
+      "text": "poczucie bezsilności,"
+    },
+    {
+      "start": 3043.38,
+      "end": 3045.58,
+      "text": "śmierć i emocjonalne"
+    },
+    {
+      "start": 3045.58,
       "end": 3046.93,
-      "text": "Warszawska grupa czerpie inspiracje z sludge metalu, z dumu i z tonera, a w tekstach zajmuje się takimi tematami jak trauma, poczucie bezsilności, śmierć i emocjonalne odrętwienie."
+      "text": "odrętwienie."
     },
     {
       "start": 3046.93,
-      "end": 3065.29,
-      "text": "Po przesłuchaniu nowej płyty Smoke Rides zatytułowanej Eager Eyes of Talion nie czeka Was na szczęście emocjonalne odrętwienie, raczej poczucie satysfakcji, a może nawet radości, że takie fajne rzeczy powstają nad Wisłą."
+      "end": 3048.31,
+      "text": "Po przesłuchaniu"
     },
     {
-      "start": 3330.6,
-      "end": 3344.02,
-      "text": "Sukces Grupy The Who sprawił, że metalowy świat nie tylko zauważył istnienie Mongolii, ale w dodatku docenił pewne walory tej starożytnej kultury."
+      "start": 3048.31,
+      "end": 3050.15,
+      "text": "nowej płyty Smoke Rides"
     },
     {
-      "start": 3344.48,
-      "end": 3358.52,
-      "text": "Przede wszystkim to, że śpiew alikwotowy brzmi niemal jak growling i to, że o czymkolwiek by oni nie śpiewali, czegokolwiek by nie grali, wszystko to brzmi jak jazda konna po stepie."
+      "start": 3050.15,
+      "end": 3051.82,
+      "text": "zatytułowanej Eager"
     },
     {
-      "start": 3358.98,
-      "end": 3364.98,
-      "text": "Bynajmniej nie w celach spacerowych, ale żeby dopaść wroga i posiec go na plasterki."
+      "start": 3051.82,
+      "end": 3053.2,
+      "text": "Eyes of Talion nie"
     },
     {
-      "start": 3365.78,
-      "end": 3375.4,
-      "text": "Wykorzystuje to zespół U-High, który właśnie wydał płytę Human Hearts, stada ludzkie. Bardzo to ładne, muszę przyznać."
+      "start": 3053.2,
+      "end": 3054.95,
+      "text": "czeka Was na szczęście"
     },
     {
-      "start": 3376.06,
-      "end": 3388.42,
-      "text": "Ktoś mógłby powiedzieć, słuchając tego jednym uchem, że już było, że rzeczone Hu robi podobne rzeczy, ale proponuje posłuchać Human Hearts."
+      "start": 3054.95,
+      "end": 3057.15,
+      "text": "emocjonalne odrętwienie,"
     },
     {
-      "start": 3388.42,
-      "end": 3392.62,
-      "text": "Oboma uszami, bo różnic też jest sporo."
+      "start": 3057.15,
+      "end": 3059.63,
+      "text": "raczej poczucie satysfakcji,"
     },
     {
-      "start": 3393.06,
-      "end": 3401.74,
-      "text": "Metalowych zespołów, które wykorzystują w swojej twórczości dawne nordyckie czy celtyckie tradycje muzyczne mamy przecież bez liku."
+      "start": 3059.63,
+      "end": 3061.4,
+      "text": "a może nawet radości,"
     },
     {
-      "start": 3402.26,
-      "end": 3411.18,
-      "text": "Słowiańszczyzny też, więc i mongolskich kilka nam nie zaszkodzi, dopóki robią to dobrze."
+      "start": 3061.4,
+      "end": 3062.5,
+      "text": "że takie fajne"
     },
     {
-      "start": 3411.92,
-      "end": 3420.24,
-      "text": "No uchaj, słucham z przyjemnością, żałując tylko, że mam rower, nie wierzchowca, choćby kuca."
+      "start": 3062.5,
+      "end": 3064.08,
+      "text": "rzeczy powstają nad"
     },
     {
-      "start": 3642.18,
-      "end": 3658.34,
-      "text": "To chyba dobry moment, żeby wspomnieć o nowej piosence norweskiego zespołu Vraid, wyjątkowej, bo instrumentalnej i nie zapowiadającej nowej płyty grupy, ta swoją drogą już w marcu i na pewno się nią w odpowiednim czasie zajmiemy."
+      "start": 3064.08,
+      "end": 3065.27,
+      "text": "Wisłą."
     },
     {
-      "start": 3658.34,
-      "end": 3675.08,
-      "text": "Ten nowy utwór to singiel pochodzący ze ścieżki dźwiękowej Krakena, norweskiego filmu wysokobudżetowego, który jest połączeniem kina o potworach z kinem ekologicznego niepokoju."
+      "start": 3331.71,
+      "end": 3332.81,
+      "text": "Sukces Grupy The"
     },
     {
-      "start": 3675.3,
-      "end": 3690.68,
-      "text": "Możecie znaleźć w sieci zwiastuny. Krótko mówiąc, chodzi o to, że źli ludzie obudzili śpiąco na dnie fiordu ośmiornice, która jest zwinna jak fretka, ale wielka jak góra, więc żartów nie ma."
+      "start": 3332.81,
+      "end": 3334.31,
+      "text": "Who sprawił, że"
     },
     {
-      "start": 3690.68,
-      "end": 3692.7,
-      "text": "Muzyka"
+      "start": 3334.31,
+      "end": 3335.86,
+      "text": "metalowy świat nie"
     },
     {
-      "start": 3860.16,
-      "end": 3879.68,
-      "text": "Las Vegas to miasto budzące jednoznaczne skojarzenia. Hazard, rozpusta, neony, kicz. Muzyka oczywiście też, ale rozrywkowa, a więc największe przeboje przebrzmiałych gwiazd, pióra w pupie i te sprawy."
+      "start": 3335.86,
+      "end": 3338.2,
+      "text": "tylko zauważył istnienie"
     },
     {
-      "start": 3879.68,
-      "end": 3895.38,
-      "text": "Tymczasem właśnie w Las Vegas tworzy kwintet Of Sulfur i nie wziął sobie nazwy na wyrost. Ich muzyka kipi siarką, chłoszcze, deathcorem, naszpikowanym black metalowymi kolcami."
+      "start": 3338.2,
+      "end": 3339.9,
+      "text": "Mongolii, ale w dodatku"
     },
     {
-      "start": 3895.76,
-      "end": 3912.86,
-      "text": "Nowa, druga płyta Of Sulfur nosi tytuł Endless i zdaje mi się, że mamy do czynienia z zespołem, który będzie szybko i pięknie rusł, a mógłbym na to postawić niemałe pieniądze."
+      "start": 3339.9,
+      "end": 3341.63,
+      "text": "docenił pewne walory"
     },
     {
-      "start": 3912.86,
-      "end": 3914.46,
-      "text": "Muzyka"
+      "start": 3341.63,
+      "end": 3344.01,
+      "text": "tej starożytnej kultury."
     },
     {
-      "start": 4261.84,
+      "start": 3344.39,
+      "end": 3345.58,
+      "text": "Przede wszystkim to,"
+    },
+    {
+      "start": 3345.58,
+      "end": 3346.99,
+      "text": "że śpiew alikwotowy"
+    },
+    {
+      "start": 3346.99,
+      "end": 3348.11,
+      "text": "brzmi niemal jak"
+    },
+    {
+      "start": 3348.11,
+      "end": 3349.41,
+      "text": "growling i to, że o"
+    },
+    {
+      "start": 3349.41,
+      "end": 3350.73,
+      "text": "czymkolwiek by oni"
+    },
+    {
+      "start": 3350.73,
+      "end": 3352.78,
+      "text": "nie śpiewali, czegokolwiek"
+    },
+    {
+      "start": 3352.78,
+      "end": 3354.07,
+      "text": "by nie grali,"
+    },
+    {
+      "start": 3354.07,
+      "end": 3355.77,
+      "text": "wszystko to brzmi"
+    },
+    {
+      "start": 3355.77,
+      "end": 3357.45,
+      "text": "jak jazda konna po"
+    },
+    {
+      "start": 3357.45,
+      "end": 3358.55,
+      "text": "stepie."
+    },
+    {
+      "start": 3358.97,
+      "end": 3360.09,
+      "text": "Bynajmniej nie w"
+    },
+    {
+      "start": 3360.09,
+      "end": 3361.61,
+      "text": "celach spacerowych,"
+    },
+    {
+      "start": 3361.61,
+      "end": 3363.05,
+      "text": "ale żeby dopaść wroga"
+    },
+    {
+      "start": 3363.05,
+      "end": 3363.99,
+      "text": "i posiec go na"
+    },
+    {
+      "start": 3363.99,
+      "end": 3364.99,
+      "text": "plasterki."
+    },
+    {
+      "start": 3365.77,
+      "end": 3367.19,
+      "text": "Wykorzystuje to zespół"
+    },
+    {
+      "start": 3367.19,
+      "end": 3368.62,
+      "text": "U-High, który"
+    },
+    {
+      "start": 3368.62,
+      "end": 3370.78,
+      "text": "właśnie wydał płytę"
+    },
+    {
+      "start": 3370.78,
+      "end": 3372.47,
+      "text": "Human Hearts, stada"
+    },
+    {
+      "start": 3372.47,
+      "end": 3374.1,
+      "text": "ludzkie. Bardzo to"
+    },
+    {
+      "start": 3374.1,
+      "end": 3375.39,
+      "text": "ładne, muszę przyznać."
+    },
+    {
+      "start": 3376.03,
+      "end": 3376.43,
+      "text": "Ktoś mógłby"
+    },
+    {
+      "start": 3376.43,
+      "end": 3378.66,
+      "text": "powiedzieć, słuchając"
+    },
+    {
+      "start": 3378.66,
+      "end": 3380.5,
+      "text": "tego jednym uchem,"
+    },
+    {
+      "start": 3380.5,
+      "end": 3381.82,
+      "text": "że już było, że"
+    },
+    {
+      "start": 3381.82,
+      "end": 3383.47,
+      "text": "rzeczone Hu robi"
+    },
+    {
+      "start": 3383.47,
+      "end": 3385.03,
+      "text": "podobne rzeczy,"
+    },
+    {
+      "start": 3386.03,
+      "end": 3388.03,
+      "text": "Ale proponuję posłuchać"
+    },
+    {
+      "start": 3388.03,
+      "end": 3389.57,
+      "text": "Human Hearts oboma"
+    },
+    {
+      "start": 3389.57,
+      "end": 3391.1,
+      "text": "uszami, bo różnic"
+    },
+    {
+      "start": 3391.1,
+      "end": 3392.63,
+      "text": "też jest sporo."
+    },
+    {
+      "start": 3393.17,
+      "end": 3394.24,
+      "text": "Metalowych zespołów,"
+    },
+    {
+      "start": 3394.24,
+      "end": 3395.55,
+      "text": "które wykorzystują"
+    },
+    {
+      "start": 3395.55,
+      "end": 3396.95,
+      "text": "w swojej twórczości"
+    },
+    {
+      "start": 3396.95,
+      "end": 3398.31,
+      "text": "dawne nordyckie czy"
+    },
+    {
+      "start": 3398.31,
+      "end": 3399.67,
+      "text": "celtyckie tradycje"
+    },
+    {
+      "start": 3399.67,
+      "end": 3401.08,
+      "text": "muzyczne mamy przecież"
+    },
+    {
+      "start": 3401.08,
+      "end": 3401.73,
+      "text": "bez liku."
+    },
+    {
+      "start": 3402.27,
+      "end": 3404.02,
+      "text": "Słowiańszczyzny też,"
+    },
+    {
+      "start": 3404.02,
+      "end": 3405.97,
+      "text": "więc i mongolskich"
+    },
+    {
+      "start": 3405.97,
+      "end": 3408.53,
+      "text": "kilka nam nie zaszkodzi,"
+    },
+    {
+      "start": 3408.53,
+      "end": 3410.03,
+      "text": "dopóki robią to"
+    },
+    {
+      "start": 3410.03,
+      "end": 3411.17,
+      "text": "dobrze."
+    },
+    {
+      "start": 3411.17,
+      "end": 3412.88,
+      "text": "No uchaj, słucham z"
+    },
+    {
+      "start": 3412.88,
+      "end": 3415.12,
+      "text": "przyjemnością, żałując"
+    },
+    {
+      "start": 3415.12,
+      "end": 3417.06,
+      "text": "tylko, że mam rower,"
+    },
+    {
+      "start": 3417.06,
+      "end": 3418.79,
+      "text": "nie wierzchowca,"
+    },
+    {
+      "start": 3418.79,
+      "end": 3420.23,
+      "text": "choćby kuca."
+    },
+    {
+      "start": 3643.23,
+      "end": 3644.02,
+      "text": "To chyba dobry"
+    },
+    {
+      "start": 3644.02,
+      "end": 3645.45,
+      "text": "moment, żeby wspomnieć"
+    },
+    {
+      "start": 3645.45,
+      "end": 3646.19,
+      "text": "o nowej piosence"
+    },
+    {
+      "start": 3646.19,
+      "end": 3647.3,
+      "text": "norweskiego zespołu"
+    },
+    {
+      "start": 3647.3,
+      "end": 3648.95,
+      "text": "Vraid, wyjątkowej,"
+    },
+    {
+      "start": 3648.95,
+      "end": 3650.67,
+      "text": "bo instrumentalnej"
+    },
+    {
+      "start": 3650.67,
+      "end": 3652.22,
+      "text": "i nie zapowiadającej"
+    },
+    {
+      "start": 3652.22,
+      "end": 3653.73,
+      "text": "nowej płyty grupy,"
+    },
+    {
+      "start": 3653.73,
+      "end": 3654.79,
+      "text": "ta swoją drogą już"
+    },
+    {
+      "start": 3654.79,
+      "end": 3655.78,
+      "text": "w marcu i na pewno"
+    },
+    {
+      "start": 3655.78,
+      "end": 3657.05,
+      "text": "się nią w odpowiednim"
+    },
+    {
+      "start": 3657.05,
+      "end": 3658.35,
+      "text": "czasie zajmiemy."
+    },
+    {
+      "start": 3658.35,
+      "end": 3659.79,
+      "text": "Ten nowy utwór to"
+    },
+    {
+      "start": 3659.79,
+      "end": 3661.57,
+      "text": "singiel pochodzący"
+    },
+    {
+      "start": 3661.57,
+      "end": 3663.63,
+      "text": "ze ścieżki dźwiękowej"
+    },
+    {
+      "start": 3663.63,
+      "end": 3665.62,
+      "text": "Krakena, norweskiego"
+    },
+    {
+      "start": 3665.62,
+      "end": 3668.2,
+      "text": "filmu wysokobudżetowego,"
+    },
+    {
+      "start": 3668.2,
+      "end": 3670.2,
+      "text": "który jest połączeniem"
+    },
+    {
+      "start": 3670.2,
+      "end": 3671.79,
+      "text": "kina o potworach z"
+    },
+    {
+      "start": 3671.79,
+      "end": 3673.61,
+      "text": "kinem ekologicznego"
+    },
+    {
+      "start": 3673.61,
+      "end": 3675.07,
+      "text": "niepokoju."
+    },
+    {
+      "start": 3675.29,
+      "end": 3676.73,
+      "text": "Możecie znaleźć w"
+    },
+    {
+      "start": 3676.73,
+      "end": 3678.99,
+      "text": "sieci zwiastuny. Krótko"
+    },
+    {
+      "start": 3678.99,
+      "end": 3680.65,
+      "text": "mówiąc, chodzi o to,"
+    },
+    {
+      "start": 3680.65,
+      "end": 3682.31,
+      "text": "że źli ludzie obudzili"
+    },
+    {
+      "start": 3682.31,
+      "end": 3683.88,
+      "text": "śpiąco na dnie fiordu"
+    },
+    {
+      "start": 3683.88,
+      "end": 3685.35,
+      "text": "ośmiornice, która"
+    },
+    {
+      "start": 3685.35,
+      "end": 3686.48,
+      "text": "jest zwinna jak"
+    },
+    {
+      "start": 3686.48,
+      "end": 3687.95,
+      "text": "fretka, ale wielka"
+    },
+    {
+      "start": 3687.95,
+      "end": 3689.59,
+      "text": "jak góra, więc żartów"
+    },
+    {
+      "start": 3689.59,
+      "end": 3690.69,
+      "text": "nie ma."
+    },
+    {
+      "start": 3861.05,
+      "end": 3862.42,
+      "text": "Las Vegas to miasto"
+    },
+    {
+      "start": 3862.42,
+      "end": 3864.08,
+      "text": "budzące jednoznaczne"
+    },
+    {
+      "start": 3864.08,
+      "end": 3865.67,
+      "text": "skojarzenia. Hazard,"
+    },
+    {
+      "start": 3865.67,
+      "end": 3867.99,
+      "text": "rozpusta, neony,"
+    },
+    {
+      "start": 3867.99,
+      "end": 3869.36,
+      "text": "kitsch. Muzyka"
+    },
+    {
+      "start": 3869.36,
+      "end": 3870.96,
+      "text": "oczywiście też, ale"
+    },
+    {
+      "start": 3870.96,
+      "end": 3872.31,
+      "text": "rozrywkowa, a więc"
+    },
+    {
+      "start": 3872.31,
+      "end": 3873.84,
+      "text": "największe przeboje"
+    },
+    {
+      "start": 3873.84,
+      "end": 3875.82,
+      "text": "przebrzmiałych gwiazd,"
+    },
+    {
+      "start": 3875.82,
+      "end": 3878.14,
+      "text": "pióra w pupie i te"
+    },
+    {
+      "start": 3878.14,
+      "end": 3879.67,
+      "text": "sprawy."
+    },
+    {
+      "start": 3879.67,
+      "end": 3881.37,
+      "text": "Tymczasem właśnie w"
+    },
+    {
+      "start": 3881.37,
+      "end": 3883.41,
+      "text": "Las Vegas tworzy kwintet"
+    },
+    {
+      "start": 3883.41,
+      "end": 3885.16,
+      "text": "Off Sulfur i nie wziął"
+    },
+    {
+      "start": 3885.16,
+      "end": 3887.23,
+      "text": "sobie nazwy na wyrost."
+    },
+    {
+      "start": 3887.23,
+      "end": 3889.27,
+      "text": "Ich muzyka kipi siarką,"
+    },
+    {
+      "start": 3889.27,
+      "end": 3891.3,
+      "text": "chłoszcze, defkorem,"
+    },
+    {
+      "start": 3891.3,
+      "end": 3893.05,
+      "text": "naszpikowanym black"
+    },
+    {
+      "start": 3893.05,
+      "end": 3895.39,
+      "text": "metalowymi kolcami."
+    },
+    {
+      "start": 3895.75,
+      "end": 3897.52,
+      "text": "Nowa, druga płyta"
+    },
+    {
+      "start": 3897.52,
+      "end": 3899.49,
+      "text": "Off Sulfur nosi tytuł"
+    },
+    {
+      "start": 3899.49,
+      "end": 3901.22,
+      "text": "Endless i zdaje mi"
+    },
+    {
+      "start": 3901.22,
+      "end": 3903.58,
+      "text": "się, że mamy do czynienia"
+    },
+    {
+      "start": 3903.58,
+      "end": 3905.36,
+      "text": "z zespołem, który"
+    },
+    {
+      "start": 3905.36,
+      "end": 3906.98,
+      "text": "będzie szybko i"
+    },
+    {
+      "start": 3906.98,
+      "end": 3909.13,
+      "text": "pięknie rusł, a mógłbym"
+    },
+    {
+      "start": 3909.13,
+      "end": 3911.23,
+      "text": "na to postawić niemałe"
+    },
+    {
+      "start": 3911.23,
+      "end": 3912.85,
+      "text": "pieniądze."
+    },
+    {
+      "start": 4261.76,
+      "end": 4263.53,
+      "text": "Zespół nazywa się Lwie"
+    },
+    {
+      "start": 4263.53,
+      "end": 4265.36,
+      "text": "Serce, co sugeruje"
+    },
+    {
+      "start": 4265.36,
       "end": 4267.54,
-      "text": "Zespół nazywa się Lwie Serce, co sugeruje epicki power metal."
+      "text": "epicki power metal."
     },
     {
-      "start": 4268.6,
+      "start": 4267.54,
+      "end": 4268.53,
+      "text": "Zresztą był taki"
+    },
+    {
+      "start": 4268.53,
+      "end": 4269.9,
+      "text": "przedstawiciel nowej"
+    },
+    {
+      "start": 4269.9,
+      "end": 4271,
+      "text": "fali brytyjskiego"
+    },
+    {
+      "start": 4271,
+      "end": 4272.42,
+      "text": "heavy metalu, więc"
+    },
+    {
+      "start": 4272.42,
       "end": 4274.24,
-      "text": "Zresztą był taki przedstawiciel nowej fali brytyjskiego heavy metalu, więc wszystko się zgadza."
+      "text": "wszystko się zgadza,"
     },
     {
-      "start": 4274.8,
+      "start": 4274.24,
+      "end": 4275.75,
+      "text": "ale tym razem nie o"
+    },
+    {
+      "start": 4275.75,
+      "end": 4277.79,
+      "text": "nich, tylko o Lionheart"
+    },
+    {
+      "start": 4277.79,
+      "end": 4279.54,
+      "text": "kalifornijskim, jak"
+    },
+    {
+      "start": 4279.54,
+      "end": 4281.03,
+      "text": "najbardziej współczesnym,"
+    },
+    {
+      "start": 4281.03,
+      "end": 4282.97,
+      "text": "grającym podkuty"
+    },
+    {
+      "start": 4282.97,
       "end": 4284.76,
-      "text": "Ale tym razem nie o nich, tylko o Lionheart kalifornijskim, jak najbardziej współczesnym, grającym podkuty metalem hardcore."
+      "text": "metalem hardcore."
     },
     {
       "start": 4284.76,
-      "end": 4293.08,
-      "text": "I fani takiego na przykład Hatebreed będą do tego z uśmiechem łamać sobie karki pod sceną."
+      "end": 4286.24,
+      "text": "I fani takiego na"
     },
     {
-      "start": 4293.68,
-      "end": 4302.08,
-      "text": "Nowy album Lionheart nosi tytuł Valley of Death 2 i brzmi tak..."
+      "start": 4286.24,
+      "end": 4288.06,
+      "text": "przykład Hatebreed"
     },
     {
-      "start": 4327.84,
-      "end": 4334,
-      "text": "Dziękuje za oglądanie!"
+      "start": 4288.06,
+      "end": 4290.18,
+      "text": "będą do tego z uśmiechem"
     },
     {
-      "start": 4446.08,
+      "start": 4290.18,
+      "end": 4291.76,
+      "text": "łamać sobie karki"
+    },
+    {
+      "start": 4291.76,
+      "end": 4293.6,
+      "text": "pod sceną. Nowy"
+    },
+    {
+      "start": 4293.6,
+      "end": 4296.17,
+      "text": "album Lionheart nosi"
+    },
+    {
+      "start": 4296.17,
+      "end": 4297.73,
+      "text": "tytuł Valley of"
+    },
+    {
+      "start": 4297.73,
+      "end": 4299.98,
+      "text": "Death 2 i brzmi tak."
+    },
+    {
+      "start": 4447.04,
+      "end": 4448.83,
+      "text": "Czas na zmianę nastroju"
+    },
+    {
+      "start": 4448.83,
+      "end": 4450.67,
+      "text": "radykalną. Płyta"
+    },
+    {
+      "start": 4450.67,
+      "end": 4452.23,
+      "text": "niby z grudnia, z"
+    },
+    {
+      "start": 4452.23,
+      "end": 4454.82,
+      "text": "ostatniego dnia grudnia,"
+    },
+    {
+      "start": 4454.82,
+      "end": 4456.3,
+      "text": "ale właśnie dlatego"
+    },
+    {
+      "start": 4456.3,
+      "end": 4457.69,
+      "text": "nie miałem jeszcze"
+    },
+    {
+      "start": 4457.69,
       "end": 4459.94,
-      "text": "Czas na zmianę nastroju. Radykalną. Płyta niby z grudnia, z ostatniego dnia grudnia, ale właśnie dlatego nie miałem jeszcze szansy jej zaprezentować."
+      "text": "szansy jej zaprezentować."
     },
     {
       "start": 4459.94,
+      "end": 4461.8,
+      "text": "W dodatku nie jest"
+    },
+    {
+      "start": 4461.8,
+      "end": 4463.63,
+      "text": "to metal, ale jakbym"
+    },
+    {
+      "start": 4463.63,
+      "end": 4465.41,
+      "text": "nie puścił czegoś z"
+    },
+    {
+      "start": 4465.41,
+      "end": 4467.52,
+      "text": "nowego albumu Ulver,"
+    },
+    {
+      "start": 4467.52,
+      "end": 4469.42,
+      "text": "pewnie mielibyście"
+    },
+    {
+      "start": 4469.42,
+      "end": 4470.86,
+      "text": "mi to za złe i sam"
+    },
+    {
+      "start": 4470.86,
+      "end": 4472.32,
+      "text": "byłbym z siebie"
+    },
+    {
+      "start": 4472.32,
       "end": 4474.36,
-      "text": "W dodatku nie jest to metal, ale jakbym nie puścił czegoś z nowego albumu Ulver, pewnie mielibyście mi to za złe i sam byłbym z siebie niezadowolony."
+      "text": "niezadowolony."
     },
     {
       "start": 4474.92,
-      "end": 4484.86,
-      "text": "Materiał nosi tytuł Neverland, ma śliczny landschaft na okładce, ale brzmi bardzo współcześnie i raczej miejsko."
+      "end": 4476.54,
+      "text": "Materiał nosi tytuł"
     },
     {
-      "start": 4485.46,
+      "start": 4476.54,
+      "end": 4478.55,
+      "text": "Neverland, ma śliczny"
+    },
+    {
+      "start": 4478.55,
+      "end": 4480.41,
+      "text": "landshaft na okładce,"
+    },
+    {
+      "start": 4480.41,
+      "end": 4482.03,
+      "text": "ale brzmi bardzo"
+    },
+    {
+      "start": 4482.03,
+      "end": 4483.61,
+      "text": "współcześnie i raczej"
+    },
+    {
+      "start": 4483.61,
+      "end": 4484.86,
+      "text": "miejsko."
+    },
+    {
+      "start": 4485.42,
+      "end": 4486.48,
+      "text": "Norwedzy twierdzą,"
+    },
+    {
+      "start": 4486.48,
+      "end": 4487.7,
+      "text": "że do tworzenia"
+    },
+    {
+      "start": 4487.7,
+      "end": 4489.63,
+      "text": "tego materiału podeszli"
+    },
+    {
+      "start": 4489.63,
+      "end": 4491.11,
+      "text": "z założeniem więcej"
+    },
+    {
+      "start": 4491.11,
+      "end": 4493.29,
+      "text": "marzeń, mniej dyscypliny,"
+    },
+    {
+      "start": 4493.29,
+      "end": 4494.79,
+      "text": "że to pop zrodzony"
+    },
+    {
+      "start": 4494.79,
       "end": 4496.78,
-      "text": "Norwedzy twierdzą, że do tworzenia tego materiału podeszli z założeniem więcej marzeń, mniej dyscypliny, że to pop zrodzony pomiędzy światami."
+      "text": "pomiędzy światami."
     },
     {
       "start": 4497.74,
+      "end": 4498.54,
+      "text": "Niektórzy fani uważają,"
+    },
+    {
+      "start": 4498.54,
+      "end": 4499.98,
+      "text": "że mamy do czynienia"
+    },
+    {
+      "start": 4499.98,
+      "end": 4501.67,
+      "text": "z powrotem do przełomowej"
+    },
+    {
+      "start": 4501.67,
+      "end": 4502.7,
+      "text": "dla Ulver płyty"
+    },
+    {
+      "start": 4502.7,
       "end": 4504.08,
-      "text": "Niektórzy fani uważają, że mamy do czynienia z powrotem do przełomowej dla Ulver płyty Perdition City."
+      "text": "Perdition City."
     },
     {
-      "start": 4504.08,
+      "start": 4504.8,
+      "end": 4506.01,
+      "text": "Może i tak, może"
+    },
+    {
+      "start": 4506.01,
+      "end": 4507.77,
+      "text": "nie. Jeszcze się w"
+    },
+    {
+      "start": 4507.77,
+      "end": 4509.76,
+      "text": "ten materiał wgryzam"
+    },
+    {
+      "start": 4509.76,
+      "end": 4510.98,
+      "text": "i jak zawsze w"
+    },
+    {
+      "start": 4510.98,
+      "end": 4512.54,
+      "text": "przypadku Ulver"
+    },
+    {
+      "start": 4512.54,
+      "end": 4514.42,
+      "text": "jest to fascynująca"
+    },
+    {
+      "start": 4514.42,
       "end": 4515.82,
-      "text": "Może i tak, może nie. Jeszcze się w ten materiał wgryzam i jak zawsze w przypadku Ulver jest to fascynująca przygoda."
+      "text": "przygoda."
     },
     {
-      "start": 4515.82,
-      "end": 4517.4,
-      "text": "Muzyka"
+      "start": 4683.52,
+      "end": 4684.84,
+      "text": "Słuchacie audycji"
     },
     {
-      "start": 4683.5,
+      "start": 4684.84,
+      "end": 4686.22,
+      "text": "ciężko na sercu i"
+    },
+    {
+      "start": 4686.22,
+      "end": 4687.74,
+      "text": "pewnie nie uwierzycie,"
+    },
+    {
+      "start": 4687.74,
+      "end": 4689.08,
+      "text": "jak powiem, że za"
+    },
+    {
+      "start": 4689.08,
+      "end": 4691.05,
+      "text": "chwilę puszczę piosenkę"
+    },
+    {
+      "start": 4691.05,
       "end": 4692.84,
-      "text": "Słuchacie audycji ciężko na sercu i pewnie nie uwierzycie, jak powiem, że za chwilę puszczę piosenkę z nowej płyty Maty."
+      "text": "z nowej płyty Maty."
     },
     {
-      "start": 4693.64,
+      "start": 4693.66,
+      "end": 4694.84,
+      "text": "A jednak to prawda."
+    },
+    {
+      "start": 4694.84,
+      "end": 4696.26,
+      "text": "Sztuczka polega na"
+    },
+    {
+      "start": 4696.26,
+      "end": 4697.68,
+      "text": "tym, że nie jest to"
+    },
+    {
+      "start": 4697.68,
+      "end": 4699.27,
+      "text": "nasz rodzimy Mata,"
+    },
+    {
+      "start": 4699.27,
+      "end": 4701.28,
+      "text": "gwiazda rapu i okolic,"
+    },
+    {
+      "start": 4701.28,
+      "end": 4703.76,
+      "text": "który chce być prezydentem"
+    },
+    {
+      "start": 4703.76,
       "end": 4705.44,
-      "text": "A jednak to prawda. Sztuczka polega na tym, że nie jest to nasz rodzimy Mata, gwiazda rapu i okolic, który chce być prezydentem wszystkich Polaków."
+      "text": "wszystkich Polaków."
     },
     {
       "start": 4705.44,
+      "end": 4706.84,
+      "text": "To włoska Mata,"
+    },
+    {
+      "start": 4706.84,
+      "end": 4708.65,
+      "text": "która mogłaby być"
+    },
+    {
+      "start": 4708.65,
+      "end": 4709.45,
+      "text": "prezydentem"
+    },
+    {
+      "start": 4709.45,
+      "end": 4711.7,
+      "text": "wszystkich dziwaków."
+    },
+    {
+      "start": 4711.7,
+      "end": 4713.02,
+      "text": "A ja bym na nich"
+    },
+    {
+      "start": 4713.02,
+      "end": 4714.67,
+      "text": "głosował jeszcze"
+    },
+    {
+      "start": 4714.67,
       "end": 4715.4,
-      "text": "To włoska Mata, która mogłaby być prezydentem wszystkich dziwaków. A ja bym na nich głosował jeszcze jak."
+      "text": "jak."
     },
     {
       "start": 4715.96,
+      "end": 4716.98,
+      "text": "Ten włoski zespół"
+    },
+    {
+      "start": 4716.98,
+      "end": 4719.2,
+      "text": "eksperymentuje na wciąż"
+    },
+    {
+      "start": 4719.2,
+      "end": 4721.01,
+      "text": "jeszcze nie do końca"
+    },
+    {
+      "start": 4721.01,
+      "end": 4722.91,
+      "text": "zbadanym pograniczu"
+    },
+    {
+      "start": 4722.91,
       "end": 4725.22,
-      "text": "Ten włoski zespół eksperymentuje na wciąż jeszcze nie do końca zbadanym pograniczu ciężarów i elektroniki."
+      "text": "ciężarów i elektroniki."
     },
     {
       "start": 4725.22,
+      "end": 4726.58,
+      "text": "I spodobać się"
+    },
+    {
+      "start": 4726.58,
+      "end": 4728.46,
+      "text": "powinien fanom The"
+    },
+    {
+      "start": 4728.46,
+      "end": 4730.34,
+      "text": "Body, Godflesh czy"
+    },
+    {
+      "start": 4730.34,
+      "end": 4732.57,
+      "text": "przed chwilą granego"
+    },
+    {
+      "start": 4732.57,
       "end": 4733.44,
-      "text": "I spodobać się powinien fanom The Body, Godflesh czy przed chwilą granego Ulwer."
+      "text": "Ulwer."
     },
     {
       "start": 4734.02,
+      "end": 4734.95,
+      "text": "Mnie się podobają"
+    },
+    {
+      "start": 4734.95,
+      "end": 4736.64,
+      "text": "bardzo i mniejszym"
+    },
+    {
+      "start": 4736.64,
+      "end": 4738.9,
+      "text": "zachęcam was do zapoznania"
+    },
+    {
+      "start": 4738.9,
+      "end": 4740.8,
+      "text": "się z czwartym wydanym"
+    },
+    {
+      "start": 4740.8,
       "end": 4742.78,
-      "text": "Mnie się podobają bardzo i mniejszym zachęcam was do zapoznania się z czwartym wydanym właśnie albumem Maty."
+      "text": "właśnie albumem Maty"
     },
     {
       "start": 4742.78,
-      "end": 4759.26,
-      "text": "Zatytułowanym, pozwolę sobie od razu na polskie tłumaczenie tytułu, śnienie jest połączeniem zestawionych ze sobą obrazów i wrażeń wynikających z obliczeń prognostycznych."
+      "end": 4743.22,
+      "text": "zatytułowanym."
     },
     {
-      "start": 4761.4,
-      "end": 4770.72,
-      "text": "Muszę się nad tym zastanowić, ale nie proszę nie zasypiać, mam jeszcze dziś dla was trochę pięknej muzyki."
+      "start": 4744.84,
+      "end": 4746.72,
+      "text": "Pozwolę sobie od razu"
     },
     {
-      "start": 5012.16,
-      "end": 5029.24,
-      "text": "New Miserable Experience to też krewni, czy może raczej uczniowie Ulver z tego bardziej rockowego, czy tam synth rockowego etapu, choć słychać u nich też większe progrokowe ambicje."
+      "start": 4746.72,
+      "end": 4748.82,
+      "text": "na polskie tłumaczenie"
     },
     {
-      "start": 5029.74,
-      "end": 5053.28,
-      "text": "Zespół pochodzi z Filadelfii, ma w składzie paru doświadczonych muzyków związanych między innymi z grupami Rosetta i Rivers of Neahill i ma moją uwagę, warto dać szansę całej ich nowej trzeciej płycie zatytułowanej Guild the Lily, ale my tu dzisiaj możemy sobie oczywiście pozwolić tylko na prezentację jej fragmentu."
+      "start": 4748.82,
+      "end": 4750.67,
+      "text": "tytułu \"Śnienie"
     },
     {
-      "start": 5059.74,
-      "end": 5062.74,
-      "text": "Wszystkie prawa zastrzeżone."
+      "start": 4750.67,
+      "end": 4752.64,
+      "text": "jest połączeniem"
     },
     {
-      "start": 5310.73,
+      "start": 4752.64,
+      "end": 4754.1,
+      "text": "zestawionych ze sobą"
+    },
+    {
+      "start": 4754.1,
+      "end": 4755.72,
+      "text": "obrazów i wrażeń"
+    },
+    {
+      "start": 4755.72,
+      "end": 4757.69,
+      "text": "wynikających z obliczeń"
+    },
+    {
+      "start": 4757.69,
+      "end": 4759.56,
+      "text": "prognostycznych\"."
+    },
+    {
+      "start": 4761.68,
+      "end": 4762.55,
+      "text": "Muszę się nad tym"
+    },
+    {
+      "start": 4762.55,
+      "end": 4765.37,
+      "text": "zastanowić, ale nie"
+    },
+    {
+      "start": 4765.37,
+      "end": 4766.95,
+      "text": "proszę nie zasypiać."
+    },
+    {
+      "start": 4766.95,
+      "end": 4768.5,
+      "text": "Mam jeszcze dziś"
+    },
+    {
+      "start": 4768.5,
+      "end": 4770.59,
+      "text": "dla was trochę pięknej"
+    },
+    {
+      "start": 4770.59,
+      "end": 4771.28,
+      "text": "muzyki."
+    },
+    {
+      "start": 5013.18,
+      "end": 5014.78,
+      "text": "New Miserable"
+    },
+    {
+      "start": 5014.78,
+      "end": 5016,
+      "text": "Experience, to też"
+    },
+    {
+      "start": 5016,
+      "end": 5016.93,
+      "text": "krewni, czy może"
+    },
+    {
+      "start": 5016.93,
+      "end": 5018.34,
+      "text": "raczej uczniowie Ulver"
+    },
+    {
+      "start": 5018.34,
+      "end": 5019.9,
+      "text": "z tego bardziej"
+    },
+    {
+      "start": 5019.9,
+      "end": 5021.43,
+      "text": "rockowego, czy tam"
+    },
+    {
+      "start": 5021.43,
+      "end": 5023.03,
+      "text": "synth rockowego"
+    },
+    {
+      "start": 5023.03,
+      "end": 5025.12,
+      "text": "etapu, choć słychać"
+    },
+    {
+      "start": 5025.12,
+      "end": 5026.84,
+      "text": "u nich też większe"
+    },
+    {
+      "start": 5026.84,
+      "end": 5029.22,
+      "text": "progrokowe ambicje."
+    },
+    {
+      "start": 5029.72,
+      "end": 5030.98,
+      "text": "Zespół pochodzi z"
+    },
+    {
+      "start": 5030.98,
+      "end": 5032.92,
+      "text": "Filadelfii, ma w składzie"
+    },
+    {
+      "start": 5032.92,
+      "end": 5034.46,
+      "text": "paru doświadczonych"
+    },
+    {
+      "start": 5034.46,
+      "end": 5035.9,
+      "text": "muzyków związanych"
+    },
+    {
+      "start": 5035.9,
+      "end": 5037.92,
+      "text": "m.in. z grupami Rosetta"
+    },
+    {
+      "start": 5037.92,
+      "end": 5039.35,
+      "text": "i Rivers of Neahill"
+    },
+    {
+      "start": 5039.35,
+      "end": 5040.46,
+      "text": "i ma moją uwagę,"
+    },
+    {
+      "start": 5040.46,
+      "end": 5041.64,
+      "text": "warto dać szansę"
+    },
+    {
+      "start": 5041.64,
+      "end": 5042.75,
+      "text": "całej ich nowej"
+    },
+    {
+      "start": 5042.75,
+      "end": 5045.02,
+      "text": "trzeciej płycie zatytułowanej"
+    },
+    {
+      "start": 5045.02,
+      "end": 5046.88,
+      "text": "Guild the Lily, ale"
+    },
+    {
+      "start": 5046.88,
+      "end": 5047.87,
+      "text": "my tu dzisiaj"
+    },
+    {
+      "start": 5047.87,
+      "end": 5048.88,
+      "text": "możemy sobie"
+    },
+    {
+      "start": 5048.88,
+      "end": 5050.49,
+      "text": "oczywiście pozwolić"
+    },
+    {
+      "start": 5050.49,
+      "end": 5052.16,
+      "text": "tylko na prezentację"
+    },
+    {
+      "start": 5052.16,
+      "end": 5053.64,
+      "text": "jej fragmentu."
+    },
+    {
+      "start": 5311.23,
+      "end": 5312.2,
+      "text": "Są takie zespoły,"
+    },
+    {
+      "start": 5312.2,
+      "end": 5313.12,
+      "text": "których w domu nie"
+    },
+    {
+      "start": 5313.12,
+      "end": 5315.53,
+      "text": "słucham, bo emocjonalnie"
+    },
+    {
+      "start": 5315.53,
+      "end": 5316.7,
+      "text": "rozmijają się z moimi"
+    },
+    {
+      "start": 5316.7,
+      "end": 5318.17,
+      "text": "potrzebami, ale"
+    },
+    {
+      "start": 5318.17,
+      "end": 5319.35,
+      "text": "które uznaję za na"
+    },
+    {
+      "start": 5319.35,
+      "end": 5321.27,
+      "text": "tyle interesujące,"
+    },
+    {
+      "start": 5321.27,
+      "end": 5322.39,
+      "text": "że lubię je Państwu"
+    },
+    {
+      "start": 5322.39,
+      "end": 5324.41,
+      "text": "prezentować, wierząc,"
+    },
+    {
+      "start": 5324.41,
+      "end": 5325.97,
+      "text": "że nie tracicie"
+    },
+    {
+      "start": 5325.97,
+      "end": 5327.89,
+      "text": "czasu obcując z ich"
+    },
+    {
+      "start": 5327.89,
       "end": 5329.01,
-      "text": "Są takie zespoły, których w domu nie słucham, bo emocjonalnie rozmijają się z moimi potrzebami, ale które uznaję za na tyle interesujące, że lubię je Państwu prezentować, wierząc, że nie tracicie czasu obcując z ich muzyką."
+      "text": "muzyką."
     },
     {
       "start": 5329.01,
+      "end": 5330.62,
+      "text": "I takim zespołem"
+    },
+    {
+      "start": 5330.62,
+      "end": 5332.43,
+      "text": "jest niemiecki The"
+    },
+    {
+      "start": 5332.43,
+      "end": 5334.02,
+      "text": "Hirsch Effect,"
+    },
+    {
+      "start": 5334.02,
+      "end": 5335.96,
+      "text": "który piosenkę Das"
+    },
+    {
+      "start": 5335.96,
+      "end": 5337.79,
+      "text": "Nachsehen zaczyna"
+    },
+    {
+      "start": 5337.79,
+      "end": 5339.76,
+      "text": "dostojnie gotycko,"
+    },
+    {
+      "start": 5339.76,
+      "end": 5341.71,
+      "text": "by po dwóch minutach"
+    },
+    {
+      "start": 5341.71,
+      "end": 5344.09,
+      "text": "skręcić nieoczekiwanie"
+    },
+    {
+      "start": 5344.09,
+      "end": 5346.79,
+      "text": "w progresywną ścieżkę,"
+    },
+    {
+      "start": 5346.79,
+      "end": 5348.71,
+      "text": "ale tylko na chwilę,"
+    },
+    {
+      "start": 5348.71,
+      "end": 5350.41,
+      "text": "bo później uderza z"
+    },
+    {
+      "start": 5350.41,
+      "end": 5352.22,
+      "text": "siłą, której się po"
+    },
+    {
+      "start": 5352.22,
       "end": 5354.75,
-      "text": "I takim zespołem jest niemiecki The Hirsch Effect, który piosenkę Das Nachsehen zaczyna dostojnie, gotycko, by po dwóch minutach skręcić nieoczekiwanie w progresywną ścieżkę, ale tylko na chwilę, bo później uderza z siłą, której się po nich nie spodziewałem."
+      "text": "nich nie spodziewałem."
     },
     {
       "start": 5354.75,
-      "end": 5369.51,
-      "text": "Fajnie, lubię być zaskakiwany. Nowa płyta The Hirsch Effect zatytułowana Der Brauch ukaże się 30 stycznia, a ja już mam dziś dla Was jej przedsmak."
+      "end": 5357.91,
+      "text": "Fajnie, lubię być zaskakiwany."
     },
     {
-      "start": 5756.23,
+      "start": 5357.91,
+      "end": 5359.89,
+      "text": "Nowa płyta The Hirsch"
+    },
+    {
+      "start": 5359.89,
+      "end": 5361.89,
+      "text": "Effect zatytułowana"
+    },
+    {
+      "start": 5361.89,
+      "end": 5363.53,
+      "text": "Der Brauch ukaże"
+    },
+    {
+      "start": 5363.53,
+      "end": 5365.66,
+      "text": "się 30 stycznia, a"
+    },
+    {
+      "start": 5365.66,
+      "end": 5367.29,
+      "text": "ja już mam dziś dla"
+    },
+    {
+      "start": 5367.29,
+      "end": 5369.51,
+      "text": "Was jej przedsmak."
+    },
+    {
+      "start": 5757.15,
+      "end": 5758.41,
+      "text": "Zbliżamy się do końca"
+    },
+    {
+      "start": 5758.41,
+      "end": 5759.87,
+      "text": "audycji. Czas na"
+    },
+    {
+      "start": 5759.87,
+      "end": 5761.64,
+      "text": "prezentację moich"
+    },
+    {
+      "start": 5761.64,
+      "end": 5763.75,
+      "text": "dwóch ulubionych płyt"
+    },
+    {
+      "start": 5763.75,
       "end": 5765.53,
-      "text": "Zbliżamy się do końca audycji. Czas na prezentację moich dwóch ulubionych płyt tego miesiąca."
+      "text": "tego miesiąca."
     },
     {
       "start": 5765.53,
+      "end": 5768.66,
+      "text": "Będzie jazz. Z niecierpliwością"
+    },
+    {
+      "start": 5768.66,
+      "end": 5770.18,
+      "text": "czekałem na kolejny"
+    },
+    {
+      "start": 5770.18,
+      "end": 5771.79,
+      "text": "album Włochów z Czu"
+    },
+    {
+      "start": 5771.79,
+      "end": 5773.57,
+      "text": "i doczekałem się,"
+    },
+    {
+      "start": 5773.57,
       "end": 5774.53,
-      "text": "Będzie Jazz. Z niecierpliwością czekałem na kolejny album Włochów z Czu i doczekałem się, nie zawiedli."
+      "text": "nie zawiedli."
     },
     {
-      "start": 5775.31,
+      "start": 5775.29,
+      "end": 5776.37,
+      "text": "Ferum Sidereum to"
+    },
+    {
+      "start": 5776.37,
+      "end": 5778.68,
+      "text": "ich siedemnasta płyta"
+    },
+    {
+      "start": 5778.68,
+      "end": 5779.9,
+      "text": "i słychać to"
+    },
+    {
+      "start": 5779.9,
+      "end": 5782.12,
+      "text": "doświadczenie, ale"
+    },
+    {
+      "start": 5782.12,
+      "end": 5784.32,
+      "text": "wciąż jest w tym ogień"
+    },
+    {
+      "start": 5784.32,
       "end": 5786.29,
-      "text": "Ferum Sidereum to ich siedemnasta płyta i słychać to doświadczenie, ale wciąż jest w tym ogień debiutantów."
+      "text": "debiutantów."
     },
     {
-      "start": 5787.01,
+      "start": 5786.29,
+      "end": 5788.19,
+      "text": "Potężny, epicki wręcz"
+    },
+    {
+      "start": 5788.19,
+      "end": 5789.54,
+      "text": "album, ciężki i"
+    },
+    {
+      "start": 5789.54,
+      "end": 5791.52,
+      "text": "transowy, ale zarazem"
+    },
+    {
+      "start": 5791.52,
+      "end": 5793.11,
+      "text": "szalony, kiedy się"
+    },
+    {
+      "start": 5793.11,
       "end": 5796.01,
-      "text": "Potężny, epicki wręcz album, ciężki i transowy, ale zarazem szalony, kiedy się tego najmniej spodziewacie."
+      "text": "tego najmniej spodziewacie."
     },
     {
       "start": 5796.67,
-      "end": 5801.61,
-      "text": "Sami tylko posłuchajcie Golgoty. Fantastyczny zespół."
+      "end": 5798.31,
+      "text": "Sami tylko posłuchajcie"
     },
     {
-      "start": 5801.71,
-      "end": 5811.27,
-      "text": "Moim zdaniem powinien wyprzedawać stadiony jak jakieś Taylor Swifty czy Metalliki, ale nie ma sprawiedliwości na tym świecie."
+      "start": 5798.31,
+      "end": 5800.67,
+      "text": "Golgoty. Fantastyczny"
     },
     {
-      "start": 6243.27,
+      "start": 5800.67,
+      "end": 5802.22,
+      "text": "zespół. Moim zdaniem"
+    },
+    {
+      "start": 5802.22,
+      "end": 5803.28,
+      "text": "powinien wyprzedawać"
+    },
+    {
+      "start": 5803.28,
+      "end": 5804.06,
+      "text": "stadiony, jak"
+    },
+    {
+      "start": 5804.06,
+      "end": 5805.7,
+      "text": "jakieś Taylor Swifty"
+    },
+    {
+      "start": 5805.7,
+      "end": 5807.32,
+      "text": "czy Metalliki, ale"
+    },
+    {
+      "start": 5807.32,
+      "end": 5809.26,
+      "text": "nie ma sprawiedliwości"
+    },
+    {
+      "start": 5809.26,
+      "end": 5810.57,
+      "text": "najwyższej."
+    },
+    {
+      "start": 6244.19,
+      "end": 6245.52,
+      "text": "Myślałem, że nikt w"
+    },
+    {
+      "start": 6245.52,
+      "end": 6247.11,
+      "text": "styczniu CU nie podskoczy,"
+    },
+    {
+      "start": 6247.11,
+      "end": 6248.32,
+      "text": "a już na pewno nie"
+    },
+    {
+      "start": 6248.32,
+      "end": 6250.31,
+      "text": "na ich własnym podwórku,"
+    },
+    {
+      "start": 6250.31,
+      "end": 6251.69,
+      "text": "no ale jak zespół"
+    },
+    {
+      "start": 6251.69,
+      "end": 6253.34,
+      "text": "ma grilla w nazwie,"
+    },
+    {
+      "start": 6253.34,
+      "end": 6254.56,
+      "text": "to sprawa musi być"
+    },
+    {
+      "start": 6254.56,
       "end": 6255.55,
-      "text": "Myślałem, że nikt w styczniu CU nie podskoczy, a już na pewno nie na ich własnym podwórku, no ale jak zespół ma grilla w nazwie, to sprawa musi być poważna."
+      "text": "poważna."
     },
     {
       "start": 6255.55,
+      "end": 6257.03,
+      "text": "Liczę na triumfalną"
+    },
+    {
+      "start": 6257.03,
+      "end": 6258.48,
+      "text": "trasę koncertową po"
+    },
+    {
+      "start": 6258.48,
+      "end": 6259.52,
+      "text": "Polsce w długi"
+    },
+    {
+      "start": 6259.52,
+      "end": 6261.67,
+      "text": "weekend majowy. Zespół"
+    },
+    {
+      "start": 6261.67,
+      "end": 6263.28,
+      "text": "nazywa się Buck and"
+    },
+    {
+      "start": 6263.28,
+      "end": 6264.72,
+      "text": "Grillen i gra"
+    },
+    {
+      "start": 6264.72,
+      "end": 6266.28,
+      "text": "trochę ekstremalny"
+    },
+    {
+      "start": 6266.28,
+      "end": 6267.94,
+      "text": "metal, trochę noise"
+    },
+    {
+      "start": 6267.94,
+      "end": 6269.54,
+      "text": "rocka, ale w dużej"
+    },
+    {
+      "start": 6269.54,
       "end": 6271.01,
-      "text": "Liczę na triumfalną trasę koncertową po Polsce w długi weekend majowy. Zespół nazywa się Buck and Grillen i gra trochę ekstremalny metal, trochę noise rocka, ale w dużej mierze jazz."
+      "text": "mierze jazz."
     },
     {
       "start": 6271.01,
-      "end": 6293.01,
-      "text": "Co nie dziwi, bo w jego składzie spotkali się muzycy Refused z Madsem Gustafsonem, żywą legendą skandynawskiego free jazzu i ich debiutancki album zatytułowany po prostu Buck and Grillen jest antyfaszystowskim, antyrasistowskim manifestem wypełnionym jazgotem i wolnością."
+      "end": 6272.34,
+      "text": "Co nie dziwi, bo w"
     },
     {
-      "start": 6294.01,
+      "start": 6272.34,
+      "end": 6274.06,
+      "text": "jego składzie spotkali"
+    },
+    {
+      "start": 6274.06,
+      "end": 6275.45,
+      "text": "się muzycy Refused"
+    },
+    {
+      "start": 6275.45,
+      "end": 6277.18,
+      "text": "z Madsem Gustafsonem,"
+    },
+    {
+      "start": 6277.18,
+      "end": 6279.43,
+      "text": "żywą legendą skandynawskiego"
+    },
+    {
+      "start": 6279.43,
+      "end": 6280.56,
+      "text": "free jazzu i ich"
+    },
+    {
+      "start": 6280.56,
+      "end": 6281.94,
+      "text": "debiutancki album"
+    },
+    {
+      "start": 6281.94,
+      "end": 6283.39,
+      "text": "zatytułowany po"
+    },
+    {
+      "start": 6283.39,
+      "end": 6284.29,
+      "text": "prostu Buck and"
+    },
+    {
+      "start": 6284.29,
+      "end": 6287.45,
+      "text": "Grillen jest antyfaszystowskim,"
+    },
+    {
+      "start": 6287.45,
+      "end": 6289.32,
+      "text": "antyrasistowskim"
+    },
+    {
+      "start": 6289.32,
+      "end": 6291.37,
+      "text": "manifestem wypełnionym"
+    },
+    {
+      "start": 6291.37,
+      "end": 6293.65,
+      "text": "jazgotem i wolnością."
+    },
+    {
+      "start": 6293.99,
+      "end": 6295.47,
+      "text": "Już możecie się nim"
+    },
+    {
+      "start": 6295.47,
+      "end": 6296.94,
+      "text": "cieszyć, a zespół"
+    },
+    {
+      "start": 6296.94,
+      "end": 6298.66,
+      "text": "podobno kończy pracę"
+    },
+    {
+      "start": 6298.66,
+      "end": 6300.15,
+      "text": "nad kolejną płytą,"
+    },
+    {
+      "start": 6300.15,
+      "end": 6301.99,
+      "text": "która ma być, cytuję,"
+    },
+    {
+      "start": 6301.99,
+      "end": 6303.17,
+      "text": "mniej głupia,"
+    },
+    {
+      "start": 6303.17,
+      "end": 6305.31,
+      "text": "bardziej obrzydliwa."
+    },
+    {
+      "start": 6305.31,
       "end": 6306.97,
-      "text": "Już możecie się nim cieszyć, a zespół podobno kończy pracę nad kolejną płytą, która ma być, cytuję, mniej głupia, bardziej obrzydliwa. Nie mogę się doczekać."
+      "text": "Nie mogę się doczekać."
     },
     {
-      "start": 6307.39,
-      "end": 6315.31,
-      "text": "Życzę Państwu dobrej nocy, choć nie wiem, czy po takiej dawce mocnych wrażeń będziecie w stanie zasnąć."
+      "start": 6307.41,
+      "end": 6308.49,
+      "text": "Życzę Państwu dobrej"
+    },
+    {
+      "start": 6308.49,
+      "end": 6310.09,
+      "text": "nocy, choć nie wiem,"
+    },
+    {
+      "start": 6310.09,
+      "end": 6311.46,
+      "text": "czy po takiej dawce"
+    },
+    {
+      "start": 6311.46,
+      "end": 6312.53,
+      "text": "mocnych wrażeń"
+    },
+    {
+      "start": 6312.53,
+      "end": 6313.9,
+      "text": "będziecie w stanie"
+    },
+    {
+      "start": 6313.9,
+      "end": 6314.83,
+      "text": "zacząć."
     }
   ],
   "stats": {
-    "windowCount": 24,
-    "transcribedAudioSec": 1609.39,
-    "segmentCount": 172,
-    "characterCount": 16169
-  },
-  "sourceId": "2026-01-28-najlepsze-nowosci-stycznia-od-siarki-z-las-vegas-po-deathjaz"
+    "windowCount": 23,
+    "transcribedAudioSec": 1395.24,
+    "segmentCount": 820,
+    "characterCount": 14950
+  }
 }
