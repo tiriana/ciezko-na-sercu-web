@@ -4,140 +4,191 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 110098316,
-  "fileMtimeMs": 1789150719046.079,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
       "start": 0,
-      "end": 209.79
+      "end": 4.14
     },
     {
       "index": 1,
-      "start": 491.14,
-      "end": 645.85
+      "start": 8.26,
+      "end": 208.48
     },
     {
       "index": 2,
-      "start": 790.92,
-      "end": 850.59
+      "start": 491.96,
+      "end": 644.2
     },
     {
       "index": 3,
-      "start": 1084.32,
-      "end": 1137.5
+      "start": 793.24,
+      "end": 849.6
     },
     {
       "index": 4,
-      "start": 1324.45,
-      "end": 1386.43
+      "start": 1085.85,
+      "end": 1135.91
     },
     {
       "index": 5,
-      "start": 1672.32,
-      "end": 1714.11
+      "start": 1325.53,
+      "end": 1384.35
     },
     {
       "index": 6,
-      "start": 1978.66,
-      "end": 2036.16
+      "start": 1673.28,
+      "end": 1711.52
     },
     {
       "index": 7,
-      "start": 2390.63,
-      "end": 2426.81
+      "start": 1979.58,
+      "end": 2034.02
     },
     {
       "index": 8,
-      "start": 2515.24,
-      "end": 2564.06
+      "start": 2391.58,
+      "end": 2425.04
     },
     {
       "index": 9,
-      "start": 2826.05,
-      "end": 2900.57
+      "start": 2516.7,
+      "end": 2560.9
     },
     {
       "index": 10,
-      "start": 3120.32,
-      "end": 3196.06
+      "start": 2827.1,
+      "end": 2889.1
     },
     {
       "index": 11,
-      "start": 3573.12,
-      "end": 3625.92
+      "start": 3121.63,
+      "end": 3193.81
     },
     {
       "index": 12,
-      "start": 3959.62,
-      "end": 4012.7
+      "start": 3574.17,
+      "end": 3623.99
     },
     {
       "index": 13,
-      "start": 4245.12,
-      "end": 4289.82
+      "start": 3961.37,
+      "end": 4011.15
     },
     {
       "index": 14,
-      "start": 4613.73,
-      "end": 4671.84
+      "start": 4246.11,
+      "end": 4287.81
     },
     {
       "index": 15,
-      "start": 4748.42,
-      "end": 4751.74
+      "start": 4614.65,
+      "end": 4668.89
     },
     {
       "index": 16,
-      "start": 4809.06,
-      "end": 4888.22
+      "start": 4816.25,
+      "end": 4886.63
     },
     {
       "index": 17,
-      "start": 5307.56,
-      "end": 5361.12
+      "start": 5310.14,
+      "end": 5359.06
     },
     {
       "index": 18,
-      "start": 5610.72,
-      "end": 5688.92
+      "start": 5611.61,
+      "end": 5687.39
     },
     {
       "index": 19,
-      "start": 5712.29,
-      "end": 5778.84
+      "start": 5713.92,
+      "end": 5716.52
     },
     {
       "index": 20,
-      "start": 5798.24,
-      "end": 5825.69
+      "start": 5724.83,
+      "end": 5726.63
     },
     {
       "index": 21,
-      "start": 5847.84,
-      "end": 5935.64
+      "start": 5734.11,
+      "end": 5736.05
     },
     {
       "index": 22,
-      "start": 6190.28,
-      "end": 6194.52
+      "start": 5748.96,
+      "end": 5750.72
     },
     {
       "index": 23,
-      "start": 6213.35,
-      "end": 6295.71
+      "start": 5764.06,
+      "end": 5765.64
     },
     {
       "index": 24,
-      "start": 6560.29,
-      "end": 6612.03
+      "start": 5773.76,
+      "end": 5777.74
+    },
+    {
+      "index": 25,
+      "start": 5869.47,
+      "end": 5878.79
+    },
+    {
+      "index": 26,
+      "start": 5883.52,
+      "end": 5886.52
+    },
+    {
+      "index": 27,
+      "start": 5890.52,
+      "end": 5895.52
+    },
+    {
+      "index": 28,
+      "start": 5899.52,
+      "end": 5909.52
+    },
+    {
+      "index": 29,
+      "start": 5926.24,
+      "end": 5927.94
+    },
+    {
+      "index": 30,
+      "start": 5932.38,
+      "end": 5934.44
+    },
+    {
+      "index": 31,
+      "start": 6227.87,
+      "end": 6292.91
+    },
+    {
+      "index": 32,
+      "start": 6561.21,
+      "end": 6610.01
     }
   ],
   "segments": [
     {
       "start": 0,
+      "end": 2.33,
+      "text": "Trójka. Program Trzeci"
+    },
+    {
+      "start": 2.33,
       "end": 4.14,
-      "text": "Trójka. Program Trzeci Polskiego Radia."
+      "text": "Polskiego Radia."
     },
     {
       "start": 8.26,
@@ -146,770 +197,3924 @@
     },
     {
       "start": 11.24,
+      "end": 13.12,
+      "text": "Dobry wieczór Państwu."
+    },
+    {
+      "start": 13.12,
+      "end": 14.73,
+      "text": "Ciężko na sercu wita"
+    },
+    {
+      "start": 14.73,
+      "end": 16.32,
+      "text": "Was po raz pierwszy"
+    },
+    {
+      "start": 16.32,
       "end": 20.66,
-      "text": "Dobry wieczór Państwu. Ciężko na sercu wita Was po raz pierwszy w nowym 2026 roku."
+      "text": "w nowym 2026 roku."
     },
     {
       "start": 21.62,
+      "end": 22.2,
+      "text": "Mam nadzieję, że"
+    },
+    {
+      "start": 22.2,
+      "end": 23.62,
+      "text": "będzie lepszy,"
+    },
+    {
+      "start": 23.62,
+      "end": 25.15,
+      "text": "jeszcze lepszy od"
+    },
+    {
+      "start": 25.15,
       "end": 26.82,
-      "text": "Mam nadzieję, że będzie lepszy, jeszcze lepszy od poprzedniego."
+      "text": "poprzedniego."
     },
     {
       "start": 27.22,
+      "end": 28.19,
+      "text": "Nazywam się Jarek"
+    },
+    {
+      "start": 28.19,
+      "end": 29.38,
+      "text": "Szubrycht. Będę do"
+    },
+    {
+      "start": 29.38,
+      "end": 30.7,
+      "text": "Was przemawiał i puszczał"
+    },
+    {
+      "start": 30.7,
       "end": 31.4,
-      "text": "Nazywam się Jarek Szubrycht. Będę do Was przemawiał i puszczał piosenki."
+      "text": "piosenki."
     },
     {
       "start": 31.5,
+      "end": 33.72,
+      "text": "Audycję wydaje Mariusz"
+    },
+    {
+      "start": 33.72,
       "end": 35.06,
-      "text": "Audycję wydaje Mariusz Owczarek."
+      "text": "Owczarek."
     },
     {
       "start": 35.64,
-      "end": 40.62,
-      "text": "Przemawiał będę dziś krótko, bo muzyki muszę zmieścić bardzo dużo."
+      "end": 36.69,
+      "text": "Przemawiał będę dziś"
     },
     {
-      "start": 41.12,
+      "start": 36.69,
+      "end": 38.13,
+      "text": "krótko, bo muzyki"
+    },
+    {
+      "start": 38.13,
+      "end": 39.3,
+      "text": "muszę zmieścić"
+    },
+    {
+      "start": 39.3,
+      "end": 40.64,
+      "text": "bardzo dużo."
+    },
+    {
+      "start": 41.1,
       "end": 42.84,
       "text": "Znakomitej muzyki."
     },
     {
       "start": 43.78,
+      "end": 44.6,
+      "text": "Przez ostatnie tygodnie"
+    },
+    {
+      "start": 44.6,
+      "end": 45.86,
+      "text": "mierzyliśmy się z"
+    },
+    {
+      "start": 45.86,
+      "end": 47.04,
+      "text": "różnego rodzaju"
+    },
+    {
+      "start": 47.04,
       "end": 48.5,
-      "text": "Przez ostatnie tygodnie mierzyliśmy się z różnego rodzaju podsumowaniami,"
+      "text": "podsumowaniami,"
     },
     {
       "start": 48.68,
+      "end": 50.58,
+      "text": "więc podsumuję dziś"
+    },
+    {
+      "start": 50.58,
+      "end": 52.81,
+      "text": "i ja, ale nie ostatnie"
+    },
+    {
+      "start": 52.81,
       "end": 54.64,
-      "text": "więc podsumuję dziś i ja, ale nie ostatnie 12 miesięcy,"
+      "text": "12 miesięcy,"
     },
     {
       "start": 54.64,
+      "end": 56.35,
+      "text": "bo przecież co miesiąc"
+    },
+    {
+      "start": 56.35,
+      "end": 57.8,
+      "text": "wyciągam dla Was z"
+    },
+    {
+      "start": 57.8,
+      "end": 59.92,
+      "text": "nowości, co lepsze"
+    },
+    {
+      "start": 59.92,
       "end": 60.4,
-      "text": "bo przecież co miesiąc wyciągam dla Was z nowości, co lepsze kąski,"
+      "text": "kąski,"
     },
     {
       "start": 61.12,
+      "end": 64.02,
+      "text": "tylko podsumuję"
+    },
+    {
+      "start": 64.02,
+      "end": 66.49,
+      "text": "ostatnie 25 lat w"
+    },
+    {
+      "start": 66.49,
       "end": 68.6,
-      "text": "tylko podsumuję ostatnie 25 lat w pierwszym graniu,"
+      "text": "pierwszym graniu,"
     },
     {
       "start": 68.72,
+      "end": 70.17,
+      "text": "czy właściwie"
+    },
+    {
+      "start": 70.17,
+      "end": 72.4,
+      "text": "pierwsze 25 lat"
+    },
+    {
+      "start": 72.4,
       "end": 74.42,
-      "text": "czy właściwie pierwsze 25 lat tego stulecia."
+      "text": "tego stulecia."
     },
     {
       "start": 75.06,
+      "end": 76.55,
+      "text": "W Music Magazine,"
+    },
+    {
+      "start": 76.55,
+      "end": 78.46,
+      "text": "periodyku metalowym,"
+    },
+    {
+      "start": 78.46,
+      "end": 79.64,
+      "text": "którego nowy numer"
+    },
+    {
+      "start": 79.64,
+      "end": 81.1,
+      "text": "kilka dni temu trafił"
+    },
+    {
+      "start": 81.1,
       "end": 82.1,
-      "text": "W Music Magazine, periodyku metalowym, którego nowy numer kilka dni temu trafił do sprzedaży,"
+      "text": "do sprzedaży,"
     },
     {
       "start": 82.74,
+      "end": 84.31,
+      "text": "mamy takie podsumowanie"
+    },
+    {
+      "start": 84.31,
+      "end": 85.88,
+      "text": "i właśnie ono mnie"
+    },
+    {
+      "start": 85.88,
       "end": 87.64,
-      "text": "mamy takie podsumowanie i właśnie ono mnie zainspirowało."
+      "text": "zainspirowało."
     },
     {
       "start": 88.32,
+      "end": 89.84,
+      "text": "Konkretnie zainspirował"
+    },
+    {
+      "start": 89.84,
+      "end": 92.2,
+      "text": "mnie Piotrek Dorosiński,"
+    },
+    {
+      "start": 92.2,
+      "end": 93.88,
+      "text": "redaktor naczelny"
+    },
+    {
+      "start": 93.88,
       "end": 95.5,
-      "text": "Konkretnie zainspirował mnie Piotrek Dorosiński, redaktor naczelny Music Magazine,"
+      "text": "Music Magazine,"
     },
     {
       "start": 95.5,
-      "end": 107.92,
-      "text": "który parę tygodni temu poprosił mnie, żebym mu przesłał listę 10 ulubionych płyt metalowych i okołometalowych,"
+      "end": 97.58,
+      "text": "który parę tygodni"
     },
     {
-      "start": 108.06,
+      "start": 97.58,
+      "end": 99.98,
+      "text": "temu poprosił mnie,"
+    },
+    {
+      "start": 99.98,
+      "end": 102.68,
+      "text": "żebym mu przesłał"
+    },
+    {
+      "start": 102.68,
+      "end": 104.65,
+      "text": "listę 10 ulubionych"
+    },
+    {
+      "start": 104.65,
+      "end": 106.96,
+      "text": "płyt metalowych"
+    },
+    {
+      "start": 106.96,
+      "end": 108.94,
+      "text": "i okołometalowych,"
+    },
+    {
+      "start": 108.94,
+      "end": 110.82,
+      "text": "osobno dychę polską"
+    },
+    {
+      "start": 110.82,
       "end": 112.9,
-      "text": "osobno dychę polską i osobno zagraniczną."
+      "text": "i osobno zagraniczną."
     },
     {
-      "start": 112.98,
-      "end": 126.9,
-      "text": "Z ostatnich 25 lat właśnie zwrócił się z podobnym wyzwaniem do wielu dziennikarzy piszących lub gadających o ciężkiej muzyce w naszym kraju"
+      "start": 112.9,
+      "end": 115.37,
+      "text": "Z ostatnich 25 lat"
     },
     {
-      "start": 126.9,
-      "end": 131.72,
-      "text": "i z tej sumy naszych typów wyszła mu bardzo ciekawa lista,"
+      "start": 115.37,
+      "end": 117.58,
+      "text": "właśnie zwrócił się"
     },
     {
-      "start": 132.24,
+      "start": 117.58,
+      "end": 120,
+      "text": "z podobnym wyzwaniem"
+    },
+    {
+      "start": 120,
+      "end": 121.48,
+      "text": "Do wielu dziennikarzy"
+    },
+    {
+      "start": 121.48,
+      "end": 123.84,
+      "text": "piszących lub gadających"
+    },
+    {
+      "start": 123.84,
+      "end": 125.7,
+      "text": "o ciężkiej muzyce w"
+    },
+    {
+      "start": 125.7,
+      "end": 127.08,
+      "text": "naszym kraju i z"
+    },
+    {
+      "start": 127.08,
+      "end": 128.53,
+      "text": "tej sumy naszych"
+    },
+    {
+      "start": 128.53,
+      "end": 129.77,
+      "text": "typów wyszła mu"
+    },
+    {
+      "start": 129.77,
+      "end": 130.93,
+      "text": "bardzo ciekawa"
+    },
+    {
+      "start": 130.93,
+      "end": 132.88,
+      "text": "lista, w której nie"
+    },
+    {
+      "start": 132.88,
       "end": 134.06,
-      "text": "w której nie zdradzę."
+      "text": "zdradzę."
     },
     {
-      "start": 134.22,
+      "start": 134.06,
+      "end": 135.5,
+      "text": "Kupcie sobie Music"
+    },
+    {
+      "start": 135.5,
       "end": 137.62,
-      "text": "Kupcie sobie Music Magazine i poczytajcie."
+      "text": "Magazine i poczytajcie."
     },
     {
-      "start": 137.98,
+      "start": 137.62,
+      "end": 138.71,
+      "text": "Zresztą wiele"
+    },
+    {
+      "start": 138.71,
+      "end": 139.96,
+      "text": "innych treści,"
+    },
+    {
+      "start": 139.96,
+      "end": 141.49,
+      "text": "które znajdziecie w"
+    },
+    {
+      "start": 141.49,
+      "end": 142.66,
+      "text": "tym numerze też"
+    },
+    {
+      "start": 142.66,
       "end": 144.7,
-      "text": "Zresztą wiele innych treści, które znajdziecie w tym numerze, też jest wartych czytania."
+      "text": "jest wartych czytania."
     },
     {
-      "start": 144.7,
+      "start": 144.8,
+      "end": 147.2,
+      "text": "Ja na przykład zdążyłem"
+    },
+    {
+      "start": 147.2,
+      "end": 149.49,
+      "text": "już połknąć łapczywie"
+    },
+    {
+      "start": 149.49,
+      "end": 151.87,
+      "text": "fantastyczny artykuł"
+    },
+    {
+      "start": 151.87,
+      "end": 154.07,
+      "text": "analizujący obecność"
+    },
+    {
+      "start": 154.07,
       "end": 156.14,
-      "text": "Ja na przykład zdążyłem już połknąć łapczywie fantastyczny artykuł analizujący obecność w furii w weselu."
+      "text": "w furii w weselu."
     },
     {
-      "start": 156.82,
-      "end": 164.76,
-      "text": "Zdradzę jednak, że lista z gazety w niewielki tylko sposób widzi się z moimi propozycjami,"
+      "start": 157.18,
+      "end": 158.01,
+      "text": "Zdradzę jednak, że"
     },
     {
-      "start": 165.38,
+      "start": 158.01,
+      "end": 159.43,
+      "text": "lista z gazety w"
+    },
+    {
+      "start": 159.43,
+      "end": 160.98,
+      "text": "niewielki tylko"
+    },
+    {
+      "start": 160.98,
+      "end": 162.63,
+      "text": "sposób widzi się z"
+    },
+    {
+      "start": 162.63,
+      "end": 164.81,
+      "text": "moimi propozycjami,"
+    },
+    {
+      "start": 164.81,
+      "end": 167.23,
+      "text": "co mnie niespecjalnie"
+    },
+    {
+      "start": 167.23,
+      "end": 169.39,
+      "text": "dziwi, bo w XXI wieku"
+    },
+    {
+      "start": 169.39,
+      "end": 171.38,
+      "text": "raczej się oddaliłem"
+    },
+    {
+      "start": 171.38,
+      "end": 173.57,
+      "text": "od głównego metalowego"
+    },
+    {
+      "start": 173.57,
       "end": 174.14,
-      "text": "co mnie niespecjalnie dziwi, bo w XXI wieku raczej się oddaliłem od głównego metalowego nurtu,"
+      "text": "nurtu."
     },
     {
-      "start": 174.34,
+      "start": 174.14,
+      "end": 175.77,
+      "text": "Ale skoro już mam"
+    },
+    {
+      "start": 175.77,
+      "end": 177.41,
+      "text": "tutaj taką fajną"
+    },
+    {
+      "start": 177.41,
+      "end": 179.74,
+      "text": "audycję i takich miłych"
+    },
+    {
+      "start": 179.74,
+      "end": 181.57,
+      "text": "słuchaczy, to co"
+    },
+    {
+      "start": 181.57,
+      "end": 184.15,
+      "text": "się mają te moje dziesiątki"
+    },
+    {
+      "start": 184.15,
       "end": 185.66,
-      "text": "ale skoro już mam tutaj taką fajną audycję i takich miłych słuchaczy, to co się mają te moje dziesiątki marnować."
+      "text": "marnować."
     },
     {
-      "start": 186.3,
-      "end": 193.02,
-      "text": "Panie i panowie, dzisiaj wciężko na sercu dwadzieścia moich ulubionych płyt XXI wieku,"
+      "start": 185.68,
+      "end": 187.1,
+      "text": "Panie i panowie,"
     },
     {
-      "start": 193.68,
+      "start": 187.1,
+      "end": 188.61,
+      "text": "dzisiaj wciężko na"
+    },
+    {
+      "start": 188.61,
+      "end": 190.14,
+      "text": "sercu dwadzieścia"
+    },
+    {
+      "start": 190.14,
+      "end": 191.91,
+      "text": "moich ulubionych płyt"
+    },
+    {
+      "start": 191.91,
+      "end": 194.14,
+      "text": "XXI wieku, dziesięć"
+    },
+    {
+      "start": 194.14,
+      "end": 196.03,
+      "text": "z Polski i dziesięć"
+    },
+    {
+      "start": 196.03,
       "end": 197.52,
-      "text": "dziesięć z Polski i dziesięć ze świata."
+      "text": "ze świata."
     },
     {
-      "start": 198.24,
-      "end": 207.8,
-      "text": "Zaczynamy od dziesiątki rodzimej, przed państwem mgła i ich ćwiczenia z daremności."
+      "start": 198.46,
+      "end": 200.33,
+      "text": "Zaczynamy od dziesiątki"
     },
     {
-      "start": 207.8,
-      "end": 209.8,
+      "start": 200.33,
+      "end": 202.3,
+      "text": "rodzimej, przed"
+    },
+    {
+      "start": 202.3,
+      "end": 204.51,
+      "text": "państwem mgła i ich"
+    },
+    {
+      "start": 204.51,
+      "end": 207.78,
+      "text": "ćwiczenia z daremności."
+    },
+    {
+      "start": 207.78,
+      "end": 208.48,
       "text": "Muzyka"
     },
     {
-      "start": 491.14,
+      "start": 491.96,
+      "end": 493.78,
+      "text": "Exercises in Futility"
+    },
+    {
+      "start": 493.78,
+      "end": 495.72,
+      "text": "Mugły, album sprzed"
+    },
+    {
+      "start": 495.72,
+      "end": 497.69,
+      "text": "dekady, jest nie"
+    },
+    {
+      "start": 497.69,
+      "end": 499.65,
+      "text": "tylko jedną z najważniejszych"
+    },
+    {
+      "start": 499.65,
+      "end": 501.57,
+      "text": "polskich płyt metalowych"
+    },
+    {
+      "start": 501.57,
+      "end": 503.2,
+      "text": "XXI wieku, ale jest"
+    },
+    {
+      "start": 503.2,
+      "end": 503.69,
+      "text": "też jednym z"
+    },
+    {
+      "start": 503.69,
+      "end": 505.16,
+      "text": "najbardziej wpływowych"
+    },
+    {
+      "start": 505.16,
+      "end": 506.25,
+      "text": "black metalowych"
+    },
+    {
+      "start": 506.25,
+      "end": 507.41,
+      "text": "albumów w kategorii"
+    },
+    {
+      "start": 507.41,
       "end": 508.78,
-      "text": "Exercises in Futility Mugły, album sprzed dekady, jest nie tylko jedną z najważniejszych polskich płyt metalowych XXI wieku, ale jest też jednym z najbardziej wpływowych black metalowych albumów w kategorii open, globalnie."
+      "text": "open, globalnie."
     },
     {
-      "start": 509.3,
+      "start": 509.32,
+      "end": 510.74,
+      "text": "Tak, to nie tylko"
+    },
+    {
+      "start": 510.74,
+      "end": 512.08,
+      "text": "moje zdanie, to"
+    },
+    {
+      "start": 512.08,
+      "end": 513.3,
+      "text": "jest opinia, z"
+    },
+    {
+      "start": 513.3,
+      "end": 514.62,
+      "text": "którą się stykam"
+    },
+    {
+      "start": 514.62,
+      "end": 516.7,
+      "text": "rozmawiając z muzykami,"
+    },
+    {
+      "start": 516.7,
+      "end": 518.2,
+      "text": "dziennikarzami,"
+    },
+    {
+      "start": 518.2,
+      "end": 519.73,
+      "text": "działaczami sceny"
+    },
+    {
+      "start": 519.73,
+      "end": 521.43,
+      "text": "metalowej właściwie"
+    },
+    {
+      "start": 521.43,
       "end": 523.16,
-      "text": "Tak, to nie tylko moje zdanie, to jest opinia, z którą się stykam rozmawiając z muzykami, dziennikarzami, działaczami sceny metalowej właściwie z całego świata."
+      "text": "z całego świata."
     },
     {
-      "start": 524.42,
+      "start": 524.44,
+      "end": 525.02,
+      "text": "Weryfikuję ją też"
+    },
+    {
+      "start": 525.02,
+      "end": 526.64,
+      "text": "widząc koszulki mgły"
+    },
+    {
+      "start": 526.64,
+      "end": 528.02,
+      "text": "na koncertach i"
+    },
+    {
+      "start": 528.02,
+      "end": 530.17,
+      "text": "festiwalach w dalekich"
+    },
+    {
+      "start": 530.17,
+      "end": 531.85,
+      "text": "krajach, nawet na"
+    },
+    {
+      "start": 531.85,
+      "end": 533.87,
+      "text": "tych, na których mgła"
+    },
+    {
+      "start": 533.87,
       "end": 535.72,
-      "text": "Weryfikuję ją też widząc koszulki mgły na koncertach i festiwalach w dalekich krajach, nawet na tych, na których mgła akurat nie gra."
+      "text": "akurat nie gra."
     },
     {
       "start": 535.72,
+      "end": 537.75,
+      "text": "Jest tego mnóstwo."
+    },
+    {
+      "start": 537.75,
+      "end": 539.46,
+      "text": "Tak, proszę państwa,"
+    },
+    {
+      "start": 539.46,
+      "end": 541.43,
+      "text": "mgła jest tym zespołem,"
+    },
+    {
+      "start": 541.43,
+      "end": 542.71,
+      "text": "jednym z kilku, ale"
+    },
+    {
+      "start": 542.71,
+      "end": 544.77,
+      "text": "być może najważniejszym,"
+    },
+    {
+      "start": 544.77,
+      "end": 547.03,
+      "text": "który trnął w black"
+    },
+    {
+      "start": 547.03,
+      "end": 548.84,
+      "text": "metal nową siłę,"
+    },
+    {
+      "start": 548.84,
+      "end": 550.37,
+      "text": "nie wymyślając przy"
+    },
+    {
+      "start": 550.37,
       "end": 551.82,
-      "text": "Jest tego mnóstwo. Tak, proszę państwa, mgła jest tym zespołem, jednym z kilku, ale być może najważniejszym, który trnął w black metal nową siłę, nie wymyślając przy tym koła na nowo."
+      "text": "tym koła na nowo."
     },
     {
       "start": 552.5,
+      "end": 553.2,
+      "text": "Natomiast trzeba to"
+    },
+    {
+      "start": 553.2,
+      "end": 554.53,
+      "text": "przyznać, zespół"
+    },
+    {
+      "start": 554.53,
+      "end": 556.51,
+      "text": "robi to dobrze. Piosenki"
+    },
+    {
+      "start": 556.51,
+      "end": 558.22,
+      "text": "ma świetnie napisane"
+    },
+    {
+      "start": 558.22,
+      "end": 559.7,
+      "text": "i zagrane, teksty"
+    },
+    {
+      "start": 559.7,
+      "end": 561.84,
+      "text": "przemyślane, wizerunek"
+    },
+    {
+      "start": 561.84,
+      "end": 563.48,
+      "text": "spójny, wszystko tu"
+    },
+    {
+      "start": 563.48,
       "end": 564.72,
-      "text": "Natomiast trzeba to przyznać, zespół robi to dobrze. Piosenki ma świetnie napisane i zagrane, teksty przemyślane, wizerunek spójny, wszystko tu się zgadza."
+      "text": "się zgadza."
     },
     {
       "start": 565.72,
+      "end": 566.93,
+      "text": "Od razu zaznaczę,"
+    },
+    {
+      "start": 566.93,
+      "end": 568.08,
+      "text": "że każdy zespół,"
+    },
+    {
+      "start": 568.08,
+      "end": 569.25,
+      "text": "który dzisiaj się"
+    },
+    {
+      "start": 569.25,
+      "end": 570.55,
+      "text": "pojawi na tych moich"
+    },
+    {
+      "start": 570.55,
+      "end": 572.02,
+      "text": "listach reprezentuje"
+    },
+    {
+      "start": 572.02,
+      "end": 573.6,
+      "text": "tylko jedna płyta,"
+    },
+    {
+      "start": 573.6,
+      "end": 574.92,
+      "text": "więc czasami wybór"
+    },
+    {
+      "start": 574.92,
+      "end": 576.08,
+      "text": "był trudny, bo"
+    },
+    {
+      "start": 576.08,
+      "end": 577.4,
+      "text": "chciałoby się dać"
+    },
+    {
+      "start": 577.4,
+      "end": 580.74,
+      "text": "na przykład dwie mgły"
+    },
+    {
+      "start": 580.74,
+      "end": 582.56,
+      "text": "albo ze dwie płyty"
+    },
+    {
+      "start": 582.56,
       "end": 584.6,
-      "text": "Od razu zaznaczę, że każdy zespół, który dzisiaj się pojawi na tych moich listach reprezentuje tylko jedna płyta, więc czasami wybór był trudny, bo chciałoby się dać na przykład dwie mgły albo ze dwie płyty takiego Vadera."
+      "text": "takiego Vadera."
     },
     {
       "start": 584.6,
+      "end": 586.25,
+      "text": "Co prawda moje ulubione"
+    },
+    {
+      "start": 586.25,
+      "end": 587.25,
+      "text": "ich albumy, The"
+    },
+    {
+      "start": 587.25,
+      "end": 588.54,
+      "text": "Profundis i Black"
+    },
+    {
+      "start": 588.54,
+      "end": 589.96,
+      "text": "to the Blind powstały"
+    },
+    {
+      "start": 589.96,
+      "end": 591.76,
+      "text": "w poprzednim stuleciu,"
+    },
+    {
+      "start": 591.76,
+      "end": 593.98,
+      "text": "ale Vader niezmiennie"
+    },
+    {
+      "start": 593.98,
+      "end": 595.91,
+      "text": "trzyma poziom i w"
+    },
+    {
+      "start": 595.91,
+      "end": 597.11,
+      "text": "ostatnim ćwierćwieczu"
+    },
+    {
+      "start": 597.11,
+      "end": 598.33,
+      "text": "też wypuścił kilka"
+    },
+    {
+      "start": 598.33,
+      "end": 599.41,
+      "text": "fantastycznych"
+    },
+    {
+      "start": 599.41,
+      "end": 600.85,
+      "text": "materiałów, choćby"
+    },
+    {
+      "start": 600.85,
+      "end": 602.16,
+      "text": "Revelations, czy"
+    },
+    {
+      "start": 602.16,
+      "end": 603.44,
+      "text": "ostatnią, Solitude"
+    },
+    {
+      "start": 603.44,
       "end": 604.56,
-      "text": "Co prawda moje ulubione ich albumy, The Profundis i Black to the Blind powstały w poprzednim stuleciu, ale Vader niezmiennie trzyma poziom i w ostatnim ćwierćwieczu też wypuścił kilka fantastycznych materiałów, choćby Revelations, czy ostatnią, Solitude in Madness."
+      "text": "in Madness."
     },
     {
-      "start": 604.6,
+      "start": 605.34,
+      "end": 606.76,
+      "text": "Ale w mojej dziesiątce"
+    },
+    {
+      "start": 606.76,
+      "end": 609.31,
+      "text": "znalazła się inna płyta,"
+    },
+    {
+      "start": 609.31,
+      "end": 611.96,
+      "text": "wiem, to koncertach."
+    },
+    {
+      "start": 611.96,
+      "end": 612.94,
+      "text": "Kontrowersyjny wybór,"
+    },
+    {
+      "start": 612.94,
+      "end": 614.57,
+      "text": "ale mam to gdzieś,"
+    },
+    {
+      "start": 614.57,
+      "end": 615.72,
+      "text": "bo to moja lista i"
+    },
+    {
+      "start": 615.72,
+      "end": 617.02,
+      "text": "mój głód."
+    },
+    {
+      "start": 617.48,
+      "end": 618.59,
+      "text": "Właśnie ten album"
+    },
+    {
+      "start": 618.59,
       "end": 620.84,
-      "text": "Ale w mojej dziesiątce znalazła się inna płyta. Wiem, to kontrowersyjny wybór, ale mam to gdzieś, bo to moja lista i mój głód właśnie ten album najlepiej zaspokaja."
+      "text": "najlepiej zaspokaja."
     },
     {
-      "start": 621.06,
+      "start": 621.12,
+      "end": 622.2,
+      "text": "Impressions in"
+    },
+    {
+      "start": 622.2,
+      "end": 623.1,
+      "text": "blood."
+    },
+    {
+      "start": 623.74,
+      "end": 624.64,
+      "text": "A, jeśli pytacie o"
+    },
+    {
+      "start": 624.64,
+      "end": 626.17,
+      "text": "litany, to od razu"
+    },
+    {
+      "start": 626.17,
+      "end": 627.97,
+      "text": "powiem, że to rok"
+    },
+    {
+      "start": 627.97,
+      "end": 629.22,
+      "text": "2000."
+    },
+    {
+      "start": 630.28,
+      "end": 630.76,
+      "text": "A więc według moich"
+    },
+    {
+      "start": 630.76,
+      "end": 632.38,
+      "text": "obliczeń jestem"
+    },
+    {
+      "start": 632.38,
+      "end": 633.5,
+      "text": "humanistą, mogłem"
+    },
+    {
+      "start": 633.5,
+      "end": 634.1,
+      "text": "się pomylić."
+    },
+    {
+      "start": 634.54,
       "end": 636.38,
-      "text": "Impressions in blood. A, jeśli pytacie o litany, to od razu powiem, że to rok dwutysięczny, a więc według moich obliczeń jestem humanistą, mogłem się pomylić, dwudziesty wiek."
+      "text": "XX wiek."
     },
     {
-      "start": 636.96,
-      "end": 644.3,
-      "text": "Dwadzieścia pięć lat minęło od początku dwa tysiące pierwszego roku i w tym moim zestawieniu tego właśnie się trzymam."
+      "start": 636.38,
+      "end": 637.92,
+      "text": "25 lat minąło od"
     },
     {
-      "start": 790.92,
-      "end": 803,
-      "text": "Antigama. Na historię tego warszawskiego zespołu składa się seria zmarnowanych szans, ale też seria fantastycznych materiałów."
+      "start": 637.92,
+      "end": 640.15,
+      "text": "początku 2001 roku"
     },
     {
-      "start": 803.66,
-      "end": 815.8,
-      "text": "Uważam, że powinni być znacznie wyżej niż dziś są i nie na mojej liście, tylko w kategorii open na wszystkich listach."
+      "start": 640.15,
+      "end": 642,
+      "text": "i w tym moim zestawieniu"
     },
     {
-      "start": 816.84,
-      "end": 826.64,
-      "text": "I nie chodzi mi też o poziom artystyczny, bo ten jest niezmiennie wysoki. To wielki zespół. Chodzi mi o tak zwaną karierę."
+      "start": 642,
+      "end": 643.35,
+      "text": "tego właśnie się"
     },
     {
-      "start": 826.82,
+      "start": 643.35,
+      "end": 644.2,
+      "text": "trzyma."
+    },
+    {
+      "start": 793.24,
+      "end": 794.32,
+      "text": "Na historię tego"
+    },
+    {
+      "start": 794.32,
+      "end": 795.89,
+      "text": "warszawskiego zespołu"
+    },
+    {
+      "start": 795.89,
+      "end": 797.84,
+      "text": "składa się seria zmarnowanych"
+    },
+    {
+      "start": 797.84,
+      "end": 799.34,
+      "text": "szans, ale też"
+    },
+    {
+      "start": 799.34,
+      "end": 801.47,
+      "text": "seria fantastycznych"
+    },
+    {
+      "start": 801.47,
+      "end": 804.02,
+      "text": "materiałów. Uważam,"
+    },
+    {
+      "start": 804.02,
+      "end": 806.54,
+      "text": "że powinni być znacznie"
+    },
+    {
+      "start": 806.54,
+      "end": 808.43,
+      "text": "wyżej niż dziś są i"
+    },
+    {
+      "start": 808.43,
+      "end": 810.7,
+      "text": "nie na mojej liście,"
+    },
+    {
+      "start": 810.7,
+      "end": 812.59,
+      "text": "tylko w kategorii"
+    },
+    {
+      "start": 812.59,
+      "end": 814.89,
+      "text": "open na wszystkich"
+    },
+    {
+      "start": 814.89,
+      "end": 815.78,
+      "text": "listach."
+    },
+    {
+      "start": 815.78,
+      "end": 817.22,
+      "text": "I nie chodzi mi też"
+    },
+    {
+      "start": 817.22,
+      "end": 819.13,
+      "text": "o poziom artystyczny,"
+    },
+    {
+      "start": 819.13,
+      "end": 821.06,
+      "text": "bo ten jest niezmiennie"
+    },
+    {
+      "start": 821.06,
+      "end": 823.62,
+      "text": "wysoki, to wielki zespół."
+    },
+    {
+      "start": 823.62,
+      "end": 825.49,
+      "text": "Chodzi mi o tak zwaną"
+    },
+    {
+      "start": 825.49,
+      "end": 827.5,
+      "text": "karierę. Nie mamy"
+    },
+    {
+      "start": 827.5,
+      "end": 829.3,
+      "text": "dzisiaj czasu, a ja"
+    },
+    {
+      "start": 829.3,
+      "end": 830.95,
+      "text": "przyznaję nie mam"
+    },
+    {
+      "start": 830.95,
+      "end": 832.83,
+      "text": "kompetencji i chyba"
+    },
+    {
+      "start": 832.83,
+      "end": 834.73,
+      "text": "wypadałoby kiedyś w"
+    },
+    {
+      "start": 834.73,
+      "end": 837.35,
+      "text": "wywiadzie zespół odpytać"
+    },
+    {
+      "start": 837.35,
       "end": 839.78,
-      "text": "Nie mamy dzisiaj czasu, a ja przyznaję, nie mam kompetencji i chyba wypadałoby kiedyś w wywiadzie zespół odpytać, czemu tak się zdarzyło."
+      "text": "czemu tak się zdarzyło."
     },
     {
-      "start": 840.22,
-      "end": 849.06,
-      "text": "Dzisiaj powiem wam więc tylko, że Resonance wydana przez kultową amerykańską wytwórnię Relapse jest wielką płytą."
+      "start": 839.78,
+      "end": 841.32,
+      "text": "Dzisiaj powiem wam"
     },
     {
-      "start": 1085.1,
-      "end": 1101.98,
-      "text": "Moim ulubionym materiałem Decapitated jest dziś chyba ich ostatni póki co album, czyli Cancer Culture, ale że maczałem w nim trochę palce, opuszki palców, nie wypada mi na niego głosować."
+      "start": 841.32,
+      "end": 843.42,
+      "text": "więc tylko, że Resonance"
     },
     {
-      "start": 1101.98,
-      "end": 1119.3,
-      "text": "Typuje więc znakomitą płytę Organic Hallucinosis, na której do death metalu, już wcześniej zaawansowanego technicznie, doszły wyraźne fascynacje takim na przykład Meshuga."
+      "start": 843.42,
+      "end": 845.12,
+      "text": "wydana przez kultową"
     },
     {
-      "start": 1119.3,
-      "end": 1135.92,
-      "text": "To jedyna płyta Decapitated, na której śpiewa Kowan. Później niestety był ten straszny wypadek i po długiej przerwie, oczywiście już w innym składzie, Decapitated poszło w innym kierunku."
+      "start": 845.12,
+      "end": 847.05,
+      "text": "amerykańską wytwórnię"
     },
     {
-      "start": 1135.92,
-      "end": 1137.5,
-      "text": "Muzyka"
+      "start": 847.05,
+      "end": 848.67,
+      "text": "Relapse jest wielką"
     },
     {
-      "start": 1324.45,
+      "start": 848.67,
+      "end": 849.6,
+      "text": "płytą."
+    },
+    {
+      "start": 1085.85,
+      "end": 1086.69,
+      "text": "Moim ulubionym"
+    },
+    {
+      "start": 1086.69,
+      "end": 1088.11,
+      "text": "materiałem Decapitated"
+    },
+    {
+      "start": 1088.11,
+      "end": 1089.85,
+      "text": "jest dziś chyba ich"
+    },
+    {
+      "start": 1089.85,
+      "end": 1091.09,
+      "text": "ostatni póki co"
+    },
+    {
+      "start": 1091.09,
+      "end": 1092.13,
+      "text": "album, czyli Cancer"
+    },
+    {
+      "start": 1092.13,
+      "end": 1094.21,
+      "text": "Culture, ale że maczałem"
+    },
+    {
+      "start": 1094.21,
+      "end": 1096.29,
+      "text": "w nim trochę palce,"
+    },
+    {
+      "start": 1096.29,
+      "end": 1098.86,
+      "text": "opuszki palców, nie"
+    },
+    {
+      "start": 1098.86,
+      "end": 1100.59,
+      "text": "wypada mi na niego"
+    },
+    {
+      "start": 1100.59,
+      "end": 1101.97,
+      "text": "głosować."
+    },
+    {
+      "start": 1101.97,
+      "end": 1104.06,
+      "text": "Typuje więc znakomitą"
+    },
+    {
+      "start": 1104.06,
+      "end": 1106.96,
+      "text": "płytę Organic Hallucinosis,"
+    },
+    {
+      "start": 1106.96,
+      "end": 1108.61,
+      "text": "na której do death"
+    },
+    {
+      "start": 1108.61,
+      "end": 1109.78,
+      "text": "metalu, już"
+    },
+    {
+      "start": 1109.78,
+      "end": 1112.37,
+      "text": "wcześniej zaawansowanego"
+    },
+    {
+      "start": 1112.37,
+      "end": 1114.41,
+      "text": "technicznie, doszły"
+    },
+    {
+      "start": 1114.41,
+      "end": 1116.27,
+      "text": "wyraźne fascynacje"
+    },
+    {
+      "start": 1116.27,
+      "end": 1119.39,
+      "text": "takim na przykład Meshuggah."
+    },
+    {
+      "start": 1119.39,
+      "end": 1121.87,
+      "text": "To jedyna płyta Decapitated,"
+    },
+    {
+      "start": 1121.87,
+      "end": 1124.08,
+      "text": "na której śpiewa Kowan."
+    },
+    {
+      "start": 1124.08,
+      "end": 1125.54,
+      "text": "Później niestety"
+    },
+    {
+      "start": 1125.54,
+      "end": 1126.92,
+      "text": "był ten straszny"
+    },
+    {
+      "start": 1126.92,
+      "end": 1128.53,
+      "text": "wypadek i po długiej"
+    },
+    {
+      "start": 1128.53,
+      "end": 1129.49,
+      "text": "przerwie,"
+    },
+    {
+      "start": 1129.49,
+      "end": 1131.35,
+      "text": "oczywiście już w innym"
+    },
+    {
+      "start": 1131.35,
+      "end": 1133.38,
+      "text": "składzie, Decapitated"
+    },
+    {
+      "start": 1133.38,
+      "end": 1135.91,
+      "text": "poszło w innym kierunku."
+    },
+    {
+      "start": 1325.53,
+      "end": 1327,
+      "text": "Blinded to znakomity"
+    },
+    {
+      "start": 1327,
+      "end": 1328.45,
+      "text": "zespół, zarówno w"
+    },
+    {
+      "start": 1328.45,
+      "end": 1330.65,
+      "text": "tym wcześniejszym wcieleniu,"
+    },
+    {
+      "start": 1330.65,
+      "end": 1331.51,
+      "text": "jak i obecnym,"
+    },
+    {
+      "start": 1331.51,
+      "end": 1333.09,
+      "text": "które nazywa się"
+    },
+    {
+      "start": 1333.09,
+      "end": 1335.36,
+      "text": "Blinded 23, że tak"
+    },
+    {
+      "start": 1335.36,
+      "end": 1338.15,
+      "text": "to przeczytam z amerykańska,"
+    },
+    {
+      "start": 1338.15,
+      "end": 1340,
+      "text": "bo też ten nowy"
+    },
+    {
+      "start": 1340,
+      "end": 1342.03,
+      "text": "Blinded skład ma"
+    },
+    {
+      "start": 1342.03,
+      "end": 1344.59,
+      "text": "międzynarodowy i pewnie"
+    },
+    {
+      "start": 1344.59,
+      "end": 1345.66,
+      "text": "międzynarodowy"
+    },
+    {
+      "start": 1345.66,
       "end": 1347.23,
-      "text": "Blinded to znakomity zespół, zarówno w tym wcześniejszym wcieleniu, jak i obecnym, które nazywa się Blinded 23, że tak to przeczytam z amerykańska, bo też ten nowy Blinded skład ma międzynarodowy i pewnie międzynarodowy będzie miał zasięgi."
+      "text": "będzie miał zasięgi."
     },
     {
       "start": 1347.23,
+      "end": 1348.7,
+      "text": "Ich nowy, czy może"
+    },
+    {
+      "start": 1348.7,
+      "end": 1350.22,
+      "text": "debiutancki, zależy"
+    },
+    {
+      "start": 1350.22,
+      "end": 1351.34,
+      "text": "jak to liczyć,"
+    },
+    {
+      "start": 1351.34,
+      "end": 1352.71,
+      "text": "album wyda jeszcze"
+    },
+    {
+      "start": 1352.71,
+      "end": 1354.17,
+      "text": "w tym roku wytwórnia"
+    },
+    {
+      "start": 1354.17,
+      "end": 1356.58,
+      "text": "Peaceville. Trzymam"
+    },
+    {
+      "start": 1356.58,
       "end": 1358.07,
-      "text": "Ich nowy, czy może debiutancki, zależy jak to liczyć, album wyda jeszcze w tym roku wytwórnia Peaceville. Trzymam kciuki."
+      "text": "kciuki."
     },
     {
       "start": 1358.07,
-      "end": 1374.75,
-      "text": "Ale zanim zaczął pisać się ten nowy zupełnie rozdział historii, pierwszy Blinded, ten bez cyferek w nazwie, pożegnał się w 2019 roku mini-albumem Niewiosna."
+      "end": 1360.24,
+      "text": "Ale zanim zaczął pisać"
     },
     {
-      "start": 1375.39,
+      "start": 1360.24,
+      "end": 1361.4,
+      "text": "się ten nowy"
+    },
+    {
+      "start": 1361.4,
+      "end": 1363.25,
+      "text": "zupełnie rozdział"
+    },
+    {
+      "start": 1363.25,
+      "end": 1365.33,
+      "text": "historii, pierwszy"
+    },
+    {
+      "start": 1365.33,
+      "end": 1367.87,
+      "text": "Blinded, ten bez cyferek"
+    },
+    {
+      "start": 1367.87,
+      "end": 1369.81,
+      "text": "w nazwie, pożegnał"
+    },
+    {
+      "start": 1369.81,
+      "end": 1372.18,
+      "text": "się w 2019 roku"
+    },
+    {
+      "start": 1372.18,
+      "end": 1374.97,
+      "text": "mini-albumem Niewiosna,"
+    },
+    {
+      "start": 1374.97,
+      "end": 1377.39,
+      "text": "nieoczekiwanie nagranym"
+    },
+    {
+      "start": 1377.39,
+      "end": 1378.94,
+      "text": "z Nihilem z Furie"
+    },
+    {
+      "start": 1378.94,
+      "end": 1380.25,
+      "text": "na wokalu."
+    },
+    {
+      "start": 1380.77,
+      "end": 1382.05,
+      "text": "Przedziwny, to był"
+    },
+    {
+      "start": 1382.05,
       "end": 1384.35,
-      "text": "Nieoczekiwanie nagranym z Nihilem z Furie na wokalu. Przedziwny, to był materiał i wspaniały."
+      "text": "materiał i wspaniały."
     },
     {
-      "start": 1384.35,
-      "end": 1386.43,
-      "text": "Muzyka"
+      "start": 1673.28,
+      "end": 1674.71,
+      "text": "Artur Rumiński gościł"
     },
     {
-      "start": 1673.16,
-      "end": 1693.5,
-      "text": "Artur Rumiński gościł niedawno w Ciężko na Sercu i trochę nam o sobie i swojej muzyce naopowiadał, więc dzisiaj powiem tylko, że Fading Backwards, czyli ubiegłoroczna płyta Tao, to wspaniały materiał, który moim zdaniem awansował zespół do polskiej czołówki."
+      "start": 1674.71,
+      "end": 1675.91,
+      "text": "niedawno w Ciężko"
     },
     {
-      "start": 1693.74,
-      "end": 1712.2,
-      "text": "Trudno, co prawda, sprzedać takie granie dużej publiczności, tym trudniej, że nie ma tam teatru szokującego wizerunku, nie ma też określonej przynależności gatunkowej. Jest tylko znakomita muzyka. Tylko."
+      "start": 1675.91,
+      "end": 1677.16,
+      "text": "na Sercu i trochę"
     },
     {
-      "start": 1978.66,
-      "end": 1993.14,
-      "text": "Przed nami znowu Nihil. W dodatku nie po raz ostatni. Dzisiaj wychodzi więc na to, że uważam go za najważniejszego polskiego metalowego muzyka w tym stuleciu i oficjalnie to potwierdzam."
+      "start": 1677.16,
+      "end": 1678.64,
+      "text": "nam o sobie i swojej"
     },
     {
-      "start": 1993.14,
-      "end": 2007.8,
-      "text": "Tak właśnie jest. Moim zdaniem to jest jego czas i wierzę, że nie powiedział jeszcze ostatniego słowa. Podobają mi się różne jego wcielenia."
+      "start": 1678.64,
+      "end": 1680.42,
+      "text": "muzyce naopowiadał,"
     },
     {
-      "start": 2008.66,
-      "end": 2022.8,
-      "text": "I żałuję, że od ponad dekady cicho jest o Morowym. Mam nadzieję, że to nie znaczy, że Morowe zmarło. A jeśli zmarło, to na pewno poszło do piekła."
+      "start": 1680.42,
+      "end": 1681.95,
+      "text": "więc dzisiaj powiem"
     },
     {
-      "start": 2022.8,
-      "end": 2034.08,
-      "text": "Oto jak brzmiał znakomity album debiutancki grupy Morowe, Piekło, Labirynty, Diabły z 2010 roku."
+      "start": 1681.95,
+      "end": 1683.31,
+      "text": "tylko, że Fading"
     },
     {
-      "start": 2390.63,
-      "end": 2406.49,
-      "text": "Przed nami pierwsza polska trójka z dziesiątki najlepszych moim zdaniem polskich albumów XXI wieku. Pozycja trzecia."
+      "start": 1683.31,
+      "end": 1685.87,
+      "text": "Backwards, czyli ubiegłoroczna"
     },
     {
-      "start": 2406.49,
-      "end": 2425.03,
-      "text": "W sumie wszystkie mniej lub bardziej lubi, ale moim zdaniem najlepszym postkobągowskim projektem była Nia. A najlepszym ich materiałem płytowy debiut Head Held High. I szkoda, że ta historia zbyt szybko się skończyła."
+      "start": 1685.87,
+      "end": 1687.82,
+      "text": "płyta Tao, to wspaniały"
     },
     {
-      "start": 2425.03,
-      "end": 2426.81,
-      "text": "Muzyka"
+      "start": 1687.82,
+      "end": 1689.16,
+      "text": "materiał, który"
     },
     {
-      "start": 2515.24,
+      "start": 1689.16,
+      "end": 1690.96,
+      "text": "moim zdaniem awansował"
+    },
+    {
+      "start": 1690.96,
+      "end": 1692.39,
+      "text": "zespół do polskiej"
+    },
+    {
+      "start": 1692.39,
+      "end": 1693.48,
+      "text": "czołówki."
+    },
+    {
+      "start": 1693.72,
+      "end": 1695.13,
+      "text": "Trudno co prawda"
+    },
+    {
+      "start": 1695.13,
+      "end": 1696.96,
+      "text": "sprzedać takie granie"
+    },
+    {
+      "start": 1696.96,
+      "end": 1698.96,
+      "text": "dużej publiczności,"
+    },
+    {
+      "start": 1698.96,
+      "end": 1700.46,
+      "text": "tym trudniej, że"
+    },
+    {
+      "start": 1700.46,
+      "end": 1701.86,
+      "text": "nie ma tam teatru"
+    },
+    {
+      "start": 1701.86,
+      "end": 1704.06,
+      "text": "szokującego wizerunku,"
+    },
+    {
+      "start": 1704.06,
+      "end": 1705.86,
+      "text": "nie ma też określonej"
+    },
+    {
+      "start": 1705.86,
+      "end": 1708.55,
+      "text": "przynależności gatunkowej,"
+    },
+    {
+      "start": 1708.55,
+      "end": 1710.28,
+      "text": "jest tylko znakomita"
+    },
+    {
+      "start": 1710.28,
+      "end": 1711.52,
+      "text": "muzyka."
+    },
+    {
+      "start": 1979.58,
+      "end": 1981.33,
+      "text": "Przed nami znowu Nihil,"
+    },
+    {
+      "start": 1981.33,
+      "end": 1982.55,
+      "text": "w dodatku nie po"
+    },
+    {
+      "start": 1982.55,
+      "end": 1984.16,
+      "text": "raz ostatni. Dzisiaj"
+    },
+    {
+      "start": 1984.16,
+      "end": 1985.79,
+      "text": "wychodzi więc na to,"
+    },
+    {
+      "start": 1985.79,
+      "end": 1988.07,
+      "text": "że uważam go za najważniejszego"
+    },
+    {
+      "start": 1988.07,
+      "end": 1989.7,
+      "text": "polskiego metalowego"
+    },
+    {
+      "start": 1989.7,
+      "end": 1991.36,
+      "text": "muzyka w tym stuleciu"
+    },
+    {
+      "start": 1991.36,
+      "end": 1993.62,
+      "text": "i oficjalnie to potwierdzam,"
+    },
+    {
+      "start": 1993.62,
+      "end": 1995.1,
+      "text": "tak właśnie jest."
+    },
+    {
+      "start": 1995.1,
+      "end": 1996.68,
+      "text": "Moim zdaniem to"
+    },
+    {
+      "start": 1996.68,
+      "end": 1999.24,
+      "text": "jest jego czas i wierzę,"
+    },
+    {
+      "start": 1999.24,
+      "end": 2001.14,
+      "text": "że nie powiedział"
+    },
+    {
+      "start": 2001.14,
+      "end": 2003.18,
+      "text": "jeszcze ostatniego"
+    },
+    {
+      "start": 2003.18,
+      "end": 2005.4,
+      "text": "słowa. Podobają mi"
+    },
+    {
+      "start": 2005.4,
+      "end": 2008,
+      "text": "się różne jego wcielenia"
+    },
+    {
+      "start": 2008,
+      "end": 2010.13,
+      "text": "i żałuję, że od ponad"
+    },
+    {
+      "start": 2010.13,
+      "end": 2012.08,
+      "text": "dekady cicho jest o"
+    },
+    {
+      "start": 2012.08,
+      "end": 2013.6,
+      "text": "morowym."
+    },
+    {
+      "start": 2013.74,
+      "end": 2015.54,
+      "text": "Mam nadzieję, że to"
+    },
+    {
+      "start": 2015.54,
+      "end": 2017.54,
+      "text": "nie znaczy, że Morowe"
+    },
+    {
+      "start": 2017.54,
+      "end": 2019.93,
+      "text": "zmarło. A jeśli zmarło,"
+    },
+    {
+      "start": 2019.93,
+      "end": 2021.52,
+      "text": "to na pewno poszło"
+    },
+    {
+      "start": 2021.52,
+      "end": 2023.49,
+      "text": "do piekła. Oto jak"
+    },
+    {
+      "start": 2023.49,
+      "end": 2025.36,
+      "text": "brzmiał znakomity"
+    },
+    {
+      "start": 2025.36,
+      "end": 2027.17,
+      "text": "album debiutancki"
+    },
+    {
+      "start": 2027.17,
+      "end": 2029.87,
+      "text": "grupy Morowe, Piekło,"
+    },
+    {
+      "start": 2029.87,
+      "end": 2031.73,
+      "text": "Labirynty, Diabły z"
+    },
+    {
+      "start": 2031.73,
+      "end": 2034.02,
+      "text": "2010 roku."
+    },
+    {
+      "start": 2391.58,
+      "end": 2393.86,
+      "text": "Przed nami pierwsza"
+    },
+    {
+      "start": 2393.86,
+      "end": 2397.46,
+      "text": "polska trójka z dziesiątki"
+    },
+    {
+      "start": 2397.46,
+      "end": 2400.44,
+      "text": "najlepszych, moim zdaniem,"
+    },
+    {
+      "start": 2400.44,
+      "end": 2403.05,
+      "text": "polskich albumów XXI"
+    },
+    {
+      "start": 2403.05,
+      "end": 2404.24,
+      "text": "wieku."
+    },
+    {
+      "start": 2404.88,
+      "end": 2406.69,
+      "text": "Pozycja trzecia. W"
+    },
+    {
+      "start": 2406.69,
+      "end": 2408.24,
+      "text": "sumie wszystkie"
+    },
+    {
+      "start": 2408.24,
+      "end": 2409.62,
+      "text": "mniej lub bardziej"
+    },
+    {
+      "start": 2409.62,
+      "end": 2411.33,
+      "text": "lubi, ale moim zdaniem"
+    },
+    {
+      "start": 2411.33,
+      "end": 2413.5,
+      "text": "najlepszym postkobągowskim"
+    },
+    {
+      "start": 2413.5,
+      "end": 2415.52,
+      "text": "projektem była Nia."
+    },
+    {
+      "start": 2415.52,
+      "end": 2416.92,
+      "text": "A najlepszym ich"
+    },
+    {
+      "start": 2416.92,
+      "end": 2418.88,
+      "text": "materiałem płytowy"
+    },
+    {
+      "start": 2418.88,
+      "end": 2420.26,
+      "text": "debiut Head Held"
+    },
+    {
+      "start": 2420.26,
+      "end": 2421.72,
+      "text": "High i szkoda, że"
+    },
+    {
+      "start": 2421.72,
+      "end": 2422.99,
+      "text": "ta historia zbyt"
+    },
+    {
+      "start": 2422.99,
+      "end": 2425.04,
+      "text": "szybko się skończyła."
+    },
+    {
+      "start": 2516.7,
+      "end": 2517.62,
+      "text": "Album Nii widzę na"
+    },
+    {
+      "start": 2517.62,
+      "end": 2518.75,
+      "text": "miejscu trzecim, a"
+    },
+    {
+      "start": 2518.75,
+      "end": 2520.84,
+      "text": "na drugim rzecz w"
+    },
+    {
+      "start": 2520.84,
+      "end": 2523.36,
+      "text": "pewnym sensie pokrewna"
+    },
+    {
+      "start": 2523.36,
+      "end": 2526.02,
+      "text": "mentalnie i środowiskowo."
+    },
+    {
+      "start": 2526.82,
+      "end": 2528.68,
+      "text": "Rzecz w miarę świeża,"
+    },
+    {
+      "start": 2528.68,
+      "end": 2530.5,
+      "text": "czyli album OVV"
+    },
+    {
+      "start": 2530.5,
+      "end": 2533.52,
+      "text": "grupy Atrocious Filth,"
+    },
+    {
+      "start": 2533.52,
       "end": 2537.32,
-      "text": "Album Nii widzę na miejscu trzecim, a na drugim rzecz w pewnym sensie pokrewna mentalnie i środowiskowo, rzecz w miarę świeża, czyli album OVV grupy Atrocious Filth, płyta z 2021 roku."
+      "text": "płyta z 2021 roku."
     },
     {
-      "start": 2537.32,
+      "start": 2538.14,
+      "end": 2539.64,
+      "text": "Wśród gości między"
+    },
+    {
+      "start": 2539.64,
+      "end": 2541.43,
+      "text": "innymi nieodżałowany"
+    },
+    {
+      "start": 2541.43,
+      "end": 2543.86,
+      "text": "perkusista Gerard Niemczyk,"
+    },
+    {
+      "start": 2543.86,
+      "end": 2545.18,
+      "text": "wybitny muzyk,"
+    },
+    {
+      "start": 2545.18,
+      "end": 2546.96,
+      "text": "którego pożegnaliśmy"
+    },
+    {
+      "start": 2546.96,
       "end": 2549.04,
-      "text": "Wśród gości m.in. nieodżałowany perkusista Gerhard Niemczyk, wybitny muzyk, którego pożegnaliśmy w 2025 roku."
+      "text": "w 2025 roku."
     },
     {
       "start": 2549.84,
+      "end": 2550.1,
+      "text": "Nie wiadomo"
+    },
+    {
+      "start": 2550.1,
+      "end": 2552.4,
+      "text": "właściwie jaką muzykę"
+    },
+    {
+      "start": 2552.4,
+      "end": 2553.91,
+      "text": "gra tutaj Atrocious"
+    },
+    {
+      "start": 2553.91,
+      "end": 2556.06,
+      "text": "Filth, jak to opisać,"
+    },
+    {
+      "start": 2556.06,
+      "end": 2557.99,
+      "text": "gdzie zaszufladkować"
+    },
+    {
+      "start": 2557.99,
+      "end": 2559.92,
+      "text": "i to właśnie jest"
+    },
+    {
+      "start": 2559.92,
       "end": 2560.9,
-      "text": "Nie wiadomo właściwie jaką muzykę gra tutaj Atrocious Filth, jak to opisać, gdzie zaszufladkować i to właśnie jest najlepsze."
+      "text": "najlepsze."
     },
     {
-      "start": 2560.9,
-      "end": 2564.06,
-      "text": "D..."
+      "start": 2827.1,
+      "end": 2828.01,
+      "text": "Kto mniej więcej"
     },
     {
-      "start": 2826.05,
-      "end": 2849.09,
-      "text": "Kto mniej więcej orientuje się, co ja o metalu przez ostatnie lata wypisuję i co o nim opowiadam, nie będzie zaskoczony, że na pierwszym miejscu mojej polskiej listy najlepszych albumów XXI wieku jest materiał grupy Furia,"
+      "start": 2828.01,
+      "end": 2829.26,
+      "text": "orientuje się, co"
     },
     {
-      "start": 2849.09,
-      "end": 2860.57,
-      "text": "bo to zespół, który przywrócił mi wiarę w nasz rodzimy metal, kiedy już zdążyłem w niego zwątpić, gdzieś w połowie pierwszej dekady XXI wieku."
+      "start": 2829.26,
+      "end": 2830.93,
+      "text": "ja o metalu przez"
     },
     {
-      "start": 2861.19,
-      "end": 2873.05,
-      "text": "Poznałem ich na wysokości ich drugiej płyty Grudzień za Grudniem i każdy kolejny materiał był lepszy, bardziej zaskakujący, bardziej oryginalny."
+      "start": 2830.93,
+      "end": 2832.76,
+      "text": "ostatnie lata wypisuję"
     },
     {
-      "start": 2873.05,
-      "end": 2886.37,
-      "text": "I w myśl tej zasady konsekwentnie uważam Huteluna za najlepszą płytę Furii, arcywściekłą i arcypolską i tak bardzo ich własną."
+      "start": 2832.76,
+      "end": 2835.12,
+      "text": "i co o nim opowiadam,"
     },
     {
-      "start": 2886.79,
-      "end": 2889.09,
-      "text": "Nikt inny tego nie mógł nagrać."
+      "start": 2835.12,
+      "end": 2837.01,
+      "text": "nie będzie zaskoczony,"
     },
     {
-      "start": 3120.32,
-      "end": 3130.08,
-      "text": "Ten koń, który przed chwilą cwałował pod nami, poniósł nas chę daleko poza granice ojczyzny."
+      "start": 2837.01,
+      "end": 2838.18,
+      "text": "że na pierwszym"
     },
     {
-      "start": 3130.54,
-      "end": 3135.86,
-      "text": "Przed nami dziesięć fantastycznych albumów ze świata."
+      "start": 2838.18,
+      "end": 2840.02,
+      "text": "miejscu mojej polskiej"
     },
     {
-      "start": 3136.56,
-      "end": 3139.46,
-      "text": "Pozycja dziesiąta, jazz i metal."
+      "start": 2840.02,
+      "end": 2842.81,
+      "text": "listy najlepszych"
     },
     {
-      "start": 3140.1,
-      "end": 3147.5,
-      "text": "Połączenie znane i lubiane, ale myślałem, że już nic w tej kategorii nie może mnie zaskoczyć."
+      "start": 2842.81,
+      "end": 2846.04,
+      "text": "albumów XXI wieku"
     },
     {
-      "start": 3147.72,
-      "end": 3152.92,
-      "text": "W końcu w świat jazzu wchodziłem od strony Naked City, więc no jak to przebić?"
+      "start": 2846.04,
+      "end": 2847.77,
+      "text": "jest materiał grupy"
     },
     {
-      "start": 3153.56,
-      "end": 3161.1,
-      "text": "Ale przyznaję, Imperial Triumphant zrobili coś, czego się nie spodziewałem, na co nie byłem gotowy,"
+      "start": 2847.77,
+      "end": 2849.67,
+      "text": "Furia, bo to zespół,"
     },
     {
-      "start": 3161.18,
-      "end": 3165.04,
-      "text": "ale jak się okazało, bardzo tego potrzebowałem."
+      "start": 2849.67,
+      "end": 2851.39,
+      "text": "który przywrócił mi"
     },
     {
-      "start": 3165.04,
-      "end": 3175.62,
-      "text": "To odkrywcza muzyka, fantastyczna, do tego fascynujący, oryginalny wizerunek."
+      "start": 2851.39,
+      "end": 2853.11,
+      "text": "wiarę w nasz rodzimy"
     },
     {
-      "start": 3176.26,
-      "end": 3181.68,
-      "text": "I znowu, każdy album świetny, te najnowsze to rzeczy wybitne,"
+      "start": 2853.11,
+      "end": 2853.94,
+      "text": "metal,"
     },
     {
-      "start": 3182.28,
-      "end": 3190.24,
-      "text": "ale myślę, że właśnie na Vile Luxury Imperial Triumphant osiągnęli pełnię swoich możliwości,"
+      "start": 2854.12,
+      "end": 2855.56,
+      "text": "kiedy już zdążyłem"
     },
     {
-      "start": 3190.24,
-      "end": 3194.42,
-      "text": "a to co później, to już właściwie wariacje na ten temat."
+      "start": 2855.56,
+      "end": 2856.91,
+      "text": "w niego zwątpić,"
     },
     {
-      "start": 3195.42,
-      "end": 3196.06,
-      "text": "Muzyka"
+      "start": 2856.91,
+      "end": 2858.18,
+      "text": "gdzieś w połowie"
     },
     {
-      "start": 3573.12,
-      "end": 3600.12,
-      "text": "Ludzie mówią, że monoteist Celtic Frost to najlepszy powrót w historii metalu. I cóż, mówią prawdę. Po 16 latach milczenia, w dodatku poprzedzonego materiałami albo po prostu złymi, albo źle przyjętymi, Celtic Frost uderzyli z taką siłą, że na kolana nie padli tylko ci, co od razu padli trupem."
+      "start": 2858.18,
+      "end": 2859.79,
+      "text": "pierwszej dekady XXI"
     },
     {
-      "start": 3600.7,
-      "end": 3624,
-      "text": "Szwajcarzy odzyskali swoją pozycję, swoje miejsce w historii gatunku. Szkoda tylko, że po monoteist Tom i Martin natychmiast znowu się pożarli, znowu nie udźwignęli ciężaru własnej legendy. No ale przynajmniej mamy ten wybitny album, więc nie będę narzekał."
+      "start": 2859.79,
+      "end": 2860.56,
+      "text": "wieku."
     },
     {
-      "start": 3624,
-      "end": 3625.92,
-      "text": "Muzyka"
+      "start": 2860.96,
+      "end": 2862.34,
+      "text": "Poznałem ich na wysokości"
     },
     {
-      "start": 3959.62,
-      "end": 3977.46,
-      "text": "I znowu trudna sprawa, ten odcinek ciężko na sercu w ogóle powinien się nazywać trudne sprawy, bo nie wiem, która płyta Gojiri jest najlepsza. L'Enfant Sauvage i Magma są pewnie dojrzalsze, lepiej wyprodukowane."
+      "start": 2862.34,
+      "end": 2863.69,
+      "text": "ich drugiej płyty,"
     },
     {
-      "start": 3977.46,
-      "end": 3998.02,
-      "text": "Ta ostatnia też przepyszna. Pewne jest natomiast, że właśnie za sprawą From Mars to Sirius kariera Francuzów wystrzeliła w kosmos i że jest to płyta, na której Gojira w całej okazałości objawiła swój unikalny styl."
+      "start": 2863.69,
+      "end": 2865.26,
+      "text": "Grudzień za Grudniem"
     },
     {
-      "start": 3998.38,
-      "end": 4011.14,
-      "text": "Niby to wciąż bardzo ciężkie, brutalne, wręcz def metalowe, ale zarazem eleganckie, uduchowione. Nie wiem, jak oni to robią, ale robią to najlepiej."
+      "start": 2865.26,
+      "end": 2866.52,
+      "text": "i każdy kolejny"
     },
     {
-      "start": 4245.12,
-      "end": 4263.96,
-      "text": "To był strzał znikąd. Finlandia owszem miała za sobą piękną tradycję ekstremy, ale kiedy orans i pazuzu wyłonili się z lasu, kojarzyła się raczej z melodyjnym, wręcz słodkim podejściem do metalu z tymi wszystkimi nightwishami."
+      "start": 2866.52,
+      "end": 2868.88,
+      "text": "materiał był lepszy,"
     },
     {
-      "start": 4263.96,
-      "end": 4287.82,
-      "text": "A tu, proszę Państwa, dzicz i szaleństwo. Narkotykowe odloty, grabarzy, hobbystów, kosmiczne podróże zombie gajowych. Warachtelia, płyta z 2016 roku. To już orans i pazuzu dojrzałe, ale wciąż głodne. Nienasycone wręcz."
+      "start": 2869.02,
+      "end": 2871.2,
+      "text": "bardziej zaskakujący,"
     },
     {
-      "start": 4287.82,
-      "end": 4289.82,
-      "text": "Muzyka"
+      "start": 2871.2,
+      "end": 2873.19,
+      "text": "bardziej oryginalny"
     },
     {
-      "start": 4613.73,
-      "end": 4642.45,
-      "text": "Ta najważniejsza, przełomowa, nie tylko dla nich płyta The Dillinger Escape Plan to debiut amerykańskiej grupy, czyli Calculating Infinity z 1999 roku, ale myślę, że dopiero pięć lat później na drugiej dużej płycie z Gregiem Pucciato w roli wokalisty zespół objawił cały ten pawi ogon swoich możliwości."
+      "start": 2873.19,
+      "end": 2874.83,
+      "text": "i w myśl tej zasady"
     },
     {
-      "start": 4642.45,
-      "end": 4657.11,
-      "text": "Album Miss Machine wtedy wydawał się niemożliwym zlepkiem różnych stylistyk, od grindu przez hardcore, emo po death metal z jednej i właściwie pop z drugiej strony."
+      "start": 2874.83,
+      "end": 2877.08,
+      "text": "konsekwentnie uważam"
     },
     {
-      "start": 4657.77,
-      "end": 4668.87,
-      "text": "Dzisiaj słychać, że druga płyta The Dillinger Escape Plan to fundament położony pod nowoczesny metalcore i zarazem szczytowe osiągnięcie tego gatunku."
+      "start": 2877.08,
+      "end": 2878.04,
+      "text": "Huteluna"
     },
     {
-      "start": 4748.42,
-      "end": 4751.74,
-      "text": "Let's go!"
+      "start": 2878.04,
+      "end": 2879.96,
+      "text": "za najlepszą płytę"
     },
     {
-      "start": 4809.06,
-      "end": 4822.28,
-      "text": "Taki byłem zarozumiały i taki chyba zmęczony już tą materią,"
+      "start": 2879.96,
+      "end": 2882.24,
+      "text": "Furii, arcywściekłą"
     },
     {
-      "start": 4822.54,
-      "end": 4826.36,
-      "text": "że wydawało mi się w pewnym momencie, że o metalu wiem wszystko,"
+      "start": 2882.24,
+      "end": 2884.08,
+      "text": "i arcypolską i tak"
     },
     {
-      "start": 4826.36,
-      "end": 4830.62,
-      "text": "wszystko słyszałem, wszystko widziałem i nowych, mocnych wrażeń"
+      "start": 2884.08,
+      "end": 2886.38,
+      "text": "bardzo ich własną."
     },
     {
-      "start": 4830.62,
-      "end": 4836.46,
-      "text": "muszę szukać w innych miejscach, aż na pewnym forum internetowym"
+      "start": 2886.8,
+      "end": 2887.81,
+      "text": "Nikt inny tego nie"
     },
     {
-      "start": 4836.46,
-      "end": 4841.42,
-      "text": "przeczytałem o Death Spell Omega, tak opisywanym przez ludzi,"
+      "start": 2887.81,
+      "end": 2889.1,
+      "text": "mógł nagrać."
     },
     {
-      "start": 4841.86,
-      "end": 4848.56,
-      "text": "którym wierzyłem, że myślałem, że to niemożliwe, ale posłuchałem."
+      "start": 3121.63,
+      "end": 3122.49,
+      "text": "Ten koń, który"
     },
     {
-      "start": 4848.68,
-      "end": 4855.94,
-      "text": "Posłuchałem płyty Fast Ite Maledicti It Ignem Eternum i mózg mi spłonął."
+      "start": 3122.49,
+      "end": 3124.27,
+      "text": "przed chwilą cwałował"
     },
     {
-      "start": 4856.66,
-      "end": 4861.86,
-      "text": "Wiedziałem już, że się myliłem i byłem z tego powodu bardzo szczęśliwy."
+      "start": 3124.27,
+      "end": 3126.03,
+      "text": "pod nami, poniósł"
     },
     {
-      "start": 4862.86,
-      "end": 4866.42,
-      "text": "Tak, po pierwsze metal nie zna granic, a po drugie,"
+      "start": 3126.03,
+      "end": 3128.07,
+      "text": "nas chę daleko poza"
     },
     {
-      "start": 4866.42,
-      "end": 4870.2,
-      "text": "właśnie Black Metal okazał się takim jego wcieleniem,"
+      "start": 3128.07,
+      "end": 3130.09,
+      "text": "granice ojczyzny."
     },
     {
-      "start": 4871.2,
-      "end": 4874.66,
-      "text": "które zdolne jest do wymyślania się na nowo"
+      "start": 3130.53,
+      "end": 3132.05,
+      "text": "Przed nami dziesięć"
     },
     {
-      "start": 4874.66,
-      "end": 4882.1,
-      "text": "i wchodzenia w dowolne alchemiczne związki chyba właściwie bez końca."
+      "start": 3132.05,
+      "end": 3133.69,
+      "text": "fantastycznych"
     },
     {
-      "start": 4882.1,
-      "end": 4886.62,
-      "text": "A Francuzi są absolutnymi mistrzami tej gry."
+      "start": 3133.69,
+      "end": 3135.87,
+      "text": "albumów ze świata."
     },
     {
-      "start": 4886.62,
-      "end": 4888.22,
-      "text": "Muzyka"
+      "start": 3136.57,
+      "end": 3137.93,
+      "text": "Pozycja dziesiąta,"
     },
     {
-      "start": 5308.26,
+      "start": 3137.93,
+      "end": 3139.47,
+      "text": "jazz i metal."
+    },
+    {
+      "start": 3140.17,
+      "end": 3141.08,
+      "text": "Połączenie znane i"
+    },
+    {
+      "start": 3141.08,
+      "end": 3143.29,
+      "text": "lubiane, ale myślałem,"
+    },
+    {
+      "start": 3143.29,
+      "end": 3145.53,
+      "text": "że już nic w tej kategorii"
+    },
+    {
+      "start": 3145.53,
+      "end": 3147.49,
+      "text": "nie może mnie zaskoczyć."
+    },
+    {
+      "start": 3147.49,
+      "end": 3148.45,
+      "text": "W końcu w świat"
+    },
+    {
+      "start": 3148.45,
+      "end": 3149.81,
+      "text": "jazzu wchodziłem od"
+    },
+    {
+      "start": 3149.81,
+      "end": 3151.35,
+      "text": "strony Naked City,"
+    },
+    {
+      "start": 3151.35,
+      "end": 3152.91,
+      "text": "więc no jak to przebić?"
+    },
+    {
+      "start": 3153.55,
+      "end": 3154.26,
+      "text": "Ale przyznaję,"
+    },
+    {
+      "start": 3154.26,
+      "end": 3156,
+      "text": "Imperial Triumphant"
+    },
+    {
+      "start": 3156,
+      "end": 3157.73,
+      "text": "zrobili coś, czego"
+    },
+    {
+      "start": 3157.73,
+      "end": 3159.66,
+      "text": "się nie spodziewałem,"
+    },
+    {
+      "start": 3159.66,
+      "end": 3161.09,
+      "text": "na co nie byłem gotowy,"
+    },
+    {
+      "start": 3161.17,
+      "end": 3162.68,
+      "text": "ale jak się okazało,"
+    },
+    {
+      "start": 3162.68,
+      "end": 3165.05,
+      "text": "bardzo tego potrzebowałem."
+    },
+    {
+      "start": 3165.71,
+      "end": 3167.75,
+      "text": "To odkrywcza muzyka,"
+    },
+    {
+      "start": 3167.75,
+      "end": 3169.98,
+      "text": "fantastyczna, do"
+    },
+    {
+      "start": 3169.98,
+      "end": 3172.37,
+      "text": "tego fascynujący,"
+    },
+    {
+      "start": 3172.37,
+      "end": 3175.61,
+      "text": "oryginalny wizerunek."
+    },
+    {
+      "start": 3175.61,
+      "end": 3177.04,
+      "text": "I znowu, każdy"
+    },
+    {
+      "start": 3177.04,
+      "end": 3178.8,
+      "text": "album świetny, te"
+    },
+    {
+      "start": 3178.8,
+      "end": 3180.67,
+      "text": "najnowsze to rzeczy"
+    },
+    {
+      "start": 3180.67,
+      "end": 3181.69,
+      "text": "wybitne,"
+    },
+    {
+      "start": 3182.27,
+      "end": 3182.89,
+      "text": "ale myślę, że"
+    },
+    {
+      "start": 3182.89,
+      "end": 3185.03,
+      "text": "właśnie na Vile Luxury,"
+    },
+    {
+      "start": 3185.03,
+      "end": 3186.8,
+      "text": "Imperial Triumphant"
+    },
+    {
+      "start": 3186.8,
+      "end": 3188.38,
+      "text": "osiągnęli pełnię"
+    },
+    {
+      "start": 3188.38,
+      "end": 3190.23,
+      "text": "swoich możliwości,"
+    },
+    {
+      "start": 3190.33,
+      "end": 3191.37,
+      "text": "a to co później, to"
+    },
+    {
+      "start": 3191.37,
+      "end": 3192.84,
+      "text": "już właściwie wariacje"
+    },
+    {
+      "start": 3192.84,
+      "end": 3193.81,
+      "text": "naturalne."
+    },
+    {
+      "start": 3574.17,
+      "end": 3575.26,
+      "text": "Ludzie mówią, że"
+    },
+    {
+      "start": 3575.26,
+      "end": 3576.35,
+      "text": "monoteist Celtic"
+    },
+    {
+      "start": 3576.35,
+      "end": 3578.01,
+      "text": "Frost to najlepszy"
+    },
+    {
+      "start": 3578.01,
+      "end": 3579.72,
+      "text": "powrót w historii"
+    },
+    {
+      "start": 3579.72,
+      "end": 3580.39,
+      "text": "metalu."
+    },
+    {
+      "start": 3581.25,
+      "end": 3582.87,
+      "text": "I cóż, mówią prawdę."
+    },
+    {
+      "start": 3582.87,
+      "end": 3585.03,
+      "text": "Po 16 latach milczenia,"
+    },
+    {
+      "start": 3585.03,
+      "end": 3586.83,
+      "text": "w dodatku poprzedzonego"
+    },
+    {
+      "start": 3586.83,
+      "end": 3588.42,
+      "text": "materiałami albo po"
+    },
+    {
+      "start": 3588.42,
+      "end": 3589.94,
+      "text": "prostu złymi, albo"
+    },
+    {
+      "start": 3589.94,
+      "end": 3591.47,
+      "text": "źle przyjętymi,"
+    },
+    {
+      "start": 3592.03,
+      "end": 3593.39,
+      "text": "Celtic Frost uderzyli"
+    },
+    {
+      "start": 3593.39,
+      "end": 3594.9,
+      "text": "z taką siłą, że na"
+    },
+    {
+      "start": 3594.9,
+      "end": 3596.33,
+      "text": "kolana nie padli"
+    },
+    {
+      "start": 3596.33,
+      "end": 3598.59,
+      "text": "tylko ci, co od razu"
+    },
+    {
+      "start": 3598.59,
+      "end": 3600.15,
+      "text": "padli trupem."
+    },
+    {
+      "start": 3600.83,
+      "end": 3602.56,
+      "text": "Szwajcarzy odzyskali"
+    },
+    {
+      "start": 3602.56,
+      "end": 3604.13,
+      "text": "swoją pozycję,"
+    },
+    {
+      "start": 3604.13,
+      "end": 3605.08,
+      "text": "swoje miejsce w"
+    },
+    {
+      "start": 3605.08,
+      "end": 3606.87,
+      "text": "historii gatunku."
+    },
+    {
+      "start": 3607.31,
+      "end": 3608.58,
+      "text": "Szkoda tylko, że po"
+    },
+    {
+      "start": 3608.58,
+      "end": 3609.88,
+      "text": "monoteist Tom i"
+    },
+    {
+      "start": 3609.88,
+      "end": 3611.63,
+      "text": "Martin natychmiast"
+    },
+    {
+      "start": 3611.63,
+      "end": 3613.49,
+      "text": "znowu się pożarli,"
+    },
+    {
+      "start": 3613.49,
+      "end": 3615.84,
+      "text": "znowu nie udźwignęli"
+    },
+    {
+      "start": 3615.84,
+      "end": 3617.71,
+      "text": "ciężaru własnej"
+    },
+    {
+      "start": 3617.71,
+      "end": 3619.09,
+      "text": "legendy."
+    },
+    {
+      "start": 3619.81,
+      "end": 3620.45,
+      "text": "No ale przynajmniej"
+    },
+    {
+      "start": 3620.45,
+      "end": 3621.57,
+      "text": "mamy ten wybitny"
+    },
+    {
+      "start": 3621.57,
+      "end": 3622.69,
+      "text": "album, więc nie"
+    },
+    {
+      "start": 3622.69,
+      "end": 3623.99,
+      "text": "będę narzekał."
+    },
+    {
+      "start": 3961.37,
+      "end": 3962.99,
+      "text": "trudna sprawa. Ten"
+    },
+    {
+      "start": 3962.99,
+      "end": 3963.43,
+      "text": "odcinek"
+    },
+    {
+      "start": 3963.43,
+      "end": 3964.19,
+      "text": "ciężko na sercu w"
+    },
+    {
+      "start": 3964.19,
+      "end": 3965.05,
+      "text": "ogóle powinien się"
+    },
+    {
+      "start": 3965.05,
+      "end": 3965.55,
+      "text": "nazywać"
+    },
+    {
+      "start": 3965.55,
+      "end": 3967.39,
+      "text": "trudne sprawy."
+    },
+    {
+      "start": 3968.49,
+      "end": 3969.19,
+      "text": "Bo nie wiem,"
+    },
+    {
+      "start": 3969.85,
+      "end": 3970.72,
+      "text": "która płyta Gojiri"
+    },
+    {
+      "start": 3970.72,
+      "end": 3971.17,
+      "text": "jest"
+    },
+    {
+      "start": 3971.17,
+      "end": 3973.33,
+      "text": "najlepsza. L'Enfant"
+    },
+    {
+      "start": 3973.33,
+      "end": 3973.91,
+      "text": "Sauvage"
+    },
+    {
+      "start": 3973.91,
+      "end": 3975.51,
+      "text": "i Magma są pewnie"
+    },
+    {
+      "start": 3975.51,
+      "end": 3976.5,
+      "text": "dojrzalsze, lepiej"
+    },
+    {
+      "start": 3976.5,
+      "end": 3977.45,
+      "text": "wyprodukowane."
+    },
+    {
+      "start": 3978.19,
+      "end": 3979.23,
+      "text": "Ta ostatnia też"
+    },
+    {
+      "start": 3979.23,
+      "end": 3980.92,
+      "text": "przepyszna. Pewne"
+    },
+    {
+      "start": 3980.92,
+      "end": 3981.33,
+      "text": "jest"
+    },
+    {
+      "start": 3981.33,
+      "end": 3982.21,
+      "text": "natomiast, że"
+    },
+    {
+      "start": 3982.21,
+      "end": 3983.27,
+      "text": "właśnie za sprawą"
+    },
+    {
+      "start": 3983.27,
+      "end": 3985.19,
+      "text": "From Mars to Sirius"
+    },
+    {
+      "start": 3985.19,
+      "end": 3987.49,
+      "text": "kariera Francuzów"
+    },
+    {
+      "start": 3987.49,
+      "end": 3988.83,
+      "text": "wystrzeliła w kosmos"
+    },
+    {
+      "start": 3988.83,
+      "end": 3990.97,
+      "text": "i że jest to płyta,"
+    },
+    {
+      "start": 3991.21,
+      "end": 3992.19,
+      "text": "na której Gojira"
+    },
+    {
+      "start": 3992.19,
+      "end": 3994.32,
+      "text": "w całej okazałości"
+    },
+    {
+      "start": 3994.32,
+      "end": 3995.07,
+      "text": "objawiła"
+    },
+    {
+      "start": 3995.07,
+      "end": 3996.99,
+      "text": "swój unikalny"
+    },
+    {
+      "start": 3996.99,
+      "end": 3999.21,
+      "text": "styl. Niby"
+    },
+    {
+      "start": 3999.21,
+      "end": 4000.56,
+      "text": "to wciąż bardzo ciężkie,"
+    },
+    {
+      "start": 4000.56,
+      "end": 4001.11,
+      "text": "brutalne,"
+    },
+    {
+      "start": 4001.19,
+      "end": 4002.37,
+      "text": "wręcz def metalowe,"
+    },
+    {
+      "start": 4002.37,
+      "end": 4003.11,
+      "text": "ale zarazem"
+    },
+    {
+      "start": 4003.11,
+      "end": 4004.61,
+      "text": "eleganckie,"
+    },
+    {
+      "start": 4005.37,
+      "end": 4006.11,
+      "text": "uduchowione."
+    },
+    {
+      "start": 4007.25,
+      "end": 4007.77,
+      "text": "Nie wiem, jak oni"
+    },
+    {
+      "start": 4007.77,
+      "end": 4008.75,
+      "text": "to robią,"
+    },
+    {
+      "start": 4009.45,
+      "end": 4011.15,
+      "text": "ale robią to najlepiej."
+    },
+    {
+      "start": 4246.11,
+      "end": 4247.69,
+      "text": "To był strzał znikąd."
+    },
+    {
+      "start": 4248.41,
+      "end": 4249.37,
+      "text": "Finlandia, owszem,"
+    },
+    {
+      "start": 4249.37,
+      "end": 4251.5,
+      "text": "miała za sobą piękną"
+    },
+    {
+      "start": 4251.5,
+      "end": 4252.73,
+      "text": "tradycję ekstremy,"
+    },
+    {
+      "start": 4252.89,
+      "end": 4254.45,
+      "text": "ale kiedy Oransi Pazuzu"
+    },
+    {
+      "start": 4254.45,
+      "end": 4255.89,
+      "text": "wyłonili się z lasu,"
+    },
+    {
+      "start": 4256.63,
+      "end": 4257.37,
+      "text": "kojarzyła się raczej"
+    },
+    {
+      "start": 4257.37,
+      "end": 4258.86,
+      "text": "z melodyjnym, wręcz"
+    },
+    {
+      "start": 4258.86,
+      "end": 4260.33,
+      "text": "słodkim podejściem"
+    },
+    {
+      "start": 4260.33,
+      "end": 4261.55,
+      "text": "do metalu"
+    },
+    {
+      "start": 4261.55,
+      "end": 4262.72,
+      "text": "z tymi wszystkimi"
+    },
+    {
+      "start": 4262.72,
+      "end": 4263.95,
+      "text": "nightwishami."
+    },
+    {
+      "start": 4263.95,
+      "end": 4266.25,
+      "text": "A tu, proszę Państwa,"
+    },
+    {
+      "start": 4266.25,
+      "end": 4268.15,
+      "text": "dzicz i szaleństwo."
+    },
+    {
+      "start": 4268.81,
+      "end": 4269.86,
+      "text": "Narkotykowe odloty,"
+    },
+    {
+      "start": 4269.86,
+      "end": 4271.77,
+      "text": "grabarzy, hobbystów,"
+    },
+    {
+      "start": 4271.77,
+      "end": 4273.27,
+      "text": "kosmiczne podróże"
+    },
+    {
+      "start": 4273.27,
+      "end": 4274.95,
+      "text": "zombie gajowych."
+    },
+    {
+      "start": 4276.11,
+      "end": 4278.35,
+      "text": "Varachtelia, płyta"
+    },
+    {
+      "start": 4278.35,
+      "end": 4280.85,
+      "text": "z 2016 roku."
+    },
+    {
+      "start": 4281.43,
+      "end": 4282.75,
+      "text": "To już Oransi Pazuzu"
+    },
+    {
+      "start": 4282.75,
+      "end": 4284.74,
+      "text": "dojrzałe, ale wciąż"
+    },
+    {
+      "start": 4284.74,
+      "end": 4285.89,
+      "text": "głodne."
+    },
+    {
+      "start": 4286.51,
+      "end": 4287.81,
+      "text": "Nienasycone wręcz."
+    },
+    {
+      "start": 4614.65,
+      "end": 4616.03,
+      "text": "Ta najważniejsza,"
+    },
+    {
+      "start": 4616.03,
+      "end": 4616.8,
+      "text": "przełomowa, nie"
+    },
+    {
+      "start": 4616.8,
+      "end": 4618.03,
+      "text": "tylko dla nich płyta"
+    },
+    {
+      "start": 4618.03,
+      "end": 4618.79,
+      "text": "The Dillinger"
+    },
+    {
+      "start": 4618.79,
+      "end": 4620.16,
+      "text": "Escape Plan to debiut"
+    },
+    {
+      "start": 4620.16,
+      "end": 4621.91,
+      "text": "amerykańskiej grupy,"
+    },
+    {
+      "start": 4621.91,
+      "end": 4624.31,
+      "text": "czyli Calculating"
+    },
+    {
+      "start": 4624.31,
+      "end": 4627.5,
+      "text": "Infinity z 1999"
+    },
+    {
+      "start": 4627.5,
+      "end": 4629.48,
+      "text": "roku, ale myślę, że"
+    },
+    {
+      "start": 4629.48,
+      "end": 4630.68,
+      "text": "dopiero pięć lat"
+    },
+    {
+      "start": 4630.68,
+      "end": 4632.07,
+      "text": "później na drugiej"
+    },
+    {
+      "start": 4632.07,
+      "end": 4633.82,
+      "text": "dużej płycie z Gregiem"
+    },
+    {
+      "start": 4633.82,
+      "end": 4636.01,
+      "text": "Pucciato w roli wokalisty"
+    },
+    {
+      "start": 4636.01,
+      "end": 4638.33,
+      "text": "zespół objawił cały"
+    },
+    {
+      "start": 4638.33,
+      "end": 4640.63,
+      "text": "ten pawi ogon swoich"
+    },
+    {
+      "start": 4640.63,
+      "end": 4643,
+      "text": "możliwości. Album"
+    },
+    {
+      "start": 4643,
+      "end": 4644.63,
+      "text": "Miss Machine wtedy"
+    },
+    {
+      "start": 4644.63,
+      "end": 4647,
+      "text": "wydawał się niemożliwym"
+    },
+    {
+      "start": 4647,
+      "end": 4648.09,
+      "text": "zlepkiem różnych"
+    },
+    {
+      "start": 4648.09,
+      "end": 4649.11,
+      "text": "stylistyk"
+    },
+    {
+      "start": 4649.11,
+      "end": 4650.51,
+      "text": "od grindu przez"
+    },
+    {
+      "start": 4650.51,
+      "end": 4652.17,
+      "text": "hardcore, emo po"
+    },
+    {
+      "start": 4652.17,
+      "end": 4653.86,
+      "text": "death metal z jednej"
+    },
+    {
+      "start": 4653.86,
+      "end": 4655.38,
+      "text": "i właściwie pop z"
+    },
+    {
+      "start": 4655.38,
+      "end": 4657.88,
+      "text": "drugiej strony. Dzisiaj"
+    },
+    {
+      "start": 4657.88,
+      "end": 4660.3,
+      "text": "słychać, że druga płyta"
+    },
+    {
+      "start": 4660.3,
+      "end": 4660.96,
+      "text": "The Dillinger"
+    },
+    {
+      "start": 4660.96,
+      "end": 4661.49,
+      "text": "Escape Plan"
+    },
+    {
+      "start": 4661.49,
+      "end": 4663.27,
+      "text": "to fundament położony"
+    },
+    {
+      "start": 4663.27,
+      "end": 4664.55,
+      "text": "pod nowoczesny"
+    },
+    {
+      "start": 4664.55,
+      "end": 4666.04,
+      "text": "metalcore i zarazem"
+    },
+    {
+      "start": 4666.04,
+      "end": 4667.64,
+      "text": "szczytowe osiągnięcie"
+    },
+    {
+      "start": 4667.64,
+      "end": 4668.89,
+      "text": "tego gatunku."
+    },
+    {
+      "start": 4816.25,
+      "end": 4818.69,
+      "text": "Byłem zarozumiały i"
+    },
+    {
+      "start": 4818.69,
+      "end": 4820.46,
+      "text": "taki chyba zmęczony"
+    },
+    {
+      "start": 4820.46,
+      "end": 4822.44,
+      "text": "już tą materią, że"
+    },
+    {
+      "start": 4822.44,
+      "end": 4823.5,
+      "text": "wydawało mi się w"
+    },
+    {
+      "start": 4823.5,
+      "end": 4824.9,
+      "text": "pewnym momencie, że"
+    },
+    {
+      "start": 4824.9,
+      "end": 4825.64,
+      "text": "o metalu wiem"
+    },
+    {
+      "start": 4825.64,
+      "end": 4826.83,
+      "text": "wszystko, wszystko"
+    },
+    {
+      "start": 4826.83,
+      "end": 4828.15,
+      "text": "słyszałem, wszystko"
+    },
+    {
+      "start": 4828.15,
+      "end": 4829.56,
+      "text": "widziałem i nowych"
+    },
+    {
+      "start": 4829.56,
+      "end": 4831.18,
+      "text": "mocnych wrażeń muszę"
+    },
+    {
+      "start": 4831.18,
+      "end": 4832.41,
+      "text": "szukać w innych"
+    },
+    {
+      "start": 4832.41,
+      "end": 4833.55,
+      "text": "miejscach."
+    },
+    {
+      "start": 4833.55,
+      "end": 4835.08,
+      "text": "Aż na pewnym forum"
+    },
+    {
+      "start": 4835.08,
+      "end": 4837.55,
+      "text": "internetowym przeczytałem"
+    },
+    {
+      "start": 4837.55,
+      "end": 4839.4,
+      "text": "o Death Spell Omega,"
+    },
+    {
+      "start": 4839.4,
+      "end": 4840.73,
+      "text": "tak opisywanym"
+    },
+    {
+      "start": 4840.73,
+      "end": 4842.61,
+      "text": "przez ludzi, którym"
+    },
+    {
+      "start": 4842.61,
+      "end": 4844.91,
+      "text": "wierzyłem, że myślałem,"
+    },
+    {
+      "start": 4844.91,
+      "end": 4846.54,
+      "text": "że to niemożliwe,"
+    },
+    {
+      "start": 4846.54,
+      "end": 4848.57,
+      "text": "ale posłuchałem."
+    },
+    {
+      "start": 4848.57,
+      "end": 4850.67,
+      "text": "Posłuchałem płyty Fas"
+    },
+    {
+      "start": 4850.67,
+      "end": 4852.22,
+      "text": "Ite Maledicti It"
+    },
+    {
+      "start": 4852.22,
+      "end": 4854.1,
+      "text": "Ignem Eternum i mózg"
+    },
+    {
+      "start": 4854.1,
+      "end": 4856.55,
+      "text": "mi spłonął. Wiedziałem"
+    },
+    {
+      "start": 4856.55,
+      "end": 4858.24,
+      "text": "już, że się myliłem"
+    },
+    {
+      "start": 4858.24,
+      "end": 4859.96,
+      "text": "i byłem z tego powodu"
+    },
+    {
+      "start": 4859.96,
+      "end": 4861.87,
+      "text": "bardzo szczęśliwy."
+    },
+    {
+      "start": 4862.85,
+      "end": 4864.06,
+      "text": "Tak, po pierwsze"
+    },
+    {
+      "start": 4864.06,
+      "end": 4865.57,
+      "text": "metal nie zna granic,"
+    },
+    {
+      "start": 4865.57,
+      "end": 4866.87,
+      "text": "a po drugie właśnie"
+    },
+    {
+      "start": 4866.87,
+      "end": 4868.15,
+      "text": "black metal okazał"
+    },
+    {
+      "start": 4868.15,
+      "end": 4870.19,
+      "text": "się takim jego wcieleniem,"
+    },
+    {
+      "start": 4870.19,
+      "end": 4872.02,
+      "text": "które zdolne jest"
+    },
+    {
+      "start": 4872.02,
+      "end": 4873.84,
+      "text": "do wymyślania się"
+    },
+    {
+      "start": 4873.84,
+      "end": 4875.97,
+      "text": "na nowo i wchodzenia"
+    },
+    {
+      "start": 4875.97,
+      "end": 4878.2,
+      "text": "w dowolne alchemiczne"
+    },
+    {
+      "start": 4878.2,
+      "end": 4879.63,
+      "text": "związki chyba"
+    },
+    {
+      "start": 4879.63,
+      "end": 4882.11,
+      "text": "właściwie bez końca."
+    },
+    {
+      "start": 4882.77,
+      "end": 4883.33,
+      "text": "A Francuzi są"
+    },
+    {
+      "start": 4883.33,
+      "end": 4885.57,
+      "text": "absolutnymi mistrzami"
+    },
+    {
+      "start": 4885.57,
+      "end": 4886.63,
+      "text": "tej gry."
+    },
+    {
+      "start": 5310.14,
+      "end": 5311.58,
+      "text": "Parę razy wspominałem"
+    },
+    {
+      "start": 5311.58,
+      "end": 5312.79,
+      "text": "dzisiaj, że w"
+    },
+    {
+      "start": 5312.79,
+      "end": 5314.42,
+      "text": "pierwszej dekadzie"
+    },
+    {
+      "start": 5314.42,
+      "end": 5315.59,
+      "text": "tego stulecia miałem"
+    },
+    {
+      "start": 5315.59,
+      "end": 5316.59,
+      "text": "kryzys wiary w"
+    },
+    {
+      "start": 5316.59,
       "end": 5317.32,
-      "text": "Już chyba parę razy wspominałem dzisiaj, że w pierwszej dekadzie tego stulecia miałem kryzys wiary w metal."
+      "text": "metal."
     },
     {
-      "start": 5318.4,
-      "end": 5324.7,
-      "text": "Teraz muszę powiedzieć, że wywołała go m.in. szwedzka grupa Meshuga."
+      "start": 5318.42,
+      "end": 5320.85,
+      "text": "powiedzieć, że wywołała"
     },
     {
-      "start": 5325.4,
+      "start": 5320.85,
+      "end": 5322.94,
+      "text": "go m.in. szwedzka"
+    },
+    {
+      "start": 5322.94,
+      "end": 5324.68,
+      "text": "grupa Meszuga."
+    },
+    {
+      "start": 5324.96,
+      "end": 5326.63,
+      "text": "Nie dlatego, że coś"
+    },
+    {
+      "start": 5326.63,
+      "end": 5328.54,
+      "text": "robiła źle. Wręcz"
+    },
+    {
+      "start": 5328.54,
       "end": 5329.9,
-      "text": "Nie dlatego, że coś robiła źle. Wręcz przeciwnie."
+      "text": "przeciwnie."
     },
     {
-      "start": 5330.38,
-      "end": 5349.74,
-      "text": "Robiła i wciąż robi to tak perfekcyjnie, że uznałem, że to koniec, że dalej już nic nie ma, że Meshuga po brzegi wypełnili naczynie zwane metalem, ba, że to jest menisk wypukły i nikt już niczego nie wciśnie."
+      "start": 5330.58,
+      "end": 5331.61,
+      "text": "Robiła i wciąż robi"
     },
     {
-      "start": 5350.52,
-      "end": 5359.04,
-      "text": "Jaką najlepszą ich płytę z tego stulecia wskazuje nothing, choć w sumie wszystkie są najlepsze."
+      "start": 5331.61,
+      "end": 5333.6,
+      "text": "to tak perfekcyjnie,"
     },
     {
-      "start": 5360.38,
-      "end": 5361.12,
+      "start": 5333.6,
+      "end": 5335.26,
+      "text": "że uznałem, że to"
+    },
+    {
+      "start": 5335.26,
+      "end": 5336.32,
+      "text": "koniec."
+    },
+    {
+      "start": 5336.7,
+      "end": 5337.61,
+      "text": "Że dalej już nic"
+    },
+    {
+      "start": 5337.61,
+      "end": 5339.11,
+      "text": "nie ma. Że Meszuga"
+    },
+    {
+      "start": 5339.11,
+      "end": 5340.87,
+      "text": "po brzegi wypełnili"
+    },
+    {
+      "start": 5340.87,
+      "end": 5342.22,
+      "text": "naczynie zwane"
+    },
+    {
+      "start": 5342.22,
+      "end": 5343.4,
+      "text": "metalem."
+    },
+    {
+      "start": 5343.4,
+      "end": 5345.54,
+      "text": "Ba, że to jest menisk"
+    },
+    {
+      "start": 5345.54,
+      "end": 5347.3,
+      "text": "wypukły i nikt już"
+    },
+    {
+      "start": 5347.3,
+      "end": 5349.76,
+      "text": "niczego nie wciśnie."
+    },
+    {
+      "start": 5350.54,
+      "end": 5351.68,
+      "text": "Jaką najlepszą ich"
+    },
+    {
+      "start": 5351.68,
+      "end": 5353.94,
+      "text": "płytę z tego stulecia"
+    },
+    {
+      "start": 5353.94,
+      "end": 5356.02,
+      "text": "wskazuje nothing."
+    },
+    {
+      "start": 5356.94,
+      "end": 5359.06,
+      "text": "wszystkie są najlepsze."
+    },
+    {
+      "start": 5611.61,
+      "end": 5612.99,
+      "text": "Przed nami pierwsza"
+    },
+    {
+      "start": 5612.99,
+      "end": 5615.12,
+      "text": "trójka moich ulubionych"
+    },
+    {
+      "start": 5615.12,
+      "end": 5617.15,
+      "text": "płyt z tego stulecia"
+    },
+    {
+      "start": 5617.15,
+      "end": 5618.49,
+      "text": "ze świata."
+    },
+    {
+      "start": 5619.27,
+      "end": 5619.95,
+      "text": "Rośnie napięcie i"
+    },
+    {
+      "start": 5619.95,
+      "end": 5622.24,
+      "text": "rośnie do niewyobrażalnych"
+    },
+    {
+      "start": 5622.24,
+      "end": 5624.97,
+      "text": "rozmiarów moja egzaltacja."
+    },
+    {
+      "start": 5625.39,
+      "end": 5626.12,
+      "text": "Wybaczcie, no ale"
+    },
+    {
+      "start": 5626.12,
+      "end": 5627.93,
+      "text": "dzisiaj okazja wyjątkowa,"
+    },
+    {
+      "start": 5627.93,
+      "end": 5629.68,
+      "text": "bo rzeczywiście prezentuję"
+    },
+    {
+      "start": 5629.68,
+      "end": 5631.15,
+      "text": "rzeczy, które po"
+    },
+    {
+      "start": 5631.15,
+      "end": 5633.03,
+      "text": "prostu kocham."
+    },
+    {
+      "start": 5633.03,
+      "end": 5635.33,
+      "text": "I kocham to połączenie"
+    },
+    {
+      "start": 5635.33,
+      "end": 5637.13,
+      "text": "dwóch artystów,"
+    },
+    {
+      "start": 5637.13,
+      "end": 5639.81,
+      "text": "absolutnie niemożliwe,"
+    },
+    {
+      "start": 5639.81,
+      "end": 5641.52,
+      "text": "nie wymarzyłbym"
+    },
+    {
+      "start": 5641.52,
+      "end": 5643.6,
+      "text": "sobie go, choć obu"
+    },
+    {
+      "start": 5643.6,
+      "end": 5644.93,
+      "text": "uwielbiam."
+    },
+    {
+      "start": 5645.65,
+      "end": 5646.61,
+      "text": "Ale cuda się zdarzają"
+    },
+    {
+      "start": 5646.61,
+      "end": 5647.63,
+      "text": "i takim cudem"
+    },
+    {
+      "start": 5647.63,
+      "end": 5649.68,
+      "text": "właśnie był album Soust,"
+    },
+    {
+      "start": 5649.68,
+      "end": 5651.45,
+      "text": "wspólne dzieło Scotta"
+    },
+    {
+      "start": 5651.45,
+      "end": 5653.65,
+      "text": "Walkera i amerykańskich"
+    },
+    {
+      "start": 5653.65,
+      "end": 5655.45,
+      "text": "bogów drone metalu,"
+    },
+    {
+      "start": 5655.45,
+      "end": 5656.61,
+      "text": "czyli Sun."
+    },
+    {
+      "start": 5657.03,
+      "end": 5658.69,
+      "text": "Dzieło wspólne, choć"
+    },
+    {
+      "start": 5658.69,
+      "end": 5660.15,
+      "text": "przy jego tworzeniu"
+    },
+    {
+      "start": 5660.15,
+      "end": 5661.62,
+      "text": "nie było symetrii,"
+    },
+    {
+      "start": 5661.62,
+      "end": 5663.44,
+      "text": "wielki Walker dyktował"
+    },
+    {
+      "start": 5663.44,
+      "end": 5664.91,
+      "text": "smarkaczom z Ameryki"
+    },
+    {
+      "start": 5664.91,
+      "end": 5667.42,
+      "text": "warunki, a oni grzecznie"
+    },
+    {
+      "start": 5667.42,
+      "end": 5669.95,
+      "text": "wypełniali polecenia."
+    },
+    {
+      "start": 5670.67,
+      "end": 5671.3,
+      "text": "I słusznie, bo"
+    },
+    {
+      "start": 5671.3,
+      "end": 5672.97,
+      "text": "kiedy taki artysta"
+    },
+    {
+      "start": 5672.97,
+      "end": 5674.46,
+      "text": "jak Scott Walker"
+    },
+    {
+      "start": 5674.46,
+      "end": 5676.42,
+      "text": "mówi skacz, skolcz,"
+    },
+    {
+      "start": 5676.42,
+      "end": 5678.23,
+      "text": "pewnie tak mówi, to"
+    },
+    {
+      "start": 5678.23,
+      "end": 5679.76,
+      "text": "wolno pytać tylko"
+    },
+    {
+      "start": 5679.76,
+      "end": 5682.33,
+      "text": "jak wysoko panie Skocie."
+    },
+    {
+      "start": 5682.33,
+      "end": 5683.99,
+      "text": "I trzeba przyznać,"
+    },
+    {
+      "start": 5683.99,
+      "end": 5685.77,
+      "text": "że podskoczyli tu"
+    },
+    {
+      "start": 5685.77,
+      "end": 5687.39,
+      "text": "razem bardzo wysoko."
+    },
+    {
+      "start": 5713.92,
+      "end": 5716.52,
+      "text": "I'm snifze the air."
+    },
+    {
+      "start": 5724.83,
+      "end": 5726.63,
+      "text": "\"He sees it!\""
+    },
+    {
+      "start": 5734.11,
+      "end": 5736.05,
+      "text": "Constellane"
+    },
+    {
+      "start": 5748.96,
+      "end": 5750.72,
+      "text": "Ano na po..."
+    },
+    {
+      "start": 5764.06,
+      "end": 5765.64,
+      "text": "Disappeared"
+    },
+    {
+      "start": 5773.76,
+      "end": 5775.76,
+      "text": "Setsz its blackness"
+    },
+    {
+      "start": 5775.76,
+      "end": 5777.74,
+      "text": "glistny."
+    },
+    {
+      "start": 5869.47,
+      "end": 5878.79,
       "text": "Muzyka"
     },
     {
-      "start": 5610.72,
-      "end": 5624.96,
-      "text": "Przed nami pierwsza trójka moich ulubionych płyt z tego stulecia ze świata. Rośnie napięcie i rośnie do niewyobrażalnych rozmiarów moja egzaltacja."
+      "start": 5883.52,
+      "end": 5885.59,
+      "text": "The body including"
     },
     {
-      "start": 5624.96,
-      "end": 5641.16,
-      "text": "Wybaczcie, no ale dzisiaj okazja wyjątkowa, bo rzeczywiście prezentuję rzeczy, które po prostu kocham. I kocham to połączenie dwóch artystów absolutnie niemożliwe."
+      "start": 5885.59,
+      "end": 5886.52,
+      "text": "the face"
     },
     {
-      "start": 5641.16,
-      "end": 5656.62,
-      "text": "Nie wymarzyłbym sobie go, choć obu uwielbiam, ale cuda się zdarzają i takim cudem właśnie był album Soust, wspólne dzieło Scotta Walkera i amerykańskich bogów Drone Metalu, czyli Sun."
+      "start": 5890.52,
+      "end": 5891.61,
+      "text": "On a bed in the"
     },
     {
-      "start": 5657.64,
-      "end": 5669.96,
-      "text": "Dzieło wspólne, choć przy jego tworzeniu nie było symetrii. Wielki Walker dyktował z markaczom z Ameryki warunki, a oni grzecznie wypełniali polecenia."
+      "start": 5891.61,
+      "end": 5895.52,
+      "text": "dark without interruption"
     },
     {
-      "start": 5669.96,
-      "end": 5682.34,
-      "text": "I słusznie, bo kiedy taki artysta jak Scott Walker mówi skacz, skocz, pewnie tak mówi, to wolno pytać tylko jak wysoko, panie Skocie."
+      "start": 5899.52,
+      "end": 5899.59,
+      "text": "He imagines, he"
     },
     {
-      "start": 5683.02,
-      "end": 5687.4,
-      "text": "I trzeba przyznać, że podskoczyli tu razem bardzo wysoko."
+      "start": 5899.59,
+      "end": 5901.85,
+      "text": "feels it tugging"
     },
     {
-      "start": 5687.4,
-      "end": 5688.92,
-      "text": "Dzień dobry."
+      "start": 5901.85,
+      "end": 5904.52,
+      "text": "and clenching"
     },
     {
-      "start": 5712.29,
-      "end": 5715.75,
-      "text": "Blade points knife the air"
+      "start": 5905.52,
+      "end": 5908.07,
+      "text": "Is it rustling and"
     },
     {
-      "start": 5715.75,
-      "end": 5726.79,
-      "text": "All night he sees it"
+      "start": 5908.07,
+      "end": 5909.52,
+      "text": "rising"
     },
     {
-      "start": 5726.79,
-      "end": 5737.75,
-      "text": "Constellating his thought"
+      "start": 5926.24,
+      "end": 5927.94,
+      "text": "No, nothing else."
     },
     {
-      "start": 5742.29,
-      "end": 5750.75,
-      "text": "Acne on a leper"
+      "start": 5932.38,
+      "end": 5934.44,
+      "text": "No, nothing else."
     },
     {
-      "start": 5750.75,
-      "end": 5765.23,
-      "text": "Run, blade points disappear"
+      "start": 6227.87,
+      "end": 6229.54,
+      "text": "Uważam The Body za"
     },
     {
-      "start": 5772.29,
-      "end": 5778.85,
-      "text": "Sets its blackness glistening"
+      "start": 6229.54,
+      "end": 6231.05,
+      "text": "najlepsze, co przydarzyło"
     },
     {
-      "start": 5798.24,
-      "end": 5802.4,
-      "text": "No nothing else lingers"
+      "start": 6231.05,
+      "end": 6233.14,
+      "text": "się tak zwanemu ciężkiemu"
     },
     {
-      "start": 5802.4,
-      "end": 5808.32,
-      "text": "Gleam away, little brute"
-    },
-    {
-      "start": 5808.32,
-      "end": 5810.46,
-      "text": "Gleam away"
-    },
-    {
-      "start": 5810.46,
-      "end": 5821.14,
-      "text": "Gleam away, little brute"
-    },
-    {
-      "start": 5821.14,
-      "end": 5824.02,
-      "text": "Gleam away"
-    },
-    {
-      "start": 5847.84,
-      "end": 5877.82,
-      "text": "Dziękuje za oglądanie."
-    },
-    {
-      "start": 5877.84,
-      "end": 5907.82,
-      "text": "Dziękuje za oglądanie."
-    },
-    {
-      "start": 5907.86,
-      "end": 5935.64,
-      "text": "Dziękuje za oglądanie."
-    },
-    {
-      "start": 6190.28,
-      "end": 6194.52,
-      "text": "KONIEC!"
-    },
-    {
-      "start": 6213.35,
+      "start": 6233.14,
       "end": 6236.21,
-      "text": "Uważam debaty za najlepsze, co przydarzyło się tak zwanemu ciężkiemu graniu w XXI wieku."
+      "text": "graniu w XXI wieku."
     },
     {
-      "start": 6236.67,
-      "end": 6241.15,
-      "text": "Nie powiedziałem metalowi, bo nie wiem nawet, czy to jeszcze metal."
+      "start": 6236.63,
+      "end": 6237.41,
+      "text": "Nie powiedziałem"
     },
     {
-      "start": 6241.31,
+      "start": 6237.41,
+      "end": 6238.61,
+      "text": "metalowi, bo nie"
+    },
+    {
+      "start": 6238.61,
+      "end": 6239.88,
+      "text": "wiem nawet, czy to"
+    },
+    {
+      "start": 6239.88,
+      "end": 6241.38,
+      "text": "jeszcze metal. Nie"
+    },
+    {
+      "start": 6241.38,
+      "end": 6242.74,
+      "text": "upieram się. Wszystko"
+    },
+    {
+      "start": 6242.74,
+      "end": 6244.28,
+      "text": "zależy od tego, jak"
+    },
+    {
+      "start": 6244.28,
+      "end": 6245.69,
+      "text": "bardzo szeroko macie"
+    },
+    {
+      "start": 6245.69,
       "end": 6247.55,
-      "text": "Nie upieram się. Wszystko zależy od tego, jak bardzo szeroko macie definicję tej muzyki."
+      "text": "definicję tej muzyki."
     },
     {
-      "start": 6248.45,
-      "end": 6258.65,
-      "text": "Jeśli na przykład uważacie, że takie Motley Crue to metal, to może wcale nie trzeba pakować The Body do tego samego worka na zwłoki."
+      "start": 6248.21,
+      "end": 6248.91,
+      "text": "Jeśli na przykład"
     },
     {
-      "start": 6259.35,
-      "end": 6266.85,
-      "text": "Chyba powinienem kiedyś całą audycję poświęcić The Body, bo to zespół nadzwyczaj płodny."
+      "start": 6248.91,
+      "end": 6250.43,
+      "text": "uważacie, że takie"
     },
     {
-      "start": 6267.41,
-      "end": 6277.41,
-      "text": "Szczególnie jeśli wziąć pod uwagę nie tylko rzeczy własne amerykańskiego duetu, ale też liczne płyty nagrywane we współpracy z innymi zespołami i solistami."
+      "start": 6250.43,
+      "end": 6251.52,
+      "text": "Motley Crue to"
     },
     {
-      "start": 6278.15,
-      "end": 6293.67,
-      "text": "Dużo tego, bardzo dużo. Bardzo szerokie spektrum artystycznych wrażeń, a jednak bez wahania wskaże No One Deserves Happiness z 2016 roku, jako moją ulubioną płytę The Body."
+      "start": 6251.52,
+      "end": 6253.14,
+      "text": "metal, to może wcale"
     },
     {
-      "start": 6293.67,
-      "end": 6295.71,
-      "text": "Muzyka"
+      "start": 6253.14,
+      "end": 6254.59,
+      "text": "nie trzeba pakować"
     },
     {
-      "start": 6561.07,
+      "start": 6254.59,
+      "end": 6255.86,
+      "text": "The Body do tego"
+    },
+    {
+      "start": 6255.86,
+      "end": 6257.21,
+      "text": "samego worka."
+    },
+    {
+      "start": 6257.87,
+      "end": 6259.19,
+      "text": "Na zwłoki. Chyba"
+    },
+    {
+      "start": 6259.19,
+      "end": 6260.84,
+      "text": "powinienem kiedyś"
+    },
+    {
+      "start": 6260.84,
+      "end": 6262.94,
+      "text": "całą audycję poświęcić"
+    },
+    {
+      "start": 6262.94,
+      "end": 6264.86,
+      "text": "The Body, bo to zespół"
+    },
+    {
+      "start": 6264.86,
+      "end": 6266.88,
+      "text": "nadzwyczaj płodny,"
+    },
+    {
+      "start": 6266.88,
+      "end": 6268.49,
+      "text": "szczególnie jeśli wziąć"
+    },
+    {
+      "start": 6268.49,
+      "end": 6269.73,
+      "text": "pod uwagę nie tylko"
+    },
+    {
+      "start": 6269.73,
+      "end": 6272.02,
+      "text": "rzeczy własne amerykańskiego"
+    },
+    {
+      "start": 6272.02,
+      "end": 6273.63,
+      "text": "duetu, ale też liczne"
+    },
+    {
+      "start": 6273.63,
+      "end": 6274.87,
+      "text": "płyty nagrywane we"
+    },
+    {
+      "start": 6274.87,
+      "end": 6276.14,
+      "text": "współpracy z innymi"
+    },
+    {
+      "start": 6276.14,
+      "end": 6277.97,
+      "text": "zespołami i solistami."
+    },
+    {
+      "start": 6277.97,
+      "end": 6279.41,
+      "text": "Dużo tego, bardzo"
+    },
+    {
+      "start": 6279.41,
+      "end": 6281.3,
+      "text": "dużo. Bardzo szerokie"
+    },
+    {
+      "start": 6281.3,
+      "end": 6283.19,
+      "text": "spektrum artystycznych"
+    },
+    {
+      "start": 6283.19,
+      "end": 6284.58,
+      "text": "wrażeń, a jednak"
+    },
+    {
+      "start": 6284.58,
+      "end": 6286.14,
+      "text": "bez wahania wskaże"
+    },
+    {
+      "start": 6286.14,
+      "end": 6287.51,
+      "text": "No One Deserves"
+    },
+    {
+      "start": 6287.51,
+      "end": 6289.84,
+      "text": "Happiness z 2016"
+    },
+    {
+      "start": 6289.84,
+      "end": 6291.97,
+      "text": "roku jako moją ulubioną"
+    },
+    {
+      "start": 6291.97,
+      "end": 6292.91,
+      "text": "płytę."
+    },
+    {
+      "start": 6561.21,
+      "end": 6563.43,
+      "text": "Za nami 19 wielkich"
+    },
+    {
+      "start": 6563.43,
+      "end": 6566.27,
+      "text": "płyt, 19 niesamowitych"
+    },
+    {
+      "start": 6566.27,
+      "end": 6568.9,
+      "text": "zespołów i projektów,"
+    },
+    {
+      "start": 6568.9,
+      "end": 6569.57,
+      "text": "a przed nami"
+    },
+    {
+      "start": 6569.57,
+      "end": 6570.67,
+      "text": "jeszcze tylko ten"
+    },
+    {
+      "start": 6570.67,
       "end": 6571.97,
-      "text": "Za nami dziewiętnaście wielkich płyt, dziewiętnaście niesamowitych zespołów i projektów, a przed nami jeszcze tylko ten jeden, ostatni."
+      "text": "jeden, ostatni."
     },
     {
       "start": 6572.81,
-      "end": 6580.31,
-      "text": "Na pierwszym miejscu dzisiaj jeden z moich zespołów życia, nie ma ich tak wiele, Neurosis."
+      "end": 6573.82,
+      "text": "Na pierwszym miejscu"
+    },
+    {
+      "start": 6573.82,
+      "end": 6575.65,
+      "text": "dzisiaj jeden z moich"
+    },
+    {
+      "start": 6575.65,
+      "end": 6577.5,
+      "text": "zespołów życia, nie"
+    },
+    {
+      "start": 6577.5,
+      "end": 6579.04,
+      "text": "ma ich tak wiele,"
+    },
+    {
+      "start": 6579.04,
+      "end": 6580.29,
+      "text": "Neurosis."
     },
     {
       "start": 6580.85,
-      "end": 6593.67,
-      "text": "Nie mogę się pogodzić z tym, że Scott Kelly tak bardzo zawiódł rodzinę siebie samego, zespół, fanów, że definitywnie, jak się dzisiaj zdaje, zakończył to wszystko."
+      "end": 6582.41,
+      "text": "Nie mogę się pogodzić"
     },
     {
-      "start": 6593.67,
-      "end": 6606.11,
-      "text": "Na szczęście wspaniała muzyka pozostała. Mój ulubiony album, wydany w XXI wieku, to A Son That Never Sets, Neurosis."
+      "start": 6582.41,
+      "end": 6583.52,
+      "text": "z tym, że Scott"
+    },
+    {
+      "start": 6583.52,
+      "end": 6584.82,
+      "text": "Kelly tak bardzo"
+    },
+    {
+      "start": 6584.82,
+      "end": 6585.95,
+      "text": "zawiódł rodzinę"
+    },
+    {
+      "start": 6585.95,
+      "end": 6587.85,
+      "text": "siebie samego, zespół,"
+    },
+    {
+      "start": 6587.85,
+      "end": 6590,
+      "text": "fanów, że definitywnie,"
+    },
+    {
+      "start": 6590,
+      "end": 6591.75,
+      "text": "jak się dzisiaj zdaje,"
+    },
+    {
+      "start": 6591.75,
+      "end": 6592.65,
+      "text": "zakończył to"
+    },
+    {
+      "start": 6592.65,
+      "end": 6593.67,
+      "text": "wszystko."
+    },
+    {
+      "start": 6594.59,
+      "end": 6595.87,
+      "text": "Na szczęście wspaniała"
+    },
+    {
+      "start": 6595.87,
+      "end": 6597.87,
+      "text": "muzyka pozostała."
+    },
+    {
+      "start": 6598.55,
+      "end": 6600.05,
+      "text": "Mój ulubiony album,"
+    },
+    {
+      "start": 6600.05,
+      "end": 6602.08,
+      "text": "wydany w XXI wieku,"
+    },
+    {
+      "start": 6602.08,
+      "end": 6603.9,
+      "text": "to A Son That Never"
+    },
+    {
+      "start": 6603.9,
+      "end": 6606.09,
+      "text": "Sets, Neurosis."
     },
     {
       "start": 6607.35,
-      "end": 6610.01,
-      "text": "Słuchaliście ciężko na sercu. Dobranoc."
+      "end": 6607.83,
+      "text": "Słuchaliście ciężko"
     },
     {
-      "start": 6610.85,
-      "end": 6612.01,
-      "text": "Dziękuje za oglądanie!"
+      "start": 6607.83,
+      "end": 6608.87,
+      "text": "na sercu."
+    },
+    {
+      "start": 6608.87,
+      "end": 6610.01,
+      "text": "Dobranoc."
     }
   ],
   "stats": {
-    "windowCount": 25,
-    "transcribedAudioSec": 1616.95,
-    "segmentCount": 154,
-    "characterCount": 14888
-  },
-  "sourceId": "2026-01-07-najlepsze-plyty-xxi-wieku"
+    "windowCount": 33,
+    "transcribedAudioSec": 1375.56,
+    "segmentCount": 786,
+    "characterCount": 13973
+  }
 }
