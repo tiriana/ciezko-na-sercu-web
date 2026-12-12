@@ -4,887 +4,4767 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109286000,
-  "fileMtimeMs": 1789150767474.279,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0,
-      "end": 13.63
+      "start": 0.35,
+      "end": 4.89
     },
     {
       "index": 1,
-      "start": 213.8,
-      "end": 452.35
+      "start": 8.83,
+      "end": 11.05
     },
     {
       "index": 2,
-      "start": 652.23,
-      "end": 783.55
+      "start": 214.94,
+      "end": 450.56
     },
     {
       "index": 3,
-      "start": 1057.09,
-      "end": 1111.58
+      "start": 653.31,
+      "end": 777.11
     },
     {
       "index": 4,
-      "start": 1279.04,
-      "end": 1349.24
+      "start": 1059.1,
+      "end": 1101.6
     },
     {
       "index": 5,
-      "start": 1607.49,
-      "end": 1642.24
+      "start": 1280.16,
+      "end": 1347.34
     },
     {
       "index": 6,
-      "start": 1992.39,
-      "end": 2051.87
+      "start": 1608.41,
+      "end": 1640.59
     },
     {
       "index": 7,
-      "start": 2291.14,
-      "end": 2431.61
+      "start": 1993.37,
+      "end": 2050.21
     },
     {
       "index": 8,
-      "start": 2687.49,
-      "end": 2746.78
+      "start": 2291.96,
+      "end": 2430.44
     },
     {
       "index": 9,
-      "start": 2775.2,
-      "end": 2787.04
+      "start": 2689.08,
+      "end": 2745.12
     },
     {
       "index": 10,
-      "start": 3056.36,
-      "end": 3125.21
+      "start": 3057.31,
+      "end": 3123.07
     },
     {
       "index": 11,
-      "start": 3324.07,
-      "end": 3369.02
+      "start": 3325.5,
+      "end": 3363.78
     },
     {
       "index": 12,
-      "start": 3472.42,
-      "end": 3545.66
+      "start": 3473.34,
+      "end": 3544
     },
     {
       "index": 13,
-      "start": 3790.56,
-      "end": 3845.92
+      "start": 3791.58,
+      "end": 3842.76
     },
     {
       "index": 14,
-      "start": 3994.88,
-      "end": 4069.66
+      "start": 3996,
+      "end": 4067.62
     },
     {
       "index": 15,
-      "start": 4191.97,
-      "end": 4247.87
+      "start": 4193.34,
+      "end": 4245.66
     },
     {
       "index": 16,
-      "start": 4575.94,
-      "end": 4633.72
+      "start": 4576.86,
+      "end": 4630.16
     },
     {
       "index": 17,
-      "start": 4683.14,
-      "end": 4718.24
+      "start": 4684.22,
+      "end": 4715.58
     },
     {
       "index": 18,
-      "start": 5003.56,
-      "end": 5034.88
+      "start": 5004.89,
+      "end": 5032.49
     },
     {
       "index": 19,
-      "start": 5415.59,
-      "end": 5533.82
+      "start": 5416.51,
+      "end": 5528.07
     },
     {
       "index": 20,
-      "start": 5676.07,
-      "end": 5726.97
+      "start": 5676.96,
+      "end": 5724.32
     },
     {
       "index": 21,
-      "start": 5864.42,
-      "end": 5896.48
+      "start": 5865.37,
+      "end": 5894.51
     },
     {
       "index": 22,
-      "start": 6170.24,
-      "end": 6236.32
+      "start": 6171.36,
+      "end": 6233.74
     },
     {
       "index": 23,
-      "start": 6276.55,
-      "end": 6282.46
-    },
-    {
-      "index": 24,
-      "start": 6302.28,
-      "end": 6323.29
-    },
-    {
-      "index": 25,
-      "start": 6480.77,
-      "end": 6528.86
+      "start": 6482.94,
+      "end": 6524.1
     }
   ],
   "segments": [
     {
-      "start": 0,
-      "end": 4.88,
-      "text": "Trójka. Program Trzeci Polskiego Radia."
+      "start": 0.35,
+      "end": 3.07,
+      "text": "Trójka. Program Trzeci"
     },
     {
-      "start": 8.66,
-      "end": 11.06,
+      "start": 3.07,
+      "end": 4.89,
+      "text": "Polskiego Radia."
+    },
+    {
+      "start": 8.83,
+      "end": 11.05,
       "text": "Ciężko na sercu."
     },
     {
-      "start": 213.8,
-      "end": 241.16,
-      "text": "Dobry wieczór Państwu. Mówi do Was Jarek Szubrycht, prowadzący audycję Ciężko na sercu. Jej wydawcą jest Mariusz Owczarek. Słuchacie trójki programu Trzeciego Polskiego Radia i robicie to na własną odpowiedzialność, bo przed Wami dwie godziny z ciężarami oraz treściami, które wielu uznałoby za paskudztwa, a szkoda, bo lepiej wypluwać z siebie paskudztwa za pomocą sztuki,"
+      "start": 214.94,
+      "end": 216.2,
+      "text": "Dobry wieczór Państwu,"
     },
     {
-      "start": 241.16,
+      "start": 216.2,
+      "end": 217.04,
+      "text": "mówi do Was Jarek"
+    },
+    {
+      "start": 217.04,
+      "end": 218.52,
+      "text": "Szubrycht, prowadzący"
+    },
+    {
+      "start": 218.52,
+      "end": 219.64,
+      "text": "audycję Ciężko na"
+    },
+    {
+      "start": 219.64,
+      "end": 220.3,
+      "text": "sercu."
+    },
+    {
+      "start": 221.1,
+      "end": 221.36,
+      "text": "Jej wydawcą jest"
+    },
+    {
+      "start": 221.36,
+      "end": 222.64,
+      "text": "Mariusz Owczarek,"
+    },
+    {
+      "start": 222.64,
+      "end": 223.77,
+      "text": "słuchacie trójki"
+    },
+    {
+      "start": 223.77,
+      "end": 225.07,
+      "text": "programu Trzeciego"
+    },
+    {
+      "start": 225.07,
+      "end": 226.34,
+      "text": "Polskiego Radia"
+    },
+    {
+      "start": 226.34,
+      "end": 227.3,
+      "text": "i robicie to na"
+    },
+    {
+      "start": 227.3,
+      "end": 229.21,
+      "text": "własną odpowiedzialność,"
+    },
+    {
+      "start": 229.21,
+      "end": 230.42,
+      "text": "bo przed Wami dwie"
+    },
+    {
+      "start": 230.42,
+      "end": 231.83,
+      "text": "godziny z ciężarami"
+    },
+    {
+      "start": 231.83,
+      "end": 232.92,
+      "text": "oraz treściami,"
+    },
+    {
+      "start": 233.62,
+      "end": 234.54,
+      "text": "które wielu uznałoby"
+    },
+    {
+      "start": 234.54,
+      "end": 236.61,
+      "text": "za paskudstwa, a szkoda,"
+    },
+    {
+      "start": 236.61,
+      "end": 238.05,
+      "text": "bo lepiej wypluwać"
+    },
+    {
+      "start": 238.05,
+      "end": 239.62,
+      "text": "z siebie paskudstwa"
+    },
+    {
+      "start": 239.62,
+      "end": 240.91,
+      "text": "za pomocą sztuki,"
+    },
+    {
+      "start": 240.91,
+      "end": 242.39,
+      "text": "niż upychać w szafie,"
+    },
+    {
+      "start": 242.39,
+      "end": 243.64,
+      "text": "z której wypadną w"
+    },
+    {
+      "start": 243.64,
+      "end": 245.4,
+      "text": "najmniej spodziewanym"
+    },
+    {
+      "start": 245.4,
+      "end": 247.47,
+      "text": "i na pewno nieodpowiednim"
+    },
+    {
+      "start": 247.47,
+      "end": 248.58,
+      "text": "momencie."
+    },
+    {
+      "start": 249.36,
+      "end": 249.91,
+      "text": "Zacząłem dzisiaj od"
+    },
+    {
+      "start": 249.91,
+      "end": 251.55,
+      "text": "Child in Time, żelaznej"
+    },
+    {
+      "start": 251.55,
+      "end": 253.06,
+      "text": "klasyki hard rocka,"
+    },
+    {
+      "start": 253.06,
+      "end": 254.78,
+      "text": "ale w nowej wersji"
+    },
+    {
+      "start": 254.78,
+      "end": 256.13,
+      "text": "takie Child in Time"
+    },
+    {
+      "start": 256.13,
+      "end": 257.55,
+      "text": "usłyszeli widzowie"
+    },
+    {
+      "start": 257.55,
+      "end": 259.17,
+      "text": "najświeższe i podobno"
+    },
+    {
+      "start": 259.17,
+      "end": 260.81,
+      "text": "już ostatniej serii"
+    },
+    {
+      "start": 260.81,
       "end": 261.56,
-      "text": "niż upychać w szafie, z której wypadną w najmniej spodziewanym i na pewno nieodpowiednim momencie. Zacząłem dzisiaj od Child in Time, żelaznej klasyki hard rocka, ale w nowej wersji takie Child in Time usłyszeli widzowie najświeższe i podobno już ostatniej serii Stranger Things."
+      "text": "Stranger Things."
     },
     {
-      "start": 261.56,
-      "end": 272.24,
-      "text": "Ja jeszcze nie obejrzałem nawet pół odcinka, czekam na całość, żeby sobie zafundować zanurzenie w tym świecie na cały wieczór albo dwa."
+      "start": 262.34,
+      "end": 263.23,
+      "text": "Ja jeszcze nie obejrzałem"
     },
     {
-      "start": 272.98,
+      "start": 263.23,
+      "end": 264.54,
+      "text": "nawet pół odcinka,"
+    },
+    {
+      "start": 264.54,
+      "end": 265.88,
+      "text": "czekam na całość,"
+    },
+    {
+      "start": 265.88,
+      "end": 267.98,
+      "text": "żeby sobie zafundować"
+    },
+    {
+      "start": 267.98,
+      "end": 269.31,
+      "text": "zanurzenie w tym"
+    },
+    {
+      "start": 269.31,
+      "end": 271.4,
+      "text": "świecie na cały wieczór"
+    },
+    {
+      "start": 271.4,
+      "end": 272.26,
+      "text": "albo dwa."
+    },
+    {
+      "start": 273.22,
+      "end": 273.84,
+      "text": "Czy dzięki obecności"
+    },
+    {
+      "start": 273.84,
+      "end": 275.23,
+      "text": "w superpopularnym"
+    },
+    {
+      "start": 275.23,
+      "end": 276.78,
+      "text": "serialu Deep Purple"
+    },
+    {
+      "start": 276.78,
+      "end": 278.71,
+      "text": "mogą liczyć na efekt"
+    },
+    {
+      "start": 278.71,
+      "end": 279.36,
+      "text": "Kate Bush"
+    },
+    {
+      "start": 279.36,
+      "end": 280.75,
+      "text": "na odkrycie przez"
+    },
+    {
+      "start": 280.75,
+      "end": 282.22,
+      "text": "pokolenie już nawet"
+    },
+    {
+      "start": 282.22,
+      "end": 284.06,
+      "text": "nie dzieci, a wnuków"
+    },
+    {
+      "start": 284.06,
       "end": 286.36,
-      "text": "Czy dzięki obecności w superpopularnym serialu Deep Purple mogą liczyć na efekt Kate Bush na odkrycie przez pokolenie już nawet nie dzieci, a wnuków ich oryginalnej fanbazy?"
+      "text": "ich oryginalnej fanbazy?"
     },
     {
-      "start": 286.5,
-      "end": 293.68,
-      "text": "Tego nie wiem, być może. Przekonamy się zapewne w październiku przyszłego roku na koncercie Parpley."
+      "start": 286.54,
+      "end": 287.9,
+      "text": "Tego nie wiem, być"
     },
     {
-      "start": 294.84,
-      "end": 306.16,
-      "text": "Zobaczymy, czy będzie więcej młodzieży niż ostatnio, ale muszę przyznać, że ta nowa wersja utworu jest bardzo udana i świetnie do Stranger Things pasuje."
+      "start": 287.9,
+      "end": 288.64,
+      "text": "może."
     },
     {
-      "start": 306.16,
+      "start": 289.72,
+      "end": 290.98,
+      "text": "Przekonamy się zapewne"
+    },
+    {
+      "start": 290.98,
+      "end": 291.72,
+      "text": "w październiku"
+    },
+    {
+      "start": 291.72,
+      "end": 292.66,
+      "text": "przyszłego roku na"
+    },
+    {
+      "start": 292.66,
+      "end": 293.7,
+      "text": "koncercie Parpley."
+    },
+    {
+      "start": 294.86,
+      "end": 295.1,
+      "text": "Zobaczymy, czy"
+    },
+    {
+      "start": 295.1,
+      "end": 297.22,
+      "text": "będzie więcej młodzieży"
+    },
+    {
+      "start": 297.22,
+      "end": 298.76,
+      "text": "niż ostatnio, ale"
+    },
+    {
+      "start": 298.76,
+      "end": 299.75,
+      "text": "muszę przyznać, że"
+    },
+    {
+      "start": 299.75,
+      "end": 301,
+      "text": "ta nowa wersja utworu"
+    },
+    {
+      "start": 301,
+      "end": 302.65,
+      "text": "jest bardzo udana i"
+    },
+    {
+      "start": 302.65,
+      "end": 304.51,
+      "text": "świetnie do Stranger"
+    },
+    {
+      "start": 304.51,
+      "end": 306.14,
+      "text": "Things pasuje."
+    },
+    {
+      "start": 306.14,
+      "end": 307.66,
+      "text": "Ten odświeżony"
+    },
+    {
+      "start": 307.66,
+      "end": 310.03,
+      "text": "Child in Time podszepnął"
+    },
+    {
+      "start": 310.03,
+      "end": 312.19,
+      "text": "mi temat dzisiejszej"
+    },
+    {
+      "start": 312.19,
       "end": 312.98,
-      "text": "Ten odświeżony Child in Time podszepnął mi temat dzisiejszej audycji."
+      "text": "audycji."
     },
     {
-      "start": 313.12,
+      "start": 313.14,
+      "end": 315,
+      "text": "Postanowiłem zaproponować"
+    },
+    {
+      "start": 315,
+      "end": 316.86,
+      "text": "Państwu przegląd utworów"
+    },
+    {
+      "start": 316.86,
+      "end": 318.49,
+      "text": "metalowych, czy ogólnie"
+    },
+    {
+      "start": 318.49,
+      "end": 319.1,
+      "text": "ciężarów,"
+    },
+    {
+      "start": 319.64,
+      "end": 321.09,
+      "text": "które pojawiały się"
+    },
+    {
+      "start": 321.09,
       "end": 323.86,
-      "text": "Postanowiłem zaproponować Państwu przegląd utworów metalowych, czy ogólnie ciężarów, które pojawiały się na małym i dużym ekranie."
+      "text": "na małym i dużym ekranie."
     },
     {
-      "start": 323.86,
+      "start": 324.34,
+      "end": 325.08,
+      "text": "Nie będzie jednak"
+    },
+    {
+      "start": 325.08,
+      "end": 326.44,
+      "text": "dziś muzyki z filmów"
+    },
+    {
+      "start": 326.44,
+      "end": 328.3,
+      "text": "i seriali poświęconych,"
+    },
+    {
+      "start": 328.3,
+      "end": 330.08,
+      "text": "czy to z pełną powagą,"
+    },
+    {
+      "start": 330.08,
+      "end": 331.34,
+      "text": "czy żartem muzyce"
+    },
+    {
+      "start": 331.34,
+      "end": 332.4,
+      "text": "metalowej, ani"
+    },
+    {
+      "start": 332.4,
+      "end": 334.16,
+      "text": "takich, których ścieżkę"
+    },
+    {
+      "start": 334.16,
+      "end": 334.94,
+      "text": "dźwiękową"
+    },
+    {
+      "start": 334.94,
+      "end": 335.92,
+      "text": "wymyślono jako"
+    },
+    {
+      "start": 335.92,
+      "end": 338.18,
+      "text": "metalową i zaproszono"
+    },
+    {
+      "start": 338.18,
       "end": 339.58,
-      "text": "Nie będzie jednak dziś muzyki z filmów i seriali poświęconych, czy to z pełną powagą, czy żartem muzyce metalowej, ani takich, których ścieżkę dźwiękową wymyślono jako metalową i zaproszono zespoły do współpracy."
+      "text": "zespoły do współpracy."
     },
     {
-      "start": 339.58,
+      "start": 339.68,
+      "end": 341.37,
+      "text": "Nie będzie więc niczego"
+    },
+    {
+      "start": 341.37,
+      "end": 343.16,
+      "text": "z kultowego Judgment"
+    },
+    {
+      "start": 343.16,
+      "end": 345.71,
+      "text": "Night z Kruka czy Drakuli"
+    },
+    {
+      "start": 345.71,
       "end": 346.34,
-      "text": "Nie będzie więc niczego z kultowego Judgment Night z Kruka, czy Draculi 2000."
+      "text": "2000."
     },
     {
       "start": 347.16,
+      "end": 347.26,
+      "text": "Nie będzie też"
+    },
+    {
+      "start": 347.26,
+      "end": 348.71,
+      "text": "Metalliki ze Stranger"
+    },
+    {
+      "start": 348.71,
+      "end": 350.68,
+      "text": "Things, choć to kluczowa,"
+    },
+    {
+      "start": 350.68,
       "end": 351.96,
-      "text": "Nie będzie też metaliki ze Stranger Things, choć to kluczowa, wspaniała scena."
+      "text": "wspaniała scena."
     },
     {
-      "start": 352.62,
+      "start": 352.6,
+      "end": 353.08,
+      "text": "Nie będzie nawet"
+    },
+    {
+      "start": 353.08,
+      "end": 354.84,
+      "text": "Metalliki z Zombieland,"
+    },
+    {
+      "start": 354.84,
+      "end": 356.08,
+      "text": "choć to wspaniałe"
+    },
+    {
+      "start": 356.08,
+      "end": 358.05,
+      "text": "otwarcie tego zabawnego"
+    },
+    {
+      "start": 358.05,
       "end": 358.98,
-      "text": "Nie będzie nawet metaliki z Zombieland, choć to wspaniałe otwarcie tego zabawnego filmu."
+      "text": "filmu."
     },
     {
-      "start": 360.14,
-      "end": 366.6,
-      "text": "Pojawią się inne utwory, znane i lubiane, ale też rzeczy z głębin ekstremalnego podziemia,"
+      "start": 359.98,
+      "end": 361.69,
+      "text": "Pojawią się inne utwory,"
     },
     {
-      "start": 366.72,
-      "end": 374.16,
-      "text": "a zatem takie, których obecność w telewizji głównego nurtu, czy w kinie była zaskoczeniem."
+      "start": 361.69,
+      "end": 362.95,
+      "text": "znane i lubiane,"
     },
     {
-      "start": 375.28,
-      "end": 383.94,
-      "text": "Zacznijmy nawet nie od zaskoczenia, co od wstrząsu, który zafundowała mi, i wiem, że nie byłem w tym sam,"
+      "start": 362.95,
+      "end": 364.59,
+      "text": "ale też rzeczy z głębin"
     },
     {
-      "start": 384.54,
-      "end": 391.7,
-      "text": "kultowa już dziś ekranizacja kultowej książki Jana Brzechwy, czyli Akademii Pana Kleksa."
+      "start": 364.59,
+      "end": 366.58,
+      "text": "ekstremalnego podziemia,"
+    },
+    {
+      "start": 366.58,
+      "end": 367.81,
+      "text": "a zatem takie,"
+    },
+    {
+      "start": 367.81,
+      "end": 369.33,
+      "text": "których obecność w"
+    },
+    {
+      "start": 369.33,
+      "end": 370.94,
+      "text": "telewizji głównego"
+    },
+    {
+      "start": 370.94,
+      "end": 372.25,
+      "text": "nurtu czy w kinie"
+    },
+    {
+      "start": 372.25,
+      "end": 374.18,
+      "text": "była zaskoczeniem."
+    },
+    {
+      "start": 375.1,
+      "end": 376.14,
+      "text": "Zacznijmy nawet nie"
+    },
+    {
+      "start": 376.14,
+      "end": 378.11,
+      "text": "od zaskoczenia, co"
+    },
+    {
+      "start": 378.11,
+      "end": 380.06,
+      "text": "od wstrząsu, który"
+    },
+    {
+      "start": 380.06,
+      "end": 381.72,
+      "text": "zafundowała mi"
+    },
+    {
+      "start": 381.72,
+      "end": 383.25,
+      "text": "i wiem, że nie byłem"
+    },
+    {
+      "start": 383.25,
+      "end": 384.69,
+      "text": "w tym sam, kultowa"
+    },
+    {
+      "start": 384.69,
+      "end": 386.33,
+      "text": "już dziś ekranizacja"
+    },
+    {
+      "start": 386.33,
+      "end": 387.75,
+      "text": "kultowej książki"
+    },
+    {
+      "start": 387.75,
+      "end": 389.08,
+      "text": "Jana Brzechwy,"
+    },
+    {
+      "start": 389.18,
+      "end": 390.81,
+      "text": "czyli Akademii Pana"
+    },
+    {
+      "start": 390.81,
+      "end": 391.72,
+      "text": "Kleksa."
     },
     {
       "start": 392.16,
+      "end": 392.59,
+      "text": "Miałem dziewięć"
+    },
+    {
+      "start": 392.59,
+      "end": 393.46,
+      "text": "albo dziesięć lat,"
+    },
+    {
+      "start": 393.46,
+      "end": 394.6,
+      "text": "kiedy poszedłem do"
+    },
+    {
+      "start": 394.6,
+      "end": 396.3,
+      "text": "Dukielskiego Kina"
+    },
+    {
+      "start": 396.3,
       "end": 397.22,
-      "text": "Miałem dziewięć albo dziesięć lat, kiedy poszedłem do Dukielskiego Kina Promień."
+      "text": "Promień."
     },
     {
-      "start": 397.3,
+      "start": 397.32,
+      "end": 398.67,
+      "text": "Już nie istnieje, a"
+    },
+    {
+      "start": 398.67,
       "end": 399.5,
-      "text": "Już nie istnieje, a szkoda."
+      "text": "szkoda."
     },
     {
-      "start": 400.12,
+      "start": 400.1,
+      "end": 401.74,
+      "text": "Na to dzieło fajnie"
+    },
+    {
+      "start": 401.74,
+      "end": 404.58,
+      "text": "było, miło, wesoło,"
+    },
+    {
+      "start": 404.58,
+      "end": 405.87,
+      "text": "aż do momentu, w"
+    },
+    {
+      "start": 405.87,
+      "end": 407.43,
+      "text": "którym na Królestwo"
+    },
+    {
+      "start": 407.43,
       "end": 408.22,
-      "text": "Na to dzieło fajnie było, miło, wesoło, aż do momentu, w którym na Królestwo Bajdocji"
+      "text": "Bajdocji"
     },
     {
       "start": 408.22,
+      "end": 411.01,
+      "text": "ruszyła armia krwiożerczych"
+    },
+    {
+      "start": 411.01,
       "end": 412.08,
-      "text": "ruszyła armia krwiożerczych wilków."
+      "text": "wilków."
     },
     {
-      "start": 412.86,
-      "end": 418.08,
-      "text": "Bardzo się bałem, ale zarazem oglądałem i słuchałem zafascynowany."
+      "start": 412.88,
+      "end": 414.04,
+      "text": "Bardzo się bałem,"
     },
     {
-      "start": 418.16,
+      "start": 414.04,
+      "end": 415.42,
+      "text": "ale zarazem oglądałem"
+    },
+    {
+      "start": 415.42,
+      "end": 417.42,
+      "text": "i słuchałem zafascynowany."
+    },
+    {
+      "start": 417.42,
+      "end": 419.64,
+      "text": "Odcisnęło się to na"
+    },
+    {
+      "start": 419.64,
+      "end": 422.13,
+      "text": "mojej młodej duszyczce,"
+    },
+    {
+      "start": 422.13,
+      "end": 424.35,
+      "text": "trwałym piętnem, bo"
+    },
+    {
+      "start": 424.35,
+      "end": 425.32,
+      "text": "z taką muzyką chyba"
+    },
+    {
+      "start": 425.32,
+      "end": 426.15,
+      "text": "wcześniej nie miałem"
+    },
+    {
+      "start": 426.15,
       "end": 426.78,
-      "text": "Odcisnęło się to na mojej młodej duszyczce, trwałym piętnem, bo z taką muzyką chyba wcześniej nie miałem kontaktu."
+      "text": "kontaktu."
     },
     {
       "start": 427.74,
+      "end": 428.89,
+      "text": "No a później, niewiele"
+    },
+    {
+      "start": 428.89,
+      "end": 431.07,
+      "text": "chyba później, zacząłem"
+    },
+    {
+      "start": 431.07,
       "end": 433.64,
-      "text": "No a później, niewiele chyba później, zacząłem jej aktywnie poszukiwać."
+      "text": "jej aktywnie poszukiwać."
     },
     {
-      "start": 434.48,
+      "start": 434.44,
+      "end": 435.71,
+      "text": "Było to mroczniejsze"
+    },
+    {
+      "start": 435.71,
+      "end": 436.98,
+      "text": "i bardziej drapieżne"
+    },
+    {
+      "start": 436.98,
+      "end": 438.17,
+      "text": "od piosenek znanych"
+    },
+    {
+      "start": 438.17,
+      "end": 439.58,
+      "text": "mi wtedy z radia,"
+    },
+    {
+      "start": 439.58,
+      "end": 441.21,
+      "text": "telewizji oraz płyt"
+    },
+    {
+      "start": 441.21,
       "end": 441.68,
-      "text": "Było to mroczniejsze i bardziej drapieżne od piosenek znanych mi wtedy z Radia Telewizji oraz płyt Mamy."
+      "text": "Mamy."
     },
     {
-      "start": 442.12,
+      "start": 442.14,
       "end": 443.22,
       "text": "Pozdrawiam serdecznie."
     },
     {
-      "start": 443.94,
-      "end": 449.94,
-      "text": "Tak jest, wilki wypędziły mnie bezpowrotnie z Królestwa Bajdocji."
+      "start": 443.96,
+      "end": 444.82,
+      "text": "Tak jest."
     },
     {
-      "start": 652.23,
-      "end": 669.09,
-      "text": "To co przed chwilą usłyszeliśmy to wersja zarejestrowana przez zespół dwie dekady później, a więc w czasach kiedy już wilków się nie bałem, no ale co gorsze nie wierzyłem już w istnienie bajkowych królestw."
+      "start": 445.22,
+      "end": 446.22,
+      "text": "Wilki wypędziły"
     },
     {
-      "start": 669.37,
-      "end": 686.33,
-      "text": "Metalu w horrorach jest niemało, szczególnie we współczesnych i niekoniecznie wysokobudżetowych, więc takich oczywistości Wam oszczędzę. Nie od dziś przecież wiadomo, że te dwa światy obserwują się nawzajem i inspirują."
+      "start": 446.22,
+      "end": 447.92,
+      "text": "mnie bezpowrotnie z"
     },
     {
-      "start": 686.33,
-      "end": 697.45,
-      "text": "Oczywiście najpierw heavy metal czerpał garściami ze starszego znacznie filmowego horroru, ale później te przepływy zaczęły być obustronne."
+      "start": 447.92,
+      "end": 449.96,
+      "text": "Królestwa Bajdocji."
     },
     {
-      "start": 698.09,
-      "end": 710.15,
-      "text": "Zaprezentuję Wam jednak piosenkę z czasów, kiedy metalowy numer na ścieżce dźwiękowej filmu był ciekawostką, a może nawet aktem odwagi przełamywania schematów."
-    },
-    {
-      "start": 710.15,
-      "end": 717.31,
-      "text": "Mam tu na myśli konkretnie koszmar z ulicy Wiązdów, część trzecią wojownicy snów."
-    },
-    {
-      "start": 718.01,
-      "end": 735.21,
-      "text": "Kiedy to oglądałem na kasecie VHS, bo to był jeden z hitów magnetowidowej rewolucji, miałem już kilka lat więcej niż przy Akademii Pana Kleksa, ale znowu bałem się jak diabli i uwielbiałem się bać."
-    },
-    {
-      "start": 735.21,
-      "end": 746.77,
-      "text": "Bardzo podobała mi się też piosenka grupy Dokken, zespołu, który otarł się o wielkość, ale jakoś nie umiał wykorzystać swojego potencjału."
-    },
-    {
-      "start": 747.21,
-      "end": 765.71,
-      "text": "Cały pomysł na koszmar z ulicy Wiązdów, na tę filmową serię polegał na tym, że Freddy Krueger, nożopalczasty przyjemniaczek w kapeludku, śni się ludziom, ale kiedy morduje, umierają na jawie."
-    },
-    {
-      "start": 766.21,
-      "end": 777.13,
-      "text": "Wojownicy snu zatem z tytułu tej części filmu i zarazem z tytułu piosenki to ci, którzy chcąc nie chcąc dzielnie stawiają mu czoła."
-    },
-    {
-      "start": 1057.09,
-      "end": 1072.23,
-      "text": "Szoker, u nas funkcjonujący pod tytułem Zbrodnia ze snu, tak jakby tłumacz nawiązywał do właśnie wcześniejszych jego dzieł, jest filmem Wes Cravena, tego samego, który stworzył Freddy'ego Krugera."
-    },
-    {
-      "start": 1072.47,
-      "end": 1083.59,
-      "text": "Tu dla odmiany mamy seryjnego mordercę, na którym wykonano wyrok śmierci, ale on się tym specjalnie nie przejął i dalej zabija."
-    },
-    {
-      "start": 1083.59,
-      "end": 1100.59,
-      "text": "A na ścieżce dźwiękowej mamy m.in. Megadev z utworem No More Mr. Nice Guy z repertuaru Alice Coopera, wybór utworu słuszny, zespół w znakomitej formie, wszystko tu zadziałało."
-    },
-    {
-      "start": 1279.04,
-      "end": 1308.48,
-      "text": "Czy można nagrać cover własnego utworu? Lemie mu się udało, ale Lemie do wszystkiego był zdolny. Teoretycznie utwór Hellraiser, wspólne dzieło Lemiego właśnie, a także Oziego, Osborna i Zaka Wilda, przeznaczony był na płytę Oziego z 1991 roku No More Tears i znalazł się na niej jak najbardziej."
-    },
-    {
-      "start": 1308.48,
-      "end": 1326.48,
-      "text": "Ale już rok później Motorhead nagrali własną, bardziej rzwawą i bardziej szorstką, no bo to Lemie harczy wersję piosenki i ta trafiła na ścieżkę dźwiękową trzeciej odsłony serii Clive'a Barkera Hellraiser."
-    },
-    {
-      "start": 1326.92,
-      "end": 1347.66,
-      "text": "Żeby było jeszcze milej, do piosenki powstał teledysk nakręcony przez samego Barkera, w którym Lemie i Pinhead, główny szwarc charakter z tego horroru, ten dżentelmen łysy, blady, z gwoździami ponabijanymi w czaszkę, grają w pokera."
-    },
-    {
-      "start": 1347.66,
-      "end": 1349.24,
+      "start": 449.96,
+      "end": 450.56,
       "text": "Muzyka"
     },
     {
-      "start": 1607.49,
+      "start": 653.31,
+      "end": 654.4,
+      "text": "To, co przed chwilą"
+    },
+    {
+      "start": 654.4,
+      "end": 655.9,
+      "text": "usłyszeliśmy, to wersja"
+    },
+    {
+      "start": 655.9,
+      "end": 656.97,
+      "text": "zarejestrowana"
+    },
+    {
+      "start": 656.97,
+      "end": 658.38,
+      "text": "przez zespół dwie"
+    },
+    {
+      "start": 658.38,
+      "end": 659.74,
+      "text": "dekady później, a"
+    },
+    {
+      "start": 659.74,
+      "end": 660.96,
+      "text": "więc w czasach,"
+    },
+    {
+      "start": 660.96,
+      "end": 662.18,
+      "text": "kiedy już wilków"
+    },
+    {
+      "start": 662.18,
+      "end": 663.5,
+      "text": "się nie bałem, no"
+    },
+    {
+      "start": 663.5,
+      "end": 665.06,
+      "text": "ale co gorsze, nie"
+    },
+    {
+      "start": 665.06,
+      "end": 667.1,
+      "text": "wierzyłem już w istnienie"
+    },
+    {
+      "start": 667.1,
+      "end": 669.07,
+      "text": "bajkowych królestw."
+    },
+    {
+      "start": 669.47,
+      "end": 670.45,
+      "text": "Metalu w horrorach"
+    },
+    {
+      "start": 670.45,
+      "end": 671.62,
+      "text": "jest niemało,"
+    },
+    {
+      "start": 671.62,
+      "end": 672.7,
+      "text": "szczególnie we"
+    },
+    {
+      "start": 672.7,
+      "end": 675.02,
+      "text": "współczesnych i niekoniecznie"
+    },
+    {
+      "start": 675.02,
+      "end": 676.81,
+      "text": "wysokobudżetowych,"
+    },
+    {
+      "start": 676.81,
+      "end": 678.54,
+      "text": "więc takich oczywistości"
+    },
+    {
+      "start": 678.54,
+      "end": 680.05,
+      "text": "wam oszczędzę."
+    },
+    {
+      "start": 680.69,
+      "end": 681.99,
+      "text": "Nie od dziś przecież"
+    },
+    {
+      "start": 681.99,
+      "end": 683.21,
+      "text": "wiadomo, że te dwa"
+    },
+    {
+      "start": 683.21,
+      "end": 684.36,
+      "text": "światy obserwują"
+    },
+    {
+      "start": 684.36,
+      "end": 685.33,
+      "text": "się nawzajem i"
+    },
+    {
+      "start": 685.33,
+      "end": 686.33,
+      "text": "inspirują."
+    },
+    {
+      "start": 686.45,
+      "end": 687.91,
+      "text": "Oczywiście najpierw"
+    },
+    {
+      "start": 687.91,
+      "end": 689.33,
+      "text": "heavy metal czerpał"
+    },
+    {
+      "start": 689.33,
+      "end": 691.21,
+      "text": "garściami ze starszego,"
+    },
+    {
+      "start": 691.21,
+      "end": 692.69,
+      "text": "znacznie filmowego"
+    },
+    {
+      "start": 692.69,
+      "end": 693.79,
+      "text": "horroru, ale"
+    },
+    {
+      "start": 693.79,
+      "end": 695.27,
+      "text": "później te przepływy"
+    },
+    {
+      "start": 695.27,
+      "end": 697.45,
+      "text": "zaczęły być obustronne."
+    },
+    {
+      "start": 698.07,
+      "end": 698.75,
+      "text": "Zaprezentuję wam"
+    },
+    {
+      "start": 698.75,
+      "end": 700.06,
+      "text": "jednak piosenkę z"
+    },
+    {
+      "start": 700.06,
+      "end": 701.89,
+      "text": "czasów, kiedy metalowy"
+    },
+    {
+      "start": 701.89,
+      "end": 703.98,
+      "text": "numer na ścieżce dźwiękowej"
+    },
+    {
+      "start": 703.98,
+      "end": 705.79,
+      "text": "filmu był ciekawostką,"
+    },
+    {
+      "start": 705.79,
+      "end": 707.09,
+      "text": "a może nawet aktem"
+    },
+    {
+      "start": 707.09,
+      "end": 708.84,
+      "text": "odwagi przełamywania"
+    },
+    {
+      "start": 708.84,
+      "end": 710.19,
+      "text": "schematów."
+    },
+    {
+      "start": 710.69,
+      "end": 711.77,
+      "text": "Mam tu na myśli"
+    },
+    {
+      "start": 711.77,
+      "end": 713.31,
+      "text": "konkretnie Koszmar"
+    },
+    {
+      "start": 713.31,
+      "end": 714.69,
+      "text": "z ulicy Wiązdów,"
+    },
+    {
+      "start": 714.69,
+      "end": 716.56,
+      "text": "część trzecią Wojownicy"
+    },
+    {
+      "start": 716.56,
+      "end": 717.33,
+      "text": "Snów."
+    },
+    {
+      "start": 717.95,
+      "end": 719.15,
+      "text": "Kiedy to oglądałem"
+    },
+    {
+      "start": 719.15,
+      "end": 720.97,
+      "text": "na kasecie VHS, bo"
+    },
+    {
+      "start": 720.97,
+      "end": 723.02,
+      "text": "to był jeden z hitów"
+    },
+    {
+      "start": 723.02,
+      "end": 725.81,
+      "text": "magnetowidowej rewolucji,"
+    },
+    {
+      "start": 725.81,
+      "end": 726.94,
+      "text": "miałem już kilka"
+    },
+    {
+      "start": 726.94,
+      "end": 728.28,
+      "text": "lat więcej niż przy"
+    },
+    {
+      "start": 728.28,
+      "end": 729.77,
+      "text": "Akademii Pana Kleksa,"
+    },
+    {
+      "start": 730.25,
+      "end": 731.85,
+      "text": "ale znowu bałem się"
+    },
+    {
+      "start": 731.85,
+      "end": 733.98,
+      "text": "jak diabli i uwielbiałem"
+    },
+    {
+      "start": 733.98,
+      "end": 734.89,
+      "text": "się bać."
+    },
+    {
+      "start": 734.89,
+      "end": 736.35,
+      "text": "Bardzo podobała mi"
+    },
+    {
+      "start": 736.35,
+      "end": 737.5,
+      "text": "się też piosenka"
+    },
+    {
+      "start": 737.5,
+      "end": 739.39,
+      "text": "grupy Dokken, zespołu,"
+    },
+    {
+      "start": 739.39,
+      "end": 740.61,
+      "text": "który otarł się o"
+    },
+    {
+      "start": 740.61,
+      "end": 742.55,
+      "text": "wielkość, ale jakoś"
+    },
+    {
+      "start": 742.55,
+      "end": 744.56,
+      "text": "nie umiał wykorzystać"
+    },
+    {
+      "start": 744.56,
+      "end": 746.75,
+      "text": "swojego potencjału."
+    },
+    {
+      "start": 747.15,
+      "end": 749.3,
+      "text": "Cały pomysł na Koszmar"
+    },
+    {
+      "start": 749.3,
+      "end": 751.11,
+      "text": "z ulicy Wiązdów, na"
+    },
+    {
+      "start": 751.11,
+      "end": 752.66,
+      "text": "tę filmową serię"
+    },
+    {
+      "start": 752.66,
+      "end": 754.49,
+      "text": "polegał na tym, że"
+    },
+    {
+      "start": 754.49,
+      "end": 756.74,
+      "text": "Freddy Krueger, nożopalczasty"
+    },
+    {
+      "start": 756.74,
+      "end": 758.27,
+      "text": "przyjemniaczek w"
+    },
+    {
+      "start": 758.27,
+      "end": 759.49,
+      "text": "kapelutku,"
+    },
+    {
+      "start": 760.41,
+      "end": 761.38,
+      "text": "śni się ludziom,"
+    },
+    {
+      "start": 761.38,
+      "end": 763.41,
+      "text": "ale kiedy morduje,"
+    },
+    {
+      "start": 763.41,
+      "end": 765.71,
+      "text": "umierają na jawie."
+    },
+    {
+      "start": 766.37,
+      "end": 767.33,
+      "text": "Wojownicy snu zatem"
+    },
+    {
+      "start": 767.33,
+      "end": 768.68,
+      "text": "z tytułu tej części"
+    },
+    {
+      "start": 768.68,
+      "end": 769.96,
+      "text": "filmu i zarazem z"
+    },
+    {
+      "start": 769.96,
+      "end": 771.44,
+      "text": "tytułu piosenki to"
+    },
+    {
+      "start": 771.44,
+      "end": 773.31,
+      "text": "ci, którzy słyszą."
+    },
+    {
+      "start": 773.31,
+      "end": 774.35,
+      "text": "Chcąc, nie chcąc,"
+    },
+    {
+      "start": 774.35,
+      "end": 776.14,
+      "text": "dzielnie stawiają"
+    },
+    {
+      "start": 776.14,
+      "end": 777.11,
+      "text": "mu czoła."
+    },
+    {
+      "start": 1059.1,
+      "end": 1060.53,
+      "text": "U nas funkcjonujący"
+    },
+    {
+      "start": 1060.53,
+      "end": 1061.98,
+      "text": "pod tytułem Zbrodnia"
+    },
+    {
+      "start": 1061.98,
+      "end": 1063.44,
+      "text": "ze snu, tak jakby tłumacz"
+    },
+    {
+      "start": 1063.44,
+      "end": 1064.85,
+      "text": "nawiązywał do"
+    },
+    {
+      "start": 1064.85,
+      "end": 1066.74,
+      "text": "właśnie wcześniejszych"
+    },
+    {
+      "start": 1066.74,
+      "end": 1068.25,
+      "text": "jego dzieł, jest"
+    },
+    {
+      "start": 1068.25,
+      "end": 1070.02,
+      "text": "filmem Wes Cravena,"
+    },
+    {
+      "start": 1070.02,
+      "end": 1070.78,
+      "text": "tego samego, który"
+    },
+    {
+      "start": 1070.78,
+      "end": 1071.6,
+      "text": "stworzył Freddy'ego"
+    },
+    {
+      "start": 1071.6,
+      "end": 1072.22,
+      "text": "Krugera."
+    },
+    {
+      "start": 1073.22,
+      "end": 1073.82,
+      "text": "Tu dla odmiany mamy"
+    },
+    {
+      "start": 1073.82,
+      "end": 1075.72,
+      "text": "seryjnego mordercę,"
+    },
+    {
+      "start": 1075.72,
+      "end": 1077.34,
+      "text": "na którym wykonano"
+    },
+    {
+      "start": 1077.34,
+      "end": 1079.04,
+      "text": "wyrok śmierci, ale"
+    },
+    {
+      "start": 1079.04,
+      "end": 1080.86,
+      "text": "on się tym specjalnie"
+    },
+    {
+      "start": 1080.86,
+      "end": 1082.46,
+      "text": "nie przejął i dalej"
+    },
+    {
+      "start": 1082.46,
+      "end": 1083.58,
+      "text": "zabija."
+    },
+    {
+      "start": 1083.58,
+      "end": 1085.78,
+      "text": "A na ścieżce dźwiękowej"
+    },
+    {
+      "start": 1085.78,
+      "end": 1088.2,
+      "text": "mamy m.in. Megadeath"
+    },
+    {
+      "start": 1088.2,
+      "end": 1089.74,
+      "text": "z utworem No More"
+    },
+    {
+      "start": 1089.74,
+      "end": 1091.22,
+      "text": "Mr. Nice Guy z"
+    },
+    {
+      "start": 1091.22,
+      "end": 1093.8,
+      "text": "repertuaru Alice Coopera,"
+    },
+    {
+      "start": 1093.8,
+      "end": 1096.01,
+      "text": "wybór utworu słuszny,"
+    },
+    {
+      "start": 1096.01,
+      "end": 1097.88,
+      "text": "zespół w znakomitej"
+    },
+    {
+      "start": 1097.88,
+      "end": 1099.87,
+      "text": "formie, wszystko tu"
+    },
+    {
+      "start": 1099.87,
+      "end": 1101.6,
+      "text": "zadziałało."
+    },
+    {
+      "start": 1280.16,
+      "end": 1281.18,
+      "text": "Czy można nagrać"
+    },
+    {
+      "start": 1281.18,
+      "end": 1283.12,
+      "text": "cover własnego utworu?"
+    },
+    {
+      "start": 1283.66,
+      "end": 1285.3,
+      "text": "Lemie mu się udało,"
+    },
+    {
+      "start": 1285.3,
+      "end": 1286.1,
+      "text": "no ale Lemie do"
+    },
+    {
+      "start": 1286.1,
+      "end": 1288.94,
+      "text": "wszystkiego był zdolny."
+    },
+    {
+      "start": 1289.96,
+      "end": 1290.82,
+      "text": "Teoretycznie utwór"
+    },
+    {
+      "start": 1290.82,
+      "end": 1292.66,
+      "text": "Hellraiser, wspólne"
+    },
+    {
+      "start": 1292.66,
+      "end": 1293.5,
+      "text": "dzieło Lemiego"
+    },
+    {
+      "start": 1293.5,
+      "end": 1294.12,
+      "text": "właśnie,"
+    },
+    {
+      "start": 1294.58,
+      "end": 1296.43,
+      "text": "a także Ozziego, Osborna"
+    },
+    {
+      "start": 1296.43,
+      "end": 1297.42,
+      "text": "i Zaka Wilda,"
+    },
+    {
+      "start": 1298.16,
+      "end": 1300.01,
+      "text": "przeznaczony był na"
+    },
+    {
+      "start": 1300.01,
+      "end": 1301.66,
+      "text": "płytę Ozziego z"
+    },
+    {
+      "start": 1301.66,
+      "end": 1303.8,
+      "text": "1991 roku"
+    },
+    {
+      "start": 1303.8,
+      "end": 1306.52,
+      "text": "No More Tears i znalazł"
+    },
+    {
+      "start": 1306.52,
+      "end": 1307.4,
+      "text": "się na niej jak"
+    },
+    {
+      "start": 1307.4,
+      "end": 1308.5,
+      "text": "najbardziej."
+    },
+    {
+      "start": 1308.5,
+      "end": 1310.38,
+      "text": "Ale już rok później"
+    },
+    {
+      "start": 1310.38,
+      "end": 1311.99,
+      "text": "Motorhead nagrali"
+    },
+    {
+      "start": 1311.99,
+      "end": 1312.64,
+      "text": "własną,"
+    },
+    {
+      "start": 1313.08,
+      "end": 1314.07,
+      "text": "bardziej rżwawą i"
+    },
+    {
+      "start": 1314.07,
+      "end": 1315.9,
+      "text": "bardziej szorstką,"
+    },
+    {
+      "start": 1315.96,
+      "end": 1317.84,
+      "text": "no bo to Lemie harczy"
+    },
+    {
+      "start": 1317.84,
+      "end": 1319.44,
+      "text": "wersję piosenki"
+    },
+    {
+      "start": 1319.44,
+      "end": 1321.32,
+      "text": "i ta trafiła na ścieżkę"
+    },
+    {
+      "start": 1321.32,
+      "end": 1322.84,
+      "text": "dźwiękową trzeciej"
+    },
+    {
+      "start": 1322.84,
+      "end": 1323.18,
+      "text": "odsłony"
+    },
+    {
+      "start": 1323.18,
+      "end": 1325.09,
+      "text": "serii Clive'a Barkera"
+    },
+    {
+      "start": 1325.09,
+      "end": 1326.46,
+      "text": "Hellraiser."
+    },
+    {
+      "start": 1327.22,
+      "end": 1327.99,
+      "text": "Żeby było jeszcze"
+    },
+    {
+      "start": 1327.99,
+      "end": 1329.4,
+      "text": "milej, do piosenki"
+    },
+    {
+      "start": 1329.4,
+      "end": 1330.42,
+      "text": "powstał teledysk"
+    },
+    {
+      "start": 1330.42,
+      "end": 1331.34,
+      "text": "nakręcony przez"
+    },
+    {
+      "start": 1331.34,
+      "end": 1332.44,
+      "text": "samego Barkera,"
+    },
+    {
+      "start": 1332.92,
+      "end": 1333.9,
+      "text": "w którym Lemie i"
+    },
+    {
+      "start": 1333.9,
+      "end": 1336.84,
+      "text": "Pinhead, główny szwarc-charakter"
+    },
+    {
+      "start": 1336.84,
+      "end": 1338.52,
+      "text": "z tego horroru, ten"
+    },
+    {
+      "start": 1338.52,
+      "end": 1342.06,
+      "text": "dżentelmen łysy, blady,"
+    },
+    {
+      "start": 1342.58,
+      "end": 1344.84,
+      "text": "z gwoździami ponabijanymi"
+    },
+    {
+      "start": 1344.84,
+      "end": 1345.88,
+      "text": "w czaszkę"
+    },
+    {
+      "start": 1345.88,
+      "end": 1347.34,
+      "text": "grają w pokoju."
+    },
+    {
+      "start": 1608.41,
+      "end": 1609.59,
+      "text": "W poprzednim wejściu"
+    },
+    {
+      "start": 1609.59,
+      "end": 1610.83,
+      "text": "wspominałem Ozziego,"
+    },
+    {
+      "start": 1610.83,
+      "end": 1613,
+      "text": "więc tylko z kronikarskiego"
+    },
+    {
+      "start": 1613,
+      "end": 1614.34,
+      "text": "obowiązku dodam, że"
+    },
+    {
+      "start": 1614.34,
+      "end": 1615.43,
+      "text": "zarówno jego rzeczy"
+    },
+    {
+      "start": 1615.43,
+      "end": 1617,
+      "text": "solowe, jak i numery"
+    },
+    {
+      "start": 1617,
+      "end": 1618.24,
+      "text": "Black Sabbath"
+    },
+    {
+      "start": 1618.24,
+      "end": 1619.42,
+      "text": "często pojawiają"
+    },
+    {
+      "start": 1619.42,
+      "end": 1620.33,
+      "text": "się w filmach i"
+    },
+    {
+      "start": 1620.33,
+      "end": 1621.91,
+      "text": "serialach, no ale"
+    },
+    {
+      "start": 1621.91,
+      "end": 1623.92,
+      "text": "taki to już przywilej"
+    },
+    {
+      "start": 1623.92,
+      "end": 1626.11,
+      "text": "żelaznej, nomen omen"
+    },
+    {
+      "start": 1626.11,
       "end": 1627.39,
-      "text": "W poprzednim wejściu wspominałem Ozziego, więc tylko z kronikarskiego obowiązku dodam, że zarówno jego rzeczy solowe, jak i numery Black Sabbath często pojawiają się w filmach i serialach, no ale taki to już przywilej żelaznej nomen omen klasyki."
+      "text": "klasyki."
     },
     {
-      "start": 1627.57,
+      "start": 1627.63,
+      "end": 1629.15,
+      "text": "Oczywiście, jak się"
+    },
+    {
+      "start": 1629.15,
+      "end": 1630.84,
+      "text": "robi film o Ironmanie,"
+    },
+    {
+      "start": 1630.84,
+      "end": 1632.35,
+      "text": "nie można nie sięgnąć"
+    },
+    {
+      "start": 1632.35,
+      "end": 1633.62,
+      "text": "po Ironmana Black"
+    },
+    {
+      "start": 1633.62,
+      "end": 1634.99,
+      "text": "Sabbath, chociaż"
+    },
+    {
+      "start": 1634.99,
+      "end": 1636.17,
+      "text": "trochę mam żal do"
+    },
+    {
+      "start": 1636.17,
+      "end": 1637.6,
+      "text": "twórców, że pojawia"
+    },
+    {
+      "start": 1637.6,
+      "end": 1639.51,
+      "text": "się dopiero na napisach"
+    },
+    {
+      "start": 1639.51,
       "end": 1640.59,
-      "text": "Oczywiście, jak się robi film o Ironmanie, nie można nie sięgnąć po Ironmana Black Sabbath, chociaż trochę mam żal do twórców, że pojawia się dopiero na napisach końcowych."
+      "text": "końcowych."
     },
     {
-      "start": 1992.39,
+      "start": 1993.37,
+      "end": 1994.51,
+      "text": "Ace Ventura, Psi"
+    },
+    {
+      "start": 1994.51,
+      "end": 1995.97,
+      "text": "Detektyw, nie jest"
+    },
+    {
+      "start": 1995.97,
+      "end": 1997.45,
+      "text": "bardzo mądrym filmem,"
+    },
+    {
+      "start": 1997.45,
+      "end": 2000.91,
+      "text": "ale w 1994 roku był"
+    },
+    {
+      "start": 2000.91,
+      "end": 2003.34,
+      "text": "wielkim hitem o skali"
+    },
+    {
+      "start": 2003.34,
+      "end": 2004.8,
+      "text": "globalnej i trzeba"
+    },
+    {
+      "start": 2004.8,
+      "end": 2005.91,
+      "text": "powiedzieć, że"
+    },
+    {
+      "start": 2005.91,
+      "end": 2007.62,
+      "text": "dzięki niemu zabłysła"
+    },
+    {
+      "start": 2007.62,
       "end": 2009.27,
-      "text": "Ace Ventura, Psi Detektyw. Nie jest bardzo mądrym filmem, ale w 1994 roku był wielkim hitem o skali globalnej i trzeba powiedzieć, że dzięki niemu zabłysła gwiazda Jima Carreya."
+      "text": "gwiazda Jima Carreya."
     },
     {
       "start": 2009.27,
+      "end": 2010.89,
+      "text": "I właśnie za sprawą"
+    },
+    {
+      "start": 2010.89,
+      "end": 2012.52,
+      "text": "tego sukcesu aktor"
+    },
+    {
+      "start": 2012.52,
+      "end": 2014.01,
+      "text": "mógł nam później"
+    },
+    {
+      "start": 2014.01,
+      "end": 2016.02,
+      "text": "służyć swoim talentem,"
+    },
+    {
+      "start": 2016.02,
+      "end": 2018.04,
+      "text": "nie tylko komediowym,"
+    },
+    {
+      "start": 2018.04,
+      "end": 2019.75,
+      "text": "w znacznie lepszych"
+    },
+    {
+      "start": 2019.75,
+      "end": 2021.17,
+      "text": "filmach z Truman"
+    },
+    {
+      "start": 2021.17,
+      "end": 2022.79,
+      "text": "Show i Człowiekiem"
+    },
+    {
+      "start": 2022.79,
       "end": 2024.99,
-      "text": "I właśnie za sprawą tego sukcesu aktor mógł nam później służyć swoim talentem, nie tylko komediowym, w znacznie lepszych filmach z Truman Show i Człowiekiem z Księżyca na czele."
+      "text": "z Księżyca na czele."
     },
     {
       "start": 2024.99,
-      "end": 2044.99,
-      "text": "No ale nie wybrzydzajmy, tym bardziej, że wtedy scena, w której Ace Ventura trafia na koncert Cannibal Corpse, prezentując autorską choreografię i przy okazji podśmiewując się trochę z headbangingu, była dla nas, fanów death metalu, prawdziwą sensacją."
+      "end": 2027.17,
+      "text": "No, ale nie wybrzydzajmy,"
     },
     {
-      "start": 2045.73,
-      "end": 2049.85,
-      "text": "Tym bardziej, że w Cannibale grali właśnie tę piosenkę."
+      "start": 2027.17,
+      "end": 2028.55,
+      "text": "tym bardziej, że"
     },
     {
-      "start": 2049.85,
-      "end": 2051.87,
-      "text": "Muzyka"
+      "start": 2028.55,
+      "end": 2029.74,
+      "text": "wtedy scena, w"
     },
     {
-      "start": 2291.14,
-      "end": 2299.4,
-      "text": "Nie potrafię pokochać Rammstein, ale to nie znaczy, że nie rozumiem ich fenomenu."
+      "start": 2029.74,
+      "end": 2031.23,
+      "text": "której Ace Ventura"
     },
     {
-      "start": 2299.4,
+      "start": 2031.23,
+      "end": 2032.62,
+      "text": "trafia na koncert"
+    },
+    {
+      "start": 2032.62,
+      "end": 2034.27,
+      "text": "Cannibal Corpse,"
+    },
+    {
+      "start": 2034.27,
+      "end": 2035.86,
+      "text": "prezentując autorską"
+    },
+    {
+      "start": 2035.86,
+      "end": 2037.3,
+      "text": "choreografię i przy"
+    },
+    {
+      "start": 2037.3,
+      "end": 2038.81,
+      "text": "okazji podśmiewując"
+    },
+    {
+      "start": 2038.81,
+      "end": 2040.89,
+      "text": "się trochę z headbangingu,"
+    },
+    {
+      "start": 2040.89,
+      "end": 2042.5,
+      "text": "była dla nas, fanów"
+    },
+    {
+      "start": 2042.5,
+      "end": 2044.51,
+      "text": "death metalu, prawdziwą"
+    },
+    {
+      "start": 2044.51,
+      "end": 2045.59,
+      "text": "sensacją."
+    },
+    {
+      "start": 2045.59,
+      "end": 2047.03,
+      "text": "Tym bardziej, że w"
+    },
+    {
+      "start": 2047.03,
+      "end": 2048.3,
+      "text": "Cannibale grali"
+    },
+    {
+      "start": 2048.3,
+      "end": 2050.21,
+      "text": "właśnie tę piosenkę."
+    },
+    {
+      "start": 2291.96,
+      "end": 2293.56,
+      "text": "Nie potrafię pokochać"
+    },
+    {
+      "start": 2293.56,
+      "end": 2295.24,
+      "text": "Rammstein, ale to"
+    },
+    {
+      "start": 2295.24,
+      "end": 2296.94,
+      "text": "nie znaczy, że nie"
+    },
+    {
+      "start": 2296.94,
+      "end": 2299.42,
+      "text": "rozumiem ich fenomenu."
+    },
+    {
+      "start": 2299.94,
+      "end": 2301.53,
+      "text": "Oczywiście wiem doskonale,"
+    },
+    {
+      "start": 2301.53,
+      "end": 2302.95,
+      "text": "że to zespół jedyny"
+    },
+    {
+      "start": 2302.95,
       "end": 2304.42,
-      "text": "Oczywiście wiem doskonale, że to zespół jedyny w swoim rodzaju."
+      "text": "w swoim rodzaju."
     },
     {
       "start": 2304.94,
-      "end": 2310.4,
-      "text": "Podziwiam ich konsekwencje i bezkompromisowość również w obszarze wizualnym."
+      "end": 2306.54,
+      "text": "Podziwiam ich konsekwencje"
     },
     {
-      "start": 2311.22,
+      "start": 2306.54,
+      "end": 2308.31,
+      "text": "i bezkompromisowość"
+    },
+    {
+      "start": 2308.31,
+      "end": 2309.92,
+      "text": "również w obszarze"
+    },
+    {
+      "start": 2309.92,
+      "end": 2311.06,
+      "text": "wizualnym."
+    },
+    {
+      "start": 2311.26,
+      "end": 2313.22,
+      "text": "Przecież te ich teledyski"
+    },
+    {
+      "start": 2313.22,
       "end": 2315.12,
-      "text": "Przecież te ich teledyski to mistrzostwo świata."
+      "text": "to mistrzostwo świata."
     },
     {
       "start": 2315.9,
-      "end": 2323.98,
-      "text": "Po koncercie zespołu zbierałem długo szczękę z podłogi, a że kolega, który pracuje z Rammsteinem"
+      "end": 2317.23,
+      "text": "Po koncercie zespołu"
     },
     {
-      "start": 2323.98,
+      "start": 2317.23,
+      "end": 2319.18,
+      "text": "zbierałem długo"
+    },
+    {
+      "start": 2319.18,
+      "end": 2321,
+      "text": "szczękę z podłogi,"
+    },
+    {
+      "start": 2321,
+      "end": 2322.33,
+      "text": "a że kolega, który"
+    },
+    {
+      "start": 2322.33,
+      "end": 2324.27,
+      "text": "pracuje z Rammsteinem"
+    },
+    {
+      "start": 2324.27,
+      "end": 2325.24,
+      "text": "wprowadził mnie pod"
+    },
+    {
+      "start": 2325.24,
+      "end": 2325.94,
+      "text": "samą scenę."
+    },
+    {
+      "start": 2326.48,
+      "end": 2327.44,
+      "text": "Co najmniej kilka"
+    },
+    {
+      "start": 2327.44,
+      "end": 2328.84,
+      "text": "razy wydawało mi"
+    },
+    {
+      "start": 2328.84,
       "end": 2330.78,
-      "text": "wprowadził mnie pod samą scenę, co najmniej kilka razy wydawało mi się, że spłonę żywcem"
+      "text": "się, że spłonę żywcem"
     },
     {
       "start": 2330.78,
-      "end": 2339.2,
-      "text": "i nie wykluczam, że niektóre części mózgu ugotowały mi się na twardo i zapewne bezpowrotnie."
+      "end": 2332.3,
+      "text": "i nie wykluczam, że"
     },
     {
-      "start": 2339.88,
-      "end": 2346.02,
-      "text": "Słucham wszystkiego, co Rammstein wydaje, ale potem po prostu do tego nie wracam."
+      "start": 2332.3,
+      "end": 2334.06,
+      "text": "niektóre części mózgu"
+    },
+    {
+      "start": 2334.06,
+      "end": 2335.65,
+      "text": "ugotowały mi się na"
+    },
+    {
+      "start": 2335.65,
+      "end": 2337.16,
+      "text": "twardo i zapewne"
+    },
+    {
+      "start": 2337.16,
+      "end": 2339.18,
+      "text": "bezpowrotnie."
+    },
+    {
+      "start": 2339.86,
+      "end": 2341.02,
+      "text": "Słucham wszystkiego,"
+    },
+    {
+      "start": 2341.02,
+      "end": 2342.6,
+      "text": "co Rammstein wydaje,"
+    },
+    {
+      "start": 2342.6,
+      "end": 2344.2,
+      "text": "ale potem po prostu"
+    },
+    {
+      "start": 2344.2,
+      "end": 2345.98,
+      "text": "do tego nie wracam."
     },
     {
       "start": 2346.7,
-      "end": 2354.36,
-      "text": "Najbliżej pokochania Rammstein byłem na samym początku, kiedy zespół jeszcze stosunkowo był mało znany"
+      "end": 2347.5,
+      "text": "Najbliżej pokochania"
     },
     {
-      "start": 2354.36,
-      "end": 2360.6,
-      "text": "i trafił na ścieżkę dźwiękową filmu Zagubiona Autostrada Davida Lincha."
+      "start": 2347.5,
+      "end": 2348.78,
+      "text": "Rammstein byłem na"
     },
     {
-      "start": 2360.6,
+      "start": 2348.78,
+      "end": 2350.04,
+      "text": "samym początku,"
+    },
+    {
+      "start": 2350.04,
+      "end": 2351.21,
+      "text": "kiedy zespół"
+    },
+    {
+      "start": 2351.21,
+      "end": 2353.31,
+      "text": "jeszcze stosunkowo"
+    },
+    {
+      "start": 2353.31,
+      "end": 2354.47,
+      "text": "był mało znany i"
+    },
+    {
+      "start": 2354.47,
+      "end": 2356.82,
+      "text": "trafił na ścieżkę dźwiękową"
+    },
+    {
+      "start": 2356.82,
+      "end": 2357.3,
+      "text": "filmu"
+    },
+    {
+      "start": 2357.3,
+      "end": 2358.82,
+      "text": "Zagubiona Autostrada"
+    },
+    {
+      "start": 2358.82,
+      "end": 2360.04,
+      "text": "Davida Lincha."
+    },
+    {
+      "start": 2361.32,
+      "end": 2362.41,
+      "text": "i to jak trafił."
+    },
+    {
+      "start": 2362.41,
+      "end": 2364.6,
+      "text": "Nie pobrzękuje"
+    },
+    {
+      "start": 2364.6,
+      "end": 2367.23,
+      "text": "gdzieś w tle, zresztą"
+    },
+    {
+      "start": 2367.23,
+      "end": 2368.55,
+      "text": "Rammstein w ogóle"
+    },
+    {
+      "start": 2368.55,
       "end": 2370.22,
-      "text": "I to jak trafił, nie pobrzękuje gdzieś w tle, zresztą Rammstein w ogóle nie pobrzękuje."
+      "text": "nie pobrzękuje."
     },
     {
       "start": 2370.86,
+      "end": 2372.07,
+      "text": "Nie cichnie po pięciu"
+    },
+    {
+      "start": 2372.07,
+      "end": 2374.14,
+      "text": "sekundach, tylko"
+    },
+    {
+      "start": 2374.14,
+      "end": 2376.26,
+      "text": "kopie po głowach"
+    },
+    {
+      "start": 2376.26,
+      "end": 2378.21,
+      "text": "niczego niespodziewających"
+    },
+    {
+      "start": 2378.21,
       "end": 2379.08,
-      "text": "Nie cichnie po pięciu sekundach, tylko kopie po głowach niczego niespodziewających się widzów."
+      "text": "się widzów."
     },
     {
       "start": 2379.08,
+      "end": 2381.98,
+      "text": "W scenie, której opisywał"
+    },
+    {
+      "start": 2381.98,
+      "end": 2384.06,
+      "text": "nie będę, zresztą"
+    },
+    {
+      "start": 2384.06,
+      "end": 2386.24,
+      "text": "jak tu słowami opisać"
+    },
+    {
+      "start": 2386.24,
+      "end": 2388.96,
+      "text": "te najdziksze fantazje"
+    },
+    {
+      "start": 2388.96,
       "end": 2390.34,
-      "text": "W scenie, której opisywał nie będę, zresztą jak tu słowami opisać te najdziksze fantazje Lincha,"
+      "text": "Lincha,"
     },
     {
       "start": 2390.88,
-      "end": 2400.6,
-      "text": "ale kto widział nigdy tego nie zapomni, a kto nie widział bardzo, bardzo proszę natychmiast nadrobić zaległości."
+      "end": 2391.92,
+      "text": "ale kto widział nigdy"
     },
     {
-      "start": 2400.6,
-      "end": 2408.86,
-      "text": "No więc Rammsteina nie potrafię, ale Lincha za takie właśnie użycie Rammsteina w jednym ze swoich najlepszych filmów,"
+      "start": 2391.92,
+      "end": 2393.4,
+      "text": "tego nie zapomni, a"
     },
     {
-      "start": 2408.94,
+      "start": 2393.4,
+      "end": 2394.3,
+      "text": "kto nie widział"
+    },
+    {
+      "start": 2394.3,
+      "end": 2396.05,
+      "text": "bardzo, bardzo"
+    },
+    {
+      "start": 2396.05,
+      "end": 2398.2,
+      "text": "proszę natychmiast"
+    },
+    {
+      "start": 2398.2,
+      "end": 2400.08,
+      "text": "nadrobić zaległości."
+    },
+    {
+      "start": 2400.08,
+      "end": 2402.06,
+      "text": "No więc Rammsteina"
+    },
+    {
+      "start": 2402.06,
+      "end": 2403.55,
+      "text": "nie potrafię, ale"
+    },
+    {
+      "start": 2403.55,
+      "end": 2404.47,
+      "text": "Lincha za takie"
+    },
+    {
+      "start": 2404.47,
+      "end": 2406.1,
+      "text": "właśnie użycie Rammsteina"
+    },
+    {
+      "start": 2406.1,
+      "end": 2407.3,
+      "text": "w jednym ze swoich"
+    },
+    {
+      "start": 2407.3,
+      "end": 2409.14,
+      "text": "najlepszych filmów,"
+    },
+    {
+      "start": 2409.14,
+      "end": 2410.62,
+      "text": "może w ogóle najlepszym,"
+    },
+    {
+      "start": 2410.62,
+      "end": 2411.96,
+      "text": "pokochałem filmu."
+    },
+    {
+      "start": 2411.96,
       "end": 2412.94,
-      "text": "może w ogóle najlepszym, pokochałem jeszcze bardziej."
+      "text": "jeszcze bardziej."
     },
     {
-      "start": 2413.74,
-      "end": 2422.42,
-      "text": "Swoją drogą właśnie dzięki Zagubionej Autostradzie Ameryka zapragnęła poznać lepiej ten przedziwny niemiecki zespół,"
+      "start": 2413.76,
+      "end": 2415.48,
+      "text": "Swoją drogą właśnie"
     },
     {
-      "start": 2422.42,
-      "end": 2429.96,
-      "text": "a reszta jest już historią, tak właśnie stali się globalną gwiazdą."
+      "start": 2415.48,
+      "end": 2415.76,
+      "text": "dzięki"
     },
     {
-      "start": 2430.6,
-      "end": 2431.6,
-      "text": "KONIEC"
+      "start": 2415.76,
+      "end": 2417.48,
+      "text": "zagubionej autostradzie"
     },
     {
-      "start": 2688.27,
-      "end": 2697.81,
-      "text": "Skoro już o Davidzie Lynchu mowa, nie mogę nie wrócić do jego wcześniejszego filmu, do wspaniałej dzikości serca."
+      "start": 2417.48,
+      "end": 2417.98,
+      "text": "Ameryka"
     },
     {
-      "start": 2698.43,
-      "end": 2708.61,
-      "text": "Sailor i Lula idą do knajpy potańczyć, on ma na sobie kurtkę z wężowej skóry, ona kurtki nie ma zresztą w ogóle."
+      "start": 2417.98,
+      "end": 2419.76,
+      "text": "zapragnęła poznać"
     },
     {
-      "start": 2708.61,
-      "end": 2716.59,
-      "text": "Ma niewiele, hasają na parkiecie, nie wiedzieć czemu przy numerze trash metalowym."
+      "start": 2419.76,
+      "end": 2420.2,
+      "text": "lepiej"
     },
     {
-      "start": 2716.71,
-      "end": 2723.33,
-      "text": "Tak jakby w każdej prowincjonalnej tańcbudzie w Ameryce upało się wtedy trash, a nie country."
+      "start": 2420.2,
+      "end": 2421.96,
+      "text": "ten przedziwny niemiecki"
     },
     {
-      "start": 2724.03,
-      "end": 2729.93,
-      "text": "No ale to David Lynch, nie takie rzeczy przecież przychodziły mu do głowy."
+      "start": 2421.96,
+      "end": 2423.68,
+      "text": "zespół, a reszta"
     },
     {
-      "start": 2730.13,
-      "end": 2745.11,
-      "text": "Tak czy owak zespół z filmu, bo sama kapela też się pojawia, to Power Med, raczej trzecioligowy, choć akurat ta piosenka pierwsza klasa, nosi tytuł Slaughterhouse."
+      "start": 2423.68,
+      "end": 2423.88,
+      "text": "jest"
     },
     {
-      "start": 2775.2,
-      "end": 2785.28,
-      "text": "Surely, goodness and mercy shall follow me all the days of my life, and I will dwell in the house of the Lord forever."
+      "start": 2423.88,
+      "end": 2425.76,
+      "text": "już historią."
     },
     {
-      "start": 3056.36,
-      "end": 3074.04,
-      "text": "Teraz będzie fajny przypadek. Za ekranizację głośnej powieści Stiga Larsona, dziewczyna z tatuażem, wzięli się Amerykanie i to nie byle jacy, bo dowodził David Fincher, a ścieżkę dźwiękową ogarnęli Trent Reznor i Atticus Ross."
+      "start": 2426.14,
+      "end": 2427.86,
+      "text": "Tak właśnie stali"
     },
     {
-      "start": 3074.28,
-      "end": 3100.36,
-      "text": "Ci mili panowie doskonale wiedzą, jak powinna brzmieć muzyka w filmie o złych ludziach i ich jeszcze gorszych uczynkach, ale mimo to uznali, że w jednej ze scen są na to zakrótcy i że złowrogą, zimną atmosferę skandynawskiego kryminału mogą w pełni zrozumieć i udźwiękowić tylko inni skandynawowie,"
+      "start": 2427.86,
+      "end": 2427.92,
+      "text": "się"
     },
     {
-      "start": 3100.36,
-      "end": 3123.06,
-      "text": "co to z niejednego fiordu lodowatą wodę pili. I ktoś tu ściągnął z półki płytę Blood Inside norweskiej grupy Ulver, by wpleść w tę filmową opowieść fragment utworu In the Red, akurat w scenie, w której Lisbeth Salander jest tatuowana."
+      "start": 2427.92,
+      "end": 2430.44,
+      "text": "globalną gwiazdą."
     },
     {
-      "start": 3324.07,
-      "end": 3343.47,
-      "text": "Aqua Teen Hunger Force, kolon movie film for theaters. To pełnometrażowa wersja przedziwnego serialu Aqua Teen Hunger Force. Rzeczy zdecydowanie dla widzów dorosłych, choć jest to serial animowany."
+      "start": 2689.08,
+      "end": 2689.95,
+      "text": "już o Davidzie"
     },
     {
-      "start": 3344.51,
-      "end": 3364.31,
-      "text": "Superbohaterowie, którzy są przekąskami sprzedawanymi w kinie ratują galaktykę przed sprzętem do ćwiczeń. Nie pytajcie mnie o co tu chodzi, bo to dla mnie za trudne, ale warto odnotować fakt, że już na początku filmu gra Mastodon."
+      "start": 2689.95,
+      "end": 2691.46,
+      "text": "Lynchu mowa, nie"
     },
     {
-      "start": 3472.42,
+      "start": 2691.46,
+      "end": 2693.28,
+      "text": "mogę nie wrócić do"
+    },
+    {
+      "start": 2693.28,
+      "end": 2694.52,
+      "text": "jego wcześniejszego"
+    },
+    {
+      "start": 2694.52,
+      "end": 2694.96,
+      "text": "filmu,"
+    },
+    {
+      "start": 2695.02,
+      "end": 2697.14,
+      "text": "do wspaniałej dzikości"
+    },
+    {
+      "start": 2697.14,
+      "end": 2699.26,
+      "text": "serca. Sailor i Lula"
+    },
+    {
+      "start": 2699.26,
+      "end": 2701.36,
+      "text": "idą do knajpy potańczyć,"
+    },
+    {
+      "start": 2702,
+      "end": 2703.34,
+      "text": "on ma na sobie kurtkę"
+    },
+    {
+      "start": 2703.34,
+      "end": 2705.05,
+      "text": "z wężowej skóry,"
+    },
+    {
+      "start": 2705.05,
+      "end": 2707.56,
+      "text": "ona kurtki nie ma zresztą"
+    },
+    {
+      "start": 2707.56,
+      "end": 2708.62,
+      "text": "w ogóle,"
+    },
+    {
+      "start": 2708.62,
+      "end": 2710.74,
+      "text": "ma niewiele, hasają"
+    },
+    {
+      "start": 2710.74,
+      "end": 2713.43,
+      "text": "na parkiecie, nie wiedzieć"
+    },
+    {
+      "start": 2713.43,
+      "end": 2715.35,
+      "text": "czemu przy numerze"
+    },
+    {
+      "start": 2715.35,
+      "end": 2716.6,
+      "text": "trash metalowym,"
+    },
+    {
+      "start": 2716.7,
+      "end": 2717.76,
+      "text": "tak jakby w każdej"
+    },
+    {
+      "start": 2717.76,
+      "end": 2719.52,
+      "text": "prowincjonalnej tańcbudzie"
+    },
+    {
+      "start": 2719.52,
+      "end": 2720.84,
+      "text": "w Ameryce upało się"
+    },
+    {
+      "start": 2720.84,
+      "end": 2721.62,
+      "text": "wtedy trash,"
+    },
+    {
+      "start": 2722.14,
+      "end": 2723.12,
+      "text": "a nie country, no"
+    },
+    {
+      "start": 2723.12,
+      "end": 2724.82,
+      "text": "ale to David Lynch,"
+    },
+    {
+      "start": 2724.82,
+      "end": 2726.28,
+      "text": "nie takie rzeczy"
+    },
+    {
+      "start": 2726.28,
+      "end": 2728.35,
+      "text": "przecież przychodziły"
+    },
+    {
+      "start": 2728.35,
+      "end": 2729.94,
+      "text": "mu do głowy."
+    },
+    {
+      "start": 2729.94,
+      "end": 2731.58,
+      "text": "Tak czy owak zespół"
+    },
+    {
+      "start": 2731.58,
+      "end": 2733.02,
+      "text": "z filmu, bo sama"
+    },
+    {
+      "start": 2733.02,
+      "end": 2734.27,
+      "text": "kapela też się"
+    },
+    {
+      "start": 2734.27,
+      "end": 2736.23,
+      "text": "pojawia, to Power"
+    },
+    {
+      "start": 2736.23,
+      "end": 2736.88,
+      "text": "Med,"
+    },
+    {
+      "start": 2738.18,
+      "end": 2739.1,
+      "text": "raczej trzecioligowy,"
+    },
+    {
+      "start": 2739.1,
+      "end": 2741.2,
+      "text": "choć akurat ta piosenka"
+    },
+    {
+      "start": 2741.2,
+      "end": 2743.37,
+      "text": "pierwsza klasa, nosi"
+    },
+    {
+      "start": 2743.37,
+      "end": 2745.12,
+      "text": "tytuł Slaughterhouse."
+    },
+    {
+      "start": 3057.31,
+      "end": 3058.4,
+      "text": "Teraz będzie fajny"
+    },
+    {
+      "start": 3058.4,
+      "end": 3059.25,
+      "text": "przypadek."
+    },
+    {
+      "start": 3059.25,
+      "end": 3060.97,
+      "text": "Za ekranizację głośnej"
+    },
+    {
+      "start": 3060.97,
+      "end": 3063.04,
+      "text": "powieści Stiga Larsona,"
+    },
+    {
+      "start": 3063.04,
+      "end": 3065.09,
+      "text": "dziewczyna z tatuażem,"
+    },
+    {
+      "start": 3065.67,
+      "end": 3066.61,
+      "text": "wzięli się Amerykanie"
+    },
+    {
+      "start": 3066.61,
+      "end": 3067.91,
+      "text": "i to nie byle jacy,"
+    },
+    {
+      "start": 3067.91,
+      "end": 3069.09,
+      "text": "bo dowodził David"
+    },
+    {
+      "start": 3069.09,
+      "end": 3069.83,
+      "text": "Fincher,"
+    },
+    {
+      "start": 3070.37,
+      "end": 3071.19,
+      "text": "a ścieżkę dźwiękową"
+    },
+    {
+      "start": 3071.19,
+      "end": 3072.8,
+      "text": "ogarnęli Trent Reznor"
+    },
+    {
+      "start": 3072.8,
+      "end": 3074.03,
+      "text": "i Atticus Ross."
+    },
+    {
+      "start": 3074.81,
+      "end": 3076.09,
+      "text": "Ci mili panowie doskonale"
+    },
+    {
+      "start": 3076.09,
+      "end": 3077.82,
+      "text": "wiedzą, jak powinna"
+    },
+    {
+      "start": 3077.82,
+      "end": 3079.17,
+      "text": "brzmieć muzyka w"
+    },
+    {
+      "start": 3079.17,
+      "end": 3079.69,
+      "text": "filmie"
+    },
+    {
+      "start": 3079.69,
+      "end": 3081.05,
+      "text": "o złych ludziach i"
+    },
+    {
+      "start": 3081.05,
+      "end": 3082.7,
+      "text": "ich jeszcze gorszych"
+    },
+    {
+      "start": 3082.7,
+      "end": 3083.71,
+      "text": "uczynkach,"
+    },
+    {
+      "start": 3083.71,
+      "end": 3085.66,
+      "text": "ale mimo to uznali,"
+    },
+    {
+      "start": 3085.66,
+      "end": 3087.41,
+      "text": "że w jednej ze scen"
+    },
+    {
+      "start": 3087.41,
+      "end": 3089.15,
+      "text": "są na to zakrótcy"
+    },
+    {
+      "start": 3089.15,
+      "end": 3090.89,
+      "text": "i że złowrogą, zimną"
+    },
+    {
+      "start": 3090.89,
+      "end": 3093.22,
+      "text": "atmosferę skandynawskiego"
+    },
+    {
+      "start": 3093.22,
+      "end": 3094.25,
+      "text": "kryminału"
+    },
+    {
+      "start": 3094.25,
+      "end": 3096.41,
+      "text": "mogą w pełni zrozumieć"
+    },
+    {
+      "start": 3096.41,
+      "end": 3098.34,
+      "text": "i udźwiękowić tylko"
+    },
+    {
+      "start": 3098.34,
+      "end": 3100.37,
+      "text": "inni skandynawowie,"
+    },
+    {
+      "start": 3100.89,
+      "end": 3102.48,
+      "text": "co to z niejednego"
+    },
+    {
+      "start": 3102.48,
+      "end": 3105.01,
+      "text": "fiordu lodowatą wodę"
+    },
+    {
+      "start": 3105.01,
+      "end": 3106.09,
+      "text": "pili."
+    },
+    {
+      "start": 3106.09,
+      "end": 3107.82,
+      "text": "I ktoś tu ściągnął"
+    },
+    {
+      "start": 3107.82,
+      "end": 3109.69,
+      "text": "z półki płytę Blood"
+    },
+    {
+      "start": 3109.69,
+      "end": 3111.41,
+      "text": "Inside norweskiej"
+    },
+    {
+      "start": 3111.41,
+      "end": 3112.41,
+      "text": "grupy Ulver,"
+    },
+    {
+      "start": 3112.97,
+      "end": 3114.92,
+      "text": "by wpleść w tę filmową"
+    },
+    {
+      "start": 3114.92,
+      "end": 3116.44,
+      "text": "opowieść fragment"
+    },
+    {
+      "start": 3116.44,
+      "end": 3117.79,
+      "text": "utworu In the Red,"
+    },
+    {
+      "start": 3118.37,
+      "end": 3119.33,
+      "text": "akurat w scenie, w"
+    },
+    {
+      "start": 3119.33,
+      "end": 3121.38,
+      "text": "której Lisbeth Salander"
+    },
+    {
+      "start": 3121.38,
+      "end": 3123.07,
+      "text": "jest tatuowana."
+    },
+    {
+      "start": 3325.5,
+      "end": 3326.8,
+      "text": "Aqua Teen Hunger"
+    },
+    {
+      "start": 3326.8,
+      "end": 3328.1,
+      "text": "Force, kolon movie"
+    },
+    {
+      "start": 3328.1,
+      "end": 3329.48,
+      "text": "film for theaters."
+    },
+    {
+      "start": 3330.06,
+      "end": 3331.84,
+      "text": "To pełnometrażowa wersja"
+    },
+    {
+      "start": 3331.84,
+      "end": 3333.24,
+      "text": "przedziwnego serialu"
+    },
+    {
+      "start": 3333.24,
+      "end": 3334.74,
+      "text": "Aqua Teen Hunger"
+    },
+    {
+      "start": 3334.74,
+      "end": 3335.6,
+      "text": "Force."
+    },
+    {
+      "start": 3336.38,
+      "end": 3337.91,
+      "text": "Rzeczy zdecydowanie"
+    },
+    {
+      "start": 3337.91,
+      "end": 3340.38,
+      "text": "dla widzów dorosłych,"
+    },
+    {
+      "start": 3340.38,
+      "end": 3342.14,
+      "text": "choć jest to serial"
+    },
+    {
+      "start": 3342.14,
+      "end": 3343.48,
+      "text": "animowany."
+    },
+    {
+      "start": 3344.52,
+      "end": 3345.19,
+      "text": "Superbohaterowie,"
+    },
+    {
+      "start": 3345.19,
+      "end": 3347.01,
+      "text": "którzy są przekąskami"
+    },
+    {
+      "start": 3347.01,
+      "end": 3348.92,
+      "text": "sprzedawanymi w kinie,"
+    },
+    {
+      "start": 3348.92,
+      "end": 3350.45,
+      "text": "ratują galaktykę"
+    },
+    {
+      "start": 3350.45,
+      "end": 3353.08,
+      "text": "przed sprzętem do ćwiczeń."
+    },
+    {
+      "start": 3353.14,
+      "end": 3354.49,
+      "text": "Nie pytajcie mnie o"
+    },
+    {
+      "start": 3354.49,
+      "end": 3356.04,
+      "text": "co tu chodzi, bo to"
+    },
+    {
+      "start": 3356.04,
+      "end": 3358.1,
+      "text": "dla mnie za trudne,"
+    },
+    {
+      "start": 3358.56,
+      "end": 3360.09,
+      "text": "ale warto odnotować"
+    },
+    {
+      "start": 3360.09,
+      "end": 3361.46,
+      "text": "fakt, że już na"
+    },
+    {
+      "start": 3361.46,
+      "end": 3363.26,
+      "text": "początku filmu gra"
+    },
+    {
+      "start": 3363.26,
+      "end": 3363.78,
+      "text": "maja."
+    },
+    {
+      "start": 3473.34,
+      "end": 3475.67,
+      "text": "Steve to film tegoroczny,"
+    },
+    {
+      "start": 3475.67,
+      "end": 3477.36,
+      "text": "dobry, ale nie było"
+    },
+    {
+      "start": 3477.36,
+      "end": 3478.66,
+      "text": "o nim głośno, bo"
+    },
+    {
+      "start": 3478.66,
+      "end": 3479.49,
+      "text": "nie miał kinowej"
+    },
+    {
+      "start": 3479.49,
+      "end": 3480.72,
+      "text": "premiery, tylko trafił"
+    },
+    {
+      "start": 3480.72,
+      "end": 3481.9,
+      "text": "od razu do streamingu,"
+    },
+    {
+      "start": 3481.9,
+      "end": 3483.54,
+      "text": "więc i promocja"
+    },
+    {
+      "start": 3483.54,
       "end": 3485.36,
-      "text": "Steve to film tegoroczny, dobry, ale nie było o nim głośno, bo nie miał kinowej premiery, tylko trafił od razu do streamingu, więc i promocja była skromna."
+      "text": "była skromna."
     },
     {
-      "start": 3485.36,
+      "start": 3485.9,
+      "end": 3487.13,
+      "text": "W roli tytułowej, w"
+    },
+    {
+      "start": 3487.13,
+      "end": 3489.73,
+      "text": "roli pana Steve'a Cillian"
+    },
+    {
+      "start": 3489.73,
+      "end": 3491.22,
+      "text": "Murphy, ten piękny"
+    },
+    {
+      "start": 3491.22,
+      "end": 3493.25,
+      "text": "pan z Peaky Blinders,"
+    },
+    {
+      "start": 3493.25,
+      "end": 3494.91,
+      "text": "ale tu już nie taki"
+    },
+    {
+      "start": 3494.91,
+      "end": 3496.8,
+      "text": "piękny, bo starszy,"
+    },
+    {
+      "start": 3496.8,
+      "end": 3499.08,
+      "text": "zarośnięty i śmiertelnie"
+    },
+    {
+      "start": 3499.08,
       "end": 3500.52,
-      "text": "W roli tytułowej, w roli pana Steve'a Cillian Murphy, ten piękny pan z Peaky Blinders, ale tu już nie taki piękny, bo starszy, zarośnięty i śmiertelnie zmęczony."
+      "text": "zmęczony."
     },
     {
-      "start": 3501.28,
+      "start": 3500.52,
+      "end": 3502.25,
+      "text": "I nic dziwnego, bo"
+    },
+    {
+      "start": 3502.25,
+      "end": 3503.63,
+      "text": "jest wychowawcą w"
+    },
+    {
+      "start": 3503.63,
+      "end": 3505.54,
+      "text": "szkole z internatem,"
+    },
+    {
+      "start": 3505.54,
+      "end": 3507.15,
+      "text": "do której trafiają"
+    },
+    {
+      "start": 3507.15,
+      "end": 3509.26,
+      "text": "chłopcy z problemami,"
+    },
+    {
+      "start": 3509.26,
+      "end": 3510.67,
+      "text": "tacy co to jeszcze"
+    },
+    {
+      "start": 3510.67,
+      "end": 3513.04,
+      "text": "dostają ostatnią szansę"
+    },
+    {
+      "start": 3513.04,
+      "end": 3514.6,
+      "text": "przed poprawczakiem"
+    },
+    {
+      "start": 3514.6,
+      "end": 3516.64,
+      "text": "albo i więzieniem,"
+    },
+    {
+      "start": 3516.64,
       "end": 3519.42,
-      "text": "I nic dziwnego, bo jest wychowawcą w szkole z internatem, do której trafiają chłopcy z problemami, tacy co to jeszcze dostają ostatnią szansę przed poprawczakiem, albo i więzieniem, ale balansują na krawędzi."
+      "text": "ale balansują na krawędzi."
     },
     {
-      "start": 3520.2,
+      "start": 3520.34,
+      "end": 3522.43,
+      "text": "Ważny, trudny temat,"
+    },
+    {
+      "start": 3522.43,
+      "end": 3524.16,
+      "text": "film kameralny nie"
+    },
+    {
+      "start": 3524.16,
+      "end": 3526.39,
+      "text": "pędzi na złamanie karku,"
+    },
+    {
+      "start": 3526.39,
+      "end": 3528.06,
+      "text": "ale kiedy emocje,"
+    },
+    {
+      "start": 3528.06,
+      "end": 3529.63,
+      "text": "bo emocji tam jest"
+    },
+    {
+      "start": 3529.63,
+      "end": 3532.02,
+      "text": "sporo, sięgają zenitu,"
+    },
+    {
+      "start": 3532.02,
+      "end": 3533.62,
+      "text": "twórcy uznali, że"
+    },
+    {
+      "start": 3533.62,
+      "end": 3535.34,
+      "text": "najlepiej do tego"
+    },
+    {
+      "start": 3535.34,
+      "end": 3537.33,
+      "text": "pasować będzie Meshuga,"
+    },
+    {
+      "start": 3537.33,
+      "end": 3538.79,
+      "text": "konkretnie utwór"
+    },
+    {
+      "start": 3538.79,
       "end": 3540.62,
-      "text": "Ważny, trudny temat, film kameralny, nie pędzi na złamanie karku, ale kiedy emocje, bo emocji tam jest sporo, sięgają zenitu, twórcy uznali, że najlepiej do tego pasować będzie Meszuga, konkretnie utwór Suffer in True."
+      "text": "Suffer in Through."
     },
     {
-      "start": 3541.64,
-      "end": 3543.48,
+      "start": 3541.62,
+      "end": 3543.46,
       "text": "I trudno się nie zgodzić."
     },
     {
-      "start": 3543.48,
-      "end": 3545.66,
+      "start": 3543.46,
+      "end": 3544,
       "text": "Muzyka"
     },
     {
-      "start": 3790.56,
-      "end": 3806.5,
-      "text": "W jakimś sensie podobną do Steve'a tematykę podejmuje film Piekielny Chłopak. W oryginale nazywa się to Helion. Jest to dramat z Aaronem Paulem i Juliette Lewis w rolach głównych."
+      "start": 3791.58,
+      "end": 3792.77,
+      "text": "W jakimś sensie"
     },
     {
-      "start": 3807.28,
+      "start": 3792.77,
+      "end": 3794.4,
+      "text": "podobną do Steve'a"
+    },
+    {
+      "start": 3794.4,
+      "end": 3795.48,
+      "text": "tematykę podejmuje"
+    },
+    {
+      "start": 3795.48,
+      "end": 3797.44,
+      "text": "film Piekielny Chłopak."
+    },
+    {
+      "start": 3798.14,
+      "end": 3799.04,
+      "text": "W oryginale nazywa"
+    },
+    {
+      "start": 3799.04,
+      "end": 3800.48,
+      "text": "się to Helion."
+    },
+    {
+      "start": 3801.62,
+      "end": 3801.96,
+      "text": "Jest to dramat z"
+    },
+    {
+      "start": 3801.96,
+      "end": 3803.24,
+      "text": "Aaronem Paulem i"
+    },
+    {
+      "start": 3803.24,
+      "end": 3804.71,
+      "text": "Juliette Lewis w"
+    },
+    {
+      "start": 3804.71,
+      "end": 3806.52,
+      "text": "rolach głównych."
+    },
+    {
+      "start": 3807.36,
+      "end": 3808.8,
+      "text": "Znowu chodzi o zbuntowanego"
+    },
+    {
+      "start": 3808.8,
+      "end": 3810.18,
+      "text": "nastolatka, tym"
+    },
+    {
+      "start": 3810.18,
+      "end": 3811.4,
+      "text": "razem solo."
+    },
+    {
+      "start": 3813.22,
+      "end": 3814.37,
+      "text": "jego skomplikowanych"
+    },
+    {
+      "start": 3814.37,
+      "end": 3815.76,
+      "text": "relacjach przede"
+    },
+    {
+      "start": 3815.76,
+      "end": 3817.95,
+      "text": "wszystkim z ojcem,"
+    },
+    {
+      "start": 3817.95,
       "end": 3819.7,
-      "text": "Znowu chodzi o zbuntowanego nastolatka, tym razem solo, a film opowiada o jego skomplikowanych relacjach przede wszystkim z ojcem, ale w ogóle ze światem."
+      "text": "ale w ogóle ze światem."
     },
     {
       "start": 3820.94,
+      "end": 3822.57,
+      "text": "Oczywiście zewnętrzną"
+    },
+    {
+      "start": 3822.57,
+      "end": 3824.03,
+      "text": "manifestacją tego,"
+    },
+    {
+      "start": 3824.03,
+      "end": 3824.91,
+      "text": "że małolat ma"
+    },
+    {
+      "start": 3824.91,
+      "end": 3826.4,
+      "text": "problemy jest fakt,"
+    },
+    {
+      "start": 3826.4,
       "end": 3827.92,
-      "text": "Oczywiście zewnętrzną manifestacją tego, że małolat ma problemy jest fakt, że słucha metalu."
+      "text": "że słucha metalu."
     },
     {
-      "start": 3827.92,
-      "end": 3842.78,
-      "text": "Skąd my to znamy? No, ale grunt, że na ścieżce dźwiękowej dużo dobra, a więc utwory m.in. Metalliki, Slayera, Whiplash, The Sword oraz Toxic Holocaust."
+      "start": 3828.08,
+      "end": 3829.85,
+      "text": "Chłe, chłe, skąd my"
     },
     {
-      "start": 3842.78,
-      "end": 3845.92,
-      "text": "Muzyka"
+      "start": 3829.85,
+      "end": 3831,
+      "text": "to znamy."
     },
     {
-      "start": 3995.44,
+      "start": 3831.62,
+      "end": 3832.52,
+      "text": "No ale grunt, że na"
+    },
+    {
+      "start": 3832.52,
+      "end": 3834.16,
+      "text": "ścieżce dźwiękowej"
+    },
+    {
+      "start": 3834.16,
+      "end": 3835.53,
+      "text": "dużo dobra, a więc"
+    },
+    {
+      "start": 3835.53,
+      "end": 3837.38,
+      "text": "utwory m.in. Metalliki,"
+    },
+    {
+      "start": 3837.38,
+      "end": 3839.38,
+      "text": "Slayera, Whiplash,"
+    },
+    {
+      "start": 3839.38,
+      "end": 3841.32,
+      "text": "The Sword oraz Toxic"
+    },
+    {
+      "start": 3841.32,
+      "end": 3842.76,
+      "text": "Holocaust."
+    },
+    {
+      "start": 3996,
+      "end": 3997.62,
+      "text": "Sztuka samoobrony z"
+    },
+    {
+      "start": 3997.62,
+      "end": 3999.32,
+      "text": "Jesse Eisenbergiem"
+    },
+    {
+      "start": 3999.32,
+      "end": 4002.48,
+      "text": "to film o pewnym księgowym"
+    },
+    {
+      "start": 4002.48,
+      "end": 4005.09,
+      "text": "osobniku tak bardzo"
+    },
+    {
+      "start": 4005.09,
       "end": 4006.12,
-      "text": "Sztuka samoobrony z Jesse Eisenbergiem to film o pewnym księgowym osobniku tak bardzo zwyczajnym,"
+      "text": "zwyczajnym,"
     },
     {
       "start": 4006.22,
-      "end": 4013.5,
-      "text": "że ta jego zwyczajność, nudność podkreślona jest faktem, że posiada jamnika."
+      "end": 4008.45,
+      "text": "że ta jego zwyczajność,"
     },
     {
-      "start": 4013.66,
+      "start": 4008.45,
+      "end": 4010.19,
+      "text": "nudność podkreślona"
+    },
+    {
+      "start": 4010.19,
+      "end": 4012.39,
+      "text": "jest faktem, że posiada"
+    },
+    {
+      "start": 4012.39,
+      "end": 4013.5,
+      "text": "jamnika."
+    },
+    {
+      "start": 4013.5,
+      "end": 4015.72,
+      "text": "Uważam, że to niedopuszczalne"
+    },
+    {
+      "start": 4015.72,
+      "end": 4017.12,
+      "text": "szkalowanie zarówno"
+    },
+    {
+      "start": 4017.12,
+      "end": 4018.44,
+      "text": "jamników, bardzo"
+    },
+    {
+      "start": 4018.44,
+      "end": 4019.94,
+      "text": "charakternych i groźnych"
+    },
+    {
+      "start": 4019.94,
       "end": 4021.68,
-      "text": "Uważam, że to niedopuszczalne szkalowanie zarówno jamników, bardzo charakternych i groźnych w gruncie rzeczy psów"
+      "text": "w gruncie rzeczy psów"
     },
     {
       "start": 4021.68,
-      "end": 4026.38,
-      "text": "oraz właścicieli jamników, których serdecznie pozdrawiam."
+      "end": 4022.92,
+      "text": "oraz właścicieli"
     },
     {
-      "start": 4026.5,
+      "start": 4022.92,
+      "end": 4024.34,
+      "text": "jamników, których"
+    },
+    {
+      "start": 4024.34,
+      "end": 4026.36,
+      "text": "serdecznie pozdrawiam."
+    },
+    {
+      "start": 4026.52,
+      "end": 4028.75,
+      "text": "Też kiedyś takie zwierzę"
+    },
+    {
+      "start": 4028.75,
+      "end": 4030.53,
+      "text": "miałem i prawdziwa"
+    },
+    {
+      "start": 4030.53,
+      "end": 4032.21,
+      "text": "bestia drzemała w"
+    },
+    {
+      "start": 4032.21,
       "end": 4034.5,
-      "text": "Też kiedyś takie zwierzę miałem i prawdziwa bestia drzemała w tym skromnym ciele."
+      "text": "tym skromnym ciele."
     },
     {
-      "start": 4034.96,
+      "start": 4034.5,
+      "end": 4036.1,
+      "text": "A zatem księgowy ze"
+    },
+    {
+      "start": 4036.1,
+      "end": 4037.7,
+      "text": "sztuki samoobrony"
+    },
+    {
+      "start": 4037.7,
+      "end": 4039.1,
+      "text": "zostaje pobity i"
+    },
+    {
+      "start": 4039.1,
       "end": 4041.5,
-      "text": "A zatem księgowy ze sztuki samoobrony zostaje pobity i żeby to jakoś odreagować,"
+      "text": "żeby to jakoś odreagować,"
     },
     {
       "start": 4041.62,
-      "end": 4048.58,
-      "text": "żeby zapanować nad traumą, nad strachem, zostaje mistrzem sztuk walki."
+      "end": 4043.29,
+      "text": "żeby zapanować nad"
     },
     {
-      "start": 4048.58,
+      "start": 4043.29,
+      "end": 4045.39,
+      "text": "traumą, nad strachem"
+    },
+    {
+      "start": 4045.39,
+      "end": 4047.61,
+      "text": "zostaje mistrzem sztuk"
+    },
+    {
+      "start": 4047.61,
+      "end": 4048.6,
+      "text": "walki."
+    },
+    {
+      "start": 4049.2,
+      "end": 4050.99,
+      "text": "Nie widziałem, przyznaję,"
+    },
+    {
+      "start": 4050.99,
+      "end": 4052.14,
+      "text": "ale zobaczę, jeśli"
+    },
+    {
+      "start": 4052.14,
+      "end": 4053.19,
+      "text": "tylko nadarzy się"
+    },
+    {
+      "start": 4053.19,
       "end": 4053.66,
-      "text": "Nie widziałem, przyznaję, ale zobaczę, jeśli tylko nadarzy się okazja."
+      "text": "okazja."
     },
     {
       "start": 4054.16,
+      "end": 4055.08,
+      "text": "Na pewno, skoro"
+    },
+    {
+      "start": 4055.08,
+      "end": 4056.83,
+      "text": "soundtrack zawiera"
+    },
+    {
+      "start": 4056.83,
+      "end": 4058.96,
+      "text": "między innymi piosenki"
+    },
+    {
+      "start": 4058.96,
       "end": 4060.8,
-      "text": "Na pewno, skoro soundtrack zawiera m.in. piosenki Full of Hell."
+      "text": "Full of Hell."
     },
     {
-      "start": 4061.24,
-      "end": 4067.6,
-      "text": "Jak coś ma na ścieżce dźwiękowej Full of Hell, to nie może to być zły film."
+      "start": 4060.8,
+      "end": 4062.57,
+      "text": "Jak coś ma na ścieżce"
     },
     {
-      "start": 4067.6,
-      "end": 4069.66,
-      "text": "Muzyka"
+      "start": 4062.57,
+      "end": 4064.29,
+      "text": "dźwiękowej Full of"
     },
     {
-      "start": 4191.97,
-      "end": 4206.71,
-      "text": "A teraz uwaga, rzecz wybitna, wielkie kino i zarazem absolutnie nie dla każdego, bo Gamo to jeden z najbardziej pokręconych i niepokojących filmów w historii kina."
+      "start": 4064.29,
+      "end": 4065.89,
+      "text": "Hell, to nie może"
     },
     {
-      "start": 4207.27,
-      "end": 4229.03,
-      "text": "Zatem nic dziwnego, że ma równie popapraną ścieżkę dźwiękową, bo wspominane tu już Black Sabbath czy Metallica to każdy potrafi sobie przypomnieć i doczepić do sceny, która potrzebuje emocjonalnego dopalenia, ale I hate God albo to dopiero był szok Betlejem."
+      "start": 4065.89,
+      "end": 4067.62,
+      "text": "to być zły film."
     },
     {
-      "start": 4229.03,
-      "end": 4240.21,
-      "text": "Na to trzeba prawdziwego wizjonera, trzeba kogoś, kto dobrze kuma nie tylko tę wiecznią, popularną warstwę metalu."
+      "start": 4193.34,
+      "end": 4194.61,
+      "text": "A teraz uwaga,"
     },
     {
-      "start": 4240.81,
-      "end": 4245.63,
-      "text": "No i wychodzi na to, że Harmony Corrine jest właśnie kimś takim."
+      "start": 4194.61,
+      "end": 4196.88,
+      "text": "rzecz wybitna, wielkie"
     },
     {
-      "start": 4245.63,
-      "end": 4247.87,
-      "text": "Muzyka"
+      "start": 4196.88,
+      "end": 4197.74,
+      "text": "kino i zarazem"
     },
     {
-      "start": 4576.72,
+      "start": 4197.74,
+      "end": 4199.14,
+      "text": "absolutnie nie dla"
+    },
+    {
+      "start": 4199.14,
+      "end": 4200.08,
+      "text": "każdego,"
+    },
+    {
+      "start": 4200.2,
+      "end": 4201.37,
+      "text": "bo Gamo to jeden z"
+    },
+    {
+      "start": 4201.37,
+      "end": 4203.09,
+      "text": "najbardziej pokręconych"
+    },
+    {
+      "start": 4203.09,
+      "end": 4204.26,
+      "text": "i niepokojących"
+    },
+    {
+      "start": 4204.26,
+      "end": 4206.7,
+      "text": "filmów w historii kina."
+    },
+    {
+      "start": 4207.56,
+      "end": 4208.25,
+      "text": "Zatem nic dziwnego,"
+    },
+    {
+      "start": 4208.25,
+      "end": 4209.88,
+      "text": "że ma równie popapraną"
+    },
+    {
+      "start": 4209.88,
+      "end": 4211.6,
+      "text": "ścieżkę dźwiękową,"
+    },
+    {
+      "start": 4211.6,
+      "end": 4212.86,
+      "text": "bo wspominane tu"
+    },
+    {
+      "start": 4212.86,
+      "end": 4214.32,
+      "text": "już Black Sabbath"
+    },
+    {
+      "start": 4214.32,
+      "end": 4215.7,
+      "text": "czy Metallica, to"
+    },
+    {
+      "start": 4215.7,
+      "end": 4216.74,
+      "text": "każdy potrafi sobie"
+    },
+    {
+      "start": 4216.74,
+      "end": 4217.44,
+      "text": "przypomnieć"
+    },
+    {
+      "start": 4217.44,
+      "end": 4218.93,
+      "text": "i doczepić do sceny,"
+    },
+    {
+      "start": 4218.93,
+      "end": 4220.17,
+      "text": "która potrzebuje"
+    },
+    {
+      "start": 4220.17,
+      "end": 4222.28,
+      "text": "emocjonalnego dopalenia,"
+    },
+    {
+      "start": 4223,
+      "end": 4225.06,
+      "text": "ale I Hate God albo"
+    },
+    {
+      "start": 4225.06,
+      "end": 4227.39,
+      "text": "to dopiero był szok"
+    },
+    {
+      "start": 4227.39,
+      "end": 4229.02,
+      "text": "Betlejem."
+    },
+    {
+      "start": 4230.14,
+      "end": 4230.95,
+      "text": "Na to trzeba prawdziwego"
+    },
+    {
+      "start": 4230.95,
+      "end": 4233.37,
+      "text": "wizjonera, trzeba kogoś,"
+    },
+    {
+      "start": 4233.37,
+      "end": 4234.76,
+      "text": "kto dobrze kuma"
+    },
+    {
+      "start": 4234.76,
+      "end": 4237.48,
+      "text": "nie tylko tę wieczchnią,"
+    },
+    {
+      "start": 4237.48,
+      "end": 4239.4,
+      "text": "popularną warstwę"
+    },
+    {
+      "start": 4239.4,
+      "end": 4240.22,
+      "text": "metalu."
+    },
+    {
+      "start": 4240.22,
+      "end": 4241.84,
+      "text": "No i wychodzi na to,"
+    },
+    {
+      "start": 4241.84,
+      "end": 4243.37,
+      "text": "że Harmony Corrine"
+    },
+    {
+      "start": 4243.37,
+      "end": 4244.84,
+      "text": "jest właśnie kimś"
+    },
+    {
+      "start": 4244.84,
+      "end": 4245.66,
+      "text": "takim."
+    },
+    {
+      "start": 4576.86,
+      "end": 4578.12,
+      "text": "Harmony Corrine"
+    },
+    {
+      "start": 4578.12,
+      "end": 4579.53,
+      "text": "oczywiście zaskoczył"
+    },
+    {
+      "start": 4579.53,
+      "end": 4580.87,
+      "text": "wszystkich i samym"
+    },
+    {
+      "start": 4580.87,
+      "end": 4582.4,
+      "text": "Gamo i jego ścieżką"
+    },
+    {
+      "start": 4582.4,
+      "end": 4584.87,
+      "text": "dźwiękową, ale okazuje"
+    },
+    {
+      "start": 4584.87,
+      "end": 4587.37,
+      "text": "się, że można zejść"
+    },
+    {
+      "start": 4587.37,
+      "end": 4589.23,
+      "text": "jeszcze głębiej do"
+    },
+    {
+      "start": 4589.23,
       "end": 4590.46,
-      "text": "Harmony Corrine oczywiście zaskoczył wszystkich i samym Gamo i jego ścieżką dźwiękową, ale okazuje się, że można zejść jeszcze głębiej do piekła."
+      "text": "piekła."
     },
     {
       "start": 4590.92,
-      "end": 4619.1,
-      "text": "Zrobił to Michel Haneke w swoim filmie Funny Games z 1997 roku. Jest jeszcze późniejszy remake zrobiony przez samego Hanekego w Ameryce, ale przyznaję, że nie odważyłem się do dziś go obejrzeć, bo ta pierwsza wersja jest doskonała i zarazem absolutnie wstrząsająca, przerażająca."
+      "end": 4593.68,
+      "text": "Zrobił to Michel Haneke"
     },
     {
-      "start": 4619.1,
-      "end": 4631.16,
-      "text": "Już początek filmu, sielanka, w którą jak nóż w ciało wchodzi ten utwór Naked City, ustawia wszystko w odpowiedni sposób."
+      "start": 4593.68,
+      "end": 4595.27,
+      "text": "w swoim filmie"
     },
     {
-      "start": 4631.16,
-      "end": 4633.72,
-      "text": "Muzyka"
+      "start": 4595.27,
+      "end": 4598.44,
+      "text": "Funny Games z 1997"
     },
     {
-      "start": 4683.14,
+      "start": 4598.44,
+      "end": 4600.47,
+      "text": "roku. Jest jeszcze"
+    },
+    {
+      "start": 4600.47,
+      "end": 4601.86,
+      "text": "późniejszy remake"
+    },
+    {
+      "start": 4601.86,
+      "end": 4603.55,
+      "text": "zrobiony przez samego"
+    },
+    {
+      "start": 4603.55,
+      "end": 4605.11,
+      "text": "Hanekego w Ameryce,"
+    },
+    {
+      "start": 4605.11,
+      "end": 4606.45,
+      "text": "ale przyznaję, że"
+    },
+    {
+      "start": 4606.45,
+      "end": 4607.71,
+      "text": "nie odważyłem się"
+    },
+    {
+      "start": 4607.71,
+      "end": 4609.28,
+      "text": "do dziś go obejrzeć,"
+    },
+    {
+      "start": 4609.28,
+      "end": 4611.52,
+      "text": "bo ta pierwsza wersja"
+    },
+    {
+      "start": 4611.52,
+      "end": 4613.25,
+      "text": "jest doskonała i"
+    },
+    {
+      "start": 4613.25,
+      "end": 4615.37,
+      "text": "zarazem absolutnie"
+    },
+    {
+      "start": 4615.37,
+      "end": 4619.12,
+      "text": "wstrząsająca, przerażająca."
+    },
+    {
+      "start": 4619.12,
+      "end": 4621.12,
+      "text": "Już początek filmu,"
+    },
+    {
+      "start": 4621.12,
+      "end": 4622.89,
+      "text": "sielanka, w którą"
+    },
+    {
+      "start": 4622.89,
+      "end": 4624.99,
+      "text": "jak nóż w ciało wchodzi"
+    },
+    {
+      "start": 4624.99,
+      "end": 4626.61,
+      "text": "ten utwór Naked"
+    },
+    {
+      "start": 4626.61,
+      "end": 4627.86,
+      "text": "City, ustawia"
+    },
+    {
+      "start": 4627.86,
+      "end": 4630.16,
+      "text": "wszystko w oczoraj."
+    },
+    {
+      "start": 4684.22,
+      "end": 4685.42,
+      "text": "Mam trochę żal do"
+    },
+    {
+      "start": 4685.42,
+      "end": 4687.4,
+      "text": "losu, że zaplanował"
+    },
+    {
+      "start": 4687.4,
+      "end": 4688.38,
+      "text": "takiemu utworowi"
+    },
+    {
+      "start": 4688.38,
+      "end": 4689.36,
+      "text": "jak Angel of Death"
+    },
+    {
+      "start": 4689.36,
+      "end": 4689.86,
+      "text": "Slayera"
+    },
+    {
+      "start": 4689.86,
+      "end": 4691.62,
+      "text": "prominentne miejsce"
+    },
+    {
+      "start": 4691.62,
+      "end": 4693.43,
+      "text": "na ścieżce dźwiękowej"
+    },
+    {
+      "start": 4693.43,
+      "end": 4694.89,
+      "text": "takiego filmu jak"
+    },
+    {
+      "start": 4694.89,
       "end": 4695.98,
-      "text": "Mam trochę żal do losu, że zaplanował takiemu utworowi jak Angel of Death Slayera prominentne miejsce na ścieżce dźwiękowej takiego filmu jak Jackass."
+      "text": "Jackass."
     },
     {
-      "start": 4696.4,
-      "end": 4712.98,
-      "text": "Ale żeby nie było, że tylko tam wspomnę tu również bardzo mocną scenę z głośnego serialu Pozostawieni, która dzięki Angel of Death właśnie jest jeszcze mocniejsza i tu już nie ma żadnych wygłupów."
+      "start": 4696.72,
+      "end": 4697.49,
+      "text": "Ale żeby nie było,"
     },
     {
-      "start": 4712.98,
-      "end": 4716.08,
-      "text": "Tylko królestwo śmierci na pełnej."
+      "start": 4697.49,
+      "end": 4699.35,
+      "text": "że tylko tam, wspomnę"
     },
     {
-      "start": 5003.56,
-      "end": 5024.6,
-      "text": "W ten oto sposób przeszliśmy płynnie ze świata filmu do seriali i zarazem do trash metalu, a skoro jesteśmy w tym miejscu, nie da się nie wspomnieć o wizycie zespołu Antrax w domu państwa Bandich, akurat pod nieobecność starych."
+      "start": 4699.35,
+      "end": 4700.82,
+      "text": "tu również bardzo"
     },
     {
-      "start": 5024.6,
-      "end": 5032.54,
-      "text": "Jest impreza w salonie na słynnej kanapie, jest demolka, jest in my world. Wszystko jest."
+      "start": 4700.82,
+      "end": 4701.86,
+      "text": "mocną scenę"
     },
     {
-      "start": 5033.56,
-      "end": 5034.88,
-      "text": "Dziękuje za oglądanie!"
+      "start": 4701.86,
+      "end": 4703.17,
+      "text": "z głośnego serialu"
     },
     {
-      "start": 5415.59,
-      "end": 5423.59,
-      "text": "Jeżeli nie kochacie Gomory, książki, filmu, ale przede wszystkim serialu, nie idę z wami do łóżka."
+      "start": 4703.17,
+      "end": 4704.92,
+      "text": "Pozostawieni, która"
     },
     {
-      "start": 5424.33,
+      "start": 4704.92,
+      "end": 4706.37,
+      "text": "dzięki Angel of"
+    },
+    {
+      "start": 4706.37,
+      "end": 4707.5,
+      "text": "Death właśnie"
+    },
+    {
+      "start": 4707.5,
+      "end": 4709.93,
+      "text": "jest jeszcze mocniejsza"
+    },
+    {
+      "start": 4709.93,
+      "end": 4712.01,
+      "text": "i tu już nie ma żadnych"
+    },
+    {
+      "start": 4712.01,
+      "end": 4714.44,
+      "text": "wygłupów, tylko królestwo"
+    },
+    {
+      "start": 4714.44,
+      "end": 4715.58,
+      "text": "śmierci na pokoju."
+    },
+    {
+      "start": 5004.89,
+      "end": 5005.67,
+      "text": "W ten oto sposób"
+    },
+    {
+      "start": 5005.67,
+      "end": 5006.96,
+      "text": "przeszliśmy płynnie"
+    },
+    {
+      "start": 5006.96,
+      "end": 5008.68,
+      "text": "ze świata filmu do"
+    },
+    {
+      "start": 5008.68,
+      "end": 5010.21,
+      "text": "seriali i zarazem"
+    },
+    {
+      "start": 5010.21,
+      "end": 5011.87,
+      "text": "do trash metalu."
+    },
+    {
+      "start": 5011.87,
+      "end": 5013.14,
+      "text": "A skoro jesteśmy w"
+    },
+    {
+      "start": 5013.14,
+      "end": 5014.6,
+      "text": "tym miejscu, nie da"
+    },
+    {
+      "start": 5014.6,
+      "end": 5016.03,
+      "text": "się nie wspomnieć o"
+    },
+    {
+      "start": 5016.03,
+      "end": 5017.83,
+      "text": "wizycie zespołu Antrax"
+    },
+    {
+      "start": 5017.83,
+      "end": 5020.41,
+      "text": "w Domu Państwa Bandich."
+    },
+    {
+      "start": 5021.05,
+      "end": 5023.12,
+      "text": "Akurat pod nieobecność"
+    },
+    {
+      "start": 5023.12,
+      "end": 5024.59,
+      "text": "starych."
+    },
+    {
+      "start": 5025.13,
+      "end": 5025.79,
+      "text": "Jest impreza w"
+    },
+    {
+      "start": 5025.79,
+      "end": 5027.58,
+      "text": "salonie na słynnej"
+    },
+    {
+      "start": 5027.58,
+      "end": 5029.85,
+      "text": "kanapie, jest demolka,"
+    },
+    {
+      "start": 5029.85,
+      "end": 5031.35,
+      "text": "jest in my world."
+    },
+    {
+      "start": 5031.79,
+      "end": 5032.49,
+      "text": "Wszystko jest."
+    },
+    {
+      "start": 5416.51,
+      "end": 5417.71,
+      "text": "Jeżeli nie kochacie"
+    },
+    {
+      "start": 5417.71,
+      "end": 5419.26,
+      "text": "Gomory, książki,"
+    },
+    {
+      "start": 5419.26,
+      "end": 5420.73,
+      "text": "filmu, ale przede"
+    },
+    {
+      "start": 5420.73,
+      "end": 5422.2,
+      "text": "wszystkim serialu,"
+    },
+    {
+      "start": 5422.2,
+      "end": 5423.57,
+      "text": "nie idę z wami do łóżka."
+    },
+    {
+      "start": 5423.57,
+      "end": 5425.63,
+      "text": "Polecam szczególnie"
+    },
+    {
+      "start": 5425.63,
+      "end": 5426.87,
+      "text": "dwa, może trzy"
+    },
+    {
+      "start": 5426.87,
+      "end": 5429.27,
+      "text": "pierwsze sezony Gomory,"
+    },
+    {
+      "start": 5429.27,
+      "end": 5430.85,
+      "text": "bo potem niestety,"
+    },
+    {
+      "start": 5430.85,
+      "end": 5432.18,
+      "text": "jak wiele udanych"
+    },
+    {
+      "start": 5432.18,
+      "end": 5433.75,
+      "text": "projektów, osuwa"
+    },
+    {
+      "start": 5433.75,
+      "end": 5435.15,
+      "text": "się to wszystko w"
+    },
+    {
+      "start": 5435.15,
+      "end": 5436.55,
+      "text": "groteskę i można"
+    },
+    {
+      "start": 5436.55,
+      "end": 5437.97,
+      "text": "już sobie śmiało"
+    },
+    {
+      "start": 5437.97,
       "end": 5439.01,
-      "text": "Polecam szczególnie dwa, może trzy pierwsze sezony Gomory, bo potem niestety, jak wiele udanych projektów, osuwa się to wszystko w groteskę i można już sobie śmiało darować."
+      "text": "darować."
     },
     {
-      "start": 5439.43,
-      "end": 5448.51,
-      "text": "Rzecz dzieje się na przedmieściach Neapolu, gdzie o władzę nad ulicami walczy dziedzic rodu Savastano,"
+      "start": 5439.41,
+      "end": 5441.01,
+      "text": "Rzecz dzieje się na"
     },
     {
-      "start": 5449.13,
-      "end": 5462.37,
-      "text": "rodu, który przez lata rozdawał karty w tamtejszym półświatku i którego teraz głównym przeciwnikiem, śmiertelnym wrogiem jest dawny przyjaciel"
+      "start": 5441.01,
+      "end": 5443.31,
+      "text": "przedmieściach Neapolu,"
     },
     {
-      "start": 5462.37,
+      "start": 5443.31,
+      "end": 5444.81,
+      "text": "gdzie o władzę nad"
+    },
+    {
+      "start": 5444.81,
+      "end": 5446.96,
+      "text": "ulicami walczy dziedzic"
+    },
+    {
+      "start": 5446.96,
+      "end": 5448.96,
+      "text": "rodu Savastano, rodu,"
+    },
+    {
+      "start": 5448.96,
+      "end": 5450.05,
+      "text": "który przez lata"
+    },
+    {
+      "start": 5450.05,
+      "end": 5451.1,
+      "text": "rozdawał karty w"
+    },
+    {
+      "start": 5451.1,
+      "end": 5452.76,
+      "text": "tamtejszym półświatku"
+    },
+    {
+      "start": 5452.76,
+      "end": 5455.4,
+      "text": "i którego teraz głównym"
+    },
+    {
+      "start": 5455.4,
+      "end": 5458.81,
+      "text": "przeciwnikiem, śmiertelnym"
+    },
+    {
+      "start": 5458.81,
+      "end": 5460.91,
+      "text": "wrogiem jest dawny"
+    },
+    {
+      "start": 5460.91,
+      "end": 5462.39,
+      "text": "przyjaciel."
+    },
+    {
+      "start": 5462.39,
+      "end": 5465.06,
+      "text": "I zarazem najwierniejszy"
+    },
+    {
+      "start": 5465.06,
+      "end": 5467.35,
+      "text": "żołnierz seniora rodu"
+    },
+    {
+      "start": 5467.35,
+      "end": 5469.51,
+      "text": "Savastano, niejaki"
+    },
+    {
+      "start": 5469.51,
       "end": 5471.47,
-      "text": "i zarazem najwierniejszy żołnierz seniora rodu Savastano, niejaki Ciro di Marzio."
+      "text": "Ciro di Marzio."
     },
     {
-      "start": 5472.09,
+      "start": 5472.27,
+      "end": 5472.89,
+      "text": "Ciro ma przydomek"
+    },
+    {
+      "start": 5472.89,
+      "end": 5474.5,
+      "text": "nieśmiertelny, bo"
+    },
+    {
+      "start": 5474.5,
+      "end": 5476.49,
+      "text": "choć wielu próbowało,"
+    },
+    {
+      "start": 5476.49,
+      "end": 5478.03,
+      "text": "jakoś nikomu nie"
+    },
+    {
+      "start": 5478.03,
       "end": 5479.65,
-      "text": "Ciro ma przydomek nieśmiertelny, bo choć wielu próbowało, jakoś nikomu nie udało się go zabić."
+      "text": "udało się go zabić."
     },
     {
-      "start": 5480.65,
-      "end": 5489.37,
-      "text": "I pewnie dlatego utwór, który za chwilę usłyszycie nosi tytuł Doomed to Leave, czyli Skazany na Życie."
+      "start": 5479.65,
+      "end": 5482.27,
+      "text": "I pewnie dlatego utwór,"
     },
     {
-      "start": 5489.37,
-      "end": 5498.79,
-      "text": "Nie jest to metal, raczej post-rock, ale po pierwsze wystarczająco ciężki, również na poziomie emocjonalnym,"
+      "start": 5482.27,
+      "end": 5484.57,
+      "text": "który za chwilę usłyszycie"
     },
     {
-      "start": 5498.87,
-      "end": 5502.65,
-      "text": "by znaleźć się w tej audycji, a po drugie kocham to puszczam."
+      "start": 5484.57,
+      "end": 5486.23,
+      "text": "nosi tytuł Doomed"
     },
     {
-      "start": 5503.31,
-      "end": 5510.15,
-      "text": "Swoją drogą czytałem gdzieś, że producentom serialu marzyło się, żeby ścieżkę dźwiękową do Gomory"
+      "start": 5486.23,
+      "end": 5488.75,
+      "text": "to Leave, czyli Skazany"
     },
     {
-      "start": 5510.15,
-      "end": 5517.25,
-      "text": "stworzył szkocki zespół Mogłaj, ale chyba nie mieli na to budżetu, a może daru przekonywania,"
+      "start": 5488.75,
+      "end": 5489.91,
+      "text": "na Życie."
     },
     {
-      "start": 5517.83,
-      "end": 5523.93,
-      "text": "więc muzykę stworzył według odpowiednich wytycznych włoski zespół Mokadelik"
+      "start": 5490.69,
+      "end": 5491.28,
+      "text": "Nie jest to metal,"
     },
     {
-      "start": 5523.93,
-      "end": 5527.55,
-      "text": "i wzorowo wywiązał się z tego zadania."
+      "start": 5491.28,
+      "end": 5492.73,
+      "text": "raczej post-rock,"
     },
     {
-      "start": 5676.69,
-      "end": 5695.85,
-      "text": "Jest dalszy ciąg tej historii. Po sukcesie Gomory twórcy serialu zrobili razem kilka innych projektów, w tym serial 000, ponurą opowieść o krwawym szlaku narkotykowym wiodącym z Meksyku do Europy."
+      "start": 5492.73,
+      "end": 5494.96,
+      "text": "ale po pierwsze wystarczająco"
     },
     {
-      "start": 5695.85,
-      "end": 5723.85,
-      "text": "I tu już udało się pozyskać Mogłaj do współpracy. No i co mistrzowie to jednak mistrzowie. Muzykę Mogłaj zresztą można usłyszeć w wielu filmach i serialach, od dokumentu o Zidanie, tym piłkarzu, po eposy science fiction, no bo te dźwięki wprost idealnie nadają się do podkreślania atmosfery rosnącego napięcia."
+      "start": 5494.96,
+      "end": 5496.63,
+      "text": "ciężki, również na"
     },
     {
-      "start": 5725.85,
-      "end": 5726.97,
-      "text": "Wszystkie prawa zastrzeżone."
+      "start": 5496.63,
+      "end": 5498.44,
+      "text": "poziomie emocjonalnym,"
     },
     {
-      "start": 5864.42,
-      "end": 5884.92,
-      "text": "Wróćmy jednak do metalu i to od razu do metalu ekstremalnego, do serialu South Park, w którym ciężkie granie pojawiało się od czasu do czasu w różnych mutacjach, co nie powinno dziwić, bo gdzie jak gdzie, ale w tym dziele jazda po bandzie jest absolutnie na miejscu."
+      "start": 5498.44,
+      "end": 5499.65,
+      "text": "by znaleźć się w"
     },
     {
-      "start": 5884.92,
-      "end": 5894.5,
-      "text": "A jednak Dying Fitus się nie spodziewałem. Sprawdźcie sobie sami sezon 23, odcinek 2."
+      "start": 5499.65,
+      "end": 5500.82,
+      "text": "tej audycji, a po"
     },
     {
-      "start": 5894.5,
-      "end": 5896.48,
+      "start": 5500.82,
+      "end": 5502.63,
+      "text": "drugie kocham, to puszczam."
+    },
+    {
+      "start": 5503.11,
+      "end": 5504.55,
+      "text": "Swoją drogą czytałem"
+    },
+    {
+      "start": 5504.55,
+      "end": 5506.31,
+      "text": "gdzieś, że producentom"
+    },
+    {
+      "start": 5506.31,
+      "end": 5507.9,
+      "text": "serialu marzyło się,"
+    },
+    {
+      "start": 5507.9,
+      "end": 5509.4,
+      "text": "żeby ścieżkę dźwiękową"
+    },
+    {
+      "start": 5509.4,
+      "end": 5510.85,
+      "text": "do Gomory stworzył"
+    },
+    {
+      "start": 5510.85,
+      "end": 5512.63,
+      "text": "szkocki zespół Mogłaj,"
+    },
+    {
+      "start": 5512.63,
+      "end": 5514.13,
+      "text": "ale chyba nie mieli"
+    },
+    {
+      "start": 5514.13,
+      "end": 5515.41,
+      "text": "na to budżetu, a"
+    },
+    {
+      "start": 5515.41,
+      "end": 5517.54,
+      "text": "może daru przekonywania,"
+    },
+    {
+      "start": 5517.54,
+      "end": 5519.18,
+      "text": "więc muzykę stworzył"
+    },
+    {
+      "start": 5519.18,
+      "end": 5520.86,
+      "text": "według odpowiednich"
+    },
+    {
+      "start": 5520.86,
+      "end": 5522.85,
+      "text": "wytycznych włoski zespół"
+    },
+    {
+      "start": 5522.85,
+      "end": 5524.89,
+      "text": "Mokadelik i wzorowo"
+    },
+    {
+      "start": 5524.89,
+      "end": 5526.81,
+      "text": "wywiązał się z tego"
+    },
+    {
+      "start": 5526.81,
+      "end": 5528.07,
+      "text": "zadania."
+    },
+    {
+      "start": 5676.96,
+      "end": 5677.99,
+      "text": "Jest dalszy ciąg"
+    },
+    {
+      "start": 5677.99,
+      "end": 5679.56,
+      "text": "tej historii. Po"
+    },
+    {
+      "start": 5679.56,
+      "end": 5681.88,
+      "text": "sukcesie Gomory twórcy"
+    },
+    {
+      "start": 5681.88,
+      "end": 5683.32,
+      "text": "serialu zrobili"
+    },
+    {
+      "start": 5683.32,
+      "end": 5684.31,
+      "text": "razem kilka innych"
+    },
+    {
+      "start": 5684.31,
+      "end": 5685.7,
+      "text": "projektów, w tym"
+    },
+    {
+      "start": 5685.7,
+      "end": 5689.11,
+      "text": "serial 000, ponurą"
+    },
+    {
+      "start": 5689.11,
+      "end": 5690.83,
+      "text": "opowieść o krwawym"
+    },
+    {
+      "start": 5690.83,
+      "end": 5692.74,
+      "text": "szlaku narkotykowym"
+    },
+    {
+      "start": 5692.74,
+      "end": 5694.4,
+      "text": "wiodącym z Meksyku"
+    },
+    {
+      "start": 5694.4,
+      "end": 5695.86,
+      "text": "do Europy."
+    },
+    {
+      "start": 5695.86,
+      "end": 5696.89,
+      "text": "I tu już udało się"
+    },
+    {
+      "start": 5696.89,
+      "end": 5698.08,
+      "text": "pozyskać Mogłaj do"
+    },
+    {
+      "start": 5698.08,
+      "end": 5699.74,
+      "text": "współpracy. No i co"
+    },
+    {
+      "start": 5699.74,
+      "end": 5701.18,
+      "text": "mistrzowie to"
+    },
+    {
+      "start": 5701.18,
+      "end": 5703.54,
+      "text": "jednak mistrzowie."
+    },
+    {
+      "start": 5703.54,
+      "end": 5705.26,
+      "text": "Muzykę Mogłaj zresztą"
+    },
+    {
+      "start": 5705.26,
+      "end": 5706.53,
+      "text": "można usłyszeć w"
+    },
+    {
+      "start": 5706.53,
+      "end": 5707.72,
+      "text": "wielu filmach i"
+    },
+    {
+      "start": 5707.72,
+      "end": 5709.09,
+      "text": "serialach, od"
+    },
+    {
+      "start": 5709.09,
+      "end": 5711.29,
+      "text": "dokumentu o Zidanie,"
+    },
+    {
+      "start": 5711.29,
+      "end": 5713.72,
+      "text": "tym piłkarzu, po eposy"
+    },
+    {
+      "start": 5713.72,
+      "end": 5715.79,
+      "text": "science fiction, no"
+    },
+    {
+      "start": 5715.79,
+      "end": 5717.56,
+      "text": "bo te dźwięki wprost"
+    },
+    {
+      "start": 5717.56,
+      "end": 5719.28,
+      "text": "idealnie nadają się"
+    },
+    {
+      "start": 5719.28,
+      "end": 5720.72,
+      "text": "do podkreślania"
+    },
+    {
+      "start": 5720.72,
+      "end": 5722.56,
+      "text": "atmosfery rosnącego"
+    },
+    {
+      "start": 5722.56,
+      "end": 5723.86,
+      "text": "napięcia."
+    },
+    {
+      "start": 5723.86,
+      "end": 5724.32,
       "text": "Muzyka"
     },
     {
-      "start": 6170.24,
+      "start": 5865.37,
+      "end": 5866.56,
+      "text": "Wróćmy jednak do"
+    },
+    {
+      "start": 5866.56,
+      "end": 5868.03,
+      "text": "metalu i to od razu"
+    },
+    {
+      "start": 5868.03,
+      "end": 5870.27,
+      "text": "do metalu ekstremalnego,"
+    },
+    {
+      "start": 5870.27,
+      "end": 5871.75,
+      "text": "do serialu South"
+    },
+    {
+      "start": 5871.75,
+      "end": 5873.54,
+      "text": "Park, w którym ciężkie"
+    },
+    {
+      "start": 5873.54,
+      "end": 5874.68,
+      "text": "granie pojawiało"
+    },
+    {
+      "start": 5874.68,
+      "end": 5875.69,
+      "text": "się od czasu do"
+    },
+    {
+      "start": 5875.69,
+      "end": 5877.15,
+      "text": "czasu w różnych mutacjach,"
+    },
+    {
+      "start": 5877.15,
+      "end": 5878.65,
+      "text": "co nie powinno dziwić,"
+    },
+    {
+      "start": 5878.65,
+      "end": 5879.41,
+      "text": "bo gdzie jak gdzie,"
+    },
+    {
+      "start": 5879.41,
+      "end": 5881.24,
+      "text": "ale w tym dziele jazda"
+    },
+    {
+      "start": 5881.24,
+      "end": 5882.57,
+      "text": "po bandzie jest"
+    },
+    {
+      "start": 5882.57,
+      "end": 5883.99,
+      "text": "absolutnie na"
+    },
+    {
+      "start": 5883.99,
+      "end": 5884.93,
+      "text": "miejscu."
+    },
+    {
+      "start": 5884.93,
+      "end": 5886.92,
+      "text": "A jednak dying fitus"
+    },
+    {
+      "start": 5886.92,
+      "end": 5889.25,
+      "text": "się nie spodziewałem."
+    },
+    {
+      "start": 5889.25,
+      "end": 5890.96,
+      "text": "Sprawdźcie sobie"
+    },
+    {
+      "start": 5890.96,
+      "end": 5893.7,
+      "text": "sami sezon 23, odcinek"
+    },
+    {
+      "start": 5893.7,
+      "end": 5894.51,
+      "text": "2."
+    },
+    {
+      "start": 6171.36,
+      "end": 6172.8,
+      "text": "Wracamy do thrashmetalu,"
+    },
+    {
+      "start": 6172.8,
+      "end": 6174.78,
+      "text": "tym razem europejskiego,"
+    },
+    {
+      "start": 6174.78,
+      "end": 6176.35,
+      "text": "bo też serial"
+    },
+    {
+      "start": 6176.35,
+      "end": 6178.71,
+      "text": "europejski w kultowym"
+    },
+    {
+      "start": 6178.71,
+      "end": 6179.88,
+      "text": "już niemieckim"
+    },
+    {
+      "start": 6179.88,
+      "end": 6181.18,
+      "text": "serialu Dark,"
+    },
+    {
+      "start": 6181.18,
+      "end": 6183.62,
+      "text": "który trochę przypomina"
+    },
+    {
+      "start": 6183.62,
+      "end": 6185.59,
+      "text": "połączenie takiego"
+    },
+    {
+      "start": 6185.59,
+      "end": 6188.02,
+      "text": "Frankensteina zszytego"
+    },
+    {
+      "start": 6188.02,
+      "end": 6190.89,
+      "text": "z Twin Peaks pozostawionych"
+    },
+    {
+      "start": 6190.89,
       "end": 6192.38,
-      "text": "Wracamy do Trash Metalu, tym razem europejskiego, bo też serial europejski w kultowym już niemieckim serialu Dark, który trochę przypomina połączenie takiego Frankensteina zszytego z Twin Peaks pozostawionych i telefonu 110."
+      "text": "i telefonu 110"
     },
     {
-      "start": 6192.92,
+      "start": 6192.38,
+      "end": 6194.28,
+      "text": "pojawia się Pleasure"
+    },
+    {
+      "start": 6194.28,
+      "end": 6196.14,
+      "text": "to Kill kreatora."
+    },
+    {
+      "start": 6196.74,
+      "end": 6197.65,
+      "text": "Doskonały wybór,"
+    },
+    {
+      "start": 6197.65,
+      "end": 6199.18,
+      "text": "gratuluję. A że"
+    },
+    {
+      "start": 6199.18,
+      "end": 6200.83,
+      "text": "serial opowiada o"
+    },
+    {
+      "start": 6200.83,
+      "end": 6202.58,
+      "text": "podróżach w czasie,"
+    },
+    {
+      "start": 6202.58,
+      "end": 6204.09,
+      "text": "numer kreatora"
+    },
+    {
+      "start": 6204.09,
+      "end": 6205.95,
+      "text": "właśnie taki efekt"
+    },
+    {
+      "start": 6205.95,
+      "end": 6208.42,
+      "text": "emocjonalny ma wywołać."
+    },
+    {
+      "start": 6208.98,
+      "end": 6210.9,
+      "text": "Razem z innymi piosenkami"
+    },
+    {
+      "start": 6210.9,
+      "end": 6212.48,
+      "text": "z epoki, już nie"
+    },
+    {
+      "start": 6212.48,
+      "end": 6215.4,
+      "text": "metalowymi, ma zasugerować"
+    },
+    {
+      "start": 6215.4,
+      "end": 6217.56,
+      "text": "widzowi, że przeniósł"
+    },
+    {
+      "start": 6217.56,
       "end": 6219.24,
-      "text": "Pojawia się Pleasure to Kill kreatora, doskonały wybór, gratuluję, a że serial opowiada o podróżach w czasie, numer kreatora właśnie taki efekt emocjonalny ma wywołać, razem z innymi piosenkami z epoki, już nie metalowymi, ma zasugerować widzowi, że przeniósł się w czasie."
+      "text": "się w czasie."
     },
     {
-      "start": 6219.24,
-      "end": 6234.38,
-      "text": "I fajnie, dziękuję uprzejmie, bardzo lubię przenosić się do czasu, kiedy kreator był moim ulubionym zespołem i śmigałem po świecie z kataną, która miała na plecach naszyty telewizor Pleasure to Kill."
+      "start": 6220.22,
+      "end": 6220.5,
+      "text": "I fajnie, dziękuję"
     },
     {
-      "start": 6234.38,
-      "end": 6236.32,
+      "start": 6220.5,
+      "end": 6221.77,
+      "text": "uprzejmie, bardzo"
+    },
+    {
+      "start": 6221.77,
+      "end": 6223.02,
+      "text": "lubię przenosić się"
+    },
+    {
+      "start": 6223.02,
+      "end": 6224.6,
+      "text": "do czasu, kiedy kreator"
+    },
+    {
+      "start": 6224.6,
+      "end": 6225.84,
+      "text": "był moim ulubionym"
+    },
+    {
+      "start": 6225.84,
+      "end": 6226.58,
+      "text": "zespołem."
+    },
+    {
+      "start": 6226.74,
+      "end": 6228.51,
+      "text": "I śmigałem po świecie"
+    },
+    {
+      "start": 6228.51,
+      "end": 6230.29,
+      "text": "z kataną, która miała"
+    },
+    {
+      "start": 6230.29,
+      "end": 6231.93,
+      "text": "na plecach naszyty"
+    },
+    {
+      "start": 6231.93,
+      "end": 6233.74,
+      "text": "telewizor Pleasure."
+    },
+    {
+      "start": 6482.94,
+      "end": 6484.35,
+      "text": "Detektyw Marty i"
+    },
+    {
+      "start": 6484.35,
+      "end": 6486.28,
+      "text": "detektyw Rust wchodzą"
+    },
+    {
+      "start": 6486.28,
+      "end": 6487.97,
+      "text": "do baru, a tam leci"
+    },
+    {
+      "start": 6487.97,
+      "end": 6488.84,
+      "text": "Sleep."
+    },
+    {
+      "start": 6490.04,
+      "end": 6490.53,
+      "text": "Powinniście znać"
+    },
+    {
+      "start": 6490.53,
+      "end": 6491.47,
+      "text": "serialu True"
+    },
+    {
+      "start": 6491.47,
+      "end": 6492.99,
+      "text": "Detective z jego"
+    },
+    {
+      "start": 6492.99,
+      "end": 6494.98,
+      "text": "pierwszej, najlepszej"
+    },
+    {
+      "start": 6494.98,
+      "end": 6495.62,
+      "text": "serii,"
+    },
+    {
+      "start": 6495.78,
+      "end": 6496.95,
+      "text": "choć rzeczywiście"
+    },
+    {
+      "start": 6496.95,
+      "end": 6498.49,
+      "text": "wymaga to prawdziwego"
+    },
+    {
+      "start": 6498.49,
+      "end": 6500.69,
+      "text": "detektywa, żeby ten"
+    },
+    {
+      "start": 6500.69,
+      "end": 6503.78,
+      "text": "fragment zauważyć,"
+    },
+    {
+      "start": 6503.78,
+      "end": 6505.92,
+      "text": "usłyszeć, rozpoznać,"
+    },
+    {
+      "start": 6505.92,
+      "end": 6506.93,
+      "text": "bo mamy w tym"
+    },
+    {
+      "start": 6506.93,
+      "end": 6509.26,
+      "text": "przypadku do czynienia"
+    },
+    {
+      "start": 6509.26,
+      "end": 6510.82,
+      "text": "właściwie tylko ze"
+    },
+    {
+      "start": 6510.82,
+      "end": 6512.18,
+      "text": "strzępem utworu,"
+    },
+    {
+      "start": 6512.44,
+      "end": 6514.26,
+      "text": "ale przecież każdy"
+    },
+    {
+      "start": 6514.26,
+      "end": 6516.41,
+      "text": "pretekst jest dobry,"
+    },
+    {
+      "start": 6516.41,
+      "end": 6518.11,
+      "text": "by puścić Państwu"
+    },
+    {
+      "start": 6518.11,
+      "end": 6520.26,
+      "text": "tak wspaniały zespół"
+    },
+    {
+      "start": 6520.26,
+      "end": 6521.94,
+      "text": "w dodatku o nazwie"
+    },
+    {
+      "start": 6521.94,
+      "end": 6523.8,
+      "text": "Sen na dobranoc."
+    },
+    {
+      "start": 6523.8,
+      "end": 6524.1,
       "text": "Muzyka"
-    },
-    {
-      "start": 6276.55,
-      "end": 6282.47,
-      "text": "Muzyka"
-    },
-    {
-      "start": 6302.28,
-      "end": 6323.3,
-      "text": "Muzyka"
-    },
-    {
-      "start": 6480.77,
-      "end": 6488.83,
-      "text": "A znacie to? Detektyw Marty i detektyw Rust wchodzą do baru, a tam leci slip."
-    },
-    {
-      "start": 6490.03,
-      "end": 6499.45,
-      "text": "Powinniście znać serialu True Detective z jego pierwszej, najlepszej serii, choć rzeczywiście wymaga to prawdziwego detektywa,"
-    },
-    {
-      "start": 6499.45,
-      "end": 6510.73,
-      "text": "żeby ten fragment zauważyć, usłyszeć, rozpoznać, bo mamy w tym przypadku do czynienia właściwie tylko ze strzępem."
-    },
-    {
-      "start": 6510.77,
-      "end": 6523.81,
-      "text": "Utworu, ale przecież każdy pretekst jest dobry, by puścić Państwu tak wspaniały zespół w dodatku o nazwie Sen na dobranoc."
     }
   ],
   "stats": {
-    "windowCount": 26,
-    "transcribedAudioSec": 1653.58,
-    "segmentCount": 148,
-    "characterCount": 17558
-  },
-  "sourceId": "2025-12-10-ciezary-z-malego-i-duzego-ekranu"
+    "windowCount": 24,
+    "transcribedAudioSec": 1513.08,
+    "segmentCount": 925,
+    "characterCount": 16543
+  }
 }
