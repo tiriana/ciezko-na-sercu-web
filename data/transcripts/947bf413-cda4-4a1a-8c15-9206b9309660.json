@@ -4,1377 +4,5292 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109096541,
-  "fileMtimeMs": 1789150777859.6365,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 2.5300000000000002,
-      "end": 9.15
+      "start": 4.86,
+      "end": 6.88
     },
     {
       "index": 1,
-      "start": 216.39,
-      "end": 338.04
+      "start": 218.49,
+      "end": 333.75
     },
     {
       "index": 2,
-      "start": 470.85,
-      "end": 504.86
+      "start": 472.38,
+      "end": 503.3
     },
     {
       "index": 3,
-      "start": 558.72,
-      "end": 638.84
+      "start": 562.17,
+      "end": 635.75
     },
     {
       "index": 4,
-      "start": 943.88,
-      "end": 1190.72
+      "start": 944.96,
+      "end": 1184.96
     },
     {
       "index": 5,
-      "start": 1885.99,
-      "end": 1977.53
+      "start": 1184.96,
+      "end": 1189.7
     },
     {
       "index": 6,
-      "start": 2673.44,
-      "end": 2708.54
+      "start": 1890.08,
+      "end": 1975.94
     },
     {
       "index": 7,
-      "start": 2939.49,
-      "end": 3150.4
+      "start": 2673.98,
+      "end": 2706.08
     },
     {
       "index": 8,
-      "start": 3532.58,
-      "end": 3602.59
+      "start": 2940.51,
+      "end": 3148.35
     },
     {
       "index": 9,
-      "start": 3998.66,
-      "end": 4263.8
+      "start": 3533.95,
+      "end": 3599.61
     },
     {
       "index": 10,
-      "start": 4321.51,
-      "end": 4330.2
+      "start": 3999.68,
+      "end": 4262.28
     },
     {
       "index": 11,
-      "start": 4416.8,
-      "end": 4515.77
+      "start": 4417.82,
+      "end": 4513.62
     },
     {
       "index": 12,
-      "start": 4919.88,
-      "end": 5153.37
+      "start": 4920.8,
+      "end": 5152.1
     },
     {
       "index": 13,
-      "start": 5454.24,
-      "end": 5509.6
+      "start": 5455.8,
+      "end": 5508
     },
     {
       "index": 14,
-      "start": 5760.84,
-      "end": 5854.68
+      "start": 5761.98,
+      "end": 5851.94
     },
     {
       "index": 15,
-      "start": 6355.88,
-      "end": 6420.28
+      "start": 6356.92,
+      "end": 6419.08
     }
   ],
   "segments": [
     {
-      "start": 2.53,
-      "end": 6.13,
-      "text": "Ciężko na sercu"
+      "start": 4.86,
+      "end": 6.88,
+      "text": "On na sercu."
     },
     {
-      "start": 8.13,
-      "end": 9.15,
-      "text": "Ciężko na sercu"
+      "start": 218.49,
+      "end": 220.11,
+      "text": "Na dobry wieczór zespół"
     },
     {
-      "start": 217.33,
-      "end": 224.27,
-      "text": "Zbombardował Państwa na dobry wieczór zespół Motorhead, jeden z najlepszych zespołów rockowych wszechczasów."
+      "start": 220.11,
+      "end": 221.46,
+      "text": "Motorhead, jeden z"
     },
     {
-      "start": 225.05,
-      "end": 232.25,
-      "text": "I nie zapraszam do dyskusji, bo o Motorhead, Slayerze i New Roses Gentlemanie nie dyskutują."
+      "start": 221.46,
+      "end": 222.72,
+      "text": "najlepszych zespołów"
     },
     {
-      "start": 232.89,
+      "start": 222.72,
+      "end": 224.37,
+      "text": "rockowych wszechczasów"
+    },
+    {
+      "start": 224.37,
+      "end": 225.58,
+      "text": "i nie zapraszam do"
+    },
+    {
+      "start": 225.58,
+      "end": 226.83,
+      "text": "dyskusji, bo o"
+    },
+    {
+      "start": 226.83,
+      "end": 228.69,
+      "text": "Motorhead, Slayerze"
+    },
+    {
+      "start": 228.69,
+      "end": 230.69,
+      "text": "i New Roses Gentlemanie"
+    },
+    {
+      "start": 230.69,
+      "end": 232.27,
+      "text": "nie dyskutują."
+    },
+    {
+      "start": 232.93,
+      "end": 233.9,
+      "text": "Minęła północ, więc"
+    },
+    {
+      "start": 233.9,
+      "end": 235.88,
+      "text": "wita Was Jarek Szubrycht"
+    },
+    {
+      "start": 235.88,
+      "end": 237.24,
+      "text": "w imieniu własnym i"
+    },
+    {
+      "start": 237.24,
+      "end": 238.75,
+      "text": "Mariusza Owczarka,"
+    },
+    {
+      "start": 238.75,
+      "end": 240.3,
+      "text": "wydawcę audycji,"
+    },
+    {
+      "start": 240.3,
+      "end": 242.14,
+      "text": "która nazywa się Ciężko"
+    },
+    {
+      "start": 242.14,
       "end": 243.31,
-      "text": "Minęła północ, więc wita Was Jarek Szubrycht w imieniu własnym i Mariusza Owczarka, wydawcę audycji, która nazywa się Ciężko na sercu."
+      "text": "na sercu."
     },
     {
-      "start": 243.59,
+      "start": 243.31,
+      "end": 244.68,
+      "text": "Dzisiaj, jak to na"
+    },
+    {
+      "start": 244.68,
+      "end": 246.28,
+      "text": "początku miesiąca,"
+    },
+    {
+      "start": 246.28,
+      "end": 247.92,
+      "text": "zapowiedź koncertów,"
+    },
+    {
+      "start": 247.92,
+      "end": 249.28,
+      "text": "które czekają nas w"
+    },
+    {
+      "start": 249.28,
       "end": 251.53,
-      "text": "Dzisiaj, jak to na początku miesiąca, zapowiedź koncertów, które czekają nas w najbliższych tygodniach."
+      "text": "najbliższych tygodniach."
     },
     {
-      "start": 252.17,
-      "end": 262.65,
-      "text": "Zacząłem od Motorhead, bo przed chwilą w Poznaniu ze sceny zszedł Phil Campbell w towarzystwie Bastard Sons, czyli swoich rodzonych synów."
+      "start": 252.19,
+      "end": 253.42,
+      "text": "Zacząłem od Motorhead,"
+    },
+    {
+      "start": 253.42,
+      "end": 254.67,
+      "text": "bo przed chwilą w"
+    },
+    {
+      "start": 254.67,
+      "end": 256.57,
+      "text": "Poznaniu ze sceny zszedł"
+    },
+    {
+      "start": 256.57,
+      "end": 258.83,
+      "text": "Phil Campbell w towarzystwie"
+    },
+    {
+      "start": 258.83,
+      "end": 260.53,
+      "text": "Bastard Sons, czyli"
+    },
+    {
+      "start": 260.53,
+      "end": 261.8,
+      "text": "swoich rodzonych"
+    },
+    {
+      "start": 261.8,
+      "end": 262.67,
+      "text": "synów."
     },
     {
       "start": 263.45,
+      "end": 264.57,
+      "text": "Campbellowie przybyli"
+    },
+    {
+      "start": 264.57,
+      "end": 266.55,
+      "text": "do Polski, by świętować"
+    },
+    {
+      "start": 266.55,
+      "end": 269.08,
+      "text": "razem z nami 50. rocznicę"
+    },
+    {
+      "start": 269.08,
       "end": 271.15,
-      "text": "Campbellowie przybyli do Polski, by świętować razem z nami 50. rocznicę powstania Motorhead."
+      "text": "powstania Motorhead."
     },
     {
       "start": 271.15,
+      "end": 272.77,
+      "text": "Phil co prawda nie"
+    },
+    {
+      "start": 272.77,
+      "end": 274.15,
+      "text": "był w zespole od"
+    },
+    {
+      "start": 274.15,
+      "end": 276.08,
+      "text": "początku, doszedł w"
+    },
+    {
+      "start": 276.08,
+      "end": 278.54,
+      "text": "1984 roku, ale za"
+    },
+    {
+      "start": 278.54,
+      "end": 280.36,
+      "text": "to pozostał do końca"
+    },
+    {
+      "start": 280.36,
+      "end": 282.53,
+      "text": "i kto, jeśli nie on,"
+    },
+    {
+      "start": 282.53,
+      "end": 284.02,
+      "text": "miałby dziś z takim"
+    },
+    {
+      "start": 284.02,
       "end": 286.55,
-      "text": "Phil co prawda nie był w zespole od początku, doszedł w 1984 roku, ale za to pozostał do końca i kto, jeśli nie on, miałby dziś z takim repertuarem jeździć."
+      "text": "repertuarem jeździć."
     },
     {
       "start": 287.21,
-      "end": 291.39,
-      "text": "Bliżej Motorhead niż na koncertach Phil'a i Bastard Sons już nie będziemy."
+      "end": 287.64,
+      "text": "Bliżej Motorhead"
     },
     {
-      "start": 292.21,
-      "end": 299.21,
-      "text": "Przed nami jeszcze drugi koncert, który dziś wieczorem, 3 grudnia, odbędzie się w Warszawie w klubie Proxima."
+      "start": 287.64,
+      "end": 288.83,
+      "text": "niż na koncertach"
+    },
+    {
+      "start": 288.83,
+      "end": 290.18,
+      "text": "Phil'a i Bastard Sons"
+    },
+    {
+      "start": 290.18,
+      "end": 291.37,
+      "text": "już nie będziemy."
+    },
+    {
+      "start": 291.63,
+      "end": 292.91,
+      "text": "Przed nami jeszcze"
+    },
+    {
+      "start": 292.91,
+      "end": 294.02,
+      "text": "drugi koncert,"
+    },
+    {
+      "start": 294.02,
+      "end": 295.63,
+      "text": "który dziś wieczorem,"
+    },
+    {
+      "start": 295.63,
+      "end": 297.22,
+      "text": "3 grudnia, odbędzie"
+    },
+    {
+      "start": 297.22,
+      "end": 298.35,
+      "text": "się w Warszawie w"
+    },
+    {
+      "start": 298.35,
+      "end": 299.75,
+      "text": "klubie Proxima."
     },
     {
       "start": 300.39,
-      "end": 311.57,
-      "text": "A my jeszcze raz posłuchajmy, jak brzmiało oryginalne Motorhead na żywo, kiedy jeszcze Lemmy nie tylko żył, ale był w znakomitej formie."
+      "end": 301,
+      "text": "A my jeszcze raz"
     },
     {
-      "start": 312.01,
+      "start": 301,
+      "end": 303.36,
+      "text": "posłuchajmy, jak brzmiało"
+    },
+    {
+      "start": 303.36,
+      "end": 305.12,
+      "text": "oryginalne Motorhead"
+    },
+    {
+      "start": 305.12,
+      "end": 306.95,
+      "text": "na żywo, kiedy"
+    },
+    {
+      "start": 306.95,
+      "end": 307.81,
+      "text": "jeszcze Lemmy nie"
+    },
+    {
+      "start": 307.81,
+      "end": 309.36,
+      "text": "tylko żył, ale był"
+    },
+    {
+      "start": 309.36,
+      "end": 311.55,
+      "text": "w znakomitej formie."
+    },
+    {
+      "start": 311.55,
+      "end": 313.31,
+      "text": "Podobnie jak otwierający"
+    },
+    {
+      "start": 313.31,
+      "end": 315.15,
+      "text": "audycję, Bomber nagranie"
+    },
+    {
+      "start": 315.15,
+      "end": 316.88,
+      "text": "pochodzi z koncertowego"
+    },
+    {
+      "start": 316.88,
+      "end": 318.89,
+      "text": "albumu Better Motorhead"
+    },
+    {
+      "start": 318.89,
       "end": 319.71,
-      "text": "Podobnie jak otwierający audycję, Bomber nagranie pochodzi z koncertowego albumu Better Motorhead Than Dead,"
+      "text": "Than Dead,"
     },
     {
-      "start": 320.29,
+      "start": 320.31,
+      "end": 321.28,
+      "text": "zarejestrowanego w"
+    },
+    {
+      "start": 321.28,
+      "end": 323.29,
+      "text": "londyńskim Hammersmith"
+    },
+    {
+      "start": 323.29,
+      "end": 324.54,
+      "text": "Apollo w czerwcu"
+    },
+    {
+      "start": 324.54,
       "end": 326.45,
-      "text": "zarejestrowanego w londyńskim Hammersmith Apollo w czerwcu 2005 roku."
+      "text": "2005 roku."
     },
     {
       "start": 326.59,
-      "end": 333.77,
-      "text": "Wtedy zespół był ledwie trzydziestoletnim młodzieniarzkiem i ten wigor doskonale słychać."
+      "end": 327.74,
+      "text": "Wtedy zespół był"
     },
     {
-      "start": 471.47,
-      "end": 480.95,
-      "text": "Punk metalowy zespół JAD bierze na rodakach odwet, jeżdżąc po kraju z koncertami promującymi swoją najnowszą płytę Odwet."
+      "start": 327.74,
+      "end": 330.99,
+      "text": "ledwie 30-letnim młodzieniaszkiem"
     },
     {
-      "start": 481.55,
-      "end": 485.15,
-      "text": "Oto kalendarz grudniowych występów grupy."
+      "start": 330.99,
+      "end": 332.65,
+      "text": "i ten wigor doskonale"
     },
     {
-      "start": 485.59,
-      "end": 494.89,
-      "text": "4 grudnia Lublin, 5 grudnia Poznań, 6 Zabrze, 7 grudnia Warszawa."
+      "start": 332.65,
+      "end": 333.75,
+      "text": "słychać."
     },
     {
-      "start": 494.89,
-      "end": 502.73,
-      "text": "A my posłuchamy piosenki JAD-u z przeszłości, z płyty Strach, za to traktującej o przyszłości."
+      "start": 472.38,
+      "end": 473.8,
+      "text": "Metalowy zespół JAD"
     },
     {
-      "start": 559.52,
-      "end": 571.72,
-      "text": "Część z Państwa już ten skład przed chwilą widziała, bo trasa opatrzona dumnym szyldem Morbid Fest miała już w Polsce dwa przystanki w listopadzie."
+      "start": 473.8,
+      "end": 475.16,
+      "text": "bierze na rodakach"
     },
     {
-      "start": 572.26,
-      "end": 583.76,
-      "text": "Podobno było wspaniale. Teraz Possessed Terrorizer, Suicidal Angels, Night Foliator wracają, by się pożegnać koncertem w Krakowie,"
+      "start": 475.16,
+      "end": 476.56,
+      "text": "odwet, jeżdżąc po"
     },
     {
-      "start": 583.76,
-      "end": 593.98,
-      "text": "który odbędzie się 7 grudnia, a więc w niedzielę w Hype Parku. Wszystkie z tych zespołów oczywiście warto zobaczyć."
+      "start": 476.56,
+      "end": 477.92,
+      "text": "kraju z koncertami"
     },
     {
-      "start": 594.06,
-      "end": 604.38,
-      "text": "Possessed Terrorizer to przecież są legendy gatunku, ale ja na przykład jestem bardzo ciekaw w jakiej formie jest grecki Nightfall."
+      "start": 477.92,
+      "end": 479.17,
+      "text": "promującymi swoją"
     },
     {
-      "start": 604.62,
-      "end": 616.68,
-      "text": "Byłem ich zagorzałym fanem w latach dziewięćdziesiątych, bo całkowicie po swojemu kluczyli pomiędzy Black Death, Doom i Diabli wiedzą, jakim jeszcze metalem."
+      "start": 479.17,
+      "end": 480.96,
+      "text": "najnowszą płytę Odwet."
     },
     {
-      "start": 616.76,
-      "end": 621,
-      "text": "Przepraszam, nie Diabli, bogowie z Olimpu wiedzą."
+      "start": 481.56,
+      "end": 483.48,
+      "text": "Oto kalendarz grudniowych"
     },
     {
-      "start": 621.6,
-      "end": 627.06,
-      "text": "Dzisiaj z oryginalnego składu Nightfall ostał się tylko wokalista Eftimis Karadimas,"
+      "start": 483.48,
+      "end": 485.14,
+      "text": "występów grupy."
     },
     {
-      "start": 627.06,
-      "end": 632.66,
-      "text": "ale to przecież nie musi znaczyć, że zespół nie jest wart uwagi."
+      "start": 485.58,
+      "end": 488.11,
+      "text": "4 grudnia Lublin, 5"
     },
     {
-      "start": 633.28,
-      "end": 635.04,
-      "text": "Sprawdzimy już. Lada moment."
+      "start": 488.11,
+      "end": 491.76,
+      "text": "grudnia Poznań, 6 Zabrze,"
     },
     {
-      "start": 638.04,
-      "end": 638.84,
+      "start": 491.76,
+      "end": 494.88,
+      "text": "7 grudnia Warszawa."
+    },
+    {
+      "start": 494.88,
+      "end": 496.81,
+      "text": "A my posłuchamy piosenki"
+    },
+    {
+      "start": 496.81,
+      "end": 498.54,
+      "text": "JAD-u z przeszłości,"
+    },
+    {
+      "start": 498.54,
+      "end": 500.01,
+      "text": "z płyty Strach, za"
+    },
+    {
+      "start": 500.01,
+      "end": 501.36,
+      "text": "to traktującej o"
+    },
+    {
+      "start": 501.36,
+      "end": 502.74,
+      "text": "przyszłości."
+    },
+    {
+      "start": 502.74,
+      "end": 503.3,
       "text": "Muzyka"
     },
     {
-      "start": 944.52,
-      "end": 952.08,
-      "text": "Dla fanów nieco nowocześniejszych metalowych brzmień, ciekawe perspektywy rysują się w Warszawie."
+      "start": 562.17,
+      "end": 563.16,
+      "text": "Ten skład przed"
     },
     {
-      "start": 952.54,
+      "start": 563.16,
+      "end": 564.83,
+      "text": "chwilą widziała, bo"
+    },
+    {
+      "start": 564.83,
+      "end": 566.39,
+      "text": "trasa opatrzona dumnym"
+    },
+    {
+      "start": 566.39,
+      "end": 568.17,
+      "text": "szyldem Morbid Fest"
+    },
+    {
+      "start": 568.17,
+      "end": 569.38,
+      "text": "miała już w Polsce"
+    },
+    {
+      "start": 569.38,
+      "end": 570.52,
+      "text": "dwa przystanki w"
+    },
+    {
+      "start": 570.52,
+      "end": 571.71,
+      "text": "listopadzie."
+    },
+    {
+      "start": 572.25,
+      "end": 574.41,
+      "text": "Podobno było wspaniale."
+    },
+    {
+      "start": 575.05,
+      "end": 575.87,
+      "text": "Teraz Possessed"
+    },
+    {
+      "start": 575.87,
+      "end": 577.73,
+      "text": "Terrorizer, Suicidal"
+    },
+    {
+      "start": 577.73,
+      "end": 580.12,
+      "text": "Angels, Night Foliator"
+    },
+    {
+      "start": 580.12,
+      "end": 581.99,
+      "text": "wracają, by się pożegnać"
+    },
+    {
+      "start": 581.99,
+      "end": 583.89,
+      "text": "koncertem w Krakowie,"
+    },
+    {
+      "start": 583.89,
+      "end": 585.16,
+      "text": "który odbędzie się"
+    },
+    {
+      "start": 585.16,
+      "end": 586.74,
+      "text": "7 grudnia, a więc w"
+    },
+    {
+      "start": 586.74,
+      "end": 588.14,
+      "text": "niedzielę w Hype"
+    },
+    {
+      "start": 588.14,
+      "end": 588.95,
+      "text": "Parku."
+    },
+    {
+      "start": 589.81,
+      "end": 591.71,
+      "text": "Wszystkie z tych zespołów"
+    },
+    {
+      "start": 591.71,
+      "end": 592.95,
+      "text": "oczywiście warto"
+    },
+    {
+      "start": 592.95,
+      "end": 593.97,
+      "text": "zobaczyć."
+    },
+    {
+      "start": 594.07,
+      "end": 595.39,
+      "text": "Possessed Terrorizer"
+    },
+    {
+      "start": 595.39,
+      "end": 596.29,
+      "text": "to przecież są"
+    },
+    {
+      "start": 596.29,
+      "end": 597.51,
+      "text": "legendy gatunku,"
+    },
+    {
+      "start": 597.51,
+      "end": 599.2,
+      "text": "ale ja na przykład"
+    },
+    {
+      "start": 599.2,
+      "end": 600.63,
+      "text": "jestem bardzo ciekaw"
+    },
+    {
+      "start": 600.63,
+      "end": 602.01,
+      "text": "w jakiej formie"
+    },
+    {
+      "start": 602.01,
+      "end": 604.39,
+      "text": "jest grecki Nightfall."
+    },
+    {
+      "start": 605.13,
+      "end": 605.87,
+      "text": "Byłem ich zagorzałym"
+    },
+    {
+      "start": 605.87,
+      "end": 608.57,
+      "text": "fanem w latach dziewięćdziesiątych,"
+    },
+    {
+      "start": 608.57,
+      "end": 609.9,
+      "text": "bo całkowicie po"
+    },
+    {
+      "start": 609.9,
+      "end": 610.51,
+      "text": "swojemu"
+    },
+    {
+      "start": 610.51,
+      "end": 611.89,
+      "text": "kluczyli pomiędzy"
+    },
+    {
+      "start": 611.89,
+      "end": 613.39,
+      "text": "Black Death, Doom i"
+    },
+    {
+      "start": 613.39,
+      "end": 614.58,
+      "text": "Diabli wiedzą,"
+    },
+    {
+      "start": 614.58,
+      "end": 616.67,
+      "text": "jakim jeszcze metalem."
+    },
+    {
+      "start": 616.67,
+      "end": 618.86,
+      "text": "Przepraszam, nie Diabli,"
+    },
+    {
+      "start": 618.86,
+      "end": 620.1,
+      "text": "Bogowie z Olimpu"
+    },
+    {
+      "start": 620.1,
+      "end": 621.01,
+      "text": "wiedzą."
+    },
+    {
+      "start": 621.59,
+      "end": 622.51,
+      "text": "Dzisiaj z oryginalnego"
+    },
+    {
+      "start": 622.51,
+      "end": 624.01,
+      "text": "składu Nightfall ostał"
+    },
+    {
+      "start": 624.01,
+      "end": 625.43,
+      "text": "się tylko wokalista"
+    },
+    {
+      "start": 625.43,
+      "end": 627.23,
+      "text": "Eftimi Skaradimas,"
+    },
+    {
+      "start": 627.83,
+      "end": 628.76,
+      "text": "ale to przecież nie"
+    },
+    {
+      "start": 628.76,
+      "end": 630.75,
+      "text": "musi znaczyć, że zespół"
+    },
+    {
+      "start": 630.75,
+      "end": 632.65,
+      "text": "nie jest wart uwagi."
+    },
+    {
+      "start": 633.27,
+      "end": 634.11,
+      "text": "Sprawdzimy już lada"
+    },
+    {
+      "start": 634.11,
+      "end": 634.93,
+      "text": "moment."
+    },
+    {
+      "start": 634.93,
+      "end": 635.75,
+      "text": "Dzień dobry."
+    },
+    {
+      "start": 944.96,
+      "end": 946.9,
+      "text": "Dla fanów nieco nowocześniejszych"
+    },
+    {
+      "start": 946.9,
+      "end": 948.27,
+      "text": "metalowych brzmień,"
+    },
+    {
+      "start": 948.27,
+      "end": 950.01,
+      "text": "ciekawe perspektywy"
+    },
+    {
+      "start": 950.01,
+      "end": 952.08,
+      "text": "rysują się w Warszawie."
+    },
+    {
+      "start": 952.52,
+      "end": 953.45,
+      "text": "Employed to Serve"
+    },
+    {
+      "start": 953.45,
+      "end": 955.07,
+      "text": "zagrają 7 grudnia w"
+    },
+    {
+      "start": 955.07,
+      "end": 956.44,
+      "text": "klubie Voodoo,"
+    },
+    {
+      "start": 956.44,
+      "end": 958.1,
+      "text": "natomiast już dzień"
+    },
+    {
+      "start": 958.1,
+      "end": 959.41,
+      "text": "później, to będzie"
+    },
+    {
+      "start": 959.41,
       "end": 960.84,
-      "text": "Employed to Serve zagrają 7 grudnia w klubie Voodoo, natomiast już dzień później, to będzie poniedziałek, 8 grudnia,"
+      "text": "poniedziałek, 8 grudnia,"
     },
     {
       "start": 961.36,
-      "end": 970.1,
-      "text": "w klubie Proxima pojawi się zestaw All Shall Perish, Peeling Flesh, Walwodynia i Necroted."
+      "end": 962.43,
+      "text": "w klubie Proxima"
     },
     {
-      "start": 970.6,
+      "start": 962.43,
+      "end": 964.05,
+      "text": "pojawi się zestaw"
+    },
+    {
+      "start": 964.05,
+      "end": 965.82,
+      "text": "All Shall Perish,"
+    },
+    {
+      "start": 965.82,
+      "end": 968.47,
+      "text": "Peeling Flesh, Walwodynia"
+    },
+    {
+      "start": 968.47,
+      "end": 970.1,
+      "text": "i Necrotted."
+    },
+    {
+      "start": 970.68,
+      "end": 972.53,
+      "text": "Będzie prawdziwa jadka,"
+    },
+    {
+      "start": 972.53,
+      "end": 974.33,
+      "text": "a jaki poniedziałek,"
+    },
+    {
+      "start": 974.33,
+      "end": 975.57,
+      "text": "taki cały tydzień,"
+    },
+    {
+      "start": 975.57,
+      "end": 977.07,
+      "text": "więc już zazdroszczę"
+    },
+    {
+      "start": 977.07,
+      "end": 978.42,
+      "text": "tym, co będą na tym"
+    },
+    {
+      "start": 978.42,
       "end": 979.58,
-      "text": "Będzie prawdziwa jadka, a jaki poniedziałek, taki cały tydzień, więc już zazdroszczę tym, co będą na tym koncercie."
+      "text": "koncercie."
     },
     {
       "start": 980.28,
+      "end": 980.98,
+      "text": "Mniej chyba dziś"
+    },
+    {
+      "start": 980.98,
+      "end": 982.69,
+      "text": "popularny, ale dla"
+    },
+    {
+      "start": 982.69,
+      "end": 984.79,
+      "text": "mnie znacznie ciekawszy"
+    },
+    {
+      "start": 984.79,
+      "end": 986.4,
+      "text": "zestaw pojawi się w"
+    },
+    {
+      "start": 986.4,
+      "end": 988.33,
+      "text": "Krakowie i Warszawie"
+    },
+    {
+      "start": 988.33,
       "end": 991.16,
-      "text": "Mniej chyba dziś popularny, ale dla mnie znacznie ciekawszy zestaw pojawi się w Krakowie i Warszawie 9 oraz 10 grudnia,"
+      "text": "9 oraz 10 grudnia,"
     },
     {
       "start": 991.3,
+      "end": 992.82,
+      "text": "odpowiednio w Hype"
+    },
+    {
+      "start": 992.82,
       "end": 995.02,
-      "text": "odpowiednio w Hype Parku i Hydrozagadce."
+      "text": "Parku i Hydrozagadce."
     },
     {
       "start": 995.82,
+      "end": 997.61,
+      "text": "Przewodzić tej ekipie"
+    },
+    {
+      "start": 997.61,
+      "end": 999.06,
+      "text": "będą samozwańczy"
+    },
+    {
+      "start": 999.06,
+      "end": 1001.29,
+      "text": "mistrzowie mitologicznego"
+    },
+    {
+      "start": 1001.29,
+      "end": 1002.98,
+      "text": "okultmetalu, czyli"
+    },
+    {
+      "start": 1002.98,
       "end": 1003.72,
-      "text": "Przewodzić tej ekipie będą samozwańczy mistrzowie mitologicznego okultmetalu, czyli Apsu."
+      "text": "Apsu."
     },
     {
-      "start": 1004.66,
+      "start": 1004.62,
+      "end": 1004.98,
+      "text": "Właściwie to będzie"
+    },
+    {
+      "start": 1004.98,
+      "end": 1006.35,
+      "text": "proskryptor, lider"
+    },
+    {
+      "start": 1006.35,
+      "end": 1007.87,
+      "text": "Apsu i jego przyjaciele"
+    },
+    {
+      "start": 1007.87,
+      "end": 1009.05,
+      "text": "z kultowej greckiej"
+    },
+    {
+      "start": 1009.05,
+      "end": 1010.09,
+      "text": "black metalowej"
+    },
+    {
+      "start": 1010.09,
       "end": 1011.92,
-      "text": "Właściwie to będzie proskryptor, lider Apsu i jego przyjaciele z kultowej, greckiej, black metalowej formacji Zemial,"
+      "text": "formacji Zemial,"
     },
     {
-      "start": 1012.02,
+      "start": 1012.04,
+      "end": 1013.24,
+      "text": "bo tak dzisiaj"
+    },
+    {
+      "start": 1013.24,
+      "end": 1015.11,
+      "text": "wygląda koncertowy"
+    },
+    {
+      "start": 1015.11,
       "end": 1016.48,
-      "text": "bo tak dzisiaj wygląda koncertowy skład Apsu."
+      "text": "skład Apsu."
     },
     {
-      "start": 1017.14,
-      "end": 1028.2,
-      "text": "Amerykańska legenda jeździ teraz z koncertami w ramach świętowania 30. rocznicy wydania kultowego albumu The Son of Tifaret,"
+      "start": 1017.18,
+      "end": 1018.84,
+      "text": "Amerykańska legenda"
     },
     {
-      "start": 1028.2,
-      "end": 1034.34,
-      "text": "który reprezentuje, i tu pozwolę sobie zacytować proskryptora,"
+      "start": 1018.84,
+      "end": 1020.86,
+      "text": "jeździ teraz z koncertami"
     },
     {
-      "start": 1035.04,
-      "end": 1042.92,
-      "text": "metafizyczne powiązanie między fenomenem a noumenonem, iluzorycznym kontra namacalnym."
+      "start": 1020.86,
+      "end": 1022.62,
+      "text": "w ramach świętowania"
     },
     {
-      "start": 1043.5,
+      "start": 1022.62,
+      "end": 1024.72,
+      "text": "30. rocznicy wydania"
+    },
+    {
+      "start": 1024.72,
+      "end": 1026.08,
+      "text": "kultowego albumu"
+    },
+    {
+      "start": 1026.08,
+      "end": 1028.22,
+      "text": "The Son of Tifaret,"
+    },
+    {
+      "start": 1028.22,
+      "end": 1030.24,
+      "text": "który reprezentuje,"
+    },
+    {
+      "start": 1030.24,
+      "end": 1031.72,
+      "text": "i tu pozwolę sobie"
+    },
+    {
+      "start": 1031.72,
+      "end": 1034.32,
+      "text": "zacytować proskryptora,"
+    },
+    {
+      "start": 1035.06,
+      "end": 1036.79,
+      "text": "metafizyczne powiązanie"
+    },
+    {
+      "start": 1036.79,
+      "end": 1038.69,
+      "text": "między fenomenem a"
+    },
+    {
+      "start": 1038.69,
+      "end": 1041.18,
+      "text": "nomenonem, iluzorycznym"
+    },
+    {
+      "start": 1041.18,
+      "end": 1042.9,
+      "text": "kontra namacalnym."
+    },
+    {
+      "start": 1042.9,
+      "end": 1044.42,
+      "text": "W ramach zwiększonego"
+    },
+    {
+      "start": 1044.42,
+      "end": 1046.55,
+      "text": "poczucia ezoterycznej"
+    },
+    {
+      "start": 1046.55,
+      "end": 1047.65,
+      "text": "determinacji album"
+    },
+    {
+      "start": 1047.65,
+      "end": 1049.58,
+      "text": "ten rozwinął mitologiczne"
+    },
+    {
+      "start": 1049.58,
+      "end": 1051.94,
+      "text": "podejście do okultystycznego"
+    },
+    {
+      "start": 1051.94,
       "end": 1052.6,
-      "text": "W ramach zwiększonego poczucia ezoterycznej determinacji album ten rozwinął mitologiczne podejście do okultystycznego metalu."
+      "text": "metalu."
     },
     {
       "start": 1053.3,
-      "end": 1055.94,
-      "text": "Na chaos odpowie głębia."
+      "end": 1055.92,
+      "text": "Na chaos odpowie Głębia."
     },
     {
-      "start": 1057.46,
+      "start": 1057.56,
+      "end": 1058.26,
+      "text": "Absolutnie nie zamierzam"
+    },
+    {
+      "start": 1058.26,
+      "end": 1060.52,
+      "text": "przegapić odpowiedzi,"
+    },
+    {
+      "start": 1060.52,
+      "end": 1061.77,
+      "text": "jakiej Głębia udzieli"
+    },
+    {
+      "start": 1061.77,
       "end": 1062.52,
-      "text": "Absolutnie nie zamierzam przegapić odpowiedzi, jakiej głębia udzieli chaosowi,"
+      "text": "chaosowi,"
     },
     {
-      "start": 1063.14,
+      "start": 1063.12,
+      "end": 1064.51,
+      "text": "tym bardziej, że obok"
+    },
+    {
+      "start": 1064.51,
+      "end": 1064.96,
+      "text": "Apsu wystarczymy"
+    },
+    {
+      "start": 1064.96,
+      "end": 1065.85,
+      "text": "Wstąpią dwa inne"
+    },
+    {
+      "start": 1065.85,
       "end": 1067.34,
-      "text": "tym bardziej, że obok Apsu wystąpią dwa inne bardzo ciekawe składy."
+      "text": "bardzo ciekawe składy."
     },
     {
-      "start": 1068.04,
-      "end": 1069.32,
+      "start": 1068.06,
+      "end": 1069.3,
       "text": "Norweski Ancient."
     },
     {
       "start": 1070.2,
-      "end": 1074.48,
-      "text": "Był raczej kabaretowy niż kultowy w latach dziewięćdziesiątych,"
+      "end": 1072.08,
+      "text": "Był raczej kabaretowy"
+    },
+    {
+      "start": 1072.08,
+      "end": 1073.37,
+      "text": "niż kultowy w latach"
+    },
+    {
+      "start": 1073.37,
+      "end": 1074.5,
+      "text": "dziewięćdziesiątych,"
     },
     {
       "start": 1074.7,
-      "end": 1078,
-      "text": "a już na pewno nie był szczególnie poważnie traktowany."
+      "end": 1075.48,
+      "text": "a już na pewno nie"
     },
     {
-      "start": 1078.86,
+      "start": 1075.48,
+      "end": 1077.03,
+      "text": "był szczególnie poważnie"
+    },
+    {
+      "start": 1077.03,
+      "end": 1078,
+      "text": "traktowany."
+    },
+    {
+      "start": 1078.88,
+      "end": 1080,
+      "text": "Okazuje się jednak,"
+    },
+    {
+      "start": 1080,
+      "end": 1081.9,
+      "text": "że Afalzel, lider"
+    },
+    {
+      "start": 1081.9,
       "end": 1084.22,
-      "text": "Okazuje się jednak, że Afazel, lider grupy, wygrał konsekwencją"
+      "text": "grupy, wygrał konsekwencją"
     },
     {
       "start": 1084.22,
-      "end": 1088.54,
-      "text": "i po tych wszystkich latach już robi za legendę gatunku,"
+      "end": 1084.85,
+      "text": "i po tych"
     },
     {
-      "start": 1089.36,
+      "start": 1084.85,
+      "end": 1086.27,
+      "text": "wszystkich latach"
+    },
+    {
+      "start": 1086.27,
+      "end": 1087.68,
+      "text": "już robi za legendę"
+    },
+    {
+      "start": 1087.68,
+      "end": 1088.54,
+      "text": "gatunku,"
+    },
+    {
+      "start": 1089.34,
+      "end": 1089.45,
+      "text": "a zatem znowu"
+    },
+    {
+      "start": 1089.45,
       "end": 1091.12,
-      "text": "a zatem znowu sprawdza się przysłowie"
+      "text": "sprawdza się przysłowie"
     },
     {
       "start": 1091.12,
-      "end": 1092.46,
-      "text": "ten się śmieje, kto się śmieje."
+      "end": 1091.9,
+      "text": "ten się śmieje, kto"
     },
     {
-      "start": 1093.04,
+      "start": 1091.9,
       "end": 1093.66,
-      "text": "Ostatni."
+      "text": "się śmieje, ostatni."
     },
     {
-      "start": 1094.94,
+      "start": 1094.86,
+      "end": 1096.25,
+      "text": "Najciekawszy z tych"
+    },
+    {
+      "start": 1096.25,
       "end": 1097.36,
-      "text": "Najciekawszy z tych trzech zespołów,"
+      "text": "trzech zespołów,"
     },
     {
-      "start": 1097.5,
+      "start": 1097.84,
       "end": 1100.2,
       "text": "Apsu proszę o wybaczenie,"
     },
     {
       "start": 1100.98,
+      "end": 1101.66,
+      "text": "które pojawią się w"
+    },
+    {
+      "start": 1101.66,
+      "end": 1103.36,
+      "text": "Krakowie i Warszawie"
+    },
+    {
+      "start": 1103.36,
+      "end": 1104.4,
+      "text": "dziewiątego i dziesiątego"
+    },
+    {
+      "start": 1104.4,
       "end": 1104.84,
-      "text": "które pojawią się w Krakowie i Warszawie dziewiątego i dziesiątego grudnia,"
+      "text": "grudnia,"
     },
     {
       "start": 1105.5,
-      "end": 1107.42,
-      "text": "to zarazem zespół najmniej znany."
+      "end": 1106.19,
+      "text": "to zarazem zespół"
     },
     {
-      "start": 1107.54,
+      "start": 1106.19,
+      "end": 1107.42,
+      "text": "najmniej znany."
+    },
+    {
+      "start": 1107.56,
       "end": 1109.76,
       "text": "Nazywa się Trivax,"
     },
     {
-      "start": 1110.3,
-      "end": 1111.22,
-      "text": "czy Trivax,"
+      "start": 1110.32,
+      "end": 1113.07,
+      "text": "jak jakiś suplement"
     },
     {
-      "start": 1111.92,
-      "end": 1113.92,
-      "text": "jak jakiś suplement diety,"
+      "start": 1113.07,
+      "end": 1114.83,
+      "text": "diety wspomagający"
     },
     {
-      "start": 1114.06,
-      "end": 1116.94,
-      "text": "wspomagający leczenie nieżytu przewodu pokarmowego,"
+      "start": 1114.83,
+      "end": 1115.84,
+      "text": "leczenie nieżytu"
+    },
+    {
+      "start": 1115.84,
+      "end": 1116.92,
+      "text": "przewodu pokarmowego,"
     },
     {
       "start": 1117.42,
+      "end": 1118.04,
+      "text": "ale jest zupełnie"
+    },
+    {
+      "start": 1118.04,
+      "end": 1119.15,
+      "text": "poważnym i bardzo"
+    },
+    {
+      "start": 1119.15,
       "end": 1120.42,
-      "text": "ale jest zupełnie poważnym i bardzo ciekawym zespołem"
+      "text": "ciekawym zespołem"
     },
     {
       "start": 1120.42,
+      "end": 1121.57,
+      "text": "black metalowym,"
+    },
+    {
+      "start": 1121.57,
       "end": 1123.22,
-      "text": "black metalowym, black death metalowym."
+      "text": "black death metalowym."
     },
     {
-      "start": 1123.5,
-      "end": 1125.8,
-      "text": "Założył go niejaki Shayan,"
+      "start": 1123.22,
+      "end": 1124.61,
+      "text": "Założył go niejaki"
     },
     {
-      "start": 1126.44,
-      "end": 1129.08,
-      "text": "gitarzysta i wokalista w Iranie,"
+      "start": 1124.61,
+      "end": 1126.75,
+      "text": "Cheyenne, gitarzysta"
+    },
+    {
+      "start": 1126.75,
+      "end": 1128.56,
+      "text": "i wokalista w Iranie,"
     },
     {
       "start": 1129.76,
+      "end": 1130.05,
+      "text": "no ale nie jest to"
+    },
+    {
+      "start": 1130.05,
+      "end": 1132.15,
+      "text": "dobre miejsce do grania"
+    },
+    {
+      "start": 1132.15,
       "end": 1134.42,
-      "text": "no ale nie jest to dobre miejsce do grania ekstremalnego metalu,"
+      "text": "ekstremalnego metalu,"
     },
     {
-      "start": 1134.54,
-      "end": 1137.26,
-      "text": "bo można skończyć w więzieniu."
+      "start": 1134.56,
+      "end": 1135.61,
+      "text": "bo można skończyć w"
     },
     {
-      "start": 1137.88,
-      "end": 1141.92,
-      "text": "W skrajnych przypadkach grozi nawet kara śmierci."
+      "start": 1135.61,
+      "end": 1136.56,
+      "text": "więzieniu."
     },
     {
-      "start": 1142.66,
+      "start": 1137.86,
+      "end": 1139.39,
+      "text": "W skrajnych przypadkach"
+    },
+    {
+      "start": 1139.39,
+      "end": 1141.2,
+      "text": "grozi nawet kara śmierci."
+    },
+    {
+      "start": 1142.44,
+      "end": 1142.83,
+      "text": "Cheyenne wyemigrował"
+    },
+    {
+      "start": 1142.83,
       "end": 1144.7,
-      "text": "Shayan wyemigrował więc ze swojego kraju,"
+      "text": "więc ze swojego kraju,"
     },
     {
-      "start": 1144.8,
-      "end": 1146.32,
-      "text": "zamieszkał w Wielkiej Brytanii"
+      "start": 1144.78,
+      "end": 1145.79,
+      "text": "zamieszkał w Wielkiej"
     },
     {
-      "start": 1146.32,
+      "start": 1145.79,
+      "end": 1146.81,
+      "text": "Brytanii i tam do"
+    },
+    {
+      "start": 1146.81,
+      "end": 1148.32,
+      "text": "Trivax dołączył basista"
+    },
+    {
+      "start": 1148.32,
       "end": 1148.8,
-      "text": "i tam do Trivax dołączył basista Sully,"
+      "text": "Sully,"
     },
     {
-      "start": 1149.6,
+      "start": 1149.48,
+      "end": 1150.17,
+      "text": "który z tych samych"
+    },
+    {
+      "start": 1150.17,
       "end": 1150.98,
-      "text": "który z tych samych powodów,"
+      "text": "powodów,"
     },
     {
       "start": 1151.58,
+      "end": 1153.4,
+      "text": "czyli przez słuchanie"
+    },
+    {
+      "start": 1153.4,
       "end": 1154.84,
-      "text": "czyli przez słuchanie i granie metalu,"
+      "text": "i granie metalu,"
     },
     {
-      "start": 1155.44,
-      "end": 1157.48,
-      "text": "prześladowany był w Syrii."
+      "start": 1155.38,
+      "end": 1156.42,
+      "text": "prześladowany był w"
     },
     {
-      "start": 1158.22,
-      "end": 1160.68,
-      "text": "Jeśli więc wydaje się Państwu,"
+      "start": 1156.42,
+      "end": 1157.2,
+      "text": "Syrii."
     },
     {
-      "start": 1160.84,
+      "start": 1158.2,
+      "end": 1159.59,
+      "text": "Jeśli więc wydaje"
+    },
+    {
+      "start": 1159.59,
+      "end": 1161.2,
+      "text": "się Państwu, że granie"
+    },
+    {
+      "start": 1161.2,
       "end": 1162.32,
-      "text": "że granie metalu na zachodzie,"
+      "text": "metalu na zachodzie,"
     },
     {
       "start": 1162.68,
+      "end": 1163.15,
+      "text": "w tym w Polsce"
+    },
+    {
+      "start": 1163.15,
       "end": 1164.26,
-      "text": "w tym w Polsce współcześnie,"
+      "text": "współcześnie,"
     },
     {
-      "start": 1164.94,
-      "end": 1166.6,
-      "text": "to jakaś wywrotowa,"
+      "start": 1164.96,
+      "end": 1166.08,
+      "text": "to jakaś wywrotowa"
     },
     {
-      "start": 1166.76,
+      "start": 1166.08,
       "end": 1168.66,
       "text": "społeczna działalność,"
     },
     {
-      "start": 1168.78,
+      "start": 1168.8,
+      "end": 1170.1,
+      "text": "to się tak Państwu"
+    },
+    {
+      "start": 1170.1,
       "end": 1171.5,
-      "text": "to się tak Państwu tylko wydaje."
+      "text": "tylko wydaje."
     },
     {
       "start": 1171.74,
-      "end": 1174.02,
-      "text": "Są bowiem na świecie miejsca,"
+      "end": 1173.13,
+      "text": "Są bowiem na świecie"
     },
     {
-      "start": 1174.14,
+      "start": 1173.13,
+      "end": 1174.74,
+      "text": "miejsca, gdzie to"
+    },
+    {
+      "start": 1174.74,
       "end": 1176.08,
-      "text": "gdzie to naprawdę jest poważna"
+      "text": "naprawdę jest poważna"
     },
     {
       "start": 1176.08,
-      "end": 1179.96,
-      "text": "i prawdziwie ryzykowna sprawa."
+      "end": 1178.61,
+      "text": "i prawdziwie ryzykowna"
+    },
+    {
+      "start": 1178.61,
+      "end": 1179.94,
+      "text": "sprawa."
     },
     {
       "start": 1180.62,
-      "end": 1181.74,
-      "text": "No ale co dla nas dzisiaj"
+      "end": 1181.16,
+      "text": "No ale co dla nas"
     },
     {
-      "start": 1182.42,
-      "end": 1184.08,
-      "text": "i na tych koncertach najważniejsze,"
+      "start": 1181.16,
+      "end": 1182.49,
+      "text": "dzisiaj i na tych"
     },
     {
-      "start": 1184.16,
-      "end": 1186.74,
-      "text": "ten Trivax to po prostu bardzo dobry zespół."
+      "start": 1182.49,
+      "end": 1184.06,
+      "text": "koncertach najważniejsze,"
     },
     {
-      "start": 1187.66,
-      "end": 1189.3,
-      "text": "The World is Time!"
+      "start": 1184.06,
+      "end": 1184.96,
+      "text": "ten Trivax to podróż,"
     },
     {
-      "start": 1886.95,
-      "end": 1898.39,
-      "text": "Grupa ARM, A-R-R-M, dowodzona przez Artura Rumińskiego, znanego m.in. z Furitao i Gruzji, rusza w krótką trasę po ojczyźnie."
+      "start": 1184.96,
+      "end": 1186.03,
+      "text": "Po prostu bardzo"
     },
     {
-      "start": 1898.49,
-      "end": 1908.97,
-      "text": "Swoją drogą, Gruzja przed chwilą zadebiutowała na scenie Teatru Narodowego w Warszawie, grając na żywo ścieżkę dźwiękową do spektaklu Termopile Polskie,"
+      "start": 1186.03,
+      "end": 1187.3,
+      "text": "dobry zespół."
     },
     {
-      "start": 1908.97,
-      "end": 1914.53,
-      "text": "czyli adaptacji Tadeusza Micińskiego w reżyserii Jana Klaty."
+      "start": 1187.3,
+      "end": 1189.7,
+      "text": "The world has died!"
     },
     {
-      "start": 1915.21,
-      "end": 1923.99,
-      "text": "Niestety nie widziałem jeszcze, zazdroszczę tym, co już mieli okazję, no ale westchnę tylko, że pięknych czasów dożyliśmy."
+      "start": 1890.08,
+      "end": 1891.76,
+      "text": "Dowodzona przez Artura"
     },
     {
-      "start": 1924.61,
-      "end": 1930.85,
-      "text": "Wróćmy jednak do ARM, czyli bardziej stonowanego, medytacyjnego wcielenia Artura Rumińskiego."
+      "start": 1891.76,
+      "end": 1893.44,
+      "text": "Rumińskiego, znanego"
     },
     {
-      "start": 1930.85,
-      "end": 1944.51,
-      "text": "Czekają na nas cztery występy. 4 grudnia w Krakowie, 5 w Warszawie, 6 grudnia w Sochaczewie i 7 w Katowicach."
+      "start": 1893.44,
+      "end": 1894.94,
+      "text": "m.in. z Furitao i"
     },
     {
-      "start": 1944.51,
-      "end": 1952.41,
-      "text": "Zespół obiecuje na tych koncertach przedsmak nowego materiału, który ma być nagrywany w przyszłym roku."
+      "start": 1894.94,
+      "end": 1895.7,
+      "text": "Gruzji,"
     },
     {
-      "start": 1953.33,
-      "end": 1961.77,
-      "text": "Ja Wam tych nieistniejących jeszcze nowości puścić oczywiście nie mogę, ale to nic, bo chętnie wrócę do drugiej płyty ARM,"
+      "start": 1896.22,
+      "end": 1897.12,
+      "text": "rusza w krótką trasę"
     },
     {
-      "start": 1962.41,
-      "end": 1967.99,
-      "text": "znakomitej, by przypomnieć piosenkę Sinking in Depression."
+      "start": 1897.12,
+      "end": 1898.38,
+      "text": "po ojczyźnie."
     },
     {
-      "start": 1968.81,
-      "end": 1975.95,
-      "text": "A jeśli to nie jest doskonały podkład do zimnej, ciemnej, grudniowej nocy, to co nim jest?"
+      "start": 1898.5,
+      "end": 1899.88,
+      "text": "Swoją drogą, Gruzja"
     },
     {
-      "start": 1975.95,
-      "end": 1977.53,
-      "text": "Muzyka"
+      "start": 1899.88,
+      "end": 1902,
+      "text": "przed chwilą zadebiutowała"
     },
     {
-      "start": 2674.1,
+      "start": 1902,
+      "end": 1902.83,
+      "text": "na scenie Teatru"
+    },
+    {
+      "start": 1902.83,
+      "end": 1904.34,
+      "text": "Narodowego w Warszawie,"
+    },
+    {
+      "start": 1905,
+      "end": 1905.86,
+      "text": "grając na żywo ścieżkę"
+    },
+    {
+      "start": 1905.86,
+      "end": 1907.46,
+      "text": "dźwiękową do spektaklu"
+    },
+    {
+      "start": 1907.46,
+      "end": 1908.98,
+      "text": "Termopile Polskie,"
+    },
+    {
+      "start": 1909.08,
+      "end": 1911.18,
+      "text": "czyli adaptacji Tadeusza"
+    },
+    {
+      "start": 1911.18,
+      "end": 1913.28,
+      "text": "Micińskiego w reżyserii"
+    },
+    {
+      "start": 1913.28,
+      "end": 1914.52,
+      "text": "Jana Klaty."
+    },
+    {
+      "start": 1915.22,
+      "end": 1915.87,
+      "text": "Niestety nie widziałem"
+    },
+    {
+      "start": 1915.87,
+      "end": 1917.22,
+      "text": "jeszcze, zazdroszczę"
+    },
+    {
+      "start": 1917.22,
+      "end": 1918.21,
+      "text": "tym, co już mieli"
+    },
+    {
+      "start": 1918.21,
+      "end": 1918.92,
+      "text": "okazję,"
+    },
+    {
+      "start": 1918.92,
+      "end": 1920.29,
+      "text": "no ale westchnę"
+    },
+    {
+      "start": 1920.29,
+      "end": 1922.06,
+      "text": "tylko, że pięknych"
+    },
+    {
+      "start": 1922.06,
+      "end": 1924.02,
+      "text": "czasów dożyliśmy."
+    },
+    {
+      "start": 1924.6,
+      "end": 1924.99,
+      "text": "Wróćmy jednak do"
+    },
+    {
+      "start": 1924.99,
+      "end": 1926.02,
+      "text": "Arm, czyli bardziej"
+    },
+    {
+      "start": 1926.02,
+      "end": 1928.15,
+      "text": "stonowanego, medytacyjnego"
+    },
+    {
+      "start": 1928.15,
+      "end": 1930.84,
+      "text": "wcielenia Artura Rumińskiego."
+    },
+    {
+      "start": 1931.02,
+      "end": 1932.57,
+      "text": "Czekają na nas cztery"
+    },
+    {
+      "start": 1932.57,
+      "end": 1933.6,
+      "text": "występy."
+    },
+    {
+      "start": 1934.42,
+      "end": 1936.79,
+      "text": "4 grudnia w Krakowie,"
+    },
+    {
+      "start": 1936.79,
+      "end": 1940.15,
+      "text": "5 w Warszawie, 6 grudnia"
+    },
+    {
+      "start": 1940.15,
+      "end": 1942.38,
+      "text": "w Sochaczewie i 7 w"
+    },
+    {
+      "start": 1942.38,
+      "end": 1944.5,
+      "text": "Katowicach."
+    },
+    {
+      "start": 1944.94,
+      "end": 1946.14,
+      "text": "Zespół obiecuje na"
+    },
+    {
+      "start": 1946.14,
+      "end": 1947.91,
+      "text": "tych koncertach przedsmak"
+    },
+    {
+      "start": 1947.91,
+      "end": 1949.47,
+      "text": "nowego materiału,"
+    },
+    {
+      "start": 1949.47,
+      "end": 1950.67,
+      "text": "który ma być nagrywany"
+    },
+    {
+      "start": 1950.67,
+      "end": 1952.42,
+      "text": "w przyszłym roku."
+    },
+    {
+      "start": 1953.32,
+      "end": 1954.7,
+      "text": "Ja Wam tych nieistniejących"
+    },
+    {
+      "start": 1954.7,
+      "end": 1956.6,
+      "text": "jeszcze nowości puścić"
+    },
+    {
+      "start": 1956.6,
+      "end": 1958.5,
+      "text": "oczywiście nie mogę,"
+    },
+    {
+      "start": 1958.66,
+      "end": 1959.91,
+      "text": "ale to nic, bo chętnie"
+    },
+    {
+      "start": 1959.91,
+      "end": 1961.33,
+      "text": "wrócę do drugiej płyty"
+    },
+    {
+      "start": 1961.33,
+      "end": 1963.04,
+      "text": "Arm, znakomitej,"
+    },
+    {
+      "start": 1964.06,
+      "end": 1965.62,
+      "text": "by przypomnieć piosenkę"
+    },
+    {
+      "start": 1965.62,
+      "end": 1966.59,
+      "text": "Sinking in"
+    },
+    {
+      "start": 1966.59,
+      "end": 1968.02,
+      "text": "Depression."
+    },
+    {
+      "start": 1968.86,
+      "end": 1969.55,
+      "text": "A jeśli to nie jest"
+    },
+    {
+      "start": 1969.55,
+      "end": 1971.24,
+      "text": "doskonały podkład"
+    },
+    {
+      "start": 1971.24,
+      "end": 1973.11,
+      "text": "do zimnej, ciemnej,"
+    },
+    {
+      "start": 1973.11,
+      "end": 1974.64,
+      "text": "grudniowej nocy,"
+    },
+    {
+      "start": 1975.16,
+      "end": 1975.94,
+      "text": "to co nim jest?"
+    },
+    {
+      "start": 2673.98,
+      "end": 2675.69,
+      "text": "Sinister, Pessimist"
+    },
+    {
+      "start": 2675.69,
+      "end": 2676.95,
+      "text": "i Graceless będą"
+    },
+    {
+      "start": 2676.95,
+      "end": 2678.48,
+      "text": "gryźli gruz na dwóch"
+    },
+    {
+      "start": 2678.48,
       "end": 2680.48,
-      "text": "Sinister, Pessimist i Graceless będą gryźli gruz na dwóch polskich koncertach."
+      "text": "polskich koncertach."
     },
     {
       "start": 2680.64,
-      "end": 2687.3,
-      "text": "9 grudnia w Krakowie w Zaścianku i 10 grudnia w Wudu w Warszawie."
+      "end": 2682.57,
+      "text": "9 grudnia w Krakowie"
+    },
+    {
+      "start": 2682.57,
+      "end": 2685.18,
+      "text": "w Zaścianku i 10 grudnia"
+    },
+    {
+      "start": 2685.18,
+      "end": 2687.28,
+      "text": "w Wudu w Warszawie."
     },
     {
       "start": 2687.96,
-      "end": 2696.46,
-      "text": "Bardzo solidny death metalowy skład, bez wielkich gwiazd, za to z wielkim zaangażowaniem grający tę muzykę."
+      "end": 2688.34,
+      "text": "Bardzo solidny"
     },
     {
-      "start": 2696.46,
-      "end": 2706.58,
-      "text": "W przypadku Sinister i Pessimist już od wielu dekad zapowiadają się naprawdę dobre koncerty dla fanów gatunku."
+      "start": 2688.34,
+      "end": 2689.96,
+      "text": "death metalowy skład,"
     },
     {
-      "start": 2706.58,
-      "end": 2708.54,
-      "text": "Muzyka"
+      "start": 2689.96,
+      "end": 2691.56,
+      "text": "bez wielkich gwiazd,"
     },
     {
-      "start": 2940.49,
+      "start": 2691.56,
+      "end": 2694,
+      "text": "za to z wielkim zaangażowaniem"
+    },
+    {
+      "start": 2694,
+      "end": 2695.79,
+      "text": "grający tę muzykę w"
+    },
+    {
+      "start": 2695.79,
+      "end": 2697.73,
+      "text": "przypadku Sinister"
+    },
+    {
+      "start": 2697.73,
+      "end": 2699.48,
+      "text": "i Pessimist już od"
+    },
+    {
+      "start": 2699.48,
+      "end": 2701,
+      "text": "wielu dekad."
+    },
+    {
+      "start": 2701.74,
+      "end": 2702.81,
+      "text": "Zapowiadają się"
+    },
+    {
+      "start": 2702.81,
+      "end": 2704.42,
+      "text": "naprawdę dobre koncerty"
+    },
+    {
+      "start": 2704.42,
+      "end": 2706.08,
+      "text": "dla fanów gatunku."
+    },
+    {
+      "start": 2940.51,
+      "end": 2941.43,
+      "text": "Młodzież pewnie o"
+    },
+    {
+      "start": 2941.43,
+      "end": 2942.54,
+      "text": "tym nie pamięta, no"
+    },
+    {
+      "start": 2942.54,
+      "end": 2944.16,
+      "text": "może ci nieliczni"
+    },
+    {
+      "start": 2944.16,
+      "end": 2945.61,
+      "text": "co pilnie uczyli"
+    },
+    {
+      "start": 2945.61,
       "end": 2947.17,
-      "text": "Młodzież pewnie o tym nie pamięta, no może ci nieliczni co pilnie uczyli się historii najnowszej,"
+      "text": "się historii najnowszej,"
     },
     {
-      "start": 2947.83,
+      "start": 2947.17,
+      "end": 2949.03,
+      "text": "ale dla mnie 13 grudnia"
+    },
+    {
+      "start": 2949.03,
+      "end": 2950.74,
+      "text": "na zawsze już pozostanie"
+    },
+    {
+      "start": 2950.74,
+      "end": 2952.02,
+      "text": "datą wprowadzenia"
+    },
+    {
+      "start": 2952.02,
       "end": 2953.53,
-      "text": "ale dla mnie 13 grudnia na zawsze już pozostanie datą wprowadzenia stanu wojennego."
+      "text": "stanu wojennego."
     },
     {
-      "start": 2954.33,
+      "start": 2954.31,
+      "end": 2955.5,
+      "text": "Ponure to wspomnienie,"
+    },
+    {
+      "start": 2955.5,
+      "end": 2956.07,
+      "text": "więc jak"
+    },
+    {
+      "start": 2956.07,
+      "end": 2957.65,
+      "text": "najbardziej wypada"
+    },
+    {
+      "start": 2957.65,
+      "end": 2959.41,
+      "text": "tego dnia organizować"
+    },
+    {
+      "start": 2959.41,
+      "end": 2960.91,
+      "text": "imprezy z mroczną,"
+    },
+    {
+      "start": 2960.91,
+      "end": 2962.62,
+      "text": "groźną, odpychającą"
+    },
+    {
+      "start": 2962.62,
       "end": 2963.67,
-      "text": "Ponure to wspomnienie, więc jak najbardziej wypada tego dnia organizować imprezy z mroczną, groźną, odpychającą muzyką."
+      "text": "muzyką."
     },
     {
       "start": 2963.67,
+      "end": 2965.75,
+      "text": "A że w tym roku 13"
+    },
+    {
+      "start": 2965.75,
+      "end": 2967.46,
+      "text": "grudnia wypada w"
+    },
+    {
+      "start": 2967.46,
+      "end": 2969.46,
+      "text": "sobotę, mam tu dla"
+    },
+    {
+      "start": 2969.46,
+      "end": 2971.37,
+      "text": "was aż cztery takie"
+    },
+    {
+      "start": 2971.37,
       "end": 2972.75,
-      "text": "A że w tym roku 13 grudnia wypada w sobotę, mam tu dla was aż cztery takie imprezy."
+      "text": "imprezy."
     },
     {
       "start": 2972.93,
-      "end": 2978.23,
-      "text": "Proszę sobie wybrać co wam najbardziej odpowiada lub co gra najbliżej waszego domostwa,"
+      "end": 2974.02,
+      "text": "Proszę sobie wybrać"
     },
     {
-      "start": 2978.37,
+      "start": 2974.02,
+      "end": 2975.23,
+      "text": "co wam najbardziej"
+    },
+    {
+      "start": 2975.23,
+      "end": 2976.27,
+      "text": "odpowiada lub co"
+    },
+    {
+      "start": 2976.27,
+      "end": 2977.67,
+      "text": "gra najbliżej waszego"
+    },
+    {
+      "start": 2977.67,
+      "end": 2978.93,
+      "text": "domostwa, bo kto by"
+    },
+    {
+      "start": 2978.93,
+      "end": 2980.26,
+      "text": "tam w połowie grudnia"
+    },
+    {
+      "start": 2980.26,
+      "end": 2981.51,
+      "text": "jeździł na koncerty"
+    },
+    {
+      "start": 2981.51,
       "end": 2983.03,
-      "text": "bo kto by tam w połowie grudnia jeździł na koncerty przez pół Polski."
+      "text": "przez pół Polski."
     },
     {
       "start": 2983.03,
-      "end": 2996.41,
-      "text": "A więc Bydgoszcz w Over the Yonder Pub odbędzie się już, uwaga, 34. edycja imprezy The Last Words of Death"
+      "end": 2985.12,
+      "text": "A więc Bydgoszcz w"
     },
     {
-      "start": 2996.41,
+      "start": 2985.12,
+      "end": 2987.37,
+      "text": "Over the Yonder Pub"
+    },
+    {
+      "start": 2987.37,
+      "end": 2989.61,
+      "text": "odbędzie się już,"
+    },
+    {
+      "start": 2989.61,
+      "end": 2992.69,
+      "text": "uwaga, 34. edycja"
+    },
+    {
+      "start": 2992.69,
+      "end": 2994.65,
+      "text": "imprezy The Last"
+    },
+    {
+      "start": 2994.65,
+      "end": 2996.77,
+      "text": "Words of Death,"
+    },
+    {
+      "start": 2996.77,
+      "end": 2998.05,
+      "text": "organizowana przez"
+    },
+    {
+      "start": 2998.05,
+      "end": 2999.68,
+      "text": "ludzi zaangażowanych"
+    },
+    {
+      "start": 2999.68,
+      "end": 3001.31,
+      "text": "w metalowe podziemie"
+    },
+    {
+      "start": 3001.31,
       "end": 3003.95,
-      "text": "organizowana przez ludzi zaangażowanych w metalowe podziemie od głębokich lat 90.,"
+      "text": "od głębokich lat 90.,"
     },
     {
       "start": 3003.95,
-      "end": 3010.61,
-      "text": "a może nawet końcówki osiemdziesiątych prawdziwych wojowników podziemia."
+      "end": 3005.7,
+      "text": "a może nawet końcówki"
     },
     {
-      "start": 3011.05,
+      "start": 3005.7,
+      "end": 3007.26,
+      "text": "osiemdziesiątych"
+    },
+    {
+      "start": 3007.26,
+      "end": 3009.26,
+      "text": "prawdziwych wojowników"
+    },
+    {
+      "start": 3009.26,
+      "end": 3010.61,
+      "text": "podziemia."
+    },
+    {
+      "start": 3011.07,
+      "end": 3012.92,
+      "text": "Podziwiam determinację,"
+    },
+    {
+      "start": 3012.92,
+      "end": 3014.42,
+      "text": "trzymam kciuki za"
+    },
+    {
+      "start": 3014.42,
       "end": 3016.63,
-      "text": "Podziwiam determinację, trzymam kciuki za kolejne udane edycje."
+      "text": "kolejne udane edycje."
     },
     {
       "start": 3016.81,
-      "end": 3025.59,
-      "text": "Tym razem w składzie imprezy Doomas, Mortis Day, Sphere, Midnight Fortress oraz Bleeding Forest."
+      "end": 3017.88,
+      "text": "Tym razem w składzie"
     },
     {
-      "start": 3025.59,
-      "end": 3036.47,
-      "text": "Na południu Polski w Tychach w Underground Pubie odbędzie się z kolei pierwsza edycja też podziemnego mini-festiwalu"
+      "start": 3017.88,
+      "end": 3019.5,
+      "text": "imprezy Doomas,"
     },
     {
-      "start": 3036.47,
+      "start": 3019.5,
+      "end": 3021.46,
+      "text": "Mortis Day, Sphere,"
+    },
+    {
+      "start": 3021.46,
+      "end": 3023.26,
+      "text": "Midnight Fortress"
+    },
+    {
+      "start": 3023.26,
+      "end": 3024.61,
+      "text": "oraz Bleeding"
+    },
+    {
+      "start": 3024.61,
+      "end": 3025.71,
+      "text": "Forest."
+    },
+    {
+      "start": 3025.71,
+      "end": 3027.4,
+      "text": "Na południu Polski"
+    },
+    {
+      "start": 3027.4,
+      "end": 3028.4,
+      "text": "w Tychach w"
+    },
+    {
+      "start": 3028.4,
+      "end": 3030.06,
+      "text": "Underground Pubie"
+    },
+    {
+      "start": 3030.06,
+      "end": 3031.86,
+      "text": "odbędzie się z kolei"
+    },
+    {
+      "start": 3031.86,
+      "end": 3033.67,
+      "text": "pierwsza edycja też"
+    },
+    {
+      "start": 3033.67,
+      "end": 3035.27,
+      "text": "podziemnego mini"
+    },
+    {
+      "start": 3035.27,
+      "end": 3036.52,
+      "text": "festiwalu i"
+    },
+    {
+      "start": 3036.52,
+      "end": 3037.47,
+      "text": "oczywiście trzymam"
+    },
+    {
+      "start": 3037.47,
+      "end": 3038.85,
+      "text": "kciuki, żebyście co"
+    },
+    {
+      "start": 3038.85,
+      "end": 3040.57,
+      "text": "najmniej do tej 34."
+    },
+    {
+      "start": 3040.57,
+      "end": 3041.84,
+      "text": "jak The Last Words"
+    },
+    {
+      "start": 3041.84,
       "end": 3043.41,
-      "text": "i oczywiście trzymam kciuki, żebyście co najmniej do tej 34. jak The Last Words of Death dotrwali."
+      "text": "of Death dotrwali."
     },
     {
-      "start": 3043.77,
+      "start": 3043.41,
+      "end": 3044.9,
+      "text": "Festiwalu, który"
+    },
+    {
+      "start": 3044.9,
+      "end": 3046.11,
+      "text": "nazywa się Dead"
+    },
+    {
+      "start": 3046.11,
+      "end": 3047.81,
+      "text": "Winter Fest, bardzo"
+    },
+    {
+      "start": 3047.81,
       "end": 3049.87,
-      "text": "W festiwalu, który nazywa się Dead Winter Fest, bardzo zimowo, martwa zima."
+      "text": "zimowo, martwa zima."
     },
     {
-      "start": 3050.73,
+      "start": 3050.75,
+      "end": 3053.1,
+      "text": "Zagrają Deadline, SEMPRA,"
+    },
+    {
+      "start": 3053.1,
+      "end": 3054.39,
+      "text": "Obsidian Mantra"
+    },
+    {
+      "start": 3054.39,
       "end": 3056.61,
-      "text": "Zagrają Deadline, Sempra, Obsidian Mantra oraz Sikes of Death."
+      "text": "oraz Sigh of Death."
     },
     {
-      "start": 3057.69,
-      "end": 3065.03,
-      "text": "Z kolei taki skład Chelsea Green, Signs of the Swarm, Magshot i Crown Magnetar,"
+      "start": 3057.61,
+      "end": 3058.3,
+      "text": "Z kolei taki skład"
     },
     {
-      "start": 3065.59,
+      "start": 3058.3,
+      "end": 3060.51,
+      "text": "Chelsea Greenwood."
+    },
+    {
+      "start": 3060.51,
+      "end": 3061.76,
+      "text": "Green, Signs of the"
+    },
+    {
+      "start": 3061.76,
+      "end": 3063.25,
+      "text": "Swarm, Mugshot i"
+    },
+    {
+      "start": 3063.25,
+      "end": 3065.1,
+      "text": "Crown Magnetar, a"
+    },
+    {
+      "start": 3065.1,
+      "end": 3066.53,
+      "text": "więc nowocześnie,"
+    },
+    {
+      "start": 3066.53,
+      "end": 3067.87,
+      "text": "brutalnie, światowo"
+    },
+    {
+      "start": 3067.87,
+      "end": 3070.32,
+      "text": "i defkorowo pojawi"
+    },
+    {
+      "start": 3070.32,
       "end": 3072.03,
-      "text": "a więc nowocześnie, brutalnie, światowo i defkorowo pojawi się we Wrocławiu."
+      "text": "się we Wrocławiu."
     },
     {
-      "start": 3072.51,
-      "end": 3077.21,
-      "text": "Chelsea Green pewnie rozkręcają się przed wydaniem nowego materiału,"
+      "start": 3072.65,
+      "end": 3073.53,
+      "text": "Chelsea Green pewnie"
     },
     {
-      "start": 3077.23,
+      "start": 3073.53,
+      "end": 3074.71,
+      "text": "rozkręcają się"
+    },
+    {
+      "start": 3074.71,
+      "end": 3076.24,
+      "text": "przed wydaniem nowego"
+    },
+    {
+      "start": 3076.24,
+      "end": 3077.74,
+      "text": "materiału,"
+    },
+    {
+      "start": 3077.74,
+      "end": 3078.34,
+      "text": "natomiast Signs of"
+    },
+    {
+      "start": 3078.34,
+      "end": 3079.66,
+      "text": "the Swarm promują"
+    },
+    {
+      "start": 3079.66,
       "end": 3081.51,
-      "text": "natomiast Signs of the Swarm promują swoją tegoroczną płytę"
+      "text": "swoją tegoroczną płytę"
     },
     {
       "start": 3081.51,
-      "end": 3083.51,
-      "text": "To Read Myself of Truth."
+      "end": 3082.63,
+      "text": "To Read Myself of"
     },
     {
-      "start": 3084.11,
-      "end": 3088.41,
-      "text": "Bardzo to mocny materiał, którego próbki za chwilę wysłuchamy,"
+      "start": 3082.63,
+      "end": 3083.88,
+      "text": "Truth, bardzo to"
     },
     {
-      "start": 3088.51,
-      "end": 3093.21,
-      "text": "bo nie jestem pewien, czy prezentowałem w audycji, kiedy album wychodził."
+      "start": 3083.88,
+      "end": 3085.28,
+      "text": "mocny materiał,"
     },
     {
-      "start": 3093.89,
-      "end": 3096.67,
-      "text": "W sierpniu byłem na wakacjach i mogłem przegapić,"
+      "start": 3085.28,
+      "end": 3086.6,
+      "text": "którego próbki za"
     },
     {
-      "start": 3097.79,
+      "start": 3086.6,
+      "end": 3087.69,
+      "text": "chwilę wysłuchamy,"
+    },
+    {
+      "start": 3087.69,
+      "end": 3089.61,
+      "text": "bo nie jestem pewien,"
+    },
+    {
+      "start": 3089.61,
+      "end": 3090.73,
+      "text": "czy prezentowałem w"
+    },
+    {
+      "start": 3090.73,
+      "end": 3091.93,
+      "text": "audycji, kiedy"
+    },
+    {
+      "start": 3091.93,
+      "end": 3093.25,
+      "text": "album wychodził."
+    },
+    {
+      "start": 3093.97,
+      "end": 3094.92,
+      "text": "W sierpniu byłem na"
+    },
+    {
+      "start": 3094.92,
+      "end": 3096.71,
+      "text": "wakacjach i mogłem"
+    },
+    {
+      "start": 3096.71,
+      "end": 3098.54,
+      "text": "przegapić, a szkoda"
+    },
+    {
+      "start": 3098.54,
       "end": 3099.65,
-      "text": "a szkoda by było."
+      "text": "by było."
     },
     {
       "start": 3099.65,
-      "end": 3107.39,
-      "text": "A więc 13 grudnia Wrocław zaklęte rewiry i wciąż jeszcze tego samego dnia,"
+      "end": 3102.54,
+      "text": "A więc 13 grudnia Wrocław"
     },
     {
-      "start": 3107.79,
-      "end": 3113.43,
-      "text": "ale w Łodzi, w wytwórni i dzień później w Gdańsku w B90"
+      "start": 3102.54,
+      "end": 3104.75,
+      "text": "zaklęte rewiry i wciąż"
     },
     {
-      "start": 3113.43,
-      "end": 3118.11,
-      "text": "będzie propozycja dla fanów zupełnie innej muzyki,"
+      "start": 3104.75,
+      "end": 3106.7,
+      "text": "jeszcze tego samego"
     },
     {
-      "start": 3118.21,
+      "start": 3106.7,
+      "end": 3108.66,
+      "text": "dnia, ale w Łodzi,"
+    },
+    {
+      "start": 3108.66,
+      "end": 3110.65,
+      "text": "w wytwórni i dzień"
+    },
+    {
+      "start": 3110.65,
+      "end": 3112.57,
+      "text": "później w Gdańsku w"
+    },
+    {
+      "start": 3112.57,
+      "end": 3115.58,
+      "text": "B90 będzie propozycja"
+    },
+    {
+      "start": 3115.58,
+      "end": 3117.28,
+      "text": "dla fanów zupełnie"
+    },
+    {
+      "start": 3117.28,
+      "end": 3118.54,
+      "text": "innej muzyki,"
+    },
+    {
+      "start": 3118.54,
+      "end": 3119.4,
+      "text": "zupełnie innego"
+    },
+    {
+      "start": 3119.4,
       "end": 3120.65,
-      "text": "zupełnie innego podejścia do metalu."
+      "text": "podejścia do metalu."
     },
     {
-      "start": 3121.93,
-      "end": 3126.63,
-      "text": "Ailstorm przyjeżdżają ze swoim pirackim metalem"
+      "start": 3122.09,
+      "end": 3124.19,
+      "text": "Ailstorm przyjeżdżają"
     },
     {
-      "start": 3126.63,
+      "start": 3124.19,
+      "end": 3125.86,
+      "text": "ze swoim pirackim"
+    },
+    {
+      "start": 3125.86,
+      "end": 3127.35,
+      "text": "metalem i jak tak"
+    },
+    {
+      "start": 3127.35,
+      "end": 3129.12,
+      "text": "to nazywać, to może"
+    },
+    {
+      "start": 3129.12,
       "end": 3131.21,
-      "text": "i jak tak to nazywać, to może nawet nieźle to brzmi,"
+      "text": "nawet nieźle to brzmi,"
     },
     {
-      "start": 3131.33,
-      "end": 3134.71,
-      "text": "a przecież to są głośne szanty."
+      "start": 3131.21,
+      "end": 3133.18,
+      "text": "a przecież to są głośne"
     },
     {
-      "start": 3135.29,
+      "start": 3133.18,
+      "end": 3135.38,
+      "text": "szanty, tak jakby ciche"
+    },
+    {
+      "start": 3135.38,
+      "end": 3137.79,
+      "text": "szanty były niedostatkiem"
+    },
+    {
+      "start": 3137.79,
       "end": 3139.07,
-      "text": "Tak jakby ciche szanty były niedostatkiem nieszczęść."
+      "text": "nieszczęść."
     },
     {
       "start": 3139.61,
-      "end": 3143.71,
-      "text": "Towarzyszyć im będą Lutaro oraz Roses of Thieves"
+      "end": 3141.11,
+      "text": "Towarzyszyć im będą"
     },
     {
-      "start": 3143.71,
+      "start": 3141.11,
+      "end": 3142.91,
+      "text": "Lutaro oraz Roses"
+    },
+    {
+      "start": 3142.91,
+      "end": 3144.7,
+      "text": "of Thieves i"
+    },
+    {
+      "start": 3144.7,
+      "end": 3146.15,
+      "text": "oczywiście kto lubi"
+    },
+    {
+      "start": 3146.15,
       "end": 3148.35,
-      "text": "i oczywiście kto lubi to również zapraszam."
+      "text": "to również zapraszam."
     },
     {
-      "start": 3533.5,
-      "end": 3545.44,
-      "text": "Zespół Hejt zagra w grudniu kilka koncertów w różnych zakątkach Polski i dobrze, bo płyta Bellum Regis w Ojczyźnie chyba jeszcze nie była wystarczająco ograna."
+      "start": 3533.95,
+      "end": 3534.99,
+      "text": "Zespół Hejt zagra w"
     },
     {
-      "start": 3545.44,
-      "end": 3567.1,
-      "text": "Oto miejsca i daty. 17 grudnia Klub Stodoła Warszawa, 18 grudnia B90 Gdańsk, 19 P23 Katowice, 20 grudnia Semafor Skarżysko-Kamienna i 21 zmiana klimatu Białystok."
+      "start": 3534.99,
+      "end": 3536.41,
+      "text": "grudniu kilka koncertów"
     },
     {
-      "start": 3567.82,
-      "end": 3582.36,
-      "text": "Trzeba dodać, że 17 grudnia w Stodole Hejt wystąpią w ramach festiwalu, który nazywa się Gryf Metal Christmas w towarzystwie m.in. Patriarch, Hostie i Damnation."
+      "start": 3536.41,
+      "end": 3537.54,
+      "text": "w różnych zakątkach"
     },
     {
-      "start": 3582.94,
-      "end": 3588.72,
-      "text": "Podobnie jak w Białymstoku, to jest ta sama impreza tylko w innym mieście."
+      "start": 3537.54,
+      "end": 3539.63,
+      "text": "Polski i dobrze, bo"
     },
     {
-      "start": 3589.36,
-      "end": 3599.68,
-      "text": "Natomiast 19 grudnia w Katowicach skład będzie niemal bliźniaczy z tym, że dojdzie grupa Moleskine, bo to będzie Moleskine Fest."
+      "start": 3539.63,
+      "end": 3540.77,
+      "text": "płyta Bellum Regis"
     },
     {
-      "start": 3999.34,
-      "end": 4006.12,
-      "text": "20 grudnia w sobotę w katowickim Spodku wystąpią Acid Drinkers i Turbo."
+      "start": 3540.77,
+      "end": 3542.04,
+      "text": "w ojczyźnie chyba"
+    },
+    {
+      "start": 3542.04,
+      "end": 3544.53,
+      "text": "jeszcze nie była wystarczająco"
+    },
+    {
+      "start": 3544.53,
+      "end": 3545.43,
+      "text": "ograna."
+    },
+    {
+      "start": 3545.43,
+      "end": 3547.51,
+      "text": "Oto miejsca i daty."
+    },
+    {
+      "start": 3547.51,
+      "end": 3550.29,
+      "text": "17 grudnia Klub Stodoła"
+    },
+    {
+      "start": 3550.29,
+      "end": 3552.96,
+      "text": "Warszawa, 18 grudnia"
+    },
+    {
+      "start": 3552.96,
+      "end": 3556.22,
+      "text": "B90 Gdańsk, 19 P23"
+    },
+    {
+      "start": 3556.22,
+      "end": 3559.12,
+      "text": "Katowice, 20 grudnia"
+    },
+    {
+      "start": 3559.12,
+      "end": 3561.99,
+      "text": "Semafor Skarżysko-Kamienna"
+    },
+    {
+      "start": 3561.99,
+      "end": 3565.17,
+      "text": "i 21 zmiana klimatu"
+    },
+    {
+      "start": 3565.17,
+      "end": 3567.11,
+      "text": "Białystok."
+    },
+    {
+      "start": 3567.77,
+      "end": 3569.82,
+      "text": "Trzeba dodać, że 17"
+    },
+    {
+      "start": 3569.82,
+      "end": 3571.21,
+      "text": "grudnia w Stodole"
+    },
+    {
+      "start": 3571.21,
+      "end": 3573.02,
+      "text": "Hejt wystąpią w ramach"
+    },
+    {
+      "start": 3573.02,
+      "end": 3574.56,
+      "text": "festiwalu, który"
+    },
+    {
+      "start": 3574.56,
+      "end": 3575.79,
+      "text": "nazywa się Gryf"
+    },
+    {
+      "start": 3575.79,
+      "end": 3577.25,
+      "text": "Metal Christmas w"
+    },
+    {
+      "start": 3577.25,
+      "end": 3579.27,
+      "text": "towarzystwie m.in."
+    },
+    {
+      "start": 3579.27,
+      "end": 3580.81,
+      "text": "Patriarch Hostie i"
+    },
+    {
+      "start": 3580.81,
+      "end": 3582.37,
+      "text": "Damnation."
+    },
+    {
+      "start": 3582.93,
+      "end": 3584.79,
+      "text": "Podobnie jak w Białymstoku,"
+    },
+    {
+      "start": 3584.79,
+      "end": 3586.59,
+      "text": "to jest ta sama impreza"
+    },
+    {
+      "start": 3586.59,
+      "end": 3588.73,
+      "text": "tylko w innym mieście."
+    },
+    {
+      "start": 3589.35,
+      "end": 3591.25,
+      "text": "Natomiast 19 grudnia"
+    },
+    {
+      "start": 3591.25,
+      "end": 3592.62,
+      "text": "w Katowicach skład"
+    },
+    {
+      "start": 3592.62,
+      "end": 3594.52,
+      "text": "będzie niemal bliźniaczy"
+    },
+    {
+      "start": 3594.52,
+      "end": 3595.8,
+      "text": "z tym, że dojdzie"
+    },
+    {
+      "start": 3595.8,
+      "end": 3597.34,
+      "text": "grupa Moleskine, bo"
+    },
+    {
+      "start": 3597.34,
+      "end": 3598.8,
+      "text": "to będzie Moleskine"
+    },
+    {
+      "start": 3598.8,
+      "end": 3599.61,
+      "text": "Fest."
+    },
+    {
+      "start": 3999.68,
+      "end": 4001.67,
+      "text": "20 grudnia w sobotę"
+    },
+    {
+      "start": 4001.67,
+      "end": 4003.21,
+      "text": "w katowickim Spodku"
+    },
+    {
+      "start": 4003.21,
+      "end": 4005.1,
+      "text": "wystąpią Acid Drinkers"
+    },
+    {
+      "start": 4005.1,
+      "end": 4006.1,
+      "text": "i Turbo."
     },
     {
       "start": 4007.08,
+      "end": 4007.39,
+      "text": "To ostatni z dużych"
+    },
+    {
+      "start": 4007.39,
+      "end": 4009.03,
+      "text": "koncertów, które Acid"
+    },
+    {
+      "start": 4009.03,
+      "end": 4010.4,
+      "text": "Drinkers zagrają w"
+    },
+    {
+      "start": 4010.4,
       "end": 4011.54,
-      "text": "To ostatni z dużych koncertów, które Acid Drinkers zagrają w tym sezonie."
+      "text": "tym sezonie."
     },
     {
       "start": 4012.42,
+      "end": 4013.13,
+      "text": "Wracają do swojego"
+    },
+    {
+      "start": 4013.13,
+      "end": 4015.22,
+      "text": "matecznika, do miejsca,"
+    },
+    {
+      "start": 4015.22,
+      "end": 4016.72,
+      "text": "w którym poznańska"
+    },
+    {
+      "start": 4016.72,
+      "end": 4019.71,
+      "text": "grupa stała się ogólnopolską"
+    },
+    {
+      "start": 4019.71,
       "end": 4020.5,
-      "text": "Wracają do swojego matecznika, do miejsca, w którym poznańska grupa stała się ogólnopolską sensacją."
+      "text": "sensacją."
     },
     {
       "start": 4021.1,
+      "end": 4023.57,
+      "text": "W kwietniu 1990"
+    },
+    {
+      "start": 4023.57,
       "end": 4026.26,
-      "text": "W kwietniu 1990 roku na Metalmani."
+      "text": "roku na Metalmani."
     },
     {
       "start": 4026.6,
+      "end": 4028.22,
+      "text": "Mało kto ich wtedy"
+    },
+    {
+      "start": 4028.22,
+      "end": 4029.76,
+      "text": "znał, nikt wtedy"
+    },
+    {
+      "start": 4029.76,
+      "end": 4031.44,
+      "text": "się nie spodziewał"
+    },
+    {
+      "start": 4031.44,
+      "end": 4033.89,
+      "text": "tak witalnego, kipiącego"
+    },
+    {
+      "start": 4033.89,
+      "end": 4036.16,
+      "text": "energią traszu zagranego"
+    },
+    {
+      "start": 4036.16,
+      "end": 4038.45,
+      "text": "z polotem niespotykanym"
+    },
+    {
+      "start": 4038.45,
+      "end": 4040.01,
+      "text": "w owym czasie nad"
+    },
+    {
+      "start": 4040.01,
       "end": 4041.02,
-      "text": "Mało kto ich wtedy znał, nikt wtedy się nie spodziewał tak witalnego, kipiącego energią traszu zagranego z polotem niespotykanym w owym czasie nad Wisłą."
+      "text": "Wisłą."
     },
     {
       "start": 4042.08,
-      "end": 4047.9,
-      "text": "Parę miesięcy później, we wrześniu 1990 roku ukazała się płyta Are You A Rebel?"
+      "end": 4042.36,
+      "text": "Parę miesięcy"
+    },
+    {
+      "start": 4042.36,
+      "end": 4043.7,
+      "text": "później, we wrześniu"
+    },
+    {
+      "start": 4043.7,
+      "end": 4045.7,
+      "text": "1990 roku ukazała"
+    },
+    {
+      "start": 4045.7,
+      "end": 4046.98,
+      "text": "się płyta Are You a"
+    },
+    {
+      "start": 4046.98,
+      "end": 4047.86,
+      "text": "Rebel?"
     },
     {
       "start": 4048.68,
+      "end": 4049.42,
+      "text": "I reszta jest"
+    },
+    {
+      "start": 4049.42,
       "end": 4051.02,
-      "text": "I reszta jest historią."
+      "text": "historią."
     },
     {
-      "start": 4052.3,
+      "start": 4052.28,
+      "end": 4053.58,
+      "text": "Historią, trzeba to"
+    },
+    {
+      "start": 4053.58,
+      "end": 4055.6,
+      "text": "powiedzieć, skomplikowaną,"
+    },
+    {
+      "start": 4055.6,
+      "end": 4057.1,
+      "text": "bo wierzyliśmy wówczas,"
+    },
+    {
+      "start": 4057.1,
+      "end": 4058.29,
+      "text": "że Acid Drinkers"
+    },
+    {
+      "start": 4058.29,
+      "end": 4058.97,
+      "text": "mają szansę na"
+    },
+    {
+      "start": 4058.97,
+      "end": 4060.34,
+      "text": "światową karierę."
+    },
+    {
+      "start": 4061.04,
+      "end": 4061.82,
+      "text": "I były podejmowane"
+    },
+    {
+      "start": 4061.82,
       "end": 4063.08,
-      "text": "Historią, trzeba to powiedzieć, skomplikowaną, bo wierzyliśmy wówczas, że Acid Drinkers mają szansę na światową karierę i były podejmowane takie próby."
+      "text": "takie próby."
     },
     {
-      "start": 4063.92,
-      "end": 4071.88,
-      "text": "Płyty zespołu były wydawane za granicą, ale z różnych względów były to próby nieudane."
+      "start": 4063.88,
+      "end": 4065,
+      "text": "Płyty zespołu były"
     },
     {
-      "start": 4072.12,
+      "start": 4065,
+      "end": 4067.3,
+      "text": "wydawane za granicą,"
+    },
+    {
+      "start": 4067.3,
+      "end": 4069.83,
+      "text": "ale z różnych względów"
+    },
+    {
+      "start": 4069.83,
+      "end": 4071.86,
+      "text": "były to próby nieudane."
+    },
+    {
+      "start": 4071.86,
+      "end": 4073.13,
+      "text": "Przede wszystkim"
+    },
+    {
+      "start": 4073.13,
+      "end": 4074.55,
+      "text": "zabrakło zespołowi"
+    },
+    {
+      "start": 4074.55,
+      "end": 4075.9,
+      "text": "osadzenia w scenie"
+    },
+    {
+      "start": 4075.9,
+      "end": 4078.01,
+      "text": "metalowej, która oferowała"
+    },
+    {
+      "start": 4078.01,
+      "end": 4079.53,
+      "text": "inne drogi rozwoju,"
+    },
+    {
+      "start": 4079.53,
+      "end": 4081.51,
+      "text": "promocji i dystrybucji"
+    },
+    {
+      "start": 4081.51,
+      "end": 4082.65,
+      "text": "niż oficjalna scena"
+    },
+    {
+      "start": 4082.65,
       "end": 4084.14,
-      "text": "Przede wszystkim zabrakło zespołowi osadzenia w scenie metalowej, która oferowała inne drogi rozwoju, promocji i dystrybucji niż oficjalna scena muzyczna w Polsce."
+      "text": "muzyczna w Polsce."
     },
     {
-      "start": 4084.64,
+      "start": 4084.68,
+      "end": 4085.91,
+      "text": "Tymczasem Acid"
+    },
+    {
+      "start": 4085.91,
+      "end": 4088,
+      "text": "Drinkers błyskawicznie"
+    },
+    {
+      "start": 4088,
+      "end": 4089.19,
+      "text": "stali się tu u nas"
+    },
+    {
+      "start": 4089.19,
+      "end": 4090.69,
+      "text": "gwiazdami rocka i"
+    },
+    {
+      "start": 4090.69,
+      "end": 4091.99,
+      "text": "chyba dobrze im z"
+    },
+    {
+      "start": 4091.99,
+      "end": 4093.44,
+      "text": "tym było, więc nie"
+    },
+    {
+      "start": 4093.44,
+      "end": 4095.42,
+      "text": "musieli, nie chcieli,"
+    },
+    {
+      "start": 4095.42,
+      "end": 4097.3,
+      "text": "jak mniemam, męczyć"
+    },
+    {
+      "start": 4097.3,
+      "end": 4098.84,
+      "text": "się w małych klubach"
+    },
+    {
+      "start": 4098.84,
+      "end": 4100.34,
+      "text": "na świecie, skoro w"
+    },
+    {
+      "start": 4100.34,
+      "end": 4102.06,
+      "text": "Polsce już przyciągali"
+    },
+    {
+      "start": 4102.06,
       "end": 4102.9,
-      "text": "Tymczasem Acid Drinkers błyskawicznie stali się tu u nas gwiazdami rocka i chyba dobrze im z tym było, więc nie musieli, nie chcieli, jak mniemam, męczyć się w małych klubach na świecie, skoro w Polsce już przyciągali tłumy."
+      "text": "tłumy."
     },
     {
-      "start": 4103.36,
-      "end": 4116.24,
-      "text": "Potem odszedł Lica, bardzo istotny element składu, również w kwestii autorstwa utworów, a do tego zaczęły się problemy zespołu, przynajmniej części składu z alkoholem."
+      "start": 4103.28,
+      "end": 4104.45,
+      "text": "Potem odszedł Lica,"
     },
     {
-      "start": 4116.24,
+      "start": 4104.45,
+      "end": 4105.32,
+      "text": "bardzo istotny"
+    },
+    {
+      "start": 4105.32,
+      "end": 4106.33,
+      "text": "element składu,"
+    },
+    {
+      "start": 4106.33,
+      "end": 4107.31,
+      "text": "również w kwestii"
+    },
+    {
+      "start": 4107.31,
+      "end": 4108.68,
+      "text": "autorstwa utworów,"
+    },
+    {
+      "start": 4108.68,
+      "end": 4110.66,
+      "text": "a do tego zaczęły"
+    },
+    {
+      "start": 4110.66,
+      "end": 4112.93,
+      "text": "się problemy zespołu,"
+    },
+    {
+      "start": 4112.93,
+      "end": 4114.62,
+      "text": "przynajmniej części"
+    },
+    {
+      "start": 4114.62,
+      "end": 4116.26,
+      "text": "składu z alkoholem"
+    },
+    {
+      "start": 4116.26,
+      "end": 4117.37,
+      "text": "i to, co wcześniej"
+    },
+    {
+      "start": 4117.37,
+      "end": 4118.5,
+      "text": "wyglądało na fajną"
+    },
+    {
+      "start": 4118.5,
+      "end": 4119.68,
+      "text": "zabawę i stanowiło"
+    },
+    {
+      "start": 4119.68,
+      "end": 4121.27,
+      "text": "Element wizerunku"
+    },
+    {
+      "start": 4121.27,
+      "end": 4122.86,
+      "text": "grupy, w końcu nazwa"
+    },
+    {
+      "start": 4122.86,
+      "end": 4125.08,
+      "text": "kwasożłopy, zobowiązuje,"
+    },
+    {
+      "start": 4125.08,
+      "end": 4127.94,
+      "text": "prawie ich zniszczyło,"
+    },
+    {
+      "start": 4127.94,
+      "end": 4129.51,
+      "text": "a na pewno na jakimś"
+    },
+    {
+      "start": 4129.51,
+      "end": 4130.94,
+      "text": "etapie wyhamowało"
+    },
+    {
+      "start": 4130.94,
       "end": 4132.42,
-      "text": "I to, co wcześniej wyglądało na fajną zabawę i stanowiło element wizerunku grupy, w końcu nazwa kwasożłopy zobowiązuje, prawie ich zniszczyło, a na pewno na jakimś etapie wyhamowało rozwój kapeli."
+      "text": "rozwój kapeli."
     },
     {
-      "start": 4132.66,
+      "start": 4132.42,
+      "end": 4134.01,
+      "text": "O tym wszystkim i o"
+    },
+    {
+      "start": 4134.01,
+      "end": 4135.3,
+      "text": "wielu innych rzeczach"
+    },
+    {
+      "start": 4135.3,
+      "end": 4136.3,
+      "text": "dowiecie się z"
+    },
+    {
+      "start": 4136.3,
+      "end": 4137.82,
+      "text": "książki Raport o Acid"
+    },
+    {
+      "start": 4137.82,
+      "end": 4139.74,
+      "text": "Drinkers, napisanej"
+    },
+    {
+      "start": 4139.74,
+      "end": 4141.35,
+      "text": "przez mojego serdecznego"
+    },
+    {
+      "start": 4141.35,
       "end": 4143.6,
-      "text": "O tym wszystkim i o wielu innych rzeczach dowiecie się z książki Raport o Acid Drinkers, napisanej przez mojego serdecznego kolegę Leszka Gnoińskiego."
+      "text": "kolegę Leszka Gnoińskiego."
     },
     {
-      "start": 4144.46,
+      "start": 4144.42,
+      "end": 4146.19,
+      "text": "Pierwsza jej wersja"
+    },
+    {
+      "start": 4146.19,
+      "end": 4148.1,
+      "text": "ukazała się, kiedy"
+    },
+    {
+      "start": 4148.1,
+      "end": 4149.63,
+      "text": "ACG jeszcze byli na"
+    },
+    {
+      "start": 4149.63,
+      "end": 4151.74,
+      "text": "szczycie, a więc w"
+    },
+    {
+      "start": 4151.74,
+      "end": 4153.78,
+      "text": "1996 roku, druga po"
+    },
+    {
+      "start": 4153.78,
+      "end": 4155.23,
+      "text": "prawie trzech dekadach"
+    },
+    {
+      "start": 4155.23,
+      "end": 4156.33,
+      "text": "właśnie teraz,"
+    },
+    {
+      "start": 4156.33,
+      "end": 4158,
+      "text": "kiedy poznaniacy wracają"
+    },
+    {
+      "start": 4158,
+      "end": 4159.31,
+      "text": "na scenę po kilku"
+    },
+    {
+      "start": 4159.31,
       "end": 4160.82,
-      "text": "Pierwsza jej wersja ukazała się, kiedy ACG jeszcze byli na szczycie, a więc w 1996 roku, druga po prawie trzech dekadach właśnie teraz, kiedy poznaniacy wracają na scenę po kilku latach niebytu,"
+      "text": "latach niebytu,"
     },
     {
       "start": 4161.4,
-      "end": 4168.84,
-      "text": "znowu z licą w składzie, z Tytusem, który jest w dobrej formie, bo wziął się za bary ze swoim nałogiem."
+      "end": 4162.64,
+      "text": "znowu z licą w składzie,"
     },
     {
-      "start": 4170.1,
+      "start": 4162.64,
+      "end": 4163.98,
+      "text": "z Tytusem, który"
+    },
+    {
+      "start": 4163.98,
+      "end": 4165.59,
+      "text": "jest w dobrej formie,"
+    },
+    {
+      "start": 4165.59,
+      "end": 4166.86,
+      "text": "bo wziął się za bary"
+    },
+    {
+      "start": 4166.86,
+      "end": 4168.82,
+      "text": "ze swoim nałogiem."
+    },
+    {
+      "start": 4169.16,
+      "end": 4170.75,
+      "text": "Życzę im oczywiście"
+    },
+    {
+      "start": 4170.75,
+      "end": 4172.31,
+      "text": "powodzenia i jako,"
+    },
+    {
+      "start": 4172.31,
+      "end": 4173.65,
+      "text": "że nie widziałem"
+    },
+    {
+      "start": 4173.65,
+      "end": 4175.39,
+      "text": "jeszcze tego nowo"
+    },
+    {
+      "start": 4175.39,
+      "end": 4176.94,
+      "text": "starego składu w akcji,"
+    },
+    {
+      "start": 4176.94,
+      "end": 4178.53,
+      "text": "chciałbym zobaczyć"
+    },
+    {
+      "start": 4178.53,
       "end": 4180.86,
-      "text": "Życzę im oczywiście powodzenia i jako, że nie widziałem jeszcze tego nowo starego składu w akcji, chciałbym zobaczyć w Katowicach, w Spodku."
+      "text": "w Katowicach, w Spodku."
     },
     {
       "start": 4181.02,
-      "end": 4189,
-      "text": "Tym bardziej, że ci, którzy w tym roku już Acid Drinkers widzieli na scenie mówią, że rzeczywiście to znowu działa, znowu żre."
+      "end": 4182.61,
+      "text": "Tym bardziej, że ci,"
     },
     {
-      "start": 4189.7,
+      "start": 4182.61,
+      "end": 4183.22,
+      "text": "którzy w tym roku"
+    },
+    {
+      "start": 4183.22,
+      "end": 4184.2,
+      "text": "już Acid Drinkers"
+    },
+    {
+      "start": 4184.2,
+      "end": 4185.51,
+      "text": "widzieli na scenie"
+    },
+    {
+      "start": 4185.51,
+      "end": 4186.08,
+      "text": "mówią, że"
+    },
+    {
+      "start": 4186.08,
+      "end": 4187.44,
+      "text": "rzeczywiście to znowu"
+    },
+    {
+      "start": 4187.44,
+      "end": 4189,
+      "text": "działa, znowu żre."
+    },
+    {
+      "start": 4189,
+      "end": 4191.27,
+      "text": "A książkę Leszka Gnoińskiego"
+    },
+    {
+      "start": 4191.27,
+      "end": 4192.83,
+      "text": "szczerze polecam,"
+    },
+    {
+      "start": 4192.83,
+      "end": 4194.73,
+      "text": "tym bardziej, że oprócz"
+    },
+    {
+      "start": 4194.73,
+      "end": 4196.92,
+      "text": "tego, co było w oryginalnej"
+    },
+    {
+      "start": 4196.92,
+      "end": 4199.05,
+      "text": "już wersji, znajdziecie"
+    },
+    {
+      "start": 4199.05,
       "end": 4200.62,
-      "text": "A książkę Leszka Gnoińskiego szczerze polecam, tym bardziej, że oprócz tego, co było w oryginalnej już wersji, znajdziecie sporo nowych zdjęć,"
+      "text": "sporo nowych zdjęć,"
     },
     {
       "start": 4200.76,
-      "end": 4213.4,
-      "text": "ale też, co ważne, kilkadziesiąt stron opowieści o tym, co wydarzyło się w międzyczasie, o tym, co prawie zespół zniszczyło i w jakich okolicznościach udało im się wrócić na scenę."
+      "end": 4201.74,
+      "text": "ale też, co ważne,"
     },
     {
-      "start": 4214.06,
+      "start": 4201.74,
+      "end": 4202.9,
+      "text": "kilkadziesiąt stron"
+    },
+    {
+      "start": 4202.9,
+      "end": 4203.99,
+      "text": "opowieści o tym, co"
+    },
+    {
+      "start": 4203.99,
+      "end": 4204.84,
+      "text": "wydarzyło się w"
+    },
+    {
+      "start": 4204.84,
+      "end": 4206.36,
+      "text": "międzyczasie, o tym,"
+    },
+    {
+      "start": 4206.36,
+      "end": 4208.36,
+      "text": "co prawie zespół zniszczyło"
+    },
+    {
+      "start": 4208.36,
+      "end": 4210.67,
+      "text": "i w jakich okolicznościach"
+    },
+    {
+      "start": 4210.67,
+      "end": 4212.01,
+      "text": "udało im się wrócić"
+    },
+    {
+      "start": 4212.01,
+      "end": 4213.38,
+      "text": "na scenę."
+    },
+    {
+      "start": 4213.86,
+      "end": 4214.77,
+      "text": "Posłuchamy utworu z"
+    },
+    {
+      "start": 4214.77,
+      "end": 4215.85,
+      "text": "Infernal Connection,"
+    },
+    {
+      "start": 4215.85,
+      "end": 4216.93,
+      "text": "chyba najlepszej płyty"
+    },
+    {
+      "start": 4216.93,
+      "end": 4217.74,
+      "text": "w dorobku grupy,"
+    },
+    {
+      "start": 4217.74,
+      "end": 4218.61,
+      "text": "mojej ulubionej na"
+    },
+    {
+      "start": 4218.61,
       "end": 4219.22,
-      "text": "Posłuchamy utworu z Infernal Connection, chyba najlepszej płyty w dorobku grupy, mojej ulubionej na pewno."
+      "text": "pewno."
     },
     {
-      "start": 4220.02,
+      "start": 4220.04,
+      "end": 4220.92,
+      "text": "Tej z kurczakiem w"
+    },
+    {
+      "start": 4220.92,
+      "end": 4222.63,
+      "text": "koszulce Venom na"
+    },
+    {
+      "start": 4222.63,
       "end": 4223.86,
-      "text": "Tej z kurczakiem w koszulce Venom na okładce."
+      "text": "okładce."
     },
     {
       "start": 4223.98,
-      "end": 4228.04,
-      "text": "Oczywiście z tego powodu zadra w sercu wciąż tkwi."
+      "end": 4225.55,
+      "text": "Oczywiście z tego"
     },
     {
-      "start": 4228.78,
+      "start": 4225.55,
+      "end": 4226.84,
+      "text": "powodu zadra w sercu"
+    },
+    {
+      "start": 4226.84,
+      "end": 4228.04,
+      "text": "wciąż tkwi."
+    },
+    {
+      "start": 4228.8,
+      "end": 4229.36,
+      "text": "Gdyby takie albumy"
+    },
+    {
+      "start": 4229.36,
+      "end": 4230.9,
+      "text": "nagrywali przez całą"
+    },
+    {
+      "start": 4230.9,
+      "end": 4232.49,
+      "text": "swoją karierę, byliby"
+    },
+    {
+      "start": 4232.49,
+      "end": 4233.65,
+      "text": "dużo dalej niż są"
+    },
+    {
+      "start": 4233.65,
       "end": 4234.62,
-      "text": "Gdyby takie albumy nagrywali przez całą swoją karierę, byliby dużo dalej niż są dzisiaj."
+      "text": "dzisiaj."
     },
     {
       "start": 4234.62,
+      "end": 4236.21,
+      "text": "Później niestety"
+    },
+    {
+      "start": 4236.21,
       "end": 4237.78,
-      "text": "Później niestety różnie bywało."
+      "text": "różnie bywało."
     },
     {
       "start": 4237.88,
-      "end": 4243.28,
-      "text": "Wybrałem utwór Dancing in the Slurry House, bo tu jest taki ogień,"
+      "end": 4238.82,
+      "text": "Wybrałem utwór"
     },
     {
-      "start": 4243.38,
-      "end": 4247,
-      "text": "że stopi resztki śniegu w waszej okolicy."
+      "start": 4238.82,
+      "end": 4239.68,
+      "text": "Dancing."
+    },
+    {
+      "start": 4239.68,
+      "end": 4243.43,
+      "text": "Bo tu jest taki ogień,"
+    },
+    {
+      "start": 4243.43,
+      "end": 4244.9,
+      "text": "że stopi resztki śniegu"
+    },
+    {
+      "start": 4244.9,
+      "end": 4246.98,
+      "text": "w waszej okolicy."
     },
     {
       "start": 4247.12,
+      "end": 4248.5,
+      "text": "I nic dziwnego, że"
+    },
+    {
+      "start": 4248.5,
+      "end": 4249.87,
+      "text": "Vader właśnie ten"
+    },
+    {
+      "start": 4249.87,
+      "end": 4251.14,
+      "text": "numer niedawno nagrał"
+    },
+    {
+      "start": 4251.14,
       "end": 4252,
-      "text": "I nic dziwnego, że Vader właśnie ten numer niedawno nagrał w swojej wersji"
+      "text": "w swojej wersji"
     },
     {
       "start": 4252,
+      "end": 4253.9,
+      "text": "i choć to Vader nie"
+    },
+    {
+      "start": 4253.9,
+      "end": 4255.81,
+      "text": "musiał robić tego"
+    },
+    {
+      "start": 4255.81,
+      "end": 4257.84,
+      "text": "dużo intensywniej"
+    },
+    {
+      "start": 4257.84,
       "end": 4259.76,
-      "text": "i choć to Vader nie musiał robić tego dużo intensywniej od oryginału."
+      "text": "od oryginału."
     },
     {
-      "start": 4259.86,
-      "end": 4261.62,
-      "text": "Tu już wszystko się zgadza."
+      "start": 4259.76,
+      "end": 4261.36,
+      "text": "Tu już wszystko się"
     },
     {
-      "start": 4261.62,
-      "end": 4263.8,
-      "text": "Muzyka"
+      "start": 4261.36,
+      "end": 4262.28,
+      "text": "zgadza."
     },
     {
-      "start": 4321.51,
-      "end": 4323.51,
-      "text": "Mierowicz do zgodz!"
+      "start": 4417.82,
+      "end": 4418.8,
+      "text": "Mamy jeszcze trochę"
     },
     {
-      "start": 4323.51,
-      "end": 4325.51,
-      "text": "Ales z los!"
+      "start": 4418.8,
+      "end": 4420.06,
+      "text": "czasu do końca audycji,"
     },
     {
-      "start": 4325.51,
-      "end": 4329.51,
-      "text": "Gęstynę slałdził hołdził!"
+      "start": 4420.06,
+      "end": 4421.27,
+      "text": "koncertów w grudniu"
     },
     {
-      "start": 4417.64,
+      "start": 4421.27,
+      "end": 4422.36,
+      "text": "nie ma tak dużo jak"
+    },
+    {
+      "start": 4422.36,
+      "end": 4423.81,
+      "text": "w innych miesiącach,"
+    },
+    {
+      "start": 4423.81,
+      "end": 4425.29,
+      "text": "więc skoro opowiedziałem"
+    },
+    {
+      "start": 4425.29,
+      "end": 4426.27,
+      "text": "o raporcie o Essie"
+    },
+    {
+      "start": 4426.27,
+      "end": 4427.65,
+      "text": "Drinkers, powiem"
+    },
+    {
+      "start": 4427.65,
+      "end": 4429.09,
+      "text": "wam też o innych świetnych"
+    },
+    {
+      "start": 4429.09,
+      "end": 4430.65,
+      "text": "metalowych książkach,"
+    },
+    {
+      "start": 4430.65,
+      "end": 4432.11,
+      "text": "które niedawno się"
+    },
+    {
+      "start": 4432.11,
+      "end": 4433.44,
+      "text": "ukazały, bo może"
+    },
+    {
+      "start": 4433.44,
+      "end": 4434.39,
+      "text": "będziecie chcieli"
+    },
+    {
+      "start": 4434.39,
+      "end": 4435.66,
+      "text": "sobie zrobić prezent"
+    },
+    {
+      "start": 4435.66,
+      "end": 4436.9,
+      "text": "pod choinkę, albo"
+    },
+    {
+      "start": 4436.9,
+      "end": 4439.24,
+      "text": "jeśli byliście wystarczająco"
+    },
+    {
+      "start": 4439.24,
+      "end": 4441.31,
+      "text": "niegrzeczni, przyniesie"
+    },
+    {
+      "start": 4441.31,
       "end": 4443.32,
-      "text": "Mamy jeszcze trochę czasu do końca audycji, koncertów w grudniu nie ma tak dużo jak w innych miesiącach, więc skoro opowiedziałem o raporcie o acid drinkers, powiem wam też o innych świetnych metalowych książkach, które niedawno się ukazały, bo może będziecie chcieli sobie zrobić prezent pod choinkę, albo jeśli byliście wystarczająco niegrzeczni, przyniesie wam je święty Mikołaj."
+      "text": "wam je święty Mikołaj."
     },
     {
       "start": 4443.32,
+      "end": 4444.65,
+      "text": "I mam nadzieję, że"
+    },
+    {
+      "start": 4444.65,
+      "end": 4446.35,
+      "text": "poza sezonem pan Mikołaj"
+    },
+    {
+      "start": 4446.35,
+      "end": 4447.74,
+      "text": "spędza trochę czasu"
+    },
+    {
+      "start": 4447.74,
+      "end": 4449.61,
+      "text": "na siłce, bo żeby dźwignąć"
+    },
+    {
+      "start": 4449.61,
+      "end": 4451.18,
+      "text": "tę księgę potrzebuje"
+    },
+    {
+      "start": 4451.18,
+      "end": 4452.81,
+      "text": "sporo mocy. Ciężkie"
+    },
+    {
+      "start": 4452.81,
+      "end": 4453.99,
+      "text": "to jak diabli, ale"
+    },
+    {
+      "start": 4453.99,
+      "end": 4455.43,
+      "text": "w końcu mamy do czynienia"
+    },
+    {
+      "start": 4455.43,
+      "end": 4456.92,
+      "text": "z heavy metalem, lekkie"
+    },
+    {
+      "start": 4456.92,
       "end": 4458.02,
-      "text": "I mam nadzieję, że poza sezonem pan Mikołaj spędza trochę czasu na siłce, bo żeby dźwignąć tę księgę potrzebuje sporo mocy. Ciężkie to jak diabli, ale w końcu mamy do czynienia z heavy metalem, lekkie być nie może."
+      "text": "być nie może."
     },
     {
-      "start": 4458.78,
+      "start": 4458.76,
+      "end": 4459.78,
+      "text": "Iron Maiden,"
+    },
+    {
+      "start": 4459.78,
+      "end": 4460.97,
+      "text": "Infinite Dreams"
+    },
+    {
+      "start": 4460.97,
+      "end": 4462.24,
+      "text": "jest przepięknym"
+    },
+    {
+      "start": 4462.24,
+      "end": 4463.5,
+      "text": "albumem wydanym z"
+    },
+    {
+      "start": 4463.5,
+      "end": 4465.77,
+      "text": "okazji półwiecza brytyjskiego"
+    },
+    {
+      "start": 4465.77,
+      "end": 4467.29,
+      "text": "zespołu, wspaniale"
+    },
+    {
+      "start": 4467.29,
+      "end": 4468.64,
+      "text": "podsumowującym te"
+    },
+    {
+      "start": 4468.64,
+      "end": 4470.23,
+      "text": "pięć dekad i ciekawymi"
+    },
+    {
+      "start": 4470.23,
+      "end": 4471.4,
+      "text": "wspomnieniami i"
+    },
+    {
+      "start": 4471.4,
       "end": 4474.08,
-      "text": "Iron Maiden, Infinite Dreams jest przepięknym albumem wydanym z okazji półwiecza brytyjskiego zespołu, wspaniale podsumowującym te pięć dekad i ciekawymi wspomnieniami i fantastycznymi ilustracjami,"
+      "text": "fantastycznymi ilustracjami,"
     },
     {
-      "start": 4474.74,
+      "start": 4474.76,
+      "end": 4475.49,
+      "text": "zdjęciami znanymi i"
+    },
+    {
+      "start": 4475.49,
+      "end": 4476.94,
+      "text": "nieznanymi, ale też"
+    },
+    {
+      "start": 4476.94,
+      "end": 4478.19,
+      "text": "okładkami płyt i"
+    },
+    {
+      "start": 4478.19,
+      "end": 4479.81,
+      "text": "singli, reprodukcjami"
+    },
+    {
+      "start": 4479.81,
+      "end": 4481.51,
+      "text": "plakatów, koszulek,"
+    },
+    {
+      "start": 4481.51,
       "end": 4483.72,
-      "text": "zdjęciami znanymi i nieznanymi, ale też okładkami płyt i singli, reprodukcjami plakatów, koszulek, druków, fan klubowych."
+      "text": "druków, fan klubowych."
     },
     {
       "start": 4483.72,
+      "end": 4485.07,
+      "text": "Są nawet prywatne"
+    },
+    {
+      "start": 4485.07,
+      "end": 4486.51,
+      "text": "listy. Można się"
+    },
+    {
+      "start": 4486.51,
+      "end": 4487.58,
+      "text": "też przyjrzeć"
+    },
+    {
+      "start": 4487.58,
+      "end": 4489.3,
+      "text": "instrumentom muzyków"
+    },
+    {
+      "start": 4489.3,
+      "end": 4491.3,
+      "text": "dla fanów. Iron Maiden"
+    },
+    {
+      "start": 4491.3,
+      "end": 4492.92,
+      "text": "to po prostu pozycja"
+    },
+    {
+      "start": 4492.92,
       "end": 4494.34,
-      "text": "Są nawet prywatne listy. Można się też przyjrzeć instrumentom muzyków dla fanów. Iron Maiden to po prostu pozycja obowiązkowa."
+      "text": "obowiązkowa."
     },
     {
-      "start": 4495.24,
+      "start": 4495.22,
+      "end": 4495.5,
+      "text": "Ja co prawda nowymi"
+    },
+    {
+      "start": 4495.5,
+      "end": 4496.59,
+      "text": "nagraniami Maiden"
+    },
+    {
+      "start": 4496.59,
+      "end": 4497.58,
+      "text": "już dawno się nie"
+    },
+    {
+      "start": 4497.58,
+      "end": 4498.65,
+      "text": "interesuję."
+    },
+    {
+      "start": 4498.65,
+      "end": 4499.97,
+      "text": "Oczywiście sprawdzam,"
+    },
+    {
+      "start": 4499.97,
+      "end": 4500.67,
+      "text": "ale mi się nie"
+    },
+    {
+      "start": 4500.67,
       "end": 4501.46,
-      "text": "Ja co prawda nowymi nagraniami Maiden już dawno się nie interesuję. Oczywiście sprawdzam, ale mi się nie podobają."
+      "text": "podobają."
     },
     {
-      "start": 4501.6,
+      "start": 4501.62,
+      "end": 4502.91,
+      "text": "Natomiast płyty do"
+    },
+    {
+      "start": 4502.91,
+      "end": 4504.37,
+      "text": "Seven Sun włącznie"
+    },
+    {
+      "start": 4504.37,
       "end": 4506.68,
-      "text": "Natomiast płyty do Seven Sun włącznie wciąż uważam za znakomite."
+      "text": "wciąż uważam za znakomite."
     },
     {
       "start": 4506.68,
-      "end": 4513.64,
-      "text": "Dziś zdjęła mi się spółki Powerslave, więc posłuchamy utworu tytułowego."
+      "end": 4508.22,
+      "text": "Dziś zdjęła mi się"
     },
     {
-      "start": 4920.48,
-      "end": 4929.66,
-      "text": "Maiden to giganci, a teraz dwie pozycje dla fanów innej legendarnej grupy, może tej najważniejszej, czyli Black Sabbath."
+      "start": 4508.22,
+      "end": 4510.11,
+      "text": "spółki Powerslave,"
     },
     {
-      "start": 4930.44,
+      "start": 4510.11,
+      "end": 4512.14,
+      "text": "więc posłuchamy utworu"
+    },
+    {
+      "start": 4512.14,
+      "end": 4513.62,
+      "text": "tytułowego."
+    },
+    {
+      "start": 4920.8,
+      "end": 4922.09,
+      "text": "Maiden to giganci,"
+    },
+    {
+      "start": 4922.09,
+      "end": 4923.4,
+      "text": "a teraz dwie pozycje"
+    },
+    {
+      "start": 4923.4,
+      "end": 4924.41,
+      "text": "dla fanów innej"
+    },
+    {
+      "start": 4924.41,
+      "end": 4925.68,
+      "text": "legendarnej grupy,"
+    },
+    {
+      "start": 4925.68,
+      "end": 4927.81,
+      "text": "może tej najważniejszej,"
+    },
+    {
+      "start": 4927.81,
+      "end": 4929.7,
+      "text": "czyli Black Sabbath."
+    },
+    {
+      "start": 4930.42,
+      "end": 4931,
+      "text": "Wydawnictwo In Rock"
+    },
+    {
+      "start": 4931,
+      "end": 4932.74,
+      "text": "wydało właśnie biografię"
+    },
+    {
+      "start": 4932.74,
+      "end": 4934.18,
+      "text": "brytyjskich pionierów"
+    },
+    {
+      "start": 4934.18,
+      "end": 4935.74,
+      "text": "metalu zatytułowaną"
+    },
+    {
+      "start": 4935.74,
       "end": 4937.34,
-      "text": "Wydawnictwo In Rock wydało właśnie biografię brytyjskich pionierów metalu zatytułowaną U piekielnych bram."
+      "text": "U piekielnych bram."
     },
     {
       "start": 4938.12,
+      "end": 4938.64,
+      "text": "Nie jest to pierwsza"
+    },
+    {
+      "start": 4938.64,
+      "end": 4939.71,
+      "text": "biografia Black"
+    },
+    {
+      "start": 4939.71,
+      "end": 4941.09,
+      "text": "Sabbath, również na"
+    },
+    {
+      "start": 4941.09,
+      "end": 4942.46,
+      "text": "polskim rynku, więc"
+    },
+    {
+      "start": 4942.46,
+      "end": 4943.76,
+      "text": "czemu warto zwrócić"
+    },
+    {
+      "start": 4943.76,
       "end": 4944.92,
-      "text": "Nie jest to pierwsza biografia Black Sabbath, również na polskim rynku, więc czemu warto zwrócić na nią uwagę?"
+      "text": "na nią uwagę?"
     },
     {
-      "start": 4945.68,
-      "end": 4952.62,
-      "text": "Otóż Mick Wall, autor książki, nie tylko jest świetnym dziennikarzem i dobrze zrobił to, co do niego należało,"
+      "start": 4945.64,
+      "end": 4946.52,
+      "text": "Otóż Mick Wall"
     },
     {
-      "start": 4953.92,
-      "end": 4961.46,
-      "text": "ale również jest człowiekiem, który jak mało kto miał wgląd w charakter zespołu, w jego wewnętrzną dynamikę,"
+      "start": 4946.52,
+      "end": 4947.62,
+      "text": "autor książki nie"
     },
     {
-      "start": 4961.92,
+      "start": 4947.62,
+      "end": 4948.92,
+      "text": "tylko jest świetnym"
+    },
+    {
+      "start": 4948.92,
+      "end": 4949.89,
+      "text": "dziennikarzem i"
+    },
+    {
+      "start": 4949.89,
+      "end": 4951.22,
+      "text": "dobrze zrobił to,"
+    },
+    {
+      "start": 4951.22,
+      "end": 4952.63,
+      "text": "co do niego należało,"
+    },
+    {
+      "start": 4952.63,
+      "end": 4954.08,
+      "text": "ale również jest"
+    },
+    {
+      "start": 4954.08,
+      "end": 4955.97,
+      "text": "człowiekiem, który"
+    },
+    {
+      "start": 4955.97,
+      "end": 4957.55,
+      "text": "jak mało kto miał wgląd"
+    },
+    {
+      "start": 4957.55,
+      "end": 4959.31,
+      "text": "w charakter zespołu,"
+    },
+    {
+      "start": 4959.31,
+      "end": 4960.54,
+      "text": "w jego wewnętrzną"
+    },
+    {
+      "start": 4960.54,
+      "end": 4962.04,
+      "text": "dynamikę, bo z nimi"
+    },
+    {
+      "start": 4962.04,
+      "end": 4963.75,
+      "text": "pracował, obserwował"
+    },
+    {
+      "start": 4963.75,
+      "end": 4965.02,
+      "text": "z bliska, poznał"
+    },
+    {
+      "start": 4965.02,
       "end": 4966.44,
-      "text": "bo z nimi pracował, obserwował z bliska, poznał ich doskonale."
+      "text": "ich doskonale."
     },
     {
       "start": 4966.44,
-      "end": 4972.86,
-      "text": "W książce pojawiają się więc wypowiedzi samych muzyków udzielone właśnie na potrzeby tej publikacji,"
+      "end": 4967.73,
+      "text": "W książce pojawiają"
     },
     {
-      "start": 4973.56,
+      "start": 4967.73,
+      "end": 4968.98,
+      "text": "się więc wypowiedzi"
+    },
+    {
+      "start": 4968.98,
+      "end": 4970.76,
+      "text": "samych muzyków, udzielone"
+    },
+    {
+      "start": 4970.76,
+      "end": 4972.06,
+      "text": "właśnie na potrzeby"
+    },
+    {
+      "start": 4972.06,
+      "end": 4973.38,
+      "text": "tej publikacji, ale"
+    },
+    {
+      "start": 4973.38,
+      "end": 4974.35,
+      "text": "też osób blisko"
+    },
+    {
+      "start": 4974.35,
       "end": 4976.18,
-      "text": "ale też osób blisko związanych z zespołem."
+      "text": "związanych z zespołem."
     },
     {
       "start": 4977.14,
+      "end": 4977.83,
+      "text": "Jest to więc obraz"
+    },
+    {
+      "start": 4977.83,
+      "end": 4979.47,
+      "text": "grupy pełny i pod"
+    },
+    {
+      "start": 4979.47,
+      "end": 4981.13,
+      "text": "wieloma względami"
+    },
+    {
+      "start": 4981.13,
       "end": 4982.02,
-      "text": "Jest to więc obraz grupy pełny i pod wieloma względami nowy."
+      "text": "nowy."
     },
     {
-      "start": 4982.72,
-      "end": 4988.04,
-      "text": "Black Sabbath u piekielnych bram warto kupić w pakiecie z drugą książką,"
+      "start": 4982.74,
+      "end": 4984.31,
+      "text": "Black Sabbath u piekielnych"
     },
     {
-      "start": 4988.18,
+      "start": 4984.31,
+      "end": 4985.74,
+      "text": "bram warto kupić w"
+    },
+    {
+      "start": 4985.74,
+      "end": 4987.06,
+      "text": "pakiecie z drugą"
+    },
+    {
+      "start": 4987.06,
+      "end": 4988.62,
+      "text": "książką, wydaną"
+    },
+    {
+      "start": 4988.62,
+      "end": 4990.43,
+      "text": "również przed chwilą"
+    },
+    {
+      "start": 4990.43,
+      "end": 4993.04,
+      "text": "przez In Rock, zatytułowaną"
+    },
+    {
+      "start": 4993.04,
       "end": 4995.3,
-      "text": "wydaną również przed chwilą przez In Rock, zatytułowaną Ostatnie Namaszczenie."
+      "text": "Ostatnie Namaszczenie."
     },
     {
       "start": 4995.3,
-      "end": 5004.38,
-      "text": "To odpowiedni tytuł i bardzo wyjątkowa pozycja, bo mamy do czynienia z uzupełnieniem głośnej autobiografii"
+      "end": 4996.93,
+      "text": "To odpowiedni tytuł"
     },
     {
-      "start": 5004.38,
-      "end": 5014.1,
-      "text": "Ja Ozzie, a więc zabawnej i pouczającej historii Ozziego Osborna pierwszego i ostatniego wokalisty Black Sabbath."
+      "start": 4996.93,
+      "end": 4998.45,
+      "text": "i bardzo wyjątkowa"
     },
     {
-      "start": 5014.88,
-      "end": 5020.26,
-      "text": "W ostatnim namaszczeniu mamy tę opowieść doprowadzoną aż do koncertu Back to the Beginning,"
+      "start": 4998.45,
+      "end": 5000.09,
+      "text": "pozycja, bo mamy do"
     },
     {
-      "start": 5020.46,
-      "end": 5026.02,
-      "text": "czyli do pożegnania wokalisty ze sceną, które miało miejsce w Birmingham latem tego roku,"
+      "start": 5000.09,
+      "end": 5002.29,
+      "text": "czynienia z uzupełnieniem"
     },
     {
-      "start": 5026.16,
+      "start": 5002.29,
+      "end": 5004.4,
+      "text": "głośnej autobiografii"
+    },
+    {
+      "start": 5004.4,
+      "end": 5005.75,
+      "text": "Ja Ozzie, a więc"
+    },
+    {
+      "start": 5005.75,
+      "end": 5007.35,
+      "text": "zabawnej i pouczającej"
+    },
+    {
+      "start": 5007.35,
+      "end": 5009.4,
+      "text": "historii Ozziego Osborna,"
+    },
+    {
+      "start": 5009.4,
+      "end": 5011.56,
+      "text": "pierwszego i ostatniego"
+    },
+    {
+      "start": 5011.56,
+      "end": 5013,
+      "text": "wokalisty Black"
+    },
+    {
+      "start": 5013,
+      "end": 5014.12,
+      "text": "Sabbath."
+    },
+    {
+      "start": 5014.12,
+      "end": 5015.67,
+      "text": "W ostatnim namaszczeniu"
+    },
+    {
+      "start": 5015.67,
+      "end": 5017.56,
+      "text": "mamy tę opowieść doprowadzoną"
+    },
+    {
+      "start": 5017.56,
+      "end": 5018.73,
+      "text": "aż do koncertu Back"
+    },
+    {
+      "start": 5018.73,
+      "end": 5019.91,
+      "text": "to the Beginning,"
+    },
+    {
+      "start": 5019.91,
+      "end": 5021.15,
+      "text": "czyli do pożegnania"
+    },
+    {
+      "start": 5021.15,
+      "end": 5022.66,
+      "text": "wokalisty ze sceną,"
+    },
+    {
+      "start": 5022.66,
+      "end": 5023.97,
+      "text": "które miało miejsce"
+    },
+    {
+      "start": 5023.97,
+      "end": 5025.2,
+      "text": "w Birmingham latem"
+    },
+    {
+      "start": 5025.2,
+      "end": 5026.62,
+      "text": "tego roku, raptem"
+    },
+    {
+      "start": 5026.62,
+      "end": 5028.19,
+      "text": "dwa tygodnie przed"
+    },
+    {
+      "start": 5028.19,
       "end": 5029.68,
-      "text": "baptem dwa tygodnie przed jego śmiercią."
+      "text": "jego śmiercią."
     },
     {
       "start": 5031.3,
-      "end": 5035.74,
-      "text": "Nie wiadomo zatem, ile w tej opowieści prawdziwego głosu Ozziego,"
+      "end": 5032.65,
+      "text": "Nie wiadomo zatem"
     },
     {
-      "start": 5036.38,
-      "end": 5040.24,
-      "text": "tak jak nie wiadomo w sumie, ile jest go na ostatnich płytach,"
+      "start": 5032.65,
+      "end": 5034.09,
+      "text": "ile w tej opowieści"
     },
     {
-      "start": 5041,
+      "start": 5034.09,
+      "end": 5035.53,
+      "text": "prawdziwego głosu"
+    },
+    {
+      "start": 5035.53,
+      "end": 5036.92,
+      "text": "Ozziego, tak jak"
+    },
+    {
+      "start": 5036.92,
+      "end": 5038.32,
+      "text": "nie wiadomo w sumie"
+    },
+    {
+      "start": 5038.32,
+      "end": 5039.31,
+      "text": "ile jest go na"
+    },
+    {
+      "start": 5039.31,
+      "end": 5040.8,
+      "text": "ostatnich płytach,"
+    },
+    {
+      "start": 5040.8,
+      "end": 5042.1,
+      "text": "A ile dopowiedziała"
+    },
+    {
+      "start": 5042.1,
+      "end": 5043.16,
+      "text": "rodzina, przede"
+    },
+    {
+      "start": 5043.16,
+      "end": 5044.18,
+      "text": "wszystkim Sharon,"
+    },
+    {
+      "start": 5044.18,
       "end": 5044.96,
-      "text": "a ile dopowiedziała rodzina, przede wszystkim Sharon, czyli jego żona,"
+      "text": "czyli jego żona,"
     },
     {
-      "start": 5045.04,
+      "start": 5044.96,
+      "end": 5045.89,
+      "text": "ile dopisał Chris"
+    },
+    {
+      "start": 5045.89,
+      "end": 5047.91,
+      "text": "Iris, czyli współautor"
+    },
+    {
+      "start": 5047.91,
       "end": 5050.24,
-      "text": "i ile dopisał Chris Ayres, czyli współautor obu autobiografii Oza,"
+      "text": "obu autobiografii Oza,"
     },
     {
-      "start": 5050.96,
-      "end": 5057.02,
-      "text": "ale to nie jest tak bardzo istotne, bo Ozzie przecież nie jest człowiekiem z krwi i kości,"
+      "start": 5050.24,
+      "end": 5051.5,
+      "text": "ale to nie jest tak"
     },
     {
-      "start": 5057.16,
+      "start": 5051.5,
+      "end": 5053,
+      "text": "bardzo istotne, bo"
+    },
+    {
+      "start": 5053,
+      "end": 5054.38,
+      "text": "Ozzy przecież nie"
+    },
+    {
+      "start": 5054.38,
+      "end": 5056.04,
+      "text": "jest człowiekiem z"
+    },
+    {
+      "start": 5056.04,
+      "end": 5057.29,
+      "text": "krwi i kości, jest"
+    },
+    {
+      "start": 5057.29,
+      "end": 5059.05,
+      "text": "pewnym kulturowym,"
+    },
+    {
+      "start": 5059.05,
+      "end": 5060.61,
+      "text": "czy wręcz mitycznym"
+    },
+    {
+      "start": 5060.61,
       "end": 5061.74,
-      "text": "jest pewnym kulturowym, czy wręcz mitycznym konstruktem"
+      "text": "konstruktem."
     },
     {
       "start": 5061.74,
-      "end": 5065.02,
-      "text": "i jako taki się tu z nami żegna."
+      "end": 5063.2,
+      "text": "I jako taki się tu"
     },
     {
-      "start": 5066.36,
-      "end": 5071.3,
-      "text": "Mityczny, a jednak przy ziemi, mityczny, a jednak śmiertelny,"
+      "start": 5063.2,
+      "end": 5065.58,
+      "text": "z nami żegna. Mityczny,"
     },
     {
-      "start": 5071.4,
-      "end": 5076.44,
-      "text": "bo ostatnie namaszczenie jest tylko trochę książką o muzyce, o sztuce,"
+      "start": 5065.58,
+      "end": 5067.39,
+      "text": "a jednak przy ziemi."
     },
     {
-      "start": 5077.18,
+      "start": 5067.39,
+      "end": 5069.33,
+      "text": "Mityczny, a jednak"
+    },
+    {
+      "start": 5069.33,
+      "end": 5070.84,
+      "text": "śmiertelny, bo"
+    },
+    {
+      "start": 5070.84,
+      "end": 5072.88,
+      "text": "ostatnie namaszczenie"
+    },
+    {
+      "start": 5072.88,
+      "end": 5074.44,
+      "text": "jest tylko trochę"
+    },
+    {
+      "start": 5074.44,
+      "end": 5076.22,
+      "text": "książką o muzyce, o"
+    },
+    {
+      "start": 5076.22,
+      "end": 5077.99,
+      "text": "sztuce, a bardziej"
+    },
+    {
+      "start": 5077.99,
+      "end": 5080.6,
+      "text": "o chorowaniu, o umieraniu,"
+    },
+    {
+      "start": 5080.6,
       "end": 5082.92,
-      "text": "a bardziej o chorowaniu, o umieraniu, a więc o Ars Moriendi."
+      "text": "a więc o Ars Moriendi."
     },
     {
-      "start": 5083.8,
-      "end": 5089.7,
-      "text": "Przejmująca to opowieść i o ile w metalu śmierć nigdy nie była tematem tabu,"
+      "start": 5083.68,
+      "end": 5085.45,
+      "text": "Przejmująca to opowieść"
     },
     {
-      "start": 5089.8,
-      "end": 5094.94,
-      "text": "to starość i choroba już bardziej, jak w całej naszej współczesnej kulturze,"
+      "start": 5085.45,
+      "end": 5086.94,
+      "text": "i o ile w metalu śmierć"
     },
     {
-      "start": 5095.14,
+      "start": 5086.94,
+      "end": 5088.59,
+      "text": "nigdy nie była tematem"
+    },
+    {
+      "start": 5088.59,
+      "end": 5089.88,
+      "text": "tabu, to starość i"
+    },
+    {
+      "start": 5089.88,
+      "end": 5090.72,
+      "text": "choroba już"
+    },
+    {
+      "start": 5090.72,
+      "end": 5091.94,
+      "text": "bardziej, jak w"
+    },
+    {
+      "start": 5091.94,
+      "end": 5093.86,
+      "text": "całej naszej współczesnej"
+    },
+    {
+      "start": 5093.86,
+      "end": 5095.43,
+      "text": "kulturze, więc"
+    },
+    {
+      "start": 5095.43,
+      "end": 5097.43,
+      "text": "dobrze, że właśnie"
+    },
+    {
+      "start": 5097.43,
+      "end": 5098.99,
+      "text": "Ozzy i za to tabu"
+    },
+    {
+      "start": 5098.99,
+      "end": 5100.79,
+      "text": "się zabrał w swoim"
+    },
+    {
+      "start": 5100.79,
+      "end": 5102.52,
+      "text": "ostatnim twórczym"
+    },
+    {
+      "start": 5102.52,
       "end": 5103.66,
-      "text": "więc dobrze, że właśnie Ozzie i za to tabu się zabrał w swoim ostatnim twórczym akcie."
+      "text": "akcie."
     },
     {
-      "start": 5104.3,
-      "end": 5108,
-      "text": "Puszczę wam Waiting for Darkness, bo jak w tytule tej piosenki"
+      "start": 5104.32,
+      "end": 5105.63,
+      "text": "Puszczę wam Waiting"
     },
     {
-      "start": 5108,
+      "start": 5105.63,
+      "end": 5106.89,
+      "text": "for Darkness, bo"
+    },
+    {
+      "start": 5106.89,
+      "end": 5108.36,
+      "text": "jak w tytule tej piosenki"
+    },
+    {
+      "start": 5108.36,
+      "end": 5109.8,
+      "text": "cała ta książka Oziego"
+    },
+    {
+      "start": 5109.8,
       "end": 5112.04,
-      "text": "cała ta książka Ozziego jest czekaniem na ciemność."
+      "text": "jest czekaniem na ciemność."
     },
     {
-      "start": 5112.72,
+      "start": 5112.7,
+      "end": 5113.78,
+      "text": "Utwór pochodzi z"
+    },
+    {
+      "start": 5113.78,
+      "end": 5115.64,
+      "text": "albumu Back at the"
+    },
+    {
+      "start": 5115.64,
       "end": 5118.7,
-      "text": "Utwór pochodzi z albumu Back at the Moon z 1983 roku."
+      "text": "Moon z 1983 roku."
     },
     {
       "start": 5118.82,
-      "end": 5124.24,
-      "text": "Miałem pewnie z 10 lat, kiedy po raz pierwszy zobaczyłem jej okładkę"
+      "end": 5120.6,
+      "text": "Miałem pewnie z 10"
     },
     {
-      "start": 5124.24,
-      "end": 5129.64,
-      "text": "w jakimś czasopiśmie muzycznym i byłem bardzo przejęty,"
+      "start": 5120.6,
+      "end": 5122.1,
+      "text": "lat, kiedy po raz"
     },
     {
-      "start": 5129.78,
+      "start": 5122.1,
+      "end": 5123.91,
+      "text": "pierwszy zobaczyłem"
+    },
+    {
+      "start": 5123.91,
+      "end": 5125.67,
+      "text": "jej okładkę w jakimś"
+    },
+    {
+      "start": 5125.67,
+      "end": 5127.64,
+      "text": "czasopiśmie muzycznym."
+    },
+    {
+      "start": 5127.64,
+      "end": 5130.06,
+      "text": "I byłem bardzo przejęty,"
+    },
+    {
+      "start": 5130.06,
+      "end": 5131.71,
+      "text": "przerażony wręcz"
+    },
+    {
+      "start": 5131.71,
+      "end": 5133.47,
+      "text": "tym Ozzym wampirem"
+    },
+    {
+      "start": 5133.47,
       "end": 5135.76,
-      "text": "przerażony wręcz tym Ozziem wampirem wyjącym do księżyca."
+      "text": "wyjącym do księżyca."
     },
     {
-      "start": 5136.34,
-      "end": 5140.22,
-      "text": "Parę lat później dotarłem do nagrań i już chyba znałem Slayera,"
+      "start": 5136.32,
+      "end": 5136.83,
+      "text": "Parę lat później"
     },
     {
-      "start": 5140.3,
-      "end": 5144.54,
-      "text": "na pewno Metallicę i Venom, więc ten Ozzie wydał mi się jakiś taki"
+      "start": 5136.83,
+      "end": 5137.95,
+      "text": "dotarłem do nagrań"
     },
     {
-      "start": 5144.54,
+      "start": 5137.95,
+      "end": 5139.04,
+      "text": "i już chyba znałem"
+    },
+    {
+      "start": 5139.04,
+      "end": 5140.21,
+      "text": "Slayera, na pewno"
+    },
+    {
+      "start": 5140.21,
+      "end": 5141.6,
+      "text": "Metallicę i Venom,"
+    },
+    {
+      "start": 5141.6,
+      "end": 5143.21,
+      "text": "więc ten Ozzy wydał"
+    },
+    {
+      "start": 5143.21,
+      "end": 5144.63,
+      "text": "mi się jakiś taki"
+    },
+    {
+      "start": 5144.63,
+      "end": 5146.5,
+      "text": "rozczarowująco mało"
+    },
+    {
+      "start": 5146.5,
       "end": 5147.96,
-      "text": "rozczarowująco mało ekstremalny."
+      "text": "ekstremalny."
     },
     {
-      "start": 5149.54,
-      "end": 5152.12,
-      "text": "Cóż, młody byłem i głupi."
+      "start": 5149.56,
+      "end": 5150.68,
+      "text": "Cóż, młody byłem i"
     },
     {
-      "start": 5454.74,
+      "start": 5150.68,
+      "end": 5152.1,
+      "text": "głupi."
+    },
+    {
+      "start": 5455.8,
+      "end": 5456.55,
+      "text": "Koniec książka z"
+    },
+    {
+      "start": 5456.55,
+      "end": 5457.52,
+      "text": "tak zwanej niszy."
+    },
+    {
+      "start": 5458.18,
+      "end": 5459.31,
+      "text": "Najnowsze dzieło Wojtka"
+    },
+    {
+      "start": 5459.31,
+      "end": 5460.82,
+      "text": "Lisa, niestrudzonego"
+    },
+    {
+      "start": 5460.82,
+      "end": 5462.04,
+      "text": "kronikarza polskiego"
+    },
+    {
+      "start": 5462.04,
+      "end": 5463.32,
+      "text": "metalowego"
+    },
+    {
+      "start": 5463.32,
+      "end": 5464.53,
+      "text": "undergroundu lat 80."
+    },
+    {
+      "start": 5464.53,
       "end": 5465.72,
-      "text": "Na koniec książka z tak zwanej niszy. Najnowsze dzieło Wojtka Lisa, niestrudzonego kronikarza polskiego metalowego undergroundu lat 80. i 90."
+      "text": "i 90."
     },
     {
-      "start": 5466.38,
+      "start": 5466.4,
+      "end": 5466.96,
+      "text": "Tym razem zabrał"
+    },
+    {
+      "start": 5466.96,
+      "end": 5469.27,
+      "text": "się za fenomen ciechanowskiego"
+    },
+    {
+      "start": 5469.27,
+      "end": 5471.3,
+      "text": "festiwalu Straszydło."
+    },
+    {
+      "start": 5472.14,
+      "end": 5473.16,
+      "text": "Byłem tam tylko raz,"
+    },
+    {
+      "start": 5473.16,
       "end": 5475.7,
-      "text": "Tym razem zabrał się za fenomen ciechanowskiego festiwalu Straszydło. Byłem tam tylko raz, latem 1991 roku."
+      "text": "latem 1991 roku."
     },
     {
-      "start": 5476.16,
-      "end": 5488,
-      "text": "Głównym magnesem był zespół Paradise Lost, ale podobno Brytyjczycy wystraszyli się Puczu Jana Ewa w Moskwie i nie przyjechali, więc największą gwiazdą był Vader."
+      "start": 5476.58,
+      "end": 5477.14,
+      "text": "Głównym magnesem"
     },
     {
-      "start": 5488.76,
+      "start": 5477.14,
+      "end": 5478.9,
+      "text": "był zespół Paradise"
+    },
+    {
+      "start": 5478.9,
+      "end": 5479.46,
+      "text": "Lost,"
+    },
+    {
+      "start": 5479.46,
+      "end": 5481.04,
+      "text": "ale podobno Brytyjczycy"
+    },
+    {
+      "start": 5481.04,
+      "end": 5482.49,
+      "text": "wystraszyli się Puczu"
+    },
+    {
+      "start": 5482.49,
+      "end": 5483.8,
+      "text": "Jana Jewa w Moskwie"
+    },
+    {
+      "start": 5483.8,
+      "end": 5484.9,
+      "text": "i nie przyjechali,"
+    },
+    {
+      "start": 5485.04,
+      "end": 5486.95,
+      "text": "więc największą gwiazdą"
+    },
+    {
+      "start": 5486.95,
+      "end": 5488.02,
+      "text": "był Vader."
+    },
+    {
+      "start": 5488.74,
+      "end": 5489.49,
+      "text": "To był pierwszy ich"
+    },
+    {
+      "start": 5489.49,
+      "end": 5491.54,
+      "text": "koncert jako kwartetu."
+    },
+    {
+      "start": 5491.7,
+      "end": 5492.66,
+      "text": "Byli już po sukcesie"
+    },
+    {
+      "start": 5492.66,
+      "end": 5494.01,
+      "text": "Morbid Rike, a"
+    },
+    {
+      "start": 5494.01,
+      "end": 5495.02,
+      "text": "jeszcze przed debiutem"
+    },
+    {
+      "start": 5495.02,
+      "end": 5495.78,
+      "text": "płytowym,"
+    },
+    {
+      "start": 5496.48,
+      "end": 5497.52,
+      "text": "ale to już był poziom"
+    },
+    {
+      "start": 5497.52,
       "end": 5498.7,
-      "text": "To był pierwszy ich koncert jako kwartetu. Byli już po sukcesie Morbid Rike, a jeszcze przed debiutem płytowym, ale to już był poziom światowy."
+      "text": "światowy."
     },
     {
-      "start": 5498.7,
+      "start": 5498.86,
+      "end": 5499.92,
+      "text": "Byliśmy więc tam"
+    },
+    {
+      "start": 5499.92,
+      "end": 5501.39,
+      "text": "wszyscy zachwyceni"
+    },
+    {
+      "start": 5501.39,
+      "end": 5502.95,
+      "text": "Vaderem i piekielnie"
+    },
+    {
+      "start": 5502.95,
       "end": 5504.28,
-      "text": "Byliśmy więc tam wszyscy zachwyceni Vaderem i piekielnie z niego dumni."
+      "text": "z niego dumni."
     },
     {
-      "start": 5504.66,
-      "end": 5508.02,
-      "text": "Tak, z tym właśnie kojarzy mi się straszydło."
+      "start": 5504.28,
+      "end": 5505.72,
+      "text": "Tak, z tym właśnie"
     },
     {
-      "start": 5761.48,
+      "start": 5505.72,
+      "end": 5508,
+      "text": "kojarzy mi się Straszydło."
+    },
+    {
+      "start": 5761.98,
+      "end": 5763.12,
+      "text": "Oczywiście Straszydło"
+    },
+    {
+      "start": 5763.12,
+      "end": 5764.02,
+      "text": "to znacznie więcej"
+    },
+    {
+      "start": 5764.02,
+      "end": 5765.25,
+      "text": "zespołów i historii,"
+    },
+    {
+      "start": 5765.25,
+      "end": 5766.54,
+      "text": "o czym przekonacie"
+    },
+    {
+      "start": 5766.54,
       "end": 5767.96,
-      "text": "Oczywiście Straszydło to znacznie więcej zespołów i historii, o czym przekonacie się studiując książkę"
+      "text": "się studiując książkę"
     },
     {
       "start": 5767.96,
+      "end": 5770.56,
+      "text": "Metal na Zamku, kronika"
+    },
+    {
+      "start": 5770.56,
+      "end": 5772.91,
+      "text": "festiwalu Straszydło"
+    },
+    {
+      "start": 5772.91,
       "end": 5776.48,
-      "text": "Metal na Zamku, kronika festiwalu Straszydło 1988-1994."
+      "text": "1988-1994."
     },
     {
-      "start": 5777.46,
-      "end": 5781.62,
-      "text": "Nie był to festiwal wielki, z punktu widzenia rynkowego właściwie nieistotny,"
+      "start": 5777.48,
+      "end": 5777.64,
+      "text": "Nie był to festiwal"
     },
     {
-      "start": 5782.22,
+      "start": 5777.64,
+      "end": 5778.72,
+      "text": "wielki, z punktu"
+    },
+    {
+      "start": 5778.72,
+      "end": 5779.96,
+      "text": "widzenia rynkowego"
+    },
+    {
+      "start": 5779.96,
+      "end": 5781.6,
+      "text": "właściwie nieistotny,"
+    },
+    {
+      "start": 5782.24,
+      "end": 5782.8,
+      "text": "ale spotykali się"
+    },
+    {
+      "start": 5782.8,
+      "end": 5784.65,
+      "text": "tam najbardziej zagorzali"
+    },
+    {
+      "start": 5784.65,
       "end": 5786.1,
-      "text": "ale spotykali się tam najbardziej zagorzali maniacy ekstremy,"
+      "text": "maniacy ekstremy,"
     },
     {
-      "start": 5786.42,
-      "end": 5790.3,
-      "text": "muzycy, którzy później osiągali sukcesy, wydawcy płyt i zinów,"
+      "start": 5786.1,
+      "end": 5787.52,
+      "text": "muzycy, którzy"
     },
     {
-      "start": 5790.82,
+      "start": 5787.52,
+      "end": 5788.57,
+      "text": "później osiągali"
+    },
+    {
+      "start": 5788.57,
+      "end": 5788.96,
+      "text": "sukcesy,"
+    },
+    {
+      "start": 5788.96,
+      "end": 5790.29,
+      "text": "wydawcy płyt i zinów,"
+    },
+    {
+      "start": 5790.29,
+      "end": 5791.92,
+      "text": "organizatorzy lokalnych"
+    },
+    {
+      "start": 5791.92,
+      "end": 5793.02,
+      "text": "koncertów, cała ta"
+    },
+    {
+      "start": 5793.02,
       "end": 5794.22,
-      "text": "organizatorzy lokalnych koncertów, cała ta podziemna armia,"
+      "text": "podziemna armia,"
     },
     {
       "start": 5794.84,
-      "end": 5798.42,
-      "text": "która już się uformowała i za chwilę miała ruszyć do boju,"
+      "end": 5796.11,
+      "text": "która już się uformowała"
     },
     {
-      "start": 5798.96,
-      "end": 5804,
-      "text": "by zmienić scenę nie tylko polską, ale i światową."
+      "start": 5796.11,
+      "end": 5797.37,
+      "text": "i za chwilę miała"
     },
     {
-      "start": 5804.8,
+      "start": 5797.37,
+      "end": 5798.81,
+      "text": "ruszyć do boju, by"
+    },
+    {
+      "start": 5798.81,
+      "end": 5800.11,
+      "text": "zmienić scenę nie"
+    },
+    {
+      "start": 5800.11,
+      "end": 5800.96,
+      "text": "tylko polską,"
+    },
+    {
+      "start": 5801.82,
+      "end": 5804.4,
+      "text": "ale i światową. Grało"
+    },
+    {
+      "start": 5804.4,
+      "end": 5805.57,
+      "text": "się, jak w nazwie"
+    },
+    {
+      "start": 5805.57,
+      "end": 5806.87,
+      "text": "festiwalu, głównie"
+    },
+    {
+      "start": 5806.87,
+      "end": 5807.83,
+      "text": "thrash, ale też"
+    },
+    {
+      "start": 5807.83,
       "end": 5808.94,
-      "text": "Grało się, jak w nazwie festiwalu, głównie thrash, ale też death metal."
+      "text": "death metal."
     },
     {
-      "start": 5808.94,
-      "end": 5816.3,
-      "text": "Pojawiał się i black, chociaż świetność Straszydła to czas sprzed black metalowego boomu."
+      "start": 5809.12,
+      "end": 5810.02,
+      "text": "Pojawiał się i"
     },
     {
-      "start": 5817.38,
-      "end": 5820.26,
-      "text": "Żeby wprowadzić was trochę w nastrój tamtych czasów,"
+      "start": 5810.02,
+      "end": 5812.1,
+      "text": "black, chociaż świetność"
     },
     {
-      "start": 5820.4,
-      "end": 5823.56,
-      "text": "puszcza nagrania zespołów bardzo wtedy ważnych,"
+      "start": 5812.1,
+      "end": 5813.54,
+      "text": "Straszydła to czas"
     },
     {
-      "start": 5824.2,
+      "start": 5813.54,
+      "end": 5815.51,
+      "text": "sprzed black metalowego"
+    },
+    {
+      "start": 5815.51,
+      "end": 5816.28,
+      "text": "boomu."
+    },
+    {
+      "start": 5817.28,
+      "end": 5818.35,
+      "text": "Żeby wprowadzić was"
+    },
+    {
+      "start": 5818.35,
+      "end": 5819.23,
+      "text": "trochę w nastrój"
+    },
+    {
+      "start": 5819.23,
+      "end": 5820.61,
+      "text": "tamtych czasów, puszczę"
+    },
+    {
+      "start": 5820.61,
+      "end": 5821.74,
+      "text": "nagrania zespołów"
+    },
+    {
+      "start": 5821.74,
+      "end": 5823.47,
+      "text": "bardzo wtedy ważnych,"
+    },
+    {
+      "start": 5823.47,
+      "end": 5824.5,
+      "text": "a więc Slash in"
+    },
+    {
+      "start": 5824.5,
       "end": 5826.84,
-      "text": "a więc Slash in Death, Hektora i Agresora."
+      "text": "Death, Hektora i Agresora."
     },
     {
       "start": 5827.5,
-      "end": 5831.7,
-      "text": "Ci ostatni zaprezentują tu się z piosenką o mieciu pijaku,"
+      "end": 5828.85,
+      "text": "Ci ostatni zaprezentują"
     },
     {
-      "start": 5831.8,
+      "start": 5828.85,
+      "end": 5830.27,
+      "text": "tu się z piosenką o"
+    },
+    {
+      "start": 5830.27,
+      "end": 5831.7,
+      "text": "mieciu pijaku,"
+    },
+    {
+      "start": 5831.82,
+      "end": 5832.82,
+      "text": "bo taki alkoholowy"
+    },
+    {
+      "start": 5832.82,
+      "end": 5833.94,
+      "text": "thrash to był ważny"
+    },
+    {
+      "start": 5833.94,
+      "end": 5835.06,
+      "text": "element ówczesnej"
+    },
+    {
+      "start": 5835.06,
       "end": 5836.42,
-      "text": "bo taki alkoholowy thrash to był ważny element ówczesnej metalowej kultury."
+      "text": "metalowej kultury."
     },
     {
       "start": 5837.22,
-      "end": 5840.62,
-      "text": "Swoją drogą koniecznie trzeba tu wspomnieć też o ciechanowskim zespole,"
+      "end": 5837.73,
+      "text": "Swoją drogą koniecznie"
     },
     {
-      "start": 5840.62,
-      "end": 5843.54,
-      "text": "Smirnoff, thrashcore'owym czy thrashpunkowym,"
+      "start": 5837.73,
+      "end": 5838.84,
+      "text": "trzeba tu wspomnieć"
     },
     {
-      "start": 5844.1,
-      "end": 5846.8,
-      "text": "bo oni Straszydło współorganizowali."
+      "start": 5838.84,
+      "end": 5840.22,
+      "text": "też o ciechanowskim,"
+    },
+    {
+      "start": 5840.22,
+      "end": 5841.3,
+      "text": "zespole Smirnoff,"
+    },
+    {
+      "start": 5841.3,
+      "end": 5842.37,
+      "text": "thrashkorowym czy"
+    },
+    {
+      "start": 5842.37,
+      "end": 5843.52,
+      "text": "thrashpunkowym,"
+    },
+    {
+      "start": 5844.12,
+      "end": 5845.65,
+      "text": "bo oni Straszydło"
+    },
+    {
+      "start": 5845.65,
+      "end": 5846.78,
+      "text": "współorganizowali."
     },
     {
       "start": 5846.88,
-      "end": 5851.96,
-      "text": "Niestety płyty nie znalazłem, a z kasety nie mogę wam niczego puścić."
+      "end": 5848.12,
+      "text": "Niestety płyty nie"
     },
     {
-      "start": 5851.96,
-      "end": 5854.68,
-      "text": "Muzyka"
+      "start": 5848.12,
+      "end": 5849.92,
+      "text": "znalazłem, a z kasety"
     },
     {
-      "start": 6356.6,
+      "start": 5849.92,
+      "end": 5851.23,
+      "text": "nie mogę wam niczego"
+    },
+    {
+      "start": 5851.23,
+      "end": 5851.94,
+      "text": "puścić."
+    },
+    {
+      "start": 6356.92,
+      "end": 6358.66,
+      "text": "Metal na zamku. Kronika"
+    },
+    {
+      "start": 6358.66,
+      "end": 6359.3,
+      "text": "festiwalu"
+    },
+    {
+      "start": 6359.3,
+      "end": 6365.3,
+      "text": "Straszydło 1988-1994."
+    },
+    {
+      "start": 6366.14,
+      "end": 6367.06,
+      "text": "Wojciecha Lisa"
+    },
+    {
+      "start": 6367.06,
+      "end": 6368.8,
+      "text": "ze wspaniałymi zdjęciami"
+    },
+    {
+      "start": 6368.8,
+      "end": 6369.28,
+      "text": "z epoki"
+    },
+    {
+      "start": 6369.28,
+      "end": 6370.4,
+      "text": "autorstwa Bolesława"
+    },
+    {
+      "start": 6370.4,
       "end": 6370.96,
-      "text": "Metal na zamku, kronika festiwalu Straszydło 1988-1994, Wojciecha Lisa ze wspaniałymi zdjęciami z epoki autorstwa Bolesława Prusa."
+      "text": "Prusa."
     },
     {
       "start": 6371.7,
-      "end": 6379.96,
-      "text": "Kupicie wysyłkowo, proszę sobie znaleźć w internecie, absolutnie warto, bo i fotografie i wspomnienia na wagę złota."
+      "end": 6372.76,
+      "text": "Kupicie wysyłkowo,"
     },
     {
-      "start": 6379.96,
+      "start": 6372.76,
+      "end": 6373.32,
+      "text": "proszę sobie"
+    },
+    {
+      "start": 6373.32,
+      "end": 6375.14,
+      "text": "znaleźć w internecie."
+    },
+    {
+      "start": 6375.24,
+      "end": 6376.67,
+      "text": "Absolutnie warto,"
+    },
+    {
+      "start": 6376.67,
+      "end": 6377.54,
+      "text": "bo i fotografie"
+    },
+    {
+      "start": 6377.54,
+      "end": 6378.43,
+      "text": "i wspomnienia na"
+    },
+    {
+      "start": 6378.43,
+      "end": 6378.72,
+      "text": "wagę"
+    },
+    {
+      "start": 6378.72,
+      "end": 6381.52,
+      "text": "złota. A na zakończenie"
+    },
+    {
+      "start": 6381.52,
+      "end": 6383.12,
+      "text": "opowieści o Straszydle"
+    },
+    {
+      "start": 6383.12,
+      "end": 6385.08,
+      "text": "i dzisiejszej audycji"
+    },
+    {
+      "start": 6385.08,
+      "end": 6386.31,
+      "text": "puszczę Państwu zespół,"
+    },
+    {
+      "start": 6386.31,
+      "end": 6387.06,
+      "text": "który właśnie"
+    },
+    {
+      "start": 6387.06,
+      "end": 6388.52,
+      "text": "dzięki temu festiwalowi"
+    },
+    {
+      "start": 6388.52,
+      "end": 6389.44,
+      "text": "trafił"
+    },
+    {
+      "start": 6389.44,
+      "end": 6390.7,
+      "text": "w Polsce do szerszych"
+    },
+    {
+      "start": 6390.7,
+      "end": 6391.44,
+      "text": "mas fanów"
+    },
+    {
+      "start": 6391.44,
+      "end": 6392.98,
+      "text": "i który był wtedy"
+    },
+    {
+      "start": 6392.98,
+      "end": 6394.42,
+      "text": "zespołem wybitnym,"
+    },
+    {
+      "start": 6394.42,
+      "end": 6394.96,
+      "text": "a potem"
+    },
+    {
+      "start": 6394.96,
+      "end": 6397.1,
+      "text": "proszę nie bić, już"
+    },
+    {
+      "start": 6397.1,
+      "end": 6398.34,
+      "text": "niestety było coraz"
+    },
+    {
+      "start": 6398.34,
       "end": 6399.5,
-      "text": "A na zakończenie opowieści o Straszydle i dzisiejszej audycji puszczę Państwu zespół, który właśnie dzięki temu festiwalowi trafił w Polsce do szerszych mas fanów i który był wtedy zespołem wybitnym, a potem, proszę nie bić, już niestety było coraz gorzej."
+      "text": "gorzej."
     },
     {
-      "start": 6399.5,
-      "end": 6407.66,
-      "text": "Tak jest, moi mili Samael był najlepszy na demówkach, na epce i na debiutanckiej płycie."
+      "start": 6399.62,
+      "end": 6400.74,
+      "text": "Tak jest, moi mili"
     },
     {
-      "start": 6408.48,
-      "end": 6417.48,
-      "text": "Zostawiam was z tą myślą i przed waszym złorzeczeniem chronią się w pentagramie, jak podmiot liryczny tej piosenki."
+      "start": 6400.74,
+      "end": 6401.46,
+      "text": "Samael"
     },
     {
-      "start": 6418.04,
-      "end": 6418.64,
-      "text": "Dobranoc."
+      "start": 6401.46,
+      "end": 6403.16,
+      "text": "był najlepszy na"
     },
     {
-      "start": 6418.64,
-      "end": 6420.28,
-      "text": "Dzień dobry."
+      "start": 6403.16,
+      "end": 6404.85,
+      "text": "demówkach, na epce"
+    },
+    {
+      "start": 6404.85,
+      "end": 6405.2,
+      "text": "i"
+    },
+    {
+      "start": 6405.2,
+      "end": 6406.76,
+      "text": "na debiutanckiej"
+    },
+    {
+      "start": 6406.76,
+      "end": 6409.1,
+      "text": "płycie. Zostawiam"
+    },
+    {
+      "start": 6409.1,
+      "end": 6410.45,
+      "text": "Was z tą myślą i"
+    },
+    {
+      "start": 6410.45,
+      "end": 6411.02,
+      "text": "przed"
+    },
+    {
+      "start": 6411.02,
+      "end": 6412.46,
+      "text": "Waszym złorzeczeniem"
+    },
+    {
+      "start": 6412.46,
+      "end": 6413.06,
+      "text": "chronią"
+    },
+    {
+      "start": 6413.06,
+      "end": 6414.68,
+      "text": "się w pentagramie."
+    },
+    {
+      "start": 6414.68,
+      "end": 6416.33,
+      "text": "Jak podmiot liryczny"
+    },
+    {
+      "start": 6416.33,
+      "end": 6417.5,
+      "text": "tej piosenki"
+    },
+    {
+      "start": 6417.5,
+      "end": 6419.08,
+      "text": "Dobranoc"
     }
   ],
   "stats": {
     "windowCount": 16,
-    "transcribedAudioSec": 1716.69,
-    "segmentCount": 256,
-    "characterCount": 19820
-  },
-  "sourceId": "2025-12-03-jakie-koncerty-czekaja-nas-w-najblizszych-tygodniach"
+    "transcribedAudioSec": 1652,
+    "segmentCount": 1038,
+    "characterCount": 18841
+  }
 }
