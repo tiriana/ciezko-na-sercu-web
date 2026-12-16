@@ -4,1012 +4,3237 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 110068292,
-  "fileMtimeMs": 1789150843290.3145,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0,
-      "end": 13.95
+      "start": 0.48,
+      "end": 5
     },
     {
       "index": 1,
-      "start": 313.44,
-      "end": 506.4
+      "start": 8.9,
+      "end": 11.18
     },
     {
       "index": 2,
-      "start": 763.27,
-      "end": 863.48
+      "start": 314.24,
+      "end": 504.9
     },
     {
       "index": 3,
-      "start": 1250.88,
-      "end": 1377.66
+      "start": 764.19,
+      "end": 861.91
     },
     {
       "index": 4,
-      "start": 1405.73,
-      "end": 1423.9
+      "start": 1251.87,
+      "end": 1375.81
     },
     {
       "index": 5,
-      "start": 1818.79,
-      "end": 1826.65
+      "start": 1819.84,
+      "end": 1824.74
     },
     {
       "index": 6,
-      "start": 1851.33,
-      "end": 1959.58
+      "start": 1852.32,
+      "end": 1958.24
     },
     {
       "index": 7,
-      "start": 2159.81,
-      "end": 2194.01
+      "start": 2161.18,
+      "end": 2191.28
     },
     {
       "index": 8,
-      "start": 2243.11,
-      "end": 2445.6
+      "start": 2244.28,
+      "end": 2441.28
     },
     {
       "index": 9,
-      "start": 3499.94,
-      "end": 3624.89
+      "start": 3500.83,
+      "end": 3620.83
     },
     {
       "index": 10,
-      "start": 4921.86,
-      "end": 5085.6
+      "start": 3620.83,
+      "end": 3622.59
     },
     {
       "index": 11,
-      "start": 5766.47,
-      "end": 5862.27
+      "start": 4922.81,
+      "end": 5084.01
+    },
+    {
+      "index": 12,
+      "start": 5767.71,
+      "end": 5860.93
     }
   ],
   "segments": [
     {
-      "start": 0,
-      "end": 5.18,
-      "text": "Trójka. Program Trzeci Polskiego Radia."
+      "start": 0.48,
+      "end": 3.19,
+      "text": "Trójka. Program Trzeci"
     },
     {
-      "start": 9.1,
-      "end": 11.22,
+      "start": 3.19,
+      "end": 5,
+      "text": "Polskiego Radia."
+    },
+    {
+      "start": 8.9,
+      "end": 11.18,
       "text": "Ciężko na sercu."
     },
     {
-      "start": 313.44,
+      "start": 314.24,
+      "end": 315.59,
+      "text": "Dobry wieczór Państwu,"
+    },
+    {
+      "start": 315.59,
+      "end": 317.34,
+      "text": "kłania się Jarek Szubrycht."
+    },
+    {
+      "start": 317.34,
+      "end": 318.6,
+      "text": "Witam w kolejnym"
+    },
+    {
+      "start": 318.6,
+      "end": 320.4,
+      "text": "wydaniu audycji Ciężko"
+    },
+    {
+      "start": 320.4,
+      "end": 322.23,
+      "text": "na sercu. Jej wydawcą"
+    },
+    {
+      "start": 322.23,
+      "end": 323.99,
+      "text": "jest Mariusz Owczarek,"
+    },
+    {
+      "start": 323.99,
+      "end": 325.32,
+      "text": "a jej słuchaczami"
+    },
+    {
+      "start": 325.32,
+      "end": 327.13,
+      "text": "jesteście Wy, dzielni"
+    },
+    {
+      "start": 327.13,
+      "end": 328.68,
+      "text": "ludzie, których nie"
+    },
+    {
+      "start": 328.68,
+      "end": 330.43,
+      "text": "przeraża ani nikczemna"
+    },
+    {
+      "start": 330.43,
       "end": 332.04,
-      "text": "Dobry wieczór Państwu, kłania się Jarek Szubrycht. Witam w kolejnym wydaniu audycji Ciężko na sercu. Jej wydawcą jest Mariusz Owczarek, a jej słuchaczami jesteście Wy, dzielni ludzie, których nie przeraża ani nikczemna pora, ani hałas."
+      "text": "pora, ani hałas."
     },
     {
-      "start": 332.72,
+      "start": 332.7,
+      "end": 333.98,
+      "text": "Dzisiaj chciałbym"
+    },
+    {
+      "start": 333.98,
+      "end": 335.18,
+      "text": "wrócić do pomysłu"
+    },
+    {
+      "start": 335.18,
+      "end": 336.78,
+      "text": "sprzed kilku tygodni,"
+    },
+    {
+      "start": 336.78,
+      "end": 337.98,
+      "text": "do prezentowania"
+    },
+    {
+      "start": 337.98,
+      "end": 339.5,
+      "text": "Wam nagrań zespołów,"
+    },
+    {
+      "start": 339.5,
+      "end": 341.42,
+      "text": "które uważam za wspaniałe,"
+    },
+    {
+      "start": 341.42,
+      "end": 342.54,
+      "text": "a które z różnych"
+    },
+    {
+      "start": 342.54,
+      "end": 344.22,
+      "text": "względów nie przebijają"
+    },
+    {
+      "start": 344.22,
+      "end": 345.58,
+      "text": "się do szerszej"
+    },
+    {
+      "start": 345.58,
       "end": 346.7,
-      "text": "Dzisiaj chciałbym wrócić do pomysłu sprzed kilku tygodni, do prezentowania Wam nagrań zespołów, które uważam za wspaniałe, a które z różnych względów nie przebijają się do szerszej publiczności."
+      "text": "publiczności."
     },
     {
-      "start": 347.36,
+      "start": 347.2,
+      "end": 349.25,
+      "text": "Najczęściej nie odnoszą"
+    },
+    {
+      "start": 349.25,
+      "end": 351.63,
+      "text": "spektakularnych sukcesów,"
+    },
+    {
+      "start": 351.63,
+      "end": 353.46,
+      "text": "dlatego że utrudniają"
+    },
+    {
+      "start": 353.46,
+      "end": 355.18,
+      "text": "to sobie, grając"
+    },
+    {
+      "start": 355.18,
+      "end": 357.09,
+      "text": "wymagającą, pokręconą,"
+    },
+    {
+      "start": 357.09,
+      "end": 359.19,
+      "text": "czasem wręcz odpychającą"
+    },
+    {
+      "start": 359.19,
+      "end": 360.94,
+      "text": "muzykę, często na"
+    },
+    {
+      "start": 360.94,
+      "end": 362.33,
+      "text": "granicy gatunków i"
+    },
+    {
+      "start": 362.33,
       "end": 364.22,
-      "text": "Najczęściej nie odnoszą spektakularnych sukcesów, dlatego że utrudniają to sobie, grając wymagającą, pokręconą, czasem wręcz odpychającą muzykę, często na granicy gatunków i środowisk muzycznych,"
+      "text": "środowisk muzycznych,"
     },
     {
       "start": 364.22,
-      "end": 371.48,
-      "text": "a więc trudno właściwie powiedzieć, gdzie jest ich publiczność i czasem trudno tę publiczność znaleźć."
+      "end": 365.06,
+      "text": "a więc trudno"
     },
     {
-      "start": 371.48,
+      "start": 365.06,
+      "end": 365.76,
+      "text": "właściwie"
+    },
+    {
+      "start": 365.76,
+      "end": 367.07,
+      "text": "powiedzieć, gdzie"
+    },
+    {
+      "start": 367.07,
+      "end": 368.5,
+      "text": "jest ich publiczność"
+    },
+    {
+      "start": 368.5,
+      "end": 369.6,
+      "text": "i czasem trudno tę"
+    },
+    {
+      "start": 369.6,
+      "end": 371.34,
+      "text": "publiczność znaleźć."
+    },
+    {
+      "start": 372.04,
+      "end": 373.55,
+      "text": "Dla metalowców bywają"
+    },
+    {
+      "start": 373.55,
+      "end": 375.74,
+      "text": "zbyt alternatywni,"
+    },
+    {
+      "start": 375.74,
+      "end": 377.8,
+      "text": "dla fanów alternatywy"
+    },
+    {
+      "start": 377.8,
+      "end": 380.02,
+      "text": "to najczęściej zbyt"
+    },
+    {
+      "start": 380.02,
       "end": 381.44,
-      "text": "Dla metalowców bywają zbyt alternatywni, dla fanów alternatywy to najczęściej zbyt mocna jazda."
+      "text": "mocna jazda."
     },
     {
-      "start": 382.12,
-      "end": 391.22,
-      "text": "Inna sprawa, że technicznie też to czasem jest dość skomplikowane, bo bardzo często to są utwory bardzo krótkie,"
+      "start": 381.86,
+      "end": 383.19,
+      "text": "Inna sprawa, że"
     },
     {
-      "start": 391.22,
+      "start": 383.19,
+      "end": 384.74,
+      "text": "technicznie też to"
+    },
+    {
+      "start": 384.74,
+      "end": 387.54,
+      "text": "czasem jest dość skomplikowane,"
+    },
+    {
+      "start": 387.54,
+      "end": 389.1,
+      "text": "bo bardzo często to"
+    },
+    {
+      "start": 389.1,
+      "end": 390.45,
+      "text": "są utwory bardzo"
+    },
+    {
+      "start": 390.45,
+      "end": 392.34,
+      "text": "krótkie, a jeszcze"
+    },
+    {
+      "start": 392.34,
+      "end": 394.48,
+      "text": "częściej bardzo długie,"
+    },
+    {
+      "start": 394.58,
+      "end": 395.65,
+      "text": "a więc w radiu ich"
+    },
+    {
+      "start": 395.65,
+      "end": 396.9,
+      "text": "nie usłyszycie i w"
+    },
+    {
+      "start": 396.9,
+      "end": 398.5,
+      "text": "ogóle we współczesnym"
+    },
+    {
+      "start": 398.5,
+      "end": 400.34,
+      "text": "świecie, w tym nadmiarze"
+    },
+    {
+      "start": 400.34,
       "end": 401.24,
-      "text": "a jeszcze częściej bardzo długie, a więc w radiu ich nie usłyszycie i w ogóle we współczesnym świecie, w tym nadmiarze bodźców,"
+      "text": "bodźców,"
     },
     {
-      "start": 401.4,
-      "end": 411.98,
-      "text": "kiedy coraz trudniej jest nam się skupić na czymś dłużej niż dwie minuty, takie kompozycje mają coraz mniejszą rację bytu."
+      "start": 401.24,
+      "end": 402.75,
+      "text": "kiedy coraz trudniej"
     },
     {
-      "start": 412.26,
+      "start": 402.75,
+      "end": 404.01,
+      "text": "jest nam się skupić"
+    },
+    {
+      "start": 404.01,
+      "end": 405.3,
+      "text": "na czymś dłużej niż"
+    },
+    {
+      "start": 405.3,
+      "end": 407.38,
+      "text": "dwie minuty, takie"
+    },
+    {
+      "start": 407.38,
+      "end": 409.22,
+      "text": "kompozycje mają"
+    },
+    {
+      "start": 409.22,
+      "end": 411.14,
+      "text": "coraz mniejszą rację"
+    },
+    {
+      "start": 411.14,
+      "end": 412,
+      "text": "bytu,"
+    },
+    {
+      "start": 412.64,
+      "end": 413.82,
+      "text": "a już w radiu to na"
+    },
+    {
+      "start": 413.82,
+      "end": 415.75,
+      "text": "pewno nikt wam ich"
+    },
+    {
+      "start": 415.75,
+      "end": 418.11,
+      "text": "nie puści, musiałby"
+    },
+    {
+      "start": 418.11,
+      "end": 420.62,
+      "text": "być szalony, ale ja"
+    },
+    {
+      "start": 420.62,
+      "end": 421.87,
+      "text": "właśnie taki szalony"
+    },
+    {
+      "start": 421.87,
       "end": 422.6,
-      "text": "A już w radiu to na pewno nikt wam ich nie puści, musiałby być szalony, ale ja właśnie taki szalony jestem,"
+      "text": "jestem,"
     },
     {
-      "start": 423.06,
-      "end": 430.14,
-      "text": "a trójka jest na tyle łaskawa, żebyście mogli i takiej muzyki skosztować, wspaniałej,"
+      "start": 422.6,
+      "end": 424.11,
+      "text": "a trójka jest na"
+    },
+    {
+      "start": 424.11,
+      "end": 426.42,
+      "text": "tyle łaskawa, żebyście"
+    },
+    {
+      "start": 426.42,
+      "end": 427.88,
+      "text": "mogli i takiej muzyki"
+    },
+    {
+      "start": 427.88,
+      "end": 430.12,
+      "text": "skosztować, wspaniałej,"
     },
     {
       "start": 430.62,
-      "end": 436.68,
-      "text": "tylko po prostu proszącej się o trochę więcej skupienia, trochę bardziej otwartą głowę."
+      "end": 431.11,
+      "text": "tylko po prostu"
     },
     {
-      "start": 437.44,
-      "end": 446.62,
-      "text": "Powitała nas olsztyńska grupa Atrocious Filth, utworem zatytułowanym Mons, pochodzącym z Epki,"
+      "start": 431.11,
+      "end": 432.13,
+      "text": "proszącej się o"
     },
     {
-      "start": 446.78,
+      "start": 432.13,
+      "end": 433.69,
+      "text": "trochę więcej skupienia,"
+    },
+    {
+      "start": 433.69,
+      "end": 434.24,
+      "text": "trochę,"
+    },
+    {
+      "start": 434.24,
+      "end": 437.29,
+      "text": "bardziej otwartą głowę."
+    },
+    {
+      "start": 437.29,
+      "end": 439.08,
+      "text": "Powitała nas olsztyńska"
+    },
+    {
+      "start": 439.08,
+      "end": 441.06,
+      "text": "grupa Atrocious Filth,"
+    },
+    {
+      "start": 441.06,
+      "end": 442.26,
+      "text": "utworem"
+    },
+    {
+      "start": 442.26,
+      "end": 444.2,
+      "text": "zatytułowanym Mons,"
+    },
+    {
+      "start": 444.2,
+      "end": 446.03,
+      "text": "pochodzącym z Epki,"
+    },
+    {
+      "start": 446.03,
+      "end": 447.57,
+      "text": "o tym samym tytule"
+    },
+    {
+      "start": 447.57,
       "end": 449.82,
-      "text": "o tym samym tytule z 2016 roku."
+      "text": "z 2016 roku."
     },
     {
       "start": 450.76,
-      "end": 458.1,
-      "text": "Atrocious Filth to zespół, którego współzałożycielem i filarem pierwszego składu był nieodżałowany docent,"
+      "end": 451.19,
+      "text": "Atrocious Filth to"
     },
     {
-      "start": 458.7,
-      "end": 466.24,
-      "text": "znany wszystkim jako perkusista Vadera, ale też znany tym, co znali go lepiej jako muzyk skłonny do ryzyka,"
+      "start": 451.19,
+      "end": 452.46,
+      "text": "zespół, którego"
     },
     {
-      "start": 466.42,
-      "end": 469.88,
-      "text": "poszukujący chętnie odkrywający nowe lądy."
+      "start": 452.46,
+      "end": 453.98,
+      "text": "współzałożycielem i"
     },
     {
-      "start": 470.42,
-      "end": 476.2,
-      "text": "Po latach nieobecności Atrocious Filth się reaktywowali w połowie ubiegłej dekady"
+      "start": 453.98,
+      "end": 455.54,
+      "text": "filarem pierwszego"
     },
     {
-      "start": 476.2,
-      "end": 488.06,
-      "text": "i wciąż grają fantastyczną muzykę, czego dowiedli choćby na płycie OVV wydanej w 2021 roku."
+      "start": 455.54,
+      "end": 455.96,
+      "text": "składu"
     },
     {
-      "start": 489.3,
-      "end": 496.84,
-      "text": "Tu grał m.in. Gerhard Niemczyk, inny geniusz perkusji, nie tylko metalowej,"
+      "start": 455.96,
+      "end": 457.19,
+      "text": "był nieodżałowany"
     },
     {
-      "start": 497.34,
+      "start": 457.19,
+      "end": 458.28,
+      "text": "docent, znany"
+    },
+    {
+      "start": 458.28,
+      "end": 460.15,
+      "text": "wszystkim jako perkusista"
+    },
+    {
+      "start": 460.15,
+      "end": 461.7,
+      "text": "Vadera, ale też znany"
+    },
+    {
+      "start": 461.7,
+      "end": 461.82,
+      "text": "tym,"
+    },
+    {
+      "start": 461.82,
+      "end": 463.43,
+      "text": "co znali go lepiej"
+    },
+    {
+      "start": 463.43,
+      "end": 464.86,
+      "text": "jako muzyk skłonny"
+    },
+    {
+      "start": 464.86,
+      "end": 467.16,
+      "text": "do ryzyka, poszukujący,"
+    },
+    {
+      "start": 467.16,
+      "end": 468.26,
+      "text": "chętnie odkrywający"
+    },
+    {
+      "start": 468.26,
+      "end": 470.21,
+      "text": "nowe lądy. Po latach"
+    },
+    {
+      "start": 470.21,
+      "end": 472.38,
+      "text": "nieobecności Atrocious"
+    },
+    {
+      "start": 472.38,
+      "end": 474.63,
+      "text": "Filth się reaktywowali"
+    },
+    {
+      "start": 474.63,
+      "end": 475.12,
+      "text": "w połowie"
+    },
+    {
+      "start": 475.12,
+      "end": 476.98,
+      "text": "ubiegłej dekady i wciąż"
+    },
+    {
+      "start": 476.98,
+      "end": 478.59,
+      "text": "grają fantastyczną"
+    },
+    {
+      "start": 478.59,
+      "end": 480.6,
+      "text": "muzykę, czego dowiedli"
+    },
+    {
+      "start": 480.6,
+      "end": 482.12,
+      "text": "choćby na płycie"
+    },
+    {
+      "start": 482.12,
+      "end": 486.68,
+      "text": "OVV, wydanej w 2021"
+    },
+    {
+      "start": 486.68,
+      "end": 490.01,
+      "text": "roku. Tu grał m.in."
+    },
+    {
+      "start": 490.01,
+      "end": 492.38,
+      "text": "Gerhard Niemczyk,"
+    },
+    {
+      "start": 492.38,
+      "end": 495.5,
+      "text": "inny geniusz perkusji,"
+    },
+    {
+      "start": 495.92,
+      "end": 497.52,
+      "text": "nie tylko metalowej,"
+    },
+    {
+      "start": 497.52,
+      "end": 498.96,
+      "text": "którego pożegnaliśmy"
+    },
+    {
+      "start": 498.96,
+      "end": 500.46,
+      "text": "niedawno, pokonanego"
+    },
+    {
+      "start": 500.46,
       "end": 501.86,
-      "text": "którego pożegnaliśmy niedawno, pokonanego przez chorobę."
+      "text": "przez chorobę."
     },
     {
-      "start": 502.42,
-      "end": 504.28,
+      "start": 501.86,
+      "end": 504.9,
       "text": "Ale muzyka pozostała."
     },
     {
-      "start": 504.28,
-      "end": 506.4,
-      "text": "Muzyka"
+      "start": 764.19,
+      "end": 766.27,
+      "text": "Gerarda Niemczyka"
     },
     {
-      "start": 763.27,
-      "end": 767.65,
-      "text": "Gerarda Niemczyka miałem okazję poznać."
+      "start": 766.27,
+      "end": 767.82,
+      "text": "miałem okazję poznać,"
     },
     {
-      "start": 768.37,
+      "start": 767.82,
+      "end": 769.43,
+      "text": "zagrał nawet w kilku"
+    },
+    {
+      "start": 769.43,
       "end": 771.73,
-      "text": "Zagrał nawet w kilku utworach mojego zespołu."
+      "text": "utworach mojego zespołu."
     },
     {
-      "start": 772.55,
+      "start": 772.49,
+      "end": 773.54,
+      "text": "Nasz perkusista porzucił"
+    },
+    {
+      "start": 773.54,
       "end": 775.07,
-      "text": "Nasz perkusista porzucił nas wtedy w studiu."
+      "text": "nas wtedy w studiu."
     },
     {
-      "start": 776.21,
+      "start": 775.07,
+      "end": 776.58,
+      "text": "To po prostu nie"
+    },
+    {
+      "start": 776.58,
       "end": 779.35,
-      "text": "To po prostu nie był dobry czas w Luksokulta."
+      "text": "był dobry czas w Luksokulta."
     },
     {
-      "start": 779.35,
-      "end": 783.29,
-      "text": "Zostaliśmy z sesją nagraniową płyty The Mother and the Enemy,"
+      "start": 779.53,
+      "end": 780.99,
+      "text": "Zostaliśmy z sesją"
     },
     {
-      "start": 783.85,
-      "end": 786.33,
-      "text": "nie wiedząc, co dalej robić."
+      "start": 780.99,
+      "end": 782.05,
+      "text": "nagraniową płyty"
     },
     {
-      "start": 786.91,
-      "end": 789.09,
-      "text": "Bartek Kuźniak, który album produkował,"
+      "start": 782.05,
+      "end": 783.62,
+      "text": "The Mother and the"
     },
     {
-      "start": 789.57,
-      "end": 791.67,
-      "text": "dużo grywał z Gerardem."
+      "start": 783.62,
+      "end": 784.85,
+      "text": "Enemy, nie wiedząc"
     },
     {
-      "start": 791.77,
+      "start": 784.85,
+      "end": 786.31,
+      "text": "co dalej robić."
+    },
+    {
+      "start": 786.93,
+      "end": 787.99,
+      "text": "Bartek Kuźniak,"
+    },
+    {
+      "start": 787.99,
+      "end": 789.58,
+      "text": "który album produkował,"
+    },
+    {
+      "start": 789.58,
+      "end": 791.08,
+      "text": "dużo grywał z Gerardem,"
+    },
+    {
+      "start": 791.08,
+      "end": 792.25,
+      "text": "jeszcze znali się z"
+    },
+    {
+      "start": 792.25,
       "end": 794.19,
-      "text": "Jeszcze znali się z czasów metalowego mordoru."
+      "text": "czasów metalowego Mordoru,"
     },
     {
-      "start": 794.33,
-      "end": 798.57,
-      "text": "Potem razem grali wszelakie jazzowe, post-jazzowe, eksperymentalne dziwactwa."
+      "start": 794.31,
+      "end": 795.08,
+      "text": "potem razem grali"
     },
     {
-      "start": 799.31,
-      "end": 801.97,
-      "text": "Więc zadzwonił do kolegi."
+      "start": 795.08,
+      "end": 796.16,
+      "text": "wszelakie jazzowe,"
     },
     {
-      "start": 802.09,
-      "end": 804.01,
-      "text": "Ten przyjechał, przywitał się uprzejmie."
+      "start": 796.16,
+      "end": 797.74,
+      "text": "post-jazzowe, eksperymentalne"
     },
     {
-      "start": 804.75,
-      "end": 807.95,
-      "text": "Wysłuchał utworów, które miał zagrać."
+      "start": 797.74,
+      "end": 800.42,
+      "text": "dziwactwa, więc zadzwonił"
     },
     {
-      "start": 807.95,
+      "start": 800.42,
+      "end": 801.99,
+      "text": "do kolegi."
+    },
+    {
+      "start": 801.99,
+      "end": 803.56,
+      "text": "Ten przyjechał,"
+    },
+    {
+      "start": 803.56,
+      "end": 805.25,
+      "text": "przywitał się uprzejmie,"
+    },
+    {
+      "start": 805.25,
+      "end": 806.79,
+      "text": "wysłuchał utworów,"
+    },
+    {
+      "start": 806.79,
+      "end": 808.1,
+      "text": "które miał zagrać"
+    },
+    {
+      "start": 808.1,
+      "end": 809.47,
+      "text": "tylko raz każdego z"
+    },
+    {
+      "start": 809.47,
       "end": 810.19,
-      "text": "Tylko raz każdego z nich."
+      "text": "nich,"
     },
     {
-      "start": 810.83,
-      "end": 813.79,
-      "text": "Po czym wszedł do kabiny studyjnej,"
+      "start": 810.81,
+      "end": 812.38,
+      "text": "po czym wszedł do"
     },
     {
-      "start": 814.97,
-      "end": 817.55,
-      "text": "włożył słuchawki, wziął pałeczki w dłonie"
+      "start": 812.38,
+      "end": 814.39,
+      "text": "kabiny studyjnej, włożył"
     },
     {
-      "start": 817.55,
+      "start": 814.39,
+      "end": 816.79,
+      "text": "słuchawki, wziął pałeczki"
+    },
+    {
+      "start": 816.79,
+      "end": 818,
+      "text": "w dłonie i po"
+    },
+    {
+      "start": 818,
       "end": 819.69,
-      "text": "i po prostu zagrał."
+      "text": "prostu zagrał."
     },
     {
-      "start": 820.17,
-      "end": 822.39,
-      "text": "Jedno podejście i gotowe."
+      "start": 820.15,
+      "end": 821.11,
+      "text": "Jedno podejście i"
     },
     {
-      "start": 822.47,
+      "start": 821.11,
+      "end": 822.75,
+      "text": "gotowe, nie trzeba"
+    },
+    {
+      "start": 822.75,
       "end": 824.95,
-      "text": "Nie trzeba było niczego poprawiać."
+      "text": "było niczego poprawiać,"
     },
     {
-      "start": 825.05,
-      "end": 830.49,
-      "text": "A nam się wtedy wydawało, że to, co robimy, to skomplikowana muzyka."
+      "start": 824.95,
+      "end": 826.41,
+      "text": "a nam się wtedy wydawało,"
     },
     {
-      "start": 831.55,
+      "start": 826.41,
+      "end": 827.98,
+      "text": "że to co robimy to"
+    },
+    {
+      "start": 827.98,
+      "end": 830.51,
+      "text": "skomplikowana muzyka."
+    },
+    {
+      "start": 830.51,
+      "end": 832.13,
+      "text": "No ale cóż, to był"
+    },
+    {
+      "start": 832.13,
+      "end": 833.58,
+      "text": "po prostu tak dobry"
+    },
+    {
+      "start": 833.58,
       "end": 834.53,
-      "text": "No ale cóż, to był po prostu tak dobry bębniarz."
+      "text": "bębniarz,"
     },
     {
-      "start": 834.59,
+      "start": 835.25,
+      "end": 836.82,
+      "text": "dla niego żadna muzyka"
+    },
+    {
+      "start": 836.82,
       "end": 838.55,
-      "text": "Dla niego żadna muzyka nie była wyzwaniem."
+      "text": "nie była wyzwaniem."
     },
     {
-      "start": 839.11,
+      "start": 838.55,
       "end": 840.31,
-      "text": "Żegnaj, Gerard."
+      "text": "Żegnaj Gerard."
     },
     {
-      "start": 841.25,
-      "end": 842.85,
-      "text": "Słuchacie ciężko na sercu."
+      "start": 840.81,
+      "end": 842.38,
+      "text": "Słuchacie ciężko na"
     },
     {
-      "start": 843.13,
+      "start": 842.38,
+      "end": 843.76,
+      "text": "sercu, dziś rzeczy"
+    },
+    {
+      "start": 843.76,
+      "end": 845.36,
+      "text": "dziwne i niedoceniane"
+    },
+    {
+      "start": 845.36,
       "end": 846.85,
-      "text": "Dziś rzeczy dziwne i niedoceniane z Polski rodem."
+      "text": "z Polski rodem."
     },
     {
-      "start": 847.73,
-      "end": 848.73,
-      "text": "Ściągam je z półki."
+      "start": 847.75,
+      "end": 848.56,
+      "text": "Ściąga mnie z półki,"
     },
     {
-      "start": 849.23,
-      "end": 851.79,
-      "text": "A że mam ułożone płyty alfabetycznie,"
+      "start": 848.56,
+      "end": 850.27,
+      "text": "a że mam ułożone płyty"
     },
     {
-      "start": 851.93,
-      "end": 856.37,
-      "text": "bo jak inaczej pozostajemy przy literce A,"
+      "start": 850.27,
+      "end": 852.09,
+      "text": "alfabetycznie, bo"
     },
     {
-      "start": 856.81,
-      "end": 860.59,
-      "text": "przenosząc się szybko z Olsztyna na południe."
+      "start": 852.09,
+      "end": 854.75,
+      "text": "jak inaczej pozostajemy"
     },
     {
-      "start": 860.59,
+      "start": 854.75,
+      "end": 855.49,
+      "text": "przy literce"
+    },
+    {
+      "start": 855.49,
+      "end": 857.34,
+      "text": "A, przenosząc się"
+    },
+    {
+      "start": 857.34,
+      "end": 859.03,
+      "text": "szybko z Olsztyna"
+    },
+    {
+      "start": 859.03,
       "end": 861.91,
-      "text": "do Krakowa."
+      "text": "na południe, do Krakowa."
     },
     {
-      "start": 1251.88,
-      "end": 1271.08,
-      "text": "Zespół nazywał się, nazywał, bo niestety już nie istnieje, Atrofia Red Sun i zaczynał na fali tak zwanego atmosferycznego metalu, bo polsku to niedobrze brzmi, połączenia dłumu, gotyku i młodzieńczej melancholii."
+      "start": 1251.87,
+      "end": 1254.36,
+      "text": "Zespół nazywał się,"
     },
     {
-      "start": 1271.44,
-      "end": 1290.92,
-      "text": "Pełno tego było w latach dziewięćdziesiątych, ale się zbyło i dobrze na nie tęsknię. Z Atropią jest jednak inaczej, bo zespół ewoluował w stronę metalu progresywnego, ale zarazem agresywnego, właściwie progresywnego, futurystycznego death metalu."
+      "start": 1254.36,
+      "end": 1256.14,
+      "text": "nazywał, bo niestety"
     },
     {
-      "start": 1291.42,
-      "end": 1305.08,
-      "text": "Takiego właśnie, jaki usłyszeliście przed chwilą w utworze Cold World, Personal Cold World, otwierającym ich album Twisted Logic z 2003 roku."
+      "start": 1256.14,
+      "end": 1257.87,
+      "text": "już nie istnieje,"
     },
     {
-      "start": 1306.24,
-      "end": 1316.42,
-      "text": "Szło im coraz lepiej, plany były mocarstwowe, ale w 2008 roku Atrofia Red Sun właściwie przestała istnieć."
+      "start": 1257.87,
+      "end": 1259.7,
+      "text": "Atrofia Red Sun i"
     },
     {
-      "start": 1316.42,
-      "end": 1338.42,
-      "text": "Wokalista grupy Adrian Kowanek to ten sam Kowan, który śpiewał w owym czasie w Decapitated i który w następstwie strasznego wypadku na trasie w Rosji, do którego doszło jesienią 2007 roku, w którym Witek, perkusista Decapitated, zginął."
+      "start": 1259.7,
+      "end": 1261.09,
+      "text": "zaczynał na fali"
     },
     {
-      "start": 1338.42,
-      "end": 1346.02,
-      "text": "Do dziś Adrian nie wrócił do zdrowia."
+      "start": 1261.09,
+      "end": 1263.72,
+      "text": "tak zwanego atmosferycznego"
     },
     {
-      "start": 1346.64,
-      "end": 1354.36,
-      "text": "Przyjaciele wciąż próbują organizować pomoc dla niego, ale lata mijają i niestety sprawy nie mają się lepiej."
+      "start": 1263.72,
+      "end": 1264.83,
+      "text": "metalu, po polsku"
     },
     {
-      "start": 1354.9,
-      "end": 1362.76,
-      "text": "Wielka szkoda, oczywiście szkoda przede wszystkim człowieka, jeszcze bardziej dlatego, że Adrian to po prostu bardzo fajny facet."
+      "start": 1264.83,
+      "end": 1265.73,
+      "text": "to niedobrze brzmi,"
     },
     {
-      "start": 1362.76,
-      "end": 1368.7,
-      "text": "Ale też talentu szkoda. Był znakomitym wokalistą i frontmanem."
+      "start": 1265.73,
+      "end": 1267.52,
+      "text": "połączenia dłumu,"
     },
     {
-      "start": 1369.42,
-      "end": 1375.78,
-      "text": "A to jeszcze raz pamiętajmy o Atrofia Red Sun. Oto utwór tytułowy z Twisted Logic."
+      "start": 1267.52,
+      "end": 1269.51,
+      "text": "gotyku i młodzieńczej"
     },
     {
-      "start": 1375.78,
-      "end": 1377.66,
-      "text": "Muzyka"
+      "start": 1269.51,
+      "end": 1271.09,
+      "text": "melancholii."
     },
     {
-      "start": 1405.73,
-      "end": 1423.91,
-      "text": "Muzyka"
+      "start": 1271.33,
+      "end": 1272.53,
+      "text": "Pełno tego było w"
     },
     {
-      "start": 1819.75,
-      "end": 1821.23,
-      "text": "Zmieniamy nastrój."
+      "start": 1272.53,
+      "end": 1274.88,
+      "text": "latach dziewięćdziesiątych,"
     },
     {
-      "start": 1821.67,
-      "end": 1822.95,
-      "text": "Przed Wami kowboje."
+      "start": 1274.88,
+      "end": 1275.86,
+      "text": "ale się zbyło i"
     },
     {
-      "start": 1823.53,
-      "end": 1825.11,
-      "text": "Kowboje z helu."
+      "start": 1275.86,
+      "end": 1277.51,
+      "text": "dobrze nie tęsknię."
     },
     {
-      "start": 1825.11,
-      "end": 1826.65,
-      "text": "Kowboje z helu."
+      "start": 1277.51,
+      "end": 1278.54,
+      "text": "Z Atropią jest"
     },
     {
-      "start": 1851.33,
-      "end": 1871.45,
-      "text": "Cowboys from Hell, tak przez jedno L, to utwór z płyty Gaijin Gaba, wydanej w 2006 roku przez wytwórnię Tone Industria, działającą krótko, ale walczącą dzielnie z normalnością."
+      "start": 1278.54,
+      "end": 1280.03,
+      "text": "jednak inaczej, bo"
     },
     {
-      "start": 1871.45,
-      "end": 1895.77,
-      "text": "To polska oficyna i polski zespół. Autorem tego albumu jest efemeryczny skład o nazwie Blast Muzungu, a w nim m.in. gitarzysta Jan Pęczak, którego dobrze znają fani T-Love i Hawka, jest też perkusista Marcin Ułanowski,"
+      "start": 1280.03,
+      "end": 1281.38,
+      "text": "zespół ewoluował w"
     },
     {
-      "start": 1895.77,
-      "end": 1905.69,
-      "text": "a więc człowiek z Seastars, człowiek grający z Anią Dąbrowską, Brodką, Dawidem Podsiadło, Kortezem i tak dalej, i tak dalej."
+      "start": 1281.38,
+      "end": 1283.73,
+      "text": "stronę metalu progresywnego,"
     },
     {
-      "start": 1906.21,
-      "end": 1916.25,
-      "text": "Ta lista gwiazdorska jest bardzo długa, bo Ułan to fantastyczny perkusista, choć pewnie na co dzień nie kojarzący się z ekstremalnym graniem,"
+      "start": 1283.73,
+      "end": 1285.75,
+      "text": "ale zarazem agresywnego,"
     },
     {
-      "start": 1916.25,
-      "end": 1922.43,
-      "text": "ale widziałem, że kiedyś używał centralki z logiem Slayera, więc swój człowiek."
+      "start": 1285.75,
+      "end": 1287.81,
+      "text": "właściwie progresywnego,"
     },
     {
-      "start": 1922.59,
-      "end": 1934.01,
-      "text": "Są też, czy byli właściwie w Blast Muzungu Piotr Zabrodzki i Marcin Gańko, a więc mieliśmy do czynienia z towarzystwem związanym z warszawskim kolektywem Lado ABC"
+      "start": 1287.81,
+      "end": 1289.26,
+      "text": "futurystycznego"
     },
     {
-      "start": 1934.01,
-      "end": 1939.29,
-      "text": "w jego jednym z najbardziej ekstremalnych wcieleń."
+      "start": 1289.26,
+      "end": 1290.91,
+      "text": "death metalu."
     },
     {
-      "start": 1939.89,
-      "end": 1948.77,
-      "text": "Pewnie bardzo się nie pomylę, jeśli powiem, że inspiracją dla tych harców były co bardziej jazgotliwe pomysły Johna Zorna,"
+      "start": 1291.29,
+      "end": 1293.19,
+      "text": "Takiego właśnie,"
     },
     {
-      "start": 1949.47,
-      "end": 1953.69,
-      "text": "pewnie też scena japońska, na przykład takie Boredoms,"
+      "start": 1293.19,
+      "end": 1295.19,
+      "text": "jaki usłyszeliście"
     },
     {
-      "start": 1954.27,
-      "end": 1957.49,
-      "text": "ale na płycie Blast Muzungu nudy nie było."
+      "start": 1295.19,
+      "end": 1297.44,
+      "text": "przed chwilą w utworze"
     },
     {
-      "start": 2160.81,
-      "end": 2178.15,
-      "text": "Żałuję tylko, że Blast Muzungu nie przetrwał w jakiejkolwiek formie, czy to w formie projektu studyjnego, czy jeszcze chętniej okazjonalnie choćby koncertującego, że nie chce im się już grać tych wszystkich pokręconych rzeczy."
+      "start": 1297.44,
+      "end": 1300.15,
+      "text": "Cold World, otwierającym"
     },
     {
-      "start": 2178.57,
-      "end": 2191.29,
-      "text": "Ale skoro już zdjąłem z półki Gaijin Gabba, skoro zdmuchnąłem z niej kurz, nie odmówię sobie przyjemności zaprezentowania Wam jeszcze trzeciej piosenki."
+      "start": 1300.15,
+      "end": 1301.94,
+      "text": "ich album Twisted"
     },
     {
-      "start": 2243.81,
-      "end": 2253.03,
-      "text": "Kto widział na żywo BNNT, kiedy już pojawili się na rodzimej scenie, ten na pewno ich zapamiętał."
+      "start": 1301.94,
+      "end": 1305.11,
+      "text": "Logic z 2003 roku."
     },
     {
-      "start": 2253.65,
-      "end": 2260.37,
-      "text": "To było bardzo głośne, niby rockowe, ale zarazem nie sprowadzone do formy rockowych piosenek."
+      "start": 1305.11,
+      "end": 1307.2,
+      "text": "Szło im coraz lepiej,"
     },
     {
-      "start": 2260.45,
-      "end": 2269.85,
-      "text": "A instrument Konrada Smoleńskiego nie był gitarą, tylko gitarobombą, gitarorakietą własnej konstrukcji."
+      "start": 1307.2,
+      "end": 1309.62,
+      "text": "plany były mocarstwowe,"
     },
     {
-      "start": 2269.85,
-      "end": 2279.29,
-      "text": "Swoją drogą ciekaw jestem tych wszystkich trudnych pytań, które Konrad musiał dostawać na granicach, kiedy jeździli z koncertami po świecie."
+      "start": 1309.62,
+      "end": 1312.6,
+      "text": "ale w 2008 roku Atrofia"
     },
     {
-      "start": 2280.03,
-      "end": 2290.69,
-      "text": "A jeździli, bo BNNT może nie urosło wielkie, może nie było popularne wśród metalowców, bo nie występowało na takich imprezach chociażby."
+      "start": 1312.6,
+      "end": 1314.25,
+      "text": "Red Sun właściwie"
     },
     {
-      "start": 2291.37,
-      "end": 2297.23,
-      "text": "Za to w kręgach fanów postrockowych eksperymentów budziło duże zainteresowanie."
+      "start": 1314.25,
+      "end": 1316.43,
+      "text": "przestała istnieć."
     },
     {
-      "start": 2297.23,
-      "end": 2308.39,
-      "text": "No więc Smoleński z tą swoją bombą, a do tego potężne, plemienne bębny Daniela Szweda."
+      "start": 1316.97,
+      "end": 1318.43,
+      "text": "Wokalista grupy"
     },
     {
-      "start": 2308.85,
-      "end": 2314.73,
-      "text": "Bardzo to było wciągające, inne interesujące i inspirujące."
+      "start": 1318.43,
+      "end": 1320.01,
+      "text": "Adrian Kowanek to"
     },
     {
-      "start": 2315.39,
-      "end": 2321.17,
-      "text": "Do tego BNNT często atakowali ludzi, którzy się niczego nie spodziewali,"
+      "start": 1320.01,
+      "end": 1321.44,
+      "text": "ten sam Kowan,"
     },
     {
-      "start": 2321.17,
-      "end": 2326.37,
-      "text": "odkręcając ten swój kurek z hałasem na przykład w środku miasta."
+      "start": 1321.44,
+      "end": 1323.15,
+      "text": "który śpiewał w owym"
     },
     {
-      "start": 2327.75,
-      "end": 2330.43,
-      "text": "I bynajmniej nie było tak, że wszyscy uciekali."
+      "start": 1323.15,
+      "end": 1324.72,
+      "text": "czasie w Decapitated"
     },
     {
-      "start": 2331.33,
-      "end": 2340.83,
-      "text": "Niektórzy ciągnęli ku temu zespołowi, ku tym dźwiękom jak ćmaku świecy,"
+      "start": 1324.72,
+      "end": 1326.96,
+      "text": "i który w następstwie"
     },
     {
-      "start": 2341.37,
-      "end": 2344.95,
-      "text": "zafascynowani tym niecodziennym zjawiskiem."
+      "start": 1326.96,
+      "end": 1328.82,
+      "text": "strasznego wypadku"
     },
     {
-      "start": 2344.95,
-      "end": 2348.23,
-      "text": "Wiem, że w latach latach, w XX wieku,"
+      "start": 1328.82,
+      "end": 1330.67,
+      "text": "na trasie w Rosji,"
     },
     {
-      "start": 2348.23,
-      "end": 2352.57,
-      "text": "to świat byłby w obserwacji z inteligencji,"
+      "start": 1330.67,
+      "end": 1332.51,
+      "text": "do którego doszło jesienią"
     },
     {
-      "start": 2352.57,
-      "end": 2354.61,
-      "text": "większy niż człowiek."
+      "start": 1332.51,
+      "end": 1334.63,
+      "text": "2007 roku, w którym"
     },
     {
-      "start": 2354.61,
-      "end": 2357.19,
-      "text": "Zobaczmy, że w tym samym świecie, jest zimno."
+      "start": 1334.63,
+      "end": 1336.16,
+      "text": "Witek, perkusista"
     },
     {
-      "start": 2357.19,
-      "end": 2360.19,
-      "text": "Zobaczmy, że w tym samym świecie, nie ma się zimno."
+      "start": 1336.16,
+      "end": 1337.97,
+      "text": "Decapitated zginął,"
     },
     {
-      "start": 2360.19,
-      "end": 2362.19,
-      "text": "Zobaczmy, że w tym samym świecie, nie ma się zimno."
+      "start": 1337.97,
+      "end": 1341.71,
+      "text": "do dziś Adrian nie"
     },
     {
-      "start": 2362.19,
-      "end": 2364.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1341.71,
+      "end": 1346.01,
+      "text": "wrócił do zdrowia."
     },
     {
-      "start": 2364.19,
-      "end": 2366.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1346.01,
+      "end": 1347.37,
+      "text": "Przyjaciele wciąż"
     },
     {
-      "start": 2366.19,
-      "end": 2368.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1347.37,
+      "end": 1348.91,
+      "text": "próbują organizować"
     },
     {
-      "start": 2368.19,
-      "end": 2370.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1348.91,
+      "end": 1350.2,
+      "text": "pomoc dla niego,"
     },
     {
-      "start": 2370.19,
-      "end": 2372.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1350.2,
+      "end": 1351.4,
+      "text": "ale lata mijają i"
     },
     {
-      "start": 2372.19,
-      "end": 2374.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1351.4,
+      "end": 1352.95,
+      "text": "niestety sprawy nie"
     },
     {
-      "start": 2374.19,
-      "end": 2376.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1352.95,
+      "end": 1354.37,
+      "text": "mają się lepiej."
     },
     {
-      "start": 2376.19,
-      "end": 2378.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1354.91,
+      "end": 1355.39,
+      "text": "Wielka szkoda,"
     },
     {
-      "start": 2378.19,
-      "end": 2380.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1355.39,
+      "end": 1356.49,
+      "text": "oczywiście szkoda"
     },
     {
-      "start": 2380.19,
-      "end": 2382.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1356.49,
+      "end": 1357.57,
+      "text": "przede wszystkim"
     },
     {
-      "start": 2382.19,
-      "end": 2384.19,
-      "text": "Zobaczmy, że w tym samym świecie, nie ma się zimno."
+      "start": 1357.57,
+      "end": 1358.85,
+      "text": "człowieka, jeszcze"
     },
     {
-      "start": 2384.19,
-      "end": 2386.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1358.85,
+      "end": 1360.11,
+      "text": "bardziej dlatego,"
     },
     {
-      "start": 2386.19,
-      "end": 2388.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1360.11,
+      "end": 1360.92,
+      "text": "że Adrian to po"
     },
     {
-      "start": 2388.19,
-      "end": 2390.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1360.92,
+      "end": 1362.12,
+      "text": "prostu bardzo fajny"
     },
     {
-      "start": 2390.19,
-      "end": 2392.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1362.12,
+      "end": 1363.35,
+      "text": "facet, ale też"
     },
     {
-      "start": 2392.19,
-      "end": 2394.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1363.35,
+      "end": 1364.93,
+      "text": "talentu szkoda."
     },
     {
-      "start": 2394.19,
-      "end": 2396.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1365.11,
+      "end": 1367.22,
+      "text": "Był znakomitym wokalistą"
     },
     {
-      "start": 2396.19,
-      "end": 2398.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1367.22,
+      "end": 1368.69,
+      "text": "i frontmanem."
     },
     {
-      "start": 2398.19,
-      "end": 2400.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1369.47,
+      "end": 1369.95,
+      "text": "To jeszcze raz,"
     },
     {
-      "start": 2400.19,
-      "end": 2402.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1369.95,
+      "end": 1371.87,
+      "text": "pamiętajmy o Atrofia."
     },
     {
-      "start": 2402.19,
-      "end": 2404.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1371.87,
+      "end": 1373.4,
+      "text": "Shared Sun, oto utwór"
     },
     {
-      "start": 2404.19,
-      "end": 2406.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1373.4,
+      "end": 1374.95,
+      "text": "tytułowy z Twisted"
     },
     {
-      "start": 2406.19,
-      "end": 2408.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1374.95,
+      "end": 1375.81,
+      "text": "Logic."
     },
     {
-      "start": 2408.19,
-      "end": 2410.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1819.84,
+      "end": 1821.66,
+      "text": "Zmieniamy nastrój,"
     },
     {
-      "start": 2410.19,
-      "end": 2412.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1821.66,
+      "end": 1822.96,
+      "text": "przed wami kowboje."
     },
     {
-      "start": 2412.19,
-      "end": 2414.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1823.52,
+      "end": 1824.74,
+      "text": "Kowboje z hemią."
     },
     {
-      "start": 2414.19,
-      "end": 2416.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1852.32,
+      "end": 1854.32,
+      "text": "Cowboys from Hell,"
     },
     {
-      "start": 2416.19,
-      "end": 2418.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1854.32,
+      "end": 1857.15,
+      "text": "tak przez jedno L,"
     },
     {
-      "start": 2418.19,
-      "end": 2420.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1857.15,
+      "end": 1859.58,
+      "text": "to utwór z płyty Gaijin"
     },
     {
-      "start": 2420.19,
-      "end": 2422.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1859.58,
+      "end": 1861.43,
+      "text": "Gaba, wydanej w"
     },
     {
-      "start": 2422.19,
-      "end": 2424.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1861.43,
+      "end": 1864.49,
+      "text": "2006 roku przez wytwórnię"
     },
     {
-      "start": 2424.19,
-      "end": 2426.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1864.49,
+      "end": 1865.64,
+      "text": "Tone Industria,"
     },
     {
-      "start": 2426.19,
-      "end": 2428.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1865.64,
+      "end": 1867.56,
+      "text": "działającą krótko,"
     },
     {
-      "start": 2428.19,
-      "end": 2430.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1867.56,
+      "end": 1869.6,
+      "text": "ale walczącą dzielnie"
     },
     {
-      "start": 2430.19,
-      "end": 2432.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1869.6,
+      "end": 1871.46,
+      "text": "z normalnością."
     },
     {
-      "start": 2432.19,
-      "end": 2434.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1871.46,
+      "end": 1873.64,
+      "text": "To polska oficyna i"
     },
     {
-      "start": 2434.19,
-      "end": 2436.19,
-      "text": "W tym samym świeci, nie ma się zimno."
+      "start": 1873.64,
+      "end": 1876.65,
+      "text": "polski zespół. Autorem"
     },
     {
-      "start": 2436.19,
-      "end": 2438.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1876.65,
+      "end": 1880.06,
+      "text": "tego albumu jest efemeryczny"
     },
     {
-      "start": 2438.19,
-      "end": 2440.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1880.06,
+      "end": 1882.38,
+      "text": "skład o nazwie Blast"
     },
     {
-      "start": 2440.19,
-      "end": 2442.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1882.38,
+      "end": 1885.24,
+      "text": "Muzungu, a w nim m.in."
     },
     {
-      "start": 2442.19,
-      "end": 2443.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1885.24,
+      "end": 1887.22,
+      "text": "gitarzysta Jan Pęczak,"
     },
     {
-      "start": 2443.19,
-      "end": 2444.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1887.22,
+      "end": 1889.7,
+      "text": "którego dobrze znają"
     },
     {
-      "start": 2444.19,
-      "end": 2445.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1889.7,
+      "end": 1892.21,
+      "text": "fani T-Love i Hołka,"
     },
     {
-      "start": 2445.19,
-      "end": 2447.19,
-      "text": "W tym samym świecie, nie ma się zimno."
+      "start": 1892.21,
+      "end": 1893.99,
+      "text": "jest też perkusista"
     },
     {
-      "start": 3500.82,
-      "end": 3506,
-      "text": "Było ich w BNNT tylko dwóch, ale hałasu robili za tuzin."
+      "start": 1893.99,
+      "end": 1895.78,
+      "text": "Marcin Ułanowski,"
     },
     {
-      "start": 3506.74,
-      "end": 3513.54,
-      "text": "Oczywiście kiedy chcieli, bo zdarzało im się też podążać w nieco inne muzyczne rejony."
+      "start": 1895.78,
+      "end": 1897.79,
+      "text": "a więc człowiek z Sistars,"
     },
     {
-      "start": 3514.26,
-      "end": 3521.92,
-      "text": "Ale też często współpracowali z innymi muzykami, więc poszerzali ten swój wyjściowy skład."
+      "start": 1897.79,
+      "end": 1899.18,
+      "text": "człowiek grający z"
     },
     {
-      "start": 3521.92,
-      "end": 3529.92,
-      "text": "Choćby na płycie Multiverse, której w fragmentu przed chwilą wysłuchaliśmy z Madsem Gustafsonem."
+      "start": 1899.18,
+      "end": 1901.14,
+      "text": "Anią Dąbrowską, Brodką,"
     },
     {
-      "start": 3529.94,
-      "end": 3545.3,
-      "text": "Ale swojego rodzaju ukoronowaniem muzycznej drogi BNNT i dopełnieniem ich fenomenu było pięć płyt tzw. Multiverse, czyli wariacji na temat albumu Multiverse."
+      "start": 1901.14,
+      "end": 1902.68,
+      "text": "Dawidem Podsiadło,"
     },
     {
-      "start": 3545.54,
-      "end": 3558,
-      "text": "Mówiąc krótko, BNNT oddali swoją muzykę innym artystom, bynajmniej nie tak pokrewnym stylistycznie jak mogłoby się zdawać, by tamci zrobili z tym co chcą."
+      "start": 1902.68,
+      "end": 1904.16,
+      "text": "Kortezem i tak"
     },
     {
-      "start": 3558.62,
-      "end": 3564.62,
-      "text": "Ale oczywiście miało to wyjść bardzo daleko poza konwencję tzw. remiksu."
+      "start": 1904.16,
+      "end": 1905.7,
+      "text": "dalej, i tak dalej."
     },
     {
-      "start": 3566.04,
-      "end": 3578.7,
-      "text": "Te pięć multiwersji to dzieła Jerusalem in my heart, Jacka Sienkiewicza, Resiny, Michała Kupicza oraz Patryka Higginsa."
+      "start": 1906.22,
+      "end": 1907.22,
+      "text": "Ta lista gwiazdorska"
     },
     {
-      "start": 3578.7,
-      "end": 3584.04,
-      "text": "Rzeczy skrajnie różne, ale wszystkie naprawdę, naprawdę udane."
+      "start": 1907.22,
+      "end": 1908.67,
+      "text": "jest bardzo długa,"
     },
     {
-      "start": 3584.7,
-      "end": 3596.5,
-      "text": "Wydała to krakowska oficina Instant Classic, czyli metalowcy nawróceni na muzykę nową i eksperymentalną, więc ludzie, którzy mają nosa do takich rzeczy."
+      "start": 1908.67,
+      "end": 1910.35,
+      "text": "bo Ułan to fantastyczny"
     },
     {
-      "start": 3596.5,
-      "end": 3614.5,
-      "text": "A ja teraz proponuję Państwu dwie próbki tego multiwersum, dwa fragmenty tego, co ze światem BNNT zrobili na swoją modłę Jerusalem in my heart oraz Resina."
+      "start": 1910.35,
+      "end": 1912.2,
+      "text": "perkusista, choć pewnie"
     },
     {
-      "start": 3615.92,
-      "end": 3622.56,
-      "text": "Osobno, bo to będą dwie różne piosenki. Trzymajcie się dzielnie."
+      "start": 1912.2,
+      "end": 1913.97,
+      "text": "na co dzień nie kojarzący"
     },
     {
-      "start": 3622.56,
-      "end": 3624.86,
-      "text": "Dziękuje za oglądanie."
+      "start": 1913.97,
+      "end": 1915.31,
+      "text": "się z ekstremalnym"
     },
     {
-      "start": 4921.86,
-      "end": 4937.38,
-      "text": "Przed tym wspólnym numerem BNMT i Resin powinienem był puścić dzwony Kobonga, ale w tej audycji Kobonga nie ma, bo co prawda nie był tak doceniony jak powinien,"
+      "start": 1915.31,
+      "end": 1916.26,
+      "text": "graniem,"
     },
     {
-      "start": 4937.38,
-      "end": 4947.54,
-      "text": "ale zarazem był zespołem bardzo wpływowym, takim z którego wzięło się kilku bohaterów tego wydania, choćby w jakiejś przynajmniej mierze Atrocious Field,"
+      "start": 1916.26,
+      "end": 1917.61,
+      "text": "ale widziałem, że"
     },
     {
-      "start": 4948.28,
-      "end": 4957.32,
-      "text": "ale też był Kobong inspiracją dla bohaterów części drugiej, których posłuchamy już za tydzień."
+      "start": 1917.61,
+      "end": 1919.36,
+      "text": "kiedyś używał centralki"
     },
     {
-      "start": 4957.32,
-      "end": 4968.14,
-      "text": "Teraz natomiast czas na ARRM, czyli zespół, jeden z wielu zespołów, Artura Rumińskiego."
+      "start": 1919.36,
+      "end": 1921.04,
+      "text": "z Logiem Slayera,"
     },
     {
-      "start": 4968.76,
-      "end": 4979.42,
-      "text": "Artura, który ma piękną karierę w Furi, swoją publiczność mają też Mentoritał, Gruzja oczywiście również,"
+      "start": 1921.04,
+      "end": 1922.4,
+      "text": "więc swój człowiek."
     },
     {
-      "start": 4979.42,
-      "end": 4987.16,
-      "text": "Ale ARRM chyba wciąż prześlizguje się pod radarem, docierając do nielicznych."
+      "start": 1922.6,
+      "end": 1923.66,
+      "text": "Są też, czy byli"
     },
     {
-      "start": 4987.68,
-      "end": 4991.1,
-      "text": "Szkoda, bo to fantastyczna grupa."
+      "start": 1923.66,
+      "end": 1925.7,
+      "text": "właściwie w Blast Muzungu"
     },
     {
-      "start": 4991.74,
-      "end": 4999,
-      "text": "Rumińskiemu towarzyszą w niej Maciej Śmigrodzki, Rafał Miciński i Michał Leks."
+      "start": 1925.7,
+      "end": 1927.41,
+      "text": "Piotr Zabrodzki i"
     },
     {
-      "start": 5000.12,
-      "end": 5009.88,
-      "text": "I panowie podróżują razem przez postmetalowe czy ambientmetalowe dźwięki, które kojarzyć się mogą chociażby z grupą Earth."
+      "start": 1927.41,
+      "end": 1928.34,
+      "text": "Marcin Gańko, a"
     },
     {
-      "start": 5009.88,
-      "end": 5020.6,
-      "text": "I oczywiście to jest jak najlepsze skojarzenie, ale tutaj ARRM się nie zatrzymuje, dając głębokiego nura w krautrock i psychodelię."
+      "start": 1928.34,
+      "end": 1929.49,
+      "text": "więc mieliśmy do"
     },
     {
-      "start": 5021.34,
-      "end": 5027.88,
-      "text": "Za chwilę posłuchamy utworu, w którym zespołowi ARRM towarzyszy Wacław Zimpel."
+      "start": 1929.49,
+      "end": 1931.01,
+      "text": "czynienia z towarzystwem"
     },
     {
-      "start": 5027.98,
-      "end": 5030.88,
-      "text": "Fantastyczny klarnecista i wielki elektronik."
+      "start": 1931.01,
+      "end": 1932.76,
+      "text": "związanym z warszawskim"
     },
     {
-      "start": 5030.88,
-      "end": 5034.28,
-      "text": "I jest to piękne połączenie."
+      "start": 1932.76,
+      "end": 1933.98,
+      "text": "kolektywem Lado ABC"
     },
     {
-      "start": 5034.82,
-      "end": 5036.46,
-      "text": "Piosenka nazywa się Birth."
+      "start": 1933.98,
+      "end": 1935.98,
+      "text": "w jego jednym z"
     },
     {
-      "start": 5036.9,
-      "end": 5043.08,
-      "text": "Narodziny pochodzi z drugiej płyty ARRM, wydanej w 2019 roku."
+      "start": 1935.98,
+      "end": 1938.5,
+      "text": "najbardziej ekstremalnych"
     },
     {
-      "start": 5043.8,
-      "end": 5049.34,
-      "text": "Ale okazja, by przypomnieć o tej fantastycznej grupie jest dziś bardzo dobra,"
+      "start": 1938.5,
+      "end": 1939.62,
+      "text": "wcieleń."
     },
     {
-      "start": 5049.34,
-      "end": 5054.34,
-      "text": "bo na grudzień została zapowiedziana niedawno ich krótka trasa koncertowa,"
+      "start": 1939.62,
+      "end": 1940.67,
+      "text": "Pewnie bardzo się"
     },
     {
-      "start": 5055.14,
-      "end": 5060.34,
-      "text": "obejmująca Kraków, Warszawę, Sochaczew i Katowice."
+      "start": 1940.67,
+      "end": 1941.74,
+      "text": "nie pomylę, jeśli"
     },
     {
-      "start": 5061.62,
-      "end": 5065.34,
-      "text": "Usilnie namawiam, by tego nie przegapić."
+      "start": 1941.74,
+      "end": 1943.39,
+      "text": "powiem, że inspiracją"
     },
     {
-      "start": 5065.52,
-      "end": 5071.32,
-      "text": "A jeszcze wcześniej, bo już w tym tygodniu można zobaczyć i usłyszeć Artura Rumińskiego solo"
+      "start": 1943.39,
+      "end": 1944.62,
+      "text": "dla tych harców"
     },
     {
-      "start": 5071.32,
-      "end": 5078.4,
-      "text": "na krakowskim festiwalu Unsound, który też czasem zapuszcza się w ciężkie rejony,"
+      "start": 1944.62,
+      "end": 1946.66,
+      "text": "były co bardziej jazgotliwe"
     },
     {
-      "start": 5078.4,
-      "end": 5084.02,
-      "text": "ale takie właśnie eksperymentalne i nieoczywiste."
+      "start": 1946.66,
+      "end": 1949.06,
+      "text": "pomysły Johna Zorna,"
     },
     {
-      "start": 5085.02,
-      "end": 5085.6,
-      "text": "Muzyka"
+      "start": 1949.06,
+      "end": 1951.51,
+      "text": "pewnie też scena japońska,"
     },
     {
-      "start": 5766.47,
+      "start": 1951.51,
+      "end": 1954.06,
+      "text": "na przykład takie Boredoms,"
+    },
+    {
+      "start": 1954.06,
+      "end": 1955.93,
+      "text": "ale na płycie Blast"
+    },
+    {
+      "start": 1955.93,
+      "end": 1957.47,
+      "text": "Muzungu nudy nie"
+    },
+    {
+      "start": 1957.47,
+      "end": 1958.24,
+      "text": "było."
+    },
+    {
+      "start": 2161.18,
+      "end": 2162.75,
+      "text": "Żałuję tylko, że"
+    },
+    {
+      "start": 2162.75,
+      "end": 2164.67,
+      "text": "blast muzungu nie"
+    },
+    {
+      "start": 2164.67,
+      "end": 2166.42,
+      "text": "przetrwał w jakiejkolwiek"
+    },
+    {
+      "start": 2166.42,
+      "end": 2166.74,
+      "text": "formie,"
+    },
+    {
+      "start": 2166.82,
+      "end": 2167.7,
+      "text": "czy to w formie"
+    },
+    {
+      "start": 2167.7,
+      "end": 2169.32,
+      "text": "projektu studyjnego,"
+    },
+    {
+      "start": 2169.32,
+      "end": 2171.18,
+      "text": "czy jeszcze chętniej"
+    },
+    {
+      "start": 2171.18,
+      "end": 2172.7,
+      "text": "okazjonalnie,"
+    },
+    {
+      "start": 2172.7,
+      "end": 2174.33,
+      "text": "choćby koncertującego,"
+    },
+    {
+      "start": 2174.33,
+      "end": 2175.37,
+      "text": "że nie chce im się"
+    },
+    {
+      "start": 2175.37,
+      "end": 2176.19,
+      "text": "już grać tych"
+    },
+    {
+      "start": 2176.19,
+      "end": 2177.47,
+      "text": "wszystkich pokręconych"
+    },
+    {
+      "start": 2177.47,
+      "end": 2178.16,
+      "text": "rzeczy,"
+    },
+    {
+      "start": 2178.96,
+      "end": 2180.15,
+      "text": "ale skoro już zdjąłem"
+    },
+    {
+      "start": 2180.15,
+      "end": 2182.52,
+      "text": "z półki Gaijin Gabba,"
+    },
+    {
+      "start": 2182.52,
+      "end": 2184.2,
+      "text": "skoro zdmuchnąłem z"
+    },
+    {
+      "start": 2184.2,
+      "end": 2184.98,
+      "text": "niej kurz,"
+    },
+    {
+      "start": 2185.42,
+      "end": 2186.96,
+      "text": "nie odmówię sobie"
+    },
+    {
+      "start": 2186.96,
+      "end": 2188.91,
+      "text": "przyjemności zaprezentowania"
+    },
+    {
+      "start": 2188.91,
+      "end": 2190.28,
+      "text": "Wam jeszcze trzeciej"
+    },
+    {
+      "start": 2190.28,
+      "end": 2191.28,
+      "text": "piosenki."
+    },
+    {
+      "start": 2244.28,
+      "end": 2245.72,
+      "text": "Kto widział na żywo"
+    },
+    {
+      "start": 2245.72,
+      "end": 2247.12,
+      "text": "BNNT, kiedy już"
+    },
+    {
+      "start": 2247.12,
+      "end": 2248.42,
+      "text": "pojawili się na"
+    },
+    {
+      "start": 2248.42,
+      "end": 2249.4,
+      "text": "rodzimej scenie,"
+    },
+    {
+      "start": 2249.4,
+      "end": 2251.16,
+      "text": "ten na pewno ich"
+    },
+    {
+      "start": 2251.16,
+      "end": 2253.02,
+      "text": "zapamiętał."
+    },
+    {
+      "start": 2253.66,
+      "end": 2254.72,
+      "text": "To było bardzo głośne,"
+    },
+    {
+      "start": 2254.72,
+      "end": 2256.35,
+      "text": "niby rockowe, ale"
+    },
+    {
+      "start": 2256.35,
+      "end": 2257.89,
+      "text": "zarazem nie sprowadzone"
+    },
+    {
+      "start": 2257.89,
+      "end": 2258.82,
+      "text": "do formy rockowych"
+    },
+    {
+      "start": 2258.82,
+      "end": 2260.36,
+      "text": "piosenek."
+    },
+    {
+      "start": 2260.46,
+      "end": 2262.11,
+      "text": "A instrument Konrada"
+    },
+    {
+      "start": 2262.11,
+      "end": 2263.55,
+      "text": "Smoleńskiego nie"
+    },
+    {
+      "start": 2263.55,
+      "end": 2266.44,
+      "text": "był gitarą, tylko gitarobombą,"
+    },
+    {
+      "start": 2266.44,
+      "end": 2268.44,
+      "text": "gitarorakietą własnej"
+    },
+    {
+      "start": 2268.44,
+      "end": 2269.86,
+      "text": "konstrukcji."
+    },
+    {
+      "start": 2269.86,
+      "end": 2271.16,
+      "text": "Swoją drogą ciekaw"
+    },
+    {
+      "start": 2271.16,
+      "end": 2271.99,
+      "text": "jestem tych"
+    },
+    {
+      "start": 2271.99,
+      "end": 2273.48,
+      "text": "wszystkich trudnych"
+    },
+    {
+      "start": 2273.48,
+      "end": 2274.95,
+      "text": "pytań, które Konrad"
+    },
+    {
+      "start": 2274.95,
+      "end": 2276.27,
+      "text": "musiał dostawać na"
+    },
+    {
+      "start": 2276.27,
+      "end": 2278.04,
+      "text": "granicach, kiedy jeździli"
+    },
+    {
+      "start": 2278.04,
+      "end": 2278.92,
+      "text": "z koncertami po"
+    },
+    {
+      "start": 2278.92,
+      "end": 2279.3,
+      "text": "świecie."
+    },
+    {
+      "start": 2279.84,
+      "end": 2280.84,
+      "text": "A jeździli, bo BNNT"
+    },
+    {
+      "start": 2280.84,
+      "end": 2282.09,
+      "text": "może nie urosło"
+    },
+    {
+      "start": 2282.09,
+      "end": 2283.53,
+      "text": "wielkie, może nie"
+    },
+    {
+      "start": 2283.53,
+      "end": 2285.17,
+      "text": "było popularne wśród"
+    },
+    {
+      "start": 2285.17,
+      "end": 2286.74,
+      "text": "metalowców, bo nie"
+    },
+    {
+      "start": 2286.74,
+      "end": 2288.02,
+      "text": "występowało na"
+    },
+    {
+      "start": 2288.02,
+      "end": 2289.34,
+      "text": "takich imprezach"
+    },
+    {
+      "start": 2289.34,
+      "end": 2290.68,
+      "text": "chociażby."
+    },
+    {
+      "start": 2291.38,
+      "end": 2292.21,
+      "text": "Za to w kręgach fanów"
+    },
+    {
+      "start": 2292.21,
+      "end": 2294.47,
+      "text": "postrokowych eksperymentów"
+    },
+    {
+      "start": 2294.47,
+      "end": 2297.24,
+      "text": "budziło duże zainteresowanie."
+    },
+    {
+      "start": 2297.24,
+      "end": 2299.54,
+      "text": "No więc Smoleński z"
+    },
+    {
+      "start": 2299.54,
+      "end": 2301.71,
+      "text": "tą swoją bombą, a"
+    },
+    {
+      "start": 2301.71,
+      "end": 2303.9,
+      "text": "do tego potężne,"
+    },
+    {
+      "start": 2303.9,
+      "end": 2305.9,
+      "text": "plemienne bębny"
+    },
+    {
+      "start": 2305.9,
+      "end": 2308.38,
+      "text": "Daniela Szweda."
+    },
+    {
+      "start": 2308.84,
+      "end": 2311.55,
+      "text": "Bardzo to było wciągające,"
+    },
+    {
+      "start": 2311.55,
+      "end": 2313.06,
+      "text": "inne interesujące i"
+    },
+    {
+      "start": 2313.06,
+      "end": 2314.72,
+      "text": "inspirujące."
+    },
+    {
+      "start": 2315.4,
+      "end": 2316.32,
+      "text": "Do tego BNNT często"
+    },
+    {
+      "start": 2316.32,
+      "end": 2318.12,
+      "text": "atakowali ludzi,"
+    },
+    {
+      "start": 2318.12,
+      "end": 2319.52,
+      "text": "którzy się niczego"
+    },
+    {
+      "start": 2319.52,
+      "end": 2321.18,
+      "text": "nie spodziewali,"
+    },
+    {
+      "start": 2321.18,
+      "end": 2322.71,
+      "text": "odkręcając ten swój"
+    },
+    {
+      "start": 2322.71,
+      "end": 2324.06,
+      "text": "kurek z hałasem na"
+    },
+    {
+      "start": 2324.06,
+      "end": 2325.44,
+      "text": "przykład w środku"
+    },
+    {
+      "start": 2325.44,
+      "end": 2326.38,
+      "text": "miasta."
+    },
+    {
+      "start": 2327.74,
+      "end": 2328.68,
+      "text": "było tak, że"
+    },
+    {
+      "start": 2328.68,
+      "end": 2330.42,
+      "text": "wszyscy uciekali."
+    },
+    {
+      "start": 2331.32,
+      "end": 2333.32,
+      "text": "Niektórzy ciągnęli"
+    },
+    {
+      "start": 2333.32,
+      "end": 2335.94,
+      "text": "ku temu zespołowi,"
+    },
+    {
+      "start": 2335.94,
+      "end": 2338.83,
+      "text": "ku tym dźwiękom jak"
+    },
+    {
+      "start": 2338.83,
+      "end": 2340.82,
+      "text": "ćmaku świecy,"
+    },
+    {
+      "start": 2341.36,
+      "end": 2342.35,
+      "text": "zafascynowani tym"
+    },
+    {
+      "start": 2342.35,
+      "end": 2344.92,
+      "text": "niecodziennym zjawiskiem."
+    },
+    {
+      "start": 2344.92,
+      "end": 2345.92,
+      "text": "We know now that in"
+    },
+    {
+      "start": 2345.92,
+      "end": 2346.91,
+      "text": "the early years of"
+    },
+    {
+      "start": 2346.91,
+      "end": 2348.39,
+      "text": "the 20th century,"
+    },
+    {
+      "start": 2348.39,
+      "end": 2350.76,
+      "text": "this world is being"
+    },
+    {
+      "start": 2350.76,
+      "end": 2351.85,
+      "text": "watched closely by"
+    },
+    {
+      "start": 2351.85,
+      "end": 2353.24,
+      "text": "intelligences"
+    },
+    {
+      "start": 2353.24,
+      "end": 2354.95,
+      "text": "greater than man,"
+    },
+    {
+      "start": 2354.95,
+      "end": 2356.54,
+      "text": "yet as mortal as is"
+    },
+    {
+      "start": 2356.54,
+      "end": 2357.26,
+      "text": "old."
+    },
+    {
+      "start": 2358.38,
+      "end": 2358.68,
+      "text": "We know now that as"
+    },
+    {
+      "start": 2358.68,
+      "end": 2360.06,
+      "text": "human beings busy"
+    },
+    {
+      "start": 2360.06,
+      "end": 2361.47,
+      "text": "themselves about"
+    },
+    {
+      "start": 2361.47,
+      "end": 2362.6,
+      "text": "their various"
+    },
+    {
+      "start": 2362.6,
+      "end": 2364.28,
+      "text": "concerns..."
+    },
+    {
+      "start": 2364.28,
+      "end": 2365.29,
+      "text": "...mysprzednili i"
+    },
+    {
+      "start": 2365.29,
+      "end": 2366.28,
+      "text": "studiowała..."
+    },
+    {
+      "start": 2366.28,
+      "end": 2367.26,
+      "text": "...prawdopodobnie"
+    },
+    {
+      "start": 2367.26,
+      "end": 2367.94,
+      "text": "jak najwyższy, że"
+    },
+    {
+      "start": 2367.94,
+      "end": 2369.28,
+      "text": "człowiek z mikroskopu..."
+    },
+    {
+      "start": 2369.28,
+      "end": 2370.62,
+      "text": "...mysprzednili z"
+    },
+    {
+      "start": 2370.62,
+      "end": 2372.28,
+      "text": "tranciem creatures..."
+    },
+    {
+      "start": 2372.28,
+      "end": 2375.28,
+      "text": "...wym i wody w wodzie."
+    },
+    {
+      "start": 2375.28,
+      "end": 2376.79,
+      "text": "Z infinitejścia,"
+    },
+    {
+      "start": 2376.79,
+      "end": 2378.28,
+      "text": "ludzie..."
+    },
+    {
+      "start": 2378.28,
+      "end": 2379.56,
+      "text": "...wyszedł i w porównaniu"
+    },
+    {
+      "start": 2379.56,
+      "end": 2380.28,
+      "text": "o tym..."
+    },
+    {
+      "start": 2380.28,
+      "end": 2381.65,
+      "text": "...mysprzednili w"
+    },
+    {
+      "start": 2381.65,
+      "end": 2383.28,
+      "text": "swoim domyśczeniu..."
+    },
+    {
+      "start": 2383.28,
+      "end": 2384.51,
+      "text": "...mysprzednili w"
+    },
+    {
+      "start": 2384.51,
+      "end": 2385.28,
+      "text": "tym..."
+    },
+    {
+      "start": 2385.28,
+      "end": 2385.76,
+      "text": "...mysprzedniem"
+    },
+    {
+      "start": 2385.76,
+      "end": 2386.28,
+      "text": "fragmentem..."
+    },
+    {
+      "start": 2386.28,
+      "end": 2387.28,
+      "text": "...dryptu..."
+    },
+    {
+      "start": 2387.28,
+      "end": 2388.36,
+      "text": "...wistość czy"
+    },
+    {
+      "start": 2388.36,
+      "end": 2389.28,
+      "text": "design..."
+    },
+    {
+      "start": 2389.28,
+      "end": 2390.53,
+      "text": "...mysprzednili od"
+    },
+    {
+      "start": 2390.53,
+      "end": 2391.28,
+      "text": "tego..."
+    },
+    {
+      "start": 2391.28,
+      "end": 2392.28,
+      "text": "...dyskła od tego..."
+    },
+    {
+      "start": 2392.28,
+      "end": 2393.28,
+      "text": "...dyskła..."
+    },
+    {
+      "start": 2393.28,
+      "end": 2416.28,
+      "text": "...dyskła od tego..."
+    },
+    {
+      "start": 2416.28,
+      "end": 2417.28,
+      "text": "...dyskła..."
+    },
+    {
+      "start": 2417.28,
+      "end": 2441.28,
+      "text": "...dyskła od tego..."
+    },
+    {
+      "start": 3500.83,
+      "end": 3502.17,
+      "text": "Było ich w BNNT"
+    },
+    {
+      "start": 3502.17,
+      "end": 3504.49,
+      "text": "tylko dwóch, ale hałasu"
+    },
+    {
+      "start": 3504.49,
+      "end": 3506.01,
+      "text": "robili za tuzin,"
+    },
+    {
+      "start": 3506.01,
+      "end": 3508.07,
+      "text": "oczywiście kiedy chcieli,"
+    },
+    {
+      "start": 3508.07,
+      "end": 3509.65,
+      "text": "bo zdarzało im się"
+    },
+    {
+      "start": 3509.65,
+      "end": 3511.34,
+      "text": "też podążać w nieco"
+    },
+    {
+      "start": 3511.34,
+      "end": 3513.55,
+      "text": "inne muzyczne rejony,"
+    },
+    {
+      "start": 3513.55,
+      "end": 3514.97,
+      "text": "ale też często"
+    },
+    {
+      "start": 3514.97,
+      "end": 3517.6,
+      "text": "współpracowali z innymi"
+    },
+    {
+      "start": 3517.6,
+      "end": 3519.85,
+      "text": "muzykami, więc poszerzali"
+    },
+    {
+      "start": 3519.85,
+      "end": 3521.29,
+      "text": "ten swój wyjściowy"
+    },
+    {
+      "start": 3521.29,
+      "end": 3523.25,
+      "text": "skład, choćby na płycie"
+    },
+    {
+      "start": 3523.25,
+      "end": 3524.68,
+      "text": "Multiverse, której"
+    },
+    {
+      "start": 3524.68,
+      "end": 3526.11,
+      "text": "w fragmentu przed"
+    },
+    {
+      "start": 3526.11,
+      "end": 3527.87,
+      "text": "chwilą wysłuchaliśmy"
+    },
+    {
+      "start": 3527.87,
+      "end": 3529.93,
+      "text": "z Madsem Gustafsonem."
+    },
+    {
+      "start": 3530.65,
+      "end": 3532.35,
+      "text": "Ale swojego rodzaju"
+    },
+    {
+      "start": 3532.35,
+      "end": 3534.56,
+      "text": "ukoronowaniem muzycznej"
+    },
+    {
+      "start": 3534.56,
+      "end": 3536.75,
+      "text": "drogi BNNT i dopełnieniem"
+    },
+    {
+      "start": 3536.75,
+      "end": 3538.25,
+      "text": "ich fenomenu było"
+    },
+    {
+      "start": 3538.25,
+      "end": 3540.05,
+      "text": "pięć płyt tak zwanych"
+    },
+    {
+      "start": 3540.05,
+      "end": 3541.75,
+      "text": "Multiwersi, czyli"
+    },
+    {
+      "start": 3541.75,
+      "end": 3543.24,
+      "text": "wariacji na temat"
+    },
+    {
+      "start": 3543.24,
+      "end": 3545.29,
+      "text": "albumu Multiverse."
+    },
+    {
+      "start": 3545.55,
+      "end": 3546.92,
+      "text": "Mówiąc krótko, BNNT"
+    },
+    {
+      "start": 3546.92,
+      "end": 3548.48,
+      "text": "oddali swoją muzykę"
+    },
+    {
+      "start": 3548.48,
+      "end": 3550.78,
+      "text": "innym artystom, bynajmniej"
+    },
+    {
+      "start": 3550.78,
+      "end": 3552.18,
+      "text": "nie tak pokrewnym"
+    },
+    {
+      "start": 3552.18,
+      "end": 3553.66,
+      "text": "stylistycznie jak"
+    },
+    {
+      "start": 3553.66,
+      "end": 3555.31,
+      "text": "mogłoby się zdawać,"
+    },
+    {
+      "start": 3555.31,
+      "end": 3556.7,
+      "text": "by tamci zrobili z"
+    },
+    {
+      "start": 3556.7,
+      "end": 3557.98,
+      "text": "tym co chcą, ale"
+    },
+    {
+      "start": 3557.98,
+      "end": 3559.56,
+      "text": "oczywiście miało to"
+    },
+    {
+      "start": 3559.56,
+      "end": 3560.41,
+      "text": "wyjść"
+    },
+    {
+      "start": 3560.47,
+      "end": 3561.91,
+      "text": "bardzo daleko poza"
+    },
+    {
+      "start": 3561.91,
+      "end": 3563.76,
+      "text": "konwencję tak zwanego"
+    },
+    {
+      "start": 3563.76,
+      "end": 3566.4,
+      "text": "remiksu. Te pięć"
+    },
+    {
+      "start": 3566.4,
+      "end": 3569.39,
+      "text": "multiwersji to dzieła"
+    },
+    {
+      "start": 3569.39,
+      "end": 3570.85,
+      "text": "Jerusalem in my"
+    },
+    {
+      "start": 3570.85,
+      "end": 3573.87,
+      "text": "heart, Jacka Sienkiewicza,"
+    },
+    {
+      "start": 3573.87,
+      "end": 3576.25,
+      "text": "Resiny, Michała Kupicza"
+    },
+    {
+      "start": 3576.25,
+      "end": 3578.79,
+      "text": "oraz Patryka Higginsa."
+    },
+    {
+      "start": 3578.79,
+      "end": 3580.27,
+      "text": "Rzeczy skrajnie"
+    },
+    {
+      "start": 3580.27,
+      "end": 3581.33,
+      "text": "różne, ale"
+    },
+    {
+      "start": 3581.33,
+      "end": 3583.14,
+      "text": "wszystkie naprawdę"
+    },
+    {
+      "start": 3583.14,
+      "end": 3585.48,
+      "text": "udane. Wydała to krakowska"
+    },
+    {
+      "start": 3585.48,
+      "end": 3586.73,
+      "text": "oficyna Instant"
+    },
+    {
+      "start": 3586.73,
+      "end": 3587.9,
+      "text": "Classic, czyli"
+    },
+    {
+      "start": 3587.9,
+      "end": 3589.94,
+      "text": "metalowcy nawróceni"
+    },
+    {
+      "start": 3589.94,
+      "end": 3591.11,
+      "text": "na muzykę nową i"
+    },
+    {
+      "start": 3591.11,
+      "end": 3592.65,
+      "text": "eksperymentalną,"
+    },
+    {
+      "start": 3592.65,
+      "end": 3594.3,
+      "text": "więc ludzie, którzy"
+    },
+    {
+      "start": 3594.3,
+      "end": 3595.69,
+      "text": "mają nosa do takich"
+    },
+    {
+      "start": 3595.69,
+      "end": 3596.51,
+      "text": "rzeczy."
+    },
+    {
+      "start": 3596.51,
+      "end": 3598.92,
+      "text": "A ja teraz proponuję"
+    },
+    {
+      "start": 3598.92,
+      "end": 3601.33,
+      "text": "Państwu dwie próbki"
+    },
+    {
+      "start": 3601.33,
+      "end": 3604.45,
+      "text": "tego Multiwersum. Dwa"
+    },
+    {
+      "start": 3604.45,
+      "end": 3606.95,
+      "text": "fragmenty tego, co"
+    },
+    {
+      "start": 3606.95,
+      "end": 3608.85,
+      "text": "ze światem BNNT"
+    },
+    {
+      "start": 3608.85,
+      "end": 3610.96,
+      "text": "zrobili na swoją"
+    },
+    {
+      "start": 3610.96,
+      "end": 3613.05,
+      "text": "modłę Jerusalem in"
+    },
+    {
+      "start": 3613.05,
+      "end": 3615.29,
+      "text": "my heart oraz Resina."
+    },
+    {
+      "start": 3615.85,
+      "end": 3617.93,
+      "text": "Osobno, bo to będą"
+    },
+    {
+      "start": 3617.93,
+      "end": 3620.83,
+      "text": "dwie różne piosenki."
+    },
+    {
+      "start": 3620.83,
+      "end": 3622.59,
+      "text": "Trzymajcie się dzielnie."
+    },
+    {
+      "start": 4922.81,
+      "end": 4924.04,
+      "text": "Przed tym wspólnym"
+    },
+    {
+      "start": 4924.04,
+      "end": 4926.65,
+      "text": "numerem BNMT i Resin"
+    },
+    {
+      "start": 4926.65,
+      "end": 4928.27,
+      "text": "powinienem był puścić"
+    },
+    {
+      "start": 4928.27,
+      "end": 4930.33,
+      "text": "dzwony Kobonga, ale"
+    },
+    {
+      "start": 4930.33,
+      "end": 4931.77,
+      "text": "w tej audycji Kobonga"
+    },
+    {
+      "start": 4931.77,
+      "end": 4932.89,
+      "text": "nie ma, bo co"
+    },
+    {
+      "start": 4932.89,
+      "end": 4934.68,
+      "text": "prawda nie był tak"
+    },
+    {
+      "start": 4934.68,
+      "end": 4937.39,
+      "text": "doceniony jak powinien,"
+    },
+    {
+      "start": 4937.39,
+      "end": 4938.91,
+      "text": "ale zarazem był zespołem"
+    },
+    {
+      "start": 4938.91,
+      "end": 4940.21,
+      "text": "bardzo wpływowym,"
+    },
+    {
+      "start": 4940.21,
+      "end": 4941.91,
+      "text": "takim z którego wzięło"
+    },
+    {
+      "start": 4941.91,
+      "end": 4943.45,
+      "text": "się kilku bohaterów"
+    },
+    {
+      "start": 4943.45,
+      "end": 4944.99,
+      "text": "tego wydania, choćby"
+    },
+    {
+      "start": 4944.99,
+      "end": 4946.15,
+      "text": "w jakiejś przynajmniej"
+    },
+    {
+      "start": 4946.15,
+      "end": 4947.02,
+      "text": "mierze Atrocious"
+    },
+    {
+      "start": 4947.02,
+      "end": 4947.53,
+      "text": "Field,"
+    },
+    {
+      "start": 4947.53,
+      "end": 4949.33,
+      "text": "Ale też był Kobong"
+    },
+    {
+      "start": 4949.33,
+      "end": 4951.96,
+      "text": "inspiracją dla bohaterów"
+    },
+    {
+      "start": 4951.96,
+      "end": 4953.77,
+      "text": "części drugiej,"
+    },
+    {
+      "start": 4953.77,
+      "end": 4955.81,
+      "text": "których posłuchamy"
+    },
+    {
+      "start": 4955.81,
+      "end": 4957.35,
+      "text": "już za tydzień"
+    },
+    {
+      "start": 4957.35,
+      "end": 4959.7,
+      "text": "Teraz natomiast"
+    },
+    {
+      "start": 4959.7,
+      "end": 4961.69,
+      "text": "czas na ARRM, czyli"
+    },
+    {
+      "start": 4961.69,
+      "end": 4963.65,
+      "text": "zespół, jeden z"
+    },
+    {
+      "start": 4963.65,
+      "end": 4966.59,
+      "text": "wielu zespołów, Artura"
+    },
+    {
+      "start": 4966.59,
+      "end": 4968.15,
+      "text": "Rumińskiego"
+    },
+    {
+      "start": 4968.15,
+      "end": 4969.86,
+      "text": "Artura, który ma"
+    },
+    {
+      "start": 4969.86,
+      "end": 4971.44,
+      "text": "piękną karierę w"
+    },
+    {
+      "start": 4971.44,
+      "end": 4973.93,
+      "text": "furii, swoją publiczność"
+    },
+    {
+      "start": 4973.93,
+      "end": 4976.05,
+      "text": "mają też Mentoritał,"
+    },
+    {
+      "start": 4976.05,
+      "end": 4978.38,
+      "text": "Gruzja oczywiście"
+    },
+    {
+      "start": 4978.38,
+      "end": 4980.44,
+      "text": "również, ale ARRM"
+    },
+    {
+      "start": 4980.44,
+      "end": 4983.21,
+      "text": "chyba wciąż prześlizguje"
+    },
+    {
+      "start": 4983.21,
+      "end": 4985.7,
+      "text": "się pod radarem, docierając"
+    },
+    {
+      "start": 4985.7,
+      "end": 4987.17,
+      "text": "do nielicznych"
+    },
+    {
+      "start": 4987.17,
+      "end": 4990.43,
+      "text": "Szkoda, bo to fantastyczna"
+    },
+    {
+      "start": 4990.43,
+      "end": 4991.17,
+      "text": "grupa"
+    },
+    {
+      "start": 4991.17,
+      "end": 4993.53,
+      "text": "Rumińskiemu towarzyszą"
+    },
+    {
+      "start": 4993.53,
+      "end": 4995.29,
+      "text": "w niej Maciej Śmigrodzki,"
+    },
+    {
+      "start": 4995.29,
+      "end": 4997.42,
+      "text": "Rafał Miciński i"
+    },
+    {
+      "start": 4997.42,
+      "end": 4998.99,
+      "text": "Michał Leks"
+    },
+    {
+      "start": 4998.99,
+      "end": 5000.6,
+      "text": "I panowie podróżują"
+    },
+    {
+      "start": 5000.6,
+      "end": 5002.7,
+      "text": "razem przez postmetalowe"
+    },
+    {
+      "start": 5002.7,
+      "end": 5004.45,
+      "text": "czy ambientmetalowe"
+    },
+    {
+      "start": 5004.45,
+      "end": 5006.89,
+      "text": "dźwięki, które kojarzyć"
+    },
+    {
+      "start": 5006.89,
+      "end": 5008.6,
+      "text": "się mogą chociażby"
+    },
+    {
+      "start": 5008.6,
+      "end": 5009.89,
+      "text": "z grupą Earth"
+    },
+    {
+      "start": 5009.89,
+      "end": 5010.87,
+      "text": "I oczywiście to"
+    },
+    {
+      "start": 5010.87,
+      "end": 5012.22,
+      "text": "jest jak najlepsze"
+    },
+    {
+      "start": 5012.22,
+      "end": 5013.26,
+      "text": "skojarzenie, ale"
+    },
+    {
+      "start": 5013.26,
+      "end": 5014.37,
+      "text": "tutaj ARRM się nie"
+    },
+    {
+      "start": 5014.37,
+      "end": 5016.13,
+      "text": "zatrzymuje, dając"
+    },
+    {
+      "start": 5016.13,
+      "end": 5017.95,
+      "text": "głębokiego nura w"
+    },
+    {
+      "start": 5017.95,
+      "end": 5020.67,
+      "text": "krautrock i psychodelię"
+    },
+    {
+      "start": 5020.67,
+      "end": 5022.53,
+      "text": "Za chwilę posłuchamy"
+    },
+    {
+      "start": 5022.53,
+      "end": 5025.03,
+      "text": "utworu, w którym zespołowi"
+    },
+    {
+      "start": 5025.03,
+      "end": 5027.11,
+      "text": "ARRM towarzyszy Wacław"
+    },
+    {
+      "start": 5027.11,
+      "end": 5029.03,
+      "text": "Zimpel, fantastyczny"
+    },
+    {
+      "start": 5029.03,
+      "end": 5030.75,
+      "text": "klarnecista i wielki"
+    },
+    {
+      "start": 5030.75,
+      "end": 5031.43,
+      "text": "elektronik"
+    },
+    {
+      "start": 5031.43,
+      "end": 5034.27,
+      "text": "I jest to piękne połączenie"
+    },
+    {
+      "start": 5034.27,
+      "end": 5035.92,
+      "text": "Piosenka nazywa się"
+    },
+    {
+      "start": 5035.92,
+      "end": 5037.71,
+      "text": "Birth, Narodziny,"
+    },
+    {
+      "start": 5037.71,
+      "end": 5039.36,
+      "text": "pochodzi z drugiej"
+    },
+    {
+      "start": 5039.36,
+      "end": 5040.96,
+      "text": "płyty ARRM, wydanej"
+    },
+    {
+      "start": 5040.96,
+      "end": 5042.81,
+      "text": "w 2019 roku"
+    },
+    {
+      "start": 5042.81,
+      "end": 5044.38,
+      "text": "Ale okazja, by"
+    },
+    {
+      "start": 5044.38,
+      "end": 5046.64,
+      "text": "przypomnieć o tej"
+    },
+    {
+      "start": 5046.64,
+      "end": 5048.03,
+      "text": "fantastycznej grupie"
+    },
+    {
+      "start": 5048.03,
+      "end": 5049.33,
+      "text": "jest dziś bardzo dobra,"
+    },
+    {
+      "start": 5049.33,
+      "end": 5050.53,
+      "text": "bo na grudzień"
+    },
+    {
+      "start": 5050.53,
+      "end": 5052.54,
+      "text": "została zapowiedziana"
+    },
+    {
+      "start": 5052.54,
+      "end": 5054.28,
+      "text": "niedawno ich krótka"
+    },
+    {
+      "start": 5054.28,
+      "end": 5055.74,
+      "text": "trasa koncertowa"
+    },
+    {
+      "start": 5055.74,
+      "end": 5057.54,
+      "text": "obejmująca Kraków,"
+    },
+    {
+      "start": 5057.54,
+      "end": 5059.46,
+      "text": "Warszawę, Sochaczew"
+    },
+    {
+      "start": 5059.46,
+      "end": 5060.89,
+      "text": "i Katowice."
+    },
+    {
+      "start": 5061.45,
+      "end": 5063.15,
+      "text": "Usilnie namawiam,"
+    },
+    {
+      "start": 5063.15,
+      "end": 5065.42,
+      "text": "by tego nie przegapić."
+    },
+    {
+      "start": 5065.42,
+      "end": 5066.79,
+      "text": "A jeszcze wcześniej,"
+    },
+    {
+      "start": 5066.79,
+      "end": 5068.13,
+      "text": "bo już w tym tygodniu"
+    },
+    {
+      "start": 5068.13,
+      "end": 5069.73,
+      "text": "można zobaczyć i usłyszeć"
+    },
+    {
+      "start": 5069.73,
+      "end": 5071.02,
+      "text": "Artura Rumińskiego"
+    },
+    {
+      "start": 5071.02,
+      "end": 5072.24,
+      "text": "solo na krakowskim"
+    },
+    {
+      "start": 5072.24,
+      "end": 5073.81,
+      "text": "festiwalu Unsound,"
+    },
+    {
+      "start": 5073.81,
+      "end": 5075.39,
+      "text": "który też czasem"
+    },
+    {
+      "start": 5075.39,
+      "end": 5077.64,
+      "text": "zapuszcza się w ciężkie"
+    },
+    {
+      "start": 5077.64,
+      "end": 5079.5,
+      "text": "rejony, ale takie"
+    },
+    {
+      "start": 5079.5,
+      "end": 5082.01,
+      "text": "właśnie eksperymentalne"
+    },
+    {
+      "start": 5082.01,
+      "end": 5084.01,
+      "text": "i nieoczywiste."
+    },
+    {
+      "start": 5767.71,
+      "end": 5769.04,
+      "text": "Skoro już znaleźliśmy"
+    },
+    {
+      "start": 5769.04,
+      "end": 5770.52,
+      "text": "się na rubieżach"
+    },
+    {
+      "start": 5770.52,
+      "end": 5773.09,
+      "text": "furii, warto przypomnieć"
+    },
+    {
+      "start": 5773.09,
+      "end": 5774.81,
+      "text": "projekt, który połączył"
+    },
+    {
+      "start": 5774.81,
+      "end": 5777.02,
+      "text": "Nihila, lidera śląskiej"
+    },
+    {
+      "start": 5777.02,
+      "end": 5779.11,
+      "text": "grupy, z Havokiem,"
+    },
+    {
+      "start": 5779.11,
+      "end": 5780.73,
+      "text": "obecnie szefem"
+    },
+    {
+      "start": 5780.73,
+      "end": 5782.86,
+      "text": "Blinded 23, kiedyś"
+    },
+    {
+      "start": 5782.86,
+      "end": 5784.08,
+      "text": "Blinded, jeszcze"
+    },
+    {
+      "start": 5784.08,
+      "end": 5785.56,
+      "text": "wcześniej muzykiem"
+    },
+    {
+      "start": 5785.56,
       "end": 5786.55,
-      "text": "Skoro już znaleźliśmy się na rubieżach furii, warto przypomnieć projekt, który połączył Nihila, lidera śląskiej grupy, z Havokiem, obecnie szefem Blinded 23, kiedyś Blinded, jeszcze wcześniej muzykiem Behemota."
+      "text": "Behemota."
     },
     {
-      "start": 5786.93,
+      "start": 5786.91,
+      "end": 5788.46,
+      "text": "Otóż Nihil i Havok"
+    },
+    {
+      "start": 5788.46,
+      "end": 5790.56,
+      "text": "wymyślili sobie zespół"
+    },
+    {
+      "start": 5790.56,
+      "end": 5792.86,
+      "text": "jednorazowego użytku,"
+    },
+    {
+      "start": 5792.86,
+      "end": 5794.93,
+      "text": "który nazwali Seagulls"
+    },
+    {
+      "start": 5794.93,
+      "end": 5797.27,
+      "text": "Insane and Swans Deceased"
+    },
+    {
+      "start": 5797.27,
+      "end": 5799.51,
+      "text": "Mining Out the Void,"
+    },
+    {
+      "start": 5799.51,
+      "end": 5801.54,
+      "text": "czyli Szalone Mewy"
+    },
+    {
+      "start": 5801.54,
+      "end": 5803.33,
+      "text": "i Martwe Łabędzie"
+    },
+    {
+      "start": 5803.33,
       "end": 5805.39,
-      "text": "Otóż Nihil i Havok wymyślili sobie zespół jednorazowego użytku, który nazwali Seagulls Insane and Swans Deceased Mining Out the Void, czyli Szalone Mewy i Martwe Łabędzie Fedrują Pustkę."
+      "text": "Fedrują Pustkę."
     },
     {
       "start": 5805.39,
-      "end": 5826.07,
-      "text": "Piękna nazwa, muszę przyznać. Ich jedyny album, również tak zatytułowany, ukazał się w 2011 roku i był to niby black metal, ale dziwny, dziwniejszy jeszcze, znacznie bardziej niż Furia, inny odpychający."
+      "end": 5807.48,
+      "text": "Piękna nazwa, muszę"
     },
     {
-      "start": 5826.33,
+      "start": 5807.48,
+      "end": 5809.61,
+      "text": "przyznać. Ich jedyny"
+    },
+    {
+      "start": 5809.61,
+      "end": 5811.34,
+      "text": "album, również tak"
+    },
+    {
+      "start": 5811.34,
+      "end": 5813.35,
+      "text": "zatytułowany, ukazał"
+    },
+    {
+      "start": 5813.35,
+      "end": 5815.74,
+      "text": "się w 2011 roku i"
+    },
+    {
+      "start": 5815.74,
+      "end": 5817.29,
+      "text": "był to niby black"
+    },
+    {
+      "start": 5817.29,
+      "end": 5818.98,
+      "text": "metal, ale dziwny,"
+    },
+    {
+      "start": 5818.98,
+      "end": 5821.32,
+      "text": "dziwniejszy jeszcze,"
+    },
+    {
+      "start": 5821.32,
+      "end": 5822.85,
+      "text": "znacznie bardziej"
+    },
+    {
+      "start": 5822.85,
+      "end": 5826.07,
+      "text": "niż Furia, inny odpychający."
+    },
+    {
+      "start": 5826.23,
+      "end": 5828.32,
+      "text": "Czyli coś w sam raz"
+    },
+    {
+      "start": 5828.32,
+      "end": 5829.37,
+      "text": "dla nas tutaj"
+    },
+    {
+      "start": 5829.37,
+      "end": 5831.3,
+      "text": "dzisiaj. Parę lat"
+    },
+    {
+      "start": 5831.3,
+      "end": 5833.01,
+      "text": "później Havok i Nihil"
+    },
+    {
+      "start": 5833.01,
+      "end": 5834.54,
+      "text": "znowu spotkali się"
+    },
+    {
+      "start": 5834.54,
+      "end": 5835.98,
+      "text": "w studiu, ale tym"
+    },
+    {
+      "start": 5835.98,
+      "end": 5837.44,
+      "text": "razem lider Furii"
+    },
+    {
+      "start": 5837.44,
+      "end": 5839.08,
+      "text": "był gościem Blinded"
+    },
+    {
+      "start": 5839.08,
+      "end": 5841.09,
+      "text": "i wyszła z tego wspaniała"
+    },
+    {
+      "start": 5841.09,
+      "end": 5842.61,
+      "text": "skądinąd płyta nie"
+    },
+    {
+      "start": 5842.61,
+      "end": 5844.24,
+      "text": "wiosna, choć to już"
+    },
+    {
+      "start": 5844.24,
+      "end": 5845.76,
+      "text": "zupełnie inna"
+    },
+    {
+      "start": 5845.76,
       "end": 5846.85,
-      "text": "Czyli coś w sam raz dla nas tutaj dzisiaj. Parę lat później Havok i Nihil znowu spotkali się w studiu, ale tym razem lider Furii był gościem Blinded i wyszła z tego wspaniała skądinąd płyta nie wiosna, choć to już zupełnie inna historia."
+      "text": "historia."
     },
     {
       "start": 5846.85,
-      "end": 5860.53,
-      "text": "Na pożegnanie posłuchamy utworu pięć, którym Mewy i Łabędzie zamknęły swoją jedyną płytę. Dobranoc Państwu."
+      "end": 5850.1,
+      "text": "Na pożegnanie posłuchamy"
     },
     {
-      "start": 5860.53,
-      "end": 5862.27,
-      "text": "Muzyka"
+      "start": 5850.1,
+      "end": 5852.8,
+      "text": "utworu pięć, którym"
+    },
+    {
+      "start": 5852.8,
+      "end": 5855.72,
+      "text": "Mewy i Łabędzie zamknęły"
+    },
+    {
+      "start": 5855.72,
+      "end": 5858.76,
+      "text": "swoją jedyną płytę."
+    },
+    {
+      "start": 5858.76,
+      "end": 5860.93,
+      "text": "Dobranoc Państwu."
     }
   ],
   "stats": {
-    "windowCount": 12,
-    "transcribedAudioSec": 1189.36,
-    "segmentCount": 187,
-    "characterCount": 13344
-  },
-  "sourceId": "2025-10-08-wymagajaca-i-pokrecona-ciezka-muza"
+    "windowCount": 13,
+    "transcribedAudioSec": 1133.22,
+    "segmentCount": 630,
+    "characterCount": 11501
+  }
 }
