@@ -4,757 +4,1912 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109701332,
-  "fileMtimeMs": 1789150931981.7434,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0,
-      "end": 104.32
+      "start": 0.22,
+      "end": 10.02
     },
     {
       "index": 1,
-      "start": 177.48,
-      "end": 202.68
+      "start": 14,
+      "end": 32.66
     },
     {
       "index": 2,
-      "start": 345.8,
-      "end": 349.44
+      "start": 38.56,
+      "end": 46.76
     },
     {
       "index": 3,
-      "start": 384.45,
-      "end": 387.8
+      "start": 57.63,
+      "end": 102.69
     },
     {
       "index": 4,
-      "start": 495.24,
-      "end": 515.26
+      "start": 497.28,
+      "end": 507.72
     },
     {
       "index": 5,
-      "start": 1276.58,
-      "end": 1308.6
+      "start": 512.54,
+      "end": 514.28
     },
     {
       "index": 6,
-      "start": 1577.92,
-      "end": 1590.72
+      "start": 1277.5,
+      "end": 1306.96
     },
     {
       "index": 7,
-      "start": 1635.62,
-      "end": 1649.24
+      "start": 1580.06,
+      "end": 1589.06
     },
     {
       "index": 8,
-      "start": 1836.36,
-      "end": 1891.8
+      "start": 1636.57,
+      "end": 1647.11
     },
     {
       "index": 9,
-      "start": 2559.62,
-      "end": 2587.87
+      "start": 1837.21,
+      "end": 1890.79
     },
     {
       "index": 10,
-      "start": 2813.41,
-      "end": 2862.84
+      "start": 2562.46,
+      "end": 2586.92
     },
     {
       "index": 11,
-      "start": 2931.33,
-      "end": 2945.12
+      "start": 2814.49,
+      "end": 2861.83
     },
     {
       "index": 12,
-      "start": 3336.93,
-      "end": 3350.59
+      "start": 2932.19,
+      "end": 2943.45
     },
     {
       "index": 13,
-      "start": 3624.93,
-      "end": 3689.56
+      "start": 3337.88,
+      "end": 3349.68
     },
     {
       "index": 14,
-      "start": 4002.53,
-      "end": 4021.05
+      "start": 3626.01,
+      "end": 3652.55
     },
     {
       "index": 15,
-      "start": 4231.72,
-      "end": 4270.17
+      "start": 3657.79,
+      "end": 3676.49
     },
     {
       "index": 16,
-      "start": 4466.15,
-      "end": 4501.76
+      "start": 3683.84,
+      "end": 3688.48
     },
     {
       "index": 17,
-      "start": 4811.4,
-      "end": 4836.57
+      "start": 4003.52,
+      "end": 4018.86
     },
     {
       "index": 18,
-      "start": 5854.4,
-      "end": 5871.8
+      "start": 4232.6,
+      "end": 4252.36
     },
     {
       "index": 19,
-      "start": 6236.87,
-      "end": 6261.6
+      "start": 4258.2,
+      "end": 4269.1
     },
     {
       "index": 20,
-      "start": 6571.84,
-      "end": 6609.6
+      "start": 4468.32,
+      "end": 4478.32
+    },
+    {
+      "index": 21,
+      "start": 4496.35,
+      "end": 4500.61
+    },
+    {
+      "index": 22,
+      "start": 4812.6,
+      "end": 4835.56
+    },
+    {
+      "index": 23,
+      "start": 5855.39,
+      "end": 5870.21
+    },
+    {
+      "index": 24,
+      "start": 6237.76,
+      "end": 6260.58
+    },
+    {
+      "index": 25,
+      "start": 6572.92,
+      "end": 6577.16
+    },
+    {
+      "index": 26,
+      "start": 6583.07,
+      "end": 6607.01
     }
   ],
   "segments": [
     {
-      "start": 0.32,
+      "start": 0.22,
+      "end": 2.71,
+      "text": "Trójka. Program Trzeci"
+    },
+    {
+      "start": 2.71,
       "end": 4.68,
-      "text": "Trójka. Program Trzeci Polskiego Radia."
+      "text": "Polskiego Radia."
     },
     {
-      "start": 6.12,
+      "start": 6.1,
+      "end": 6.38,
+      "text": "Adam Hrynkiewicz,"
+    },
+    {
+      "start": 6.38,
+      "end": 8.14,
+      "text": "Michał Kowarski."
+    },
+    {
+      "start": 8.14,
+      "end": 9.06,
+      "text": "Meldujemy się na"
+    },
+    {
+      "start": 9.06,
       "end": 10.02,
-      "text": "Adam Hrynkiewicz, Michał Kowarski. Meldujemy się na stanowisku."
+      "text": "stanowisku."
     },
     {
-      "start": 14.04,
+      "start": 14,
       "end": 16.08,
       "text": "Ciężko na sercu."
     },
     {
       "start": 17.72,
+      "end": 18.29,
+      "text": "Przyznam, dzisiejsze"
+    },
+    {
+      "start": 18.29,
+      "end": 19.72,
+      "text": "ciężko na sercu"
+    },
+    {
+      "start": 19.72,
+      "end": 22.1,
+      "text": "będzie mniej ciężki"
+    },
+    {
+      "start": 22.1,
+      "end": 22.78,
+      "text": "niż przez ostatnie"
+    },
+    {
+      "start": 22.78,
       "end": 23.46,
-      "text": "Przyznam, dzisiejsze Ciężko na sercu będzie mniej ciężki niż przez ostatnie trzy tygodnie."
+      "text": "trzy tygodnie."
     },
     {
-      "start": 23.98,
+      "start": 23.46,
+      "end": 24.86,
+      "text": "Będzie sporo metaliki,"
+    },
+    {
+      "start": 24.86,
+      "end": 25.73,
+      "text": "pojawi się Pink"
+    },
+    {
+      "start": 25.73,
+      "end": 26.71,
+      "text": "Floyd i nowa płyta"
+    },
+    {
+      "start": 26.71,
       "end": 27.52,
-      "text": "Będzie sporo metaliki, pojawi się Pink Floyd i nowa płyta Deftons."
+      "text": "Deftons."
     },
     {
-      "start": 27.74,
-      "end": 31.54,
-      "text": "Choć nie zabraknie klimatów ciężkich i zaskakujących."
+      "start": 28.1,
+      "end": 29.16,
+      "text": "Choć nie zabraknie"
     },
     {
-      "start": 32.02,
-      "end": 32.68,
+      "start": 29.16,
+      "end": 30.29,
+      "text": "klimatów ciężkich i"
+    },
+    {
+      "start": 30.29,
+      "end": 31.52,
+      "text": "zaskakujących."
+    },
+    {
+      "start": 32.08,
+      "end": 32.66,
       "text": "Mike Patton."
     },
     {
-      "start": 38.6,
-      "end": 45.92,
-      "text": "Kiedy pierwszy raz usłyszałem ten utwór, myślałem, że to żart, że ktoś go dokleił do początkowych napisów filmu."
+      "start": 38.56,
+      "end": 39.92,
+      "text": "Kiedy pierwszy raz"
     },
     {
-      "start": 57.74,
-      "end": 66.48,
-      "text": "Potem dość szybko okazuje się, że jest to najlepiej skrojony utwór do sceny, w której rodzina spokojnie jedzie autem na wakacje."
+      "start": 39.92,
+      "end": 41.2,
+      "text": "usłyszałem ten utwór,"
     },
     {
-      "start": 67.08,
-      "end": 69.34,
-      "text": "Biorąc pod uwagę to, co się dzieje dalej w fabule."
+      "start": 41.2,
+      "end": 42.83,
+      "text": "myślałem, że to żart,"
     },
     {
-      "start": 70.34,
-      "end": 72.16,
-      "text": "Michelle Haneke, Funny Games."
+      "start": 42.83,
+      "end": 44.44,
+      "text": "że ktoś go dokleił"
     },
     {
-      "start": 72.42,
-      "end": 75.22,
-      "text": "Jeśli ktoś nie widział tego filmu, polecam bardzo."
+      "start": 44.44,
+      "end": 46.26,
+      "text": "do początkowych napisów"
     },
     {
-      "start": 76.02,
-      "end": 83.52,
-      "text": "Muzyka, zespół Naked City, utwór Bonehead, współpraca Johna Zorna i Mike'a Pattona właśnie."
+      "start": 46.26,
+      "end": 46.76,
+      "text": "filmu."
     },
     {
-      "start": 84.2,
-      "end": 88.66,
-      "text": "No polecam, jak dorzucę też album Dead Radio, wspomnianego Naked City."
+      "start": 57.63,
+      "end": 58.97,
+      "text": "Potem dość szybko"
     },
     {
-      "start": 89.34,
-      "end": 91.94,
-      "text": "Choć to i Funny Games to na mocne nerwy."
+      "start": 58.97,
+      "end": 60.03,
+      "text": "okazuje się, że"
     },
     {
-      "start": 92.36,
-      "end": 94.32,
-      "text": "Trzeba mieć dobry dzień, żeby się nie umęczyć."
+      "start": 60.03,
+      "end": 61.42,
+      "text": "jest to najlepiej"
     },
     {
-      "start": 94.96,
-      "end": 97.7,
-      "text": "Dlatego sięgniemy na początek po stare, dobre Black Sabbath."
+      "start": 61.42,
+      "end": 62.8,
+      "text": "skrojony utwór do"
     },
     {
-      "start": 98.22,
-      "end": 99.14,
-      "text": "To znaczy Faith No More."
+      "start": 62.8,
+      "end": 63.73,
+      "text": "sceny, w której"
     },
     {
-      "start": 100.1,
-      "end": 100.84,
-      "text": "To znaczy Black Sabbath."
+      "start": 63.73,
+      "end": 64.91,
+      "text": "rodzina spokojnie"
     },
     {
-      "start": 101.16,
-      "end": 102.7,
-      "text": "Wciąż Mike Patton w roli głównej."
+      "start": 64.91,
+      "end": 66.47,
+      "text": "jedzie autem na wakacje."
     },
     {
-      "start": 102.7,
-      "end": 104.32,
-      "text": "Muzyka"
+      "start": 67.09,
+      "end": 67.64,
+      "text": "Biorąc pod uwagę to,"
     },
     {
-      "start": 177.48,
-      "end": 202.68,
-      "text": "Muzyka"
+      "start": 67.64,
+      "end": 68.62,
+      "text": "co się dzieje dalej"
     },
     {
-      "start": 345.8,
-      "end": 349.44,
-      "text": "When darkness won't stop to end"
+      "start": 68.62,
+      "end": 69.33,
+      "text": "w fabule."
     },
     {
-      "start": 384.45,
-      "end": 387.81,
-      "text": "KONIEC!"
+      "start": 70.37,
+      "end": 70.57,
+      "text": "Michelle Haneke,"
     },
     {
-      "start": 495.24,
-      "end": 497.22,
-      "text": "Faith No More"
+      "start": 70.57,
+      "end": 71.89,
+      "text": "Funny Games, jeśli"
     },
     {
-      "start": 497.22,
-      "end": 498.3,
-      "text": "Warpix"
+      "start": 71.89,
+      "end": 72.97,
+      "text": "ktoś nie widział"
     },
     {
-      "start": 498.3,
-      "end": 499.02,
-      "text": "Alive"
+      "start": 72.97,
+      "end": 74.35,
+      "text": "tego filmu, polecam"
     },
     {
-      "start": 499.02,
-      "end": 499.86,
-      "text": "Brixton Academy"
+      "start": 74.35,
+      "end": 75.23,
+      "text": "bardzo."
     },
     {
-      "start": 499.86,
-      "end": 501.3,
-      "text": "1990"
+      "start": 75.23,
+      "end": 77.57,
+      "text": "A muzyka? Zespół Naked"
     },
     {
-      "start": 501.3,
+      "start": 77.57,
+      "end": 79.4,
+      "text": "City, utwór Bonehead,"
+    },
+    {
+      "start": 79.4,
+      "end": 81.18,
+      "text": "współpraca Johna Zorna"
+    },
+    {
+      "start": 81.18,
+      "end": 82.45,
+      "text": "i Mike'a Paltona"
+    },
+    {
+      "start": 82.45,
+      "end": 83.53,
+      "text": "właśnie."
+    },
+    {
+      "start": 84.19,
+      "end": 85.66,
+      "text": "No polecam, jak dorzucę"
+    },
+    {
+      "start": 85.66,
+      "end": 86.53,
+      "text": "też album Dead"
+    },
+    {
+      "start": 86.53,
+      "end": 87.87,
+      "text": "Radio, wspomnianego"
+    },
+    {
+      "start": 87.87,
+      "end": 89.23,
+      "text": "Naked City, choć to"
+    },
+    {
+      "start": 89.23,
+      "end": 90.64,
+      "text": "i Funny Games to na"
+    },
+    {
+      "start": 90.64,
+      "end": 91.93,
+      "text": "mocne nerwy."
+    },
+    {
+      "start": 92.37,
+      "end": 92.91,
+      "text": "Trzeba mieć dobry"
+    },
+    {
+      "start": 92.91,
+      "end": 93.71,
+      "text": "dzień, żeby się nie"
+    },
+    {
+      "start": 93.71,
+      "end": 94.33,
+      "text": "umęczyć."
+    },
+    {
+      "start": 94.97,
+      "end": 95.29,
+      "text": "Dlatego sięgniemy"
+    },
+    {
+      "start": 95.29,
+      "end": 96.01,
+      "text": "na początek po"
+    },
+    {
+      "start": 96.01,
+      "end": 97.03,
+      "text": "stare, dobre Black"
+    },
+    {
+      "start": 97.03,
+      "end": 97.69,
+      "text": "Sabbath."
+    },
+    {
+      "start": 98.21,
+      "end": 98.76,
+      "text": "To znaczy Faith No"
+    },
+    {
+      "start": 98.76,
+      "end": 99.13,
+      "text": "More."
+    },
+    {
+      "start": 100.05,
+      "end": 100.09,
+      "text": "To znaczy Black"
+    },
+    {
+      "start": 100.09,
+      "end": 100.85,
+      "text": "Sabbath."
+    },
+    {
+      "start": 101.13,
+      "end": 101.8,
+      "text": "Wciąż Mike Paton w"
+    },
+    {
+      "start": 101.8,
+      "end": 102.69,
+      "text": "roli głównej."
+    },
+    {
+      "start": 497.28,
+      "end": 499.43,
+      "text": "Warpix Live Brixton"
+    },
+    {
+      "start": 499.43,
+      "end": 501.54,
+      "text": "Academy 1990"
+    },
+    {
+      "start": 501.54,
       "end": 503.16,
       "text": "Na dobry początek"
     },
     {
       "start": 503.16,
-      "end": 504.92,
-      "text": "Wspomniałem, że"
+      "end": 505.56,
+      "text": "Wspomniałem, że Deftones"
     },
     {
-      "start": 504.92,
-      "end": 507.1,
-      "text": "Deftones wydało w piątek nową płytę"
+      "start": 505.56,
+      "end": 507,
+      "text": "wydało w piątek nową"
     },
     {
-      "start": 507.1,
-      "end": 513.64,
-      "text": "Wspominałem"
+      "start": 507,
+      "end": 507.72,
+      "text": "płytę"
     },
     {
-      "start": 513.64,
-      "end": 515.26,
-      "text": "Wspominałem"
+      "start": 512.54,
+      "end": 514.28,
+      "text": "Wspominałem."
     },
     {
-      "start": 1276.58,
-      "end": 1280.34,
-      "text": "I my z Adamem tutaj nawet palca nie przyłożyliśmy."
+      "start": 1277.5,
+      "end": 1278.7,
+      "text": "I my z Adamem tutaj"
     },
     {
-      "start": 1281.02,
-      "end": 1285.52,
-      "text": "Sami tak ładnie panowie z Deptons wymyślili te utwory, żeby się łączyły."
+      "start": 1278.7,
+      "end": 1279.64,
+      "text": "nawet palca nie"
     },
     {
-      "start": 1286.56,
-      "end": 1294.4,
-      "text": "Płyta nazywa się Private Music, wyszła w piątek i przed chwilą usłyszeliśmy utwory od 4 do 6, jak stoi na albumie."
+      "start": 1279.64,
+      "end": 1280.32,
+      "text": "przyłożyliśmy."
     },
     {
-      "start": 1295.82,
+      "start": 1281.04,
+      "end": 1282.33,
+      "text": "Sami tak ładnie panowie"
+    },
+    {
+      "start": 1282.33,
+      "end": 1283.54,
+      "text": "z DevTons wymyślili"
+    },
+    {
+      "start": 1283.54,
+      "end": 1284.79,
+      "text": "te utwory, żeby się"
+    },
+    {
+      "start": 1284.79,
+      "end": 1285.5,
+      "text": "łączyły."
+    },
+    {
+      "start": 1286.58,
+      "end": 1286.67,
+      "text": "Płyta nazywa się"
+    },
+    {
+      "start": 1286.67,
+      "end": 1288.55,
+      "text": "Private Music, wyszła"
+    },
+    {
+      "start": 1288.55,
+      "end": 1290.12,
+      "text": "w piątek i przed"
+    },
+    {
+      "start": 1290.12,
+      "end": 1291.38,
+      "text": "chwilą usłyszeliśmy"
+    },
+    {
+      "start": 1291.38,
+      "end": 1292.87,
+      "text": "utwory od 4 do 6,"
+    },
+    {
+      "start": 1292.87,
+      "end": 1294.38,
+      "text": "jak stoi na albumie."
+    },
+    {
+      "start": 1295.22,
+      "end": 1296.27,
+      "text": "Dla przypomnienia,"
+    },
+    {
+      "start": 1296.27,
+      "end": 1298.91,
+      "text": "5 lutego 2026 roku"
+    },
+    {
+      "start": 1298.91,
+      "end": 1300.47,
+      "text": "DevTons odwiedzi"
+    },
+    {
+      "start": 1300.47,
+      "end": 1302.33,
+      "text": "Atlas Arenę w Łodzi"
+    },
+    {
+      "start": 1302.33,
+      "end": 1303.23,
+      "text": "i mam nadzieję, że"
+    },
+    {
+      "start": 1303.23,
       "end": 1304.76,
-      "text": "Dla przypomnienia, 5 lutego 2026 roku Deptons odwiedzi Atlas Arenę w Łodzi i mam nadzieję, że zagrają Life Party."
+      "text": "zagrają Night Party."
     },
     {
-      "start": 1305.3,
-      "end": 1306.98,
+      "start": 1305.66,
+      "end": 1306.96,
       "text": "Cofamy się o 25 lat."
     },
     {
-      "start": 1578.74,
+      "start": 1580.06,
+      "end": 1582.37,
+      "text": "Deftones, White Pony,"
+    },
+    {
+      "start": 1582.37,
       "end": 1584.18,
-      "text": "Naive Party, Deftones, White Pony, 1990 rok."
+      "text": "1990 rok."
     },
     {
       "start": 1584.7,
-      "end": 1590.72,
-      "text": "I przyznam, że te kobiece wokale do złudzenia kojarzą mi się z tym..."
+      "end": 1585.55,
+      "text": "I przyznam, że te"
     },
     {
-      "start": 1636.42,
-      "end": 1645.08,
-      "text": "Trasa szybkiego ruchu, pusta droga i zachód słońca w akompaniamencie The Great Gig in the Sky."
+      "start": 1585.55,
+      "end": 1587.01,
+      "text": "kobiece wokale do"
     },
     {
-      "start": 1645.64,
-      "end": 1646.48,
+      "start": 1587.01,
+      "end": 1588.2,
+      "text": "złudzenia kojarzą"
+    },
+    {
+      "start": 1588.2,
+      "end": 1589.06,
+      "text": "mi się z tym."
+    },
+    {
+      "start": 1636.57,
+      "end": 1638.36,
+      "text": "Trasa szybkiego ruchu,"
+    },
+    {
+      "start": 1638.36,
+      "end": 1640.39,
+      "text": "pusta droga i zachód"
+    },
+    {
+      "start": 1640.39,
+      "end": 1642.91,
+      "text": "słońca w akompaniamencie"
+    },
+    {
+      "start": 1642.91,
+      "end": 1644.17,
+      "text": "The Great Gig in"
+    },
+    {
+      "start": 1644.17,
+      "end": 1645.07,
+      "text": "the Sky."
+    },
+    {
+      "start": 1645.63,
+      "end": 1647.11,
       "text": "Ciężko to przebić."
     },
     {
-      "start": 1648.48,
-      "end": 1649.24,
-      "text": "Muzyka"
+      "start": 1837.21,
+      "end": 1838.99,
+      "text": "Złośliwi powiedzą,"
     },
     {
-      "start": 1836.36,
-      "end": 1838.78,
-      "text": "Złośliwi powiedzą"
+      "start": 1838.99,
+      "end": 1839.97,
+      "text": "no tak, ale przecież"
     },
     {
-      "start": 1838.78,
-      "end": 1841.24,
-      "text": "No tak, ale przecież to jest audycja metalowa."
+      "start": 1839.97,
+      "end": 1840.62,
+      "text": "to jest audycja"
     },
     {
-      "start": 1841.46,
-      "end": 1847.38,
-      "text": "Przyznaję, grań Floydów w audycji Ciężko na sercu jest delikatnym rozminięciem się z tematem,"
+      "start": 1840.62,
+      "end": 1841.23,
+      "text": "metalowa."
     },
     {
-      "start": 1848.04,
-      "end": 1852.54,
-      "text": "ale myślę, że Floydów świadomy jest każdy, kto słucha metalu."
+      "start": 1841.23,
+      "end": 1842.16,
+      "text": "Przyznaję, grań"
     },
     {
-      "start": 1853.24,
-      "end": 1858.08,
-      "text": "Można ich lubić, można uwielbiać, można nie znać, nie być przekonanym,"
+      "start": 1842.16,
+      "end": 1843.46,
+      "text": "Floydów w audycji Ciężko"
     },
     {
-      "start": 1858.08,
-      "end": 1862.62,
-      "text": "ale każdy jakoś zareaguje, kiedy usłyszy nazwę Pink Floyd."
+      "start": 1843.46,
+      "end": 1845.26,
+      "text": "na sercu jest delikatnym"
     },
     {
-      "start": 1864.1,
-      "end": 1868.44,
-      "text": "Jeśli ktoś przekonany nie jest, a przesłucha w całości następny utwór,"
+      "start": 1845.26,
+      "end": 1846.59,
+      "text": "rozminięciem się z"
     },
     {
-      "start": 1869.76,
-      "end": 1873.48,
-      "text": "to myślę, że spokojnie może się nazywać aspirującym Floydowcem"
+      "start": 1846.59,
+      "end": 1847.39,
+      "text": "tematem,"
     },
     {
-      "start": 1873.48,
-      "end": 1877.08,
+      "start": 1848.07,
+      "end": 1849.16,
+      "text": "ale myślę, że Floydów"
+    },
+    {
+      "start": 1849.16,
+      "end": 1850.84,
+      "text": "świadomy jest każdy,"
+    },
+    {
+      "start": 1850.84,
+      "end": 1852.55,
+      "text": "kto słucha metalu."
+    },
+    {
+      "start": 1853.23,
+      "end": 1853.81,
+      "text": "Można ich lubić,"
+    },
+    {
+      "start": 1853.81,
+      "end": 1855.16,
+      "text": "można uwielbiać,"
+    },
+    {
+      "start": 1855.16,
+      "end": 1856.64,
+      "text": "można nie znać, nie"
+    },
+    {
+      "start": 1856.64,
+      "end": 1858.07,
+      "text": "być przekonanym,"
+    },
+    {
+      "start": 1858.49,
+      "end": 1860.3,
+      "text": "ale każdy jakoś zareaguje,"
+    },
+    {
+      "start": 1860.3,
+      "end": 1861.63,
+      "text": "kiedy usłyszy nazwę"
+    },
+    {
+      "start": 1861.63,
+      "end": 1862.61,
+      "text": "Pink Floyd."
+    },
+    {
+      "start": 1864.11,
+      "end": 1865.46,
+      "text": "Jeśli ktoś przekonany"
+    },
+    {
+      "start": 1865.46,
+      "end": 1866.88,
+      "text": "nie jest, a przesłucha"
+    },
+    {
+      "start": 1866.88,
+      "end": 1867.99,
+      "text": "w całości następny"
+    },
+    {
+      "start": 1867.99,
+      "end": 1868.43,
+      "text": "utwór,"
+    },
+    {
+      "start": 1869.13,
+      "end": 1870.23,
+      "text": "to myślę, że spokojnie"
+    },
+    {
+      "start": 1870.23,
+      "end": 1871.49,
+      "text": "może się nazywać"
+    },
+    {
+      "start": 1871.49,
+      "end": 1873.47,
+      "text": "aspirującym Floydowcem"
+    },
+    {
+      "start": 1873.47,
+      "end": 1877.09,
       "text": "i brać się za dyskografię."
     },
     {
-      "start": 1877.86,
-      "end": 1879.18,
-      "text": "Ja bym zaczął The Virgin Bell chyba."
+      "start": 1877.87,
+      "end": 1877.93,
+      "text": "Ja bym zaczął od"
     },
     {
-      "start": 1879.9,
-      "end": 1886.68,
-      "text": "W każdym razie, w maju wyszedł remaster koncertu z Pompejów z 1972 roku"
+      "start": 1877.93,
+      "end": 1879.19,
+      "text": "Vision Bell chyba."
     },
     {
-      "start": 1886.68,
-      "end": 1890.14,
-      "text": "i ostatnio ta płyta jeździ ze mną w samochodzie."
+      "start": 1879.93,
+      "end": 1880.84,
+      "text": "W każdym razie, w"
     },
     {
-      "start": 2559.62,
-      "end": 2566.92,
-      "text": "Echos. Część pierwsza. Pink Floyd. Live at Pompeii. Remastered 2025."
+      "start": 1880.84,
+      "end": 1883.07,
+      "text": "maju wyszedł remaster"
     },
     {
-      "start": 2567.62,
-      "end": 2572.52,
-      "text": "Ostatnio wracając z Mazur przesłuchałem całość ze dwa razy."
+      "start": 1883.07,
+      "end": 1884.8,
+      "text": "koncertu z Pompejów"
     },
     {
-      "start": 2573.02,
-      "end": 2577.64,
-      "text": "Polecam bardzo. Bardzo uniwersalny towarzysz drogi i nie tylko."
+      "start": 1884.8,
+      "end": 1886.69,
+      "text": "z 1972 roku"
     },
     {
-      "start": 2578.34,
-      "end": 2581.7,
-      "text": "Ale potem zrobiło się ciemno, zaczęło padać."
+      "start": 1886.69,
+      "end": 1888.2,
+      "text": "i ostatnio ta płyta,"
     },
     {
-      "start": 2582.7,
-      "end": 2586.26,
-      "text": "Trzeba było włączyć sobie coś dynamiczniejszego."
+      "start": 1888.2,
+      "end": 1889.54,
+      "text": "no, jeździ ze mną w"
     },
     {
-      "start": 2814.41,
+      "start": 1889.54,
+      "end": 1890.79,
+      "text": "samochodzie."
+    },
+    {
+      "start": 2562.46,
+      "end": 2564.37,
+      "text": "Pink Floyd, Live at"
+    },
+    {
+      "start": 2564.37,
+      "end": 2565.92,
+      "text": "Pompeii Remastered"
+    },
+    {
+      "start": 2565.92,
+      "end": 2567,
+      "text": "2025"
+    },
+    {
+      "start": 2567,
+      "end": 2568.91,
+      "text": "Ostatnio wracając z"
+    },
+    {
+      "start": 2568.91,
+      "end": 2570.15,
+      "text": "Mazur przesłuchałem"
+    },
+    {
+      "start": 2570.15,
+      "end": 2572.2,
+      "text": "całość, no, ze dwa"
+    },
+    {
+      "start": 2572.2,
+      "end": 2572.7,
+      "text": "razy"
+    },
+    {
+      "start": 2572.7,
+      "end": 2573.91,
+      "text": "Polecam bardzo,"
+    },
+    {
+      "start": 2573.91,
+      "end": 2575.29,
+      "text": "bardzo uniwersalny"
+    },
+    {
+      "start": 2575.29,
+      "end": 2576.55,
+      "text": "towarzysz drogi i"
+    },
+    {
+      "start": 2576.55,
+      "end": 2577.68,
+      "text": "nie tylko"
+    },
+    {
+      "start": 2577.68,
+      "end": 2579.4,
+      "text": "No ale potem zrobiło"
+    },
+    {
+      "start": 2579.4,
+      "end": 2581.23,
+      "text": "się ciemno, zaczęło"
+    },
+    {
+      "start": 2581.23,
+      "end": 2581.76,
+      "text": "padać"
+    },
+    {
+      "start": 2581.76,
+      "end": 2583.83,
+      "text": "Trzeba było włączyć"
+    },
+    {
+      "start": 2583.83,
+      "end": 2586.92,
+      "text": "sobie coś dynamiczniejszego"
+    },
+    {
+      "start": 2814.49,
+      "end": 2815.21,
+      "text": "Włączanie płyty"
+    },
+    {
+      "start": 2815.21,
+      "end": 2816.25,
+      "text": "Ride the Lightning,"
+    },
+    {
+      "start": 2816.25,
+      "end": 2817.48,
+      "text": "kiedy akurat burza"
+    },
+    {
+      "start": 2817.48,
+      "end": 2819.07,
+      "text": "szaleje, to oczywisty"
+    },
+    {
+      "start": 2819.07,
+      "end": 2820.47,
+      "text": "wybór, ale czasem"
+    },
+    {
+      "start": 2820.47,
       "end": 2822.19,
-      "text": "Włączanie płyty Ride the Lightning, kiedy akurat burza szaleje, to oczywisty wybór, ale czasem takie są najlepsze."
+      "text": "takie są najlepsze."
     },
     {
       "start": 2822.87,
+      "end": 2824.22,
+      "text": "Moim zdaniem najlepsza"
+    },
+    {
+      "start": 2824.22,
+      "end": 2825.66,
+      "text": "płyta metaliki i"
+    },
+    {
+      "start": 2825.66,
+      "end": 2827.18,
+      "text": "jestem gotów się o"
+    },
+    {
+      "start": 2827.18,
       "end": 2828.61,
-      "text": "Moim zdaniem najlepsza płyta Metalliki i jestem gotów się o to pokłócić."
+      "text": "to pokłócić."
     },
     {
       "start": 2829.03,
+      "end": 2829.66,
+      "text": "Michał Kowarski,"
+    },
+    {
+      "start": 2829.66,
+      "end": 2831.34,
+      "text": "mapopolskieradio.pl."
+    },
+    {
+      "start": 2831.34,
       "end": 2832.77,
-      "text": "Michał Kowarski, mapopolskieradio.pl. Zapraszam do dyskusji."
+      "text": "Zapraszam do dyskusji."
     },
     {
       "start": 2833.49,
-      "end": 2839.25,
-      "text": "I jestem też gotów się pokłócić o to, że Metallica zawsze była trzymana przez prawą rękę Jamesa Hetfielda."
+      "end": 2833.82,
+      "text": "I jestem też gotów"
     },
     {
-      "start": 2839.25,
-      "end": 2842.03,
-      "text": "Uwaga, teraz będzie żart dla gitarzystów."
+      "start": 2833.82,
+      "end": 2834.94,
+      "text": "się pokłócić o to,"
     },
     {
-      "start": 2842.59,
+      "start": 2834.94,
+      "end": 2836.06,
+      "text": "że metalika zawsze"
+    },
+    {
+      "start": 2836.06,
+      "end": 2837.29,
+      "text": "była trzymana przez"
+    },
+    {
+      "start": 2837.29,
+      "end": 2838.3,
+      "text": "prawą rękę Jamesa"
+    },
+    {
+      "start": 2838.3,
+      "end": 2839.23,
+      "text": "Hetfielda."
+    },
+    {
+      "start": 2839.57,
+      "end": 2840.53,
+      "text": "Uwaga, teraz będzie"
+    },
+    {
+      "start": 2840.53,
+      "end": 2842.01,
+      "text": "żart dla gitarzystów."
+    },
+    {
+      "start": 2842.01,
+      "end": 2843.81,
+      "text": "W drugim Elowostrołęce"
+    },
+    {
+      "start": 2843.81,
+      "end": 2845.52,
+      "text": "mawiano, że Hetfield"
+    },
+    {
+      "start": 2845.52,
+      "end": 2847.14,
+      "text": "byłby w stanie zagrać"
+    },
+    {
+      "start": 2847.14,
+      "end": 2848.94,
+      "text": "Blit Meshuga kostkując"
+    },
+    {
+      "start": 2848.94,
       "end": 2849.77,
-      "text": "W drugim Elowostrołęce mawiano, że Hetfield byłby w stanie zagrać Blit Meshugga kostkując z dołu."
+      "text": "z dołu."
     },
     {
       "start": 2850.61,
+      "end": 2850.78,
+      "text": "O gitarzystach"
+    },
+    {
+      "start": 2850.78,
+      "end": 2851.42,
+      "text": "jeszcze trochę"
+    },
+    {
+      "start": 2851.42,
       "end": 2851.93,
-      "text": "O gitarzystach jeszcze trochę będzie."
+      "text": "będzie."
     },
     {
       "start": 2852.69,
-      "end": 2861.17,
-      "text": "Wiadomo, Hetfield to gitara rytmiczna, ale jak mu przychodziło nagrywać solówki, takie, że aż serce rośnie."
+      "end": 2853.65,
+      "text": "Wiadomo, Hetfield"
     },
     {
-      "start": 2931.33,
+      "start": 2853.65,
+      "end": 2855.53,
+      "text": "to gitara rytmiczna,"
+    },
+    {
+      "start": 2855.53,
+      "end": 2857.53,
+      "text": "ale jak mu przychodziło"
+    },
+    {
+      "start": 2857.53,
+      "end": 2859.23,
+      "text": "nagrywać solówki,"
+    },
+    {
+      "start": 2859.23,
+      "end": 2860.83,
+      "text": "takie, że aż serce"
+    },
+    {
+      "start": 2860.83,
+      "end": 2861.83,
+      "text": "rośnie."
+    },
+    {
+      "start": 2932.19,
+      "end": 2933.28,
+      "text": "Ale też jestem daleki"
+    },
+    {
+      "start": 2933.28,
+      "end": 2934.61,
+      "text": "od stwierdzenia, że"
+    },
+    {
+      "start": 2934.61,
       "end": 2936.71,
-      "text": "Ale też jestem daleki od stwierdzenia, że nie cenię reszty zespołu."
+      "text": "nie cenię reszty zespołu."
     },
     {
       "start": 2936.97,
+      "end": 2938.17,
+      "text": "Na przykład Jasonowi"
+    },
+    {
+      "start": 2938.17,
+      "end": 2939.49,
+      "text": "Newsteadowi zawsze"
+    },
+    {
+      "start": 2939.49,
       "end": 2940.91,
-      "text": "Na przykład Jasonowi Newsteadowi zawsze się po głowie dostaje,"
+      "text": "się po głowie dostaje,"
     },
     {
-      "start": 2941.39,
+      "start": 2940.91,
+      "end": 2941.74,
+      "text": "a takie fajne"
+    },
+    {
+      "start": 2941.74,
       "end": 2943.45,
-      "text": "a takie fajne partie potrafią komponować."
+      "text": "partie potrafi ukomponować."
     },
     {
-      "start": 3336.93,
-      "end": 3339.45,
-      "text": "My Friend in Misery"
+      "start": 3337.88,
+      "end": 3340.02,
+      "text": "\"My Friend in Misery\","
     },
     {
-      "start": 3339.45,
-      "end": 3342.39,
-      "text": "Metallica i pamiętna partia"
+      "start": 3340.02,
+      "end": 3341.91,
+      "text": "Metallica i pamiętna"
     },
     {
-      "start": 3342.39,
-      "end": 3343.47,
-      "text": "Jasona Newstada"
+      "start": 3341.91,
+      "end": 3343.88,
+      "text": "partia Jasona Newsteda."
     },
     {
-      "start": 3343.47,
-      "end": 3346.03,
-      "text": "Szkoda, że całkiem go wycięli"
+      "start": 3343.88,
+      "end": 3345,
+      "text": "Szkoda, że całkiem"
     },
     {
-      "start": 3346.03,
-      "end": 3346.91,
-      "text": "z Injustice for All"
+      "start": 3345,
+      "end": 3346.18,
+      "text": "go wycieli z \"Justice"
     },
     {
-      "start": 3346.91,
-      "end": 3348.97,
-      "text": "Ale to da się naprawić"
+      "start": 3346.18,
+      "end": 3347.99,
+      "text": "for All\", ale to da"
     },
     {
-      "start": 3348.97,
-      "end": 3350.59,
-      "text": "Muzyka"
+      "start": 3347.99,
+      "end": 3349.68,
+      "text": "się naprawić."
     },
     {
-      "start": 3625.81,
-      "end": 3633.15,
-      "text": "Swoją drogą ta płyta wyszła 24 sierpnia 1988 roku, więc ocieramy się o rocznicę."
+      "start": 3626.01,
+      "end": 3627.27,
+      "text": "Swoją drogą ta płyta"
+    },
+    {
+      "start": 3627.27,
+      "end": 3629.52,
+      "text": "wyszła 24 sierpnia"
+    },
+    {
+      "start": 3629.52,
+      "end": 3631.31,
+      "text": "1988 roku,"
+    },
+    {
+      "start": 3631.77,
+      "end": 3632.35,
+      "text": "więc ocieramy się o"
+    },
+    {
+      "start": 3632.35,
+      "end": 3633.13,
+      "text": "rocznicę."
     },
     {
       "start": 3633.67,
+      "end": 3634.12,
+      "text": "Lars też potrafi"
+    },
+    {
+      "start": 3634.12,
+      "end": 3635.43,
+      "text": "komponować genialne"
+    },
+    {
+      "start": 3635.43,
       "end": 3636.11,
-      "text": "Lars też potrafi komponować genialne partie."
+      "text": "partie."
     },
     {
       "start": 3636.81,
-      "end": 3643.85,
-      "text": "Dyer's Eve, Injustice for All i myślę, że panowie na Master of Puppets i Injustice for All w szczególności"
+      "end": 3638.11,
+      "text": "Dyer's Eve, Injustice"
     },
     {
-      "start": 3643.85,
-      "end": 3650.03,
-      "text": "bawili się rytmem i potrafili takie delikatne załamania wkomponowywać bez poczucia,"
+      "start": 3638.11,
+      "end": 3638.73,
+      "text": "for All"
     },
     {
-      "start": 3650.37,
-      "end": 3652.53,
-      "text": "że dzieje się coś wyrywanego z kontekstu."
+      "start": 3638.73,
+      "end": 3640.29,
+      "text": "i myślę, że panowie"
     },
     {
-      "start": 3654.93,
-      "end": 3660.15,
-      "text": "Raczej dzieje się coś intrygującego."
+      "start": 3640.29,
+      "end": 3641.91,
+      "text": "na Master of Puppets"
     },
     {
-      "start": 3661.67,
-      "end": 3666.83,
-      "text": "Można się oczywiście z Larsa śmiać, że gra nie równo, ale ostatnio naprawdę trzyma formę"
+      "start": 3641.91,
+      "end": 3642.91,
+      "text": "i Injustice for All"
     },
     {
-      "start": 3666.83,
-      "end": 3672.57,
-      "text": "i gdyby nie on, pewnie ta audycja nie miałaby miejsca, bo dzięki jego minom w teledysku St. Anger"
+      "start": 3642.91,
+      "end": 3643.87,
+      "text": "w szczególności"
     },
     {
-      "start": 3672.57,
-      "end": 3675.81,
-      "text": "zapragnąłem grę z na perkusji i zakochałem się w metalu."
+      "start": 3643.87,
+      "end": 3645.35,
+      "text": "bawili się rytmem i"
     },
     {
-      "start": 3683.75,
-      "end": 3687.85,
-      "text": "O odkrywaniu muzyki jeszcze będzie, ale najpierw nowy koroner."
+      "start": 3645.35,
+      "end": 3647.38,
+      "text": "potrafili takie delikatne"
     },
     {
-      "start": 4002.53,
-      "end": 4013.13,
-      "text": "Dissonance Theory ukaże się 17 października i to będzie pierwsza płyta szwajcarskiego koronera od 1993 roku."
+      "start": 3647.38,
+      "end": 3648.23,
+      "text": "załamania"
     },
     {
-      "start": 4013.63,
-      "end": 4015.05,
-      "text": "Także no, nie w kij dmuchał."
+      "start": 3648.23,
+      "end": 3649.3,
+      "text": "wkomponowywać bez"
     },
     {
-      "start": 4015.61,
-      "end": 4019.37,
-      "text": "Zacieram ręce na tę płytę, a tymczasem Szwecja."
+      "start": 3649.3,
+      "end": 3650.58,
+      "text": "poczucia, że dzieje"
     },
     {
-      "start": 4231.72,
+      "start": 3650.58,
+      "end": 3651.64,
+      "text": "się coś wyrywanego"
+    },
+    {
+      "start": 3651.64,
+      "end": 3652.55,
+      "text": "z kontekstu."
+    },
+    {
+      "start": 3657.79,
+      "end": 3659.33,
+      "text": "Raczej dzieje się"
+    },
+    {
+      "start": 3659.33,
+      "end": 3661.27,
+      "text": "coś intrygującego."
+    },
+    {
+      "start": 3661.27,
+      "end": 3661.88,
+      "text": "Można się"
+    },
+    {
+      "start": 3661.88,
+      "end": 3663.18,
+      "text": "oczywiście z Larsta"
+    },
+    {
+      "start": 3663.18,
+      "end": 3663.75,
+      "text": "śmiać,"
+    },
+    {
+      "start": 3663.75,
+      "end": 3665.14,
+      "text": "przygrani równo,"
+    },
+    {
+      "start": 3665.14,
+      "end": 3665.79,
+      "text": "ale ostatnio"
+    },
+    {
+      "start": 3665.79,
+      "end": 3666.62,
+      "text": "naprawdę trzyma"
+    },
+    {
+      "start": 3666.62,
+      "end": 3667.03,
+      "text": "formę"
+    },
+    {
+      "start": 3667.03,
+      "end": 3668.29,
+      "text": "i gdyby nie on, pewnie"
+    },
+    {
+      "start": 3668.29,
+      "end": 3669.15,
+      "text": "ta audycja nie miałaby"
+    },
+    {
+      "start": 3669.15,
+      "end": 3669.67,
+      "text": "miejsca,"
+    },
+    {
+      "start": 3669.67,
+      "end": 3671.18,
+      "text": "bo dzięki jego minom"
+    },
+    {
+      "start": 3671.18,
+      "end": 3672.4,
+      "text": "w teledysku \"Saint"
+    },
+    {
+      "start": 3672.4,
+      "end": 3672.99,
+      "text": "Anger\""
+    },
+    {
+      "start": 3672.99,
+      "end": 3673.97,
+      "text": "zapragnąłem grę z"
+    },
+    {
+      "start": 3673.97,
+      "end": 3675.46,
+      "text": "na perkusji i zakochałem"
+    },
+    {
+      "start": 3675.46,
+      "end": 3676.49,
+      "text": "się w metalu."
+    },
+    {
+      "start": 3683.84,
+      "end": 3684.93,
+      "text": "O odkrywaniu muzyki"
+    },
+    {
+      "start": 3684.93,
+      "end": 3686.42,
+      "text": "jeszcze będzie, ale"
+    },
+    {
+      "start": 3686.42,
+      "end": 3688.48,
+      "text": "najpierw nowy koroner."
+    },
+    {
+      "start": 4003.52,
+      "end": 4005.39,
+      "text": "Dissonance Fury ukaże"
+    },
+    {
+      "start": 4005.39,
+      "end": 4007.32,
+      "text": "się 17 października"
+    },
+    {
+      "start": 4007.32,
+      "end": 4008.68,
+      "text": "i to będzie pierwsza"
+    },
+    {
+      "start": 4008.68,
+      "end": 4010.42,
+      "text": "płyta szwajcarskiego"
+    },
+    {
+      "start": 4010.42,
+      "end": 4012.52,
+      "text": "Koronera od 1993"
+    },
+    {
+      "start": 4012.52,
+      "end": 4013.93,
+      "text": "roku, także nie w"
+    },
+    {
+      "start": 4013.93,
+      "end": 4015.08,
+      "text": "kij dmuchał."
+    },
+    {
+      "start": 4015.6,
+      "end": 4016.64,
+      "text": "Zacieram ręce na tę"
+    },
+    {
+      "start": 4016.64,
+      "end": 4018.86,
+      "text": "płytę, a tymczasem..."
+    },
+    {
+      "start": 4232.6,
+      "end": 4235,
+      "text": "Neverlasting, stosunkowo"
+    },
+    {
+      "start": 4235,
+      "end": 4236.19,
+      "text": "nieznanego zespołu"
+    },
+    {
+      "start": 4236.19,
+      "end": 4237.73,
+      "text": "Feared, a szkoda,"
+    },
+    {
+      "start": 4237.73,
+      "end": 4238.64,
+      "text": "bo jest to naprawdę"
+    },
+    {
+      "start": 4238.64,
+      "end": 4239.6,
+      "text": "genialny zespół, za"
+    },
+    {
+      "start": 4239.6,
       "end": 4241.26,
-      "text": "Neverlasting, stosunkowo nieznanego zespołu Feared, a szkoda, bo jest to naprawdę genialny zespół, za którym stoi Ola Englund."
+      "text": "którym stoi Ola Englund."
     },
     {
       "start": 4241.88,
-      "end": 4251.7,
-      "text": "Gość, który ponad 10 lat temu pokazał całemu światu za pośrednictwem serwisu YouTube, że stosunkowo skromnym nakładem finansowym można ukręcić nie lada brzmienie w domu."
+      "end": 4242.39,
+      "text": "Gość, który ponad"
     },
     {
-      "start": 4258.1,
-      "end": 4268.44,
-      "text": "Tutaj będzie dwóch bohaterów. Opoka metalowego brzmienia. Engl Savage i Mesa Boogie Dua Rectifier. Nie zwracajmy uwagi na bębny."
+      "start": 4242.39,
+      "end": 4243.81,
+      "text": "10 lat temu pokazał"
     },
     {
-      "start": 4466.15,
-      "end": 4474.67,
-      "text": "Wspaniałe w filmach Oli było to, że poza jego riffami można było natrafić na motywy innych artystów."
+      "start": 4243.81,
+      "end": 4245.69,
+      "text": "całemu światu za pośrednictwem"
     },
     {
-      "start": 4475.31,
-      "end": 4477.69,
-      "text": "Uwaga, teraz będzie jaka to melodia."
+      "start": 4245.69,
+      "end": 4247.04,
+      "text": "serwisu YouTube,"
     },
     {
-      "start": 4496.15,
-      "end": 4500.13,
-      "text": "Ci, co zgadli, że to entumpt, mogą sobie wpisać plusa."
+      "start": 4247.04,
+      "end": 4248.44,
+      "text": "że stosunkowo skromnym"
     },
     {
-      "start": 4811.4,
+      "start": 4248.44,
+      "end": 4249.71,
+      "text": "nakładem finansowym"
+    },
+    {
+      "start": 4249.71,
+      "end": 4251.04,
+      "text": "można ukręcić nie lada"
+    },
+    {
+      "start": 4251.04,
+      "end": 4252.36,
+      "text": "brzmienie w domu."
+    },
+    {
+      "start": 4258.2,
+      "end": 4259.47,
+      "text": "Tutaj będzie dwóch"
+    },
+    {
+      "start": 4259.47,
+      "end": 4261.85,
+      "text": "bohaterów: Opoka"
+    },
+    {
+      "start": 4261.85,
+      "end": 4263.18,
+      "text": "metalowego brzmienia."
+    },
+    {
+      "start": 4263.18,
+      "end": 4265.1,
+      "text": "Angle Savage i Mesa"
+    },
+    {
+      "start": 4265.1,
+      "end": 4266.72,
+      "text": "Boogie Dua Rectifier."
+    },
+    {
+      "start": 4266.72,
+      "end": 4268.35,
+      "text": "Nie zwracajmy uwagi"
+    },
+    {
+      "start": 4268.35,
+      "end": 4269.1,
+      "text": "na bębny."
+    },
+    {
+      "start": 4468.32,
+      "end": 4470.32,
+      "text": "Oli było to, że"
+    },
+    {
+      "start": 4470.32,
+      "end": 4471.53,
+      "text": "poza jego riffami"
+    },
+    {
+      "start": 4471.53,
+      "end": 4472.32,
+      "text": "można było"
+    },
+    {
+      "start": 4472.32,
+      "end": 4474.32,
+      "text": "natrafić na motywy"
+    },
+    {
+      "start": 4474.32,
+      "end": 4476.32,
+      "text": "Uwaga!"
+    },
+    {
+      "start": 4476.32,
+      "end": 4477.53,
+      "text": "Teraz będzie jaka"
+    },
+    {
+      "start": 4477.53,
+      "end": 4478.32,
+      "text": "to melodia."
+    },
+    {
+      "start": 4496.35,
+      "end": 4497.71,
+      "text": "Ci co zgadli, że to"
+    },
+    {
+      "start": 4497.71,
+      "end": 4499.47,
+      "text": "entumpt, mogą sobie"
+    },
+    {
+      "start": 4499.47,
+      "end": 4500.61,
+      "text": "wpisać plusa."
+    },
+    {
+      "start": 4812.6,
+      "end": 4813.5,
+      "text": "To write, to shoot,"
+    },
+    {
+      "start": 4813.5,
+      "end": 4814.82,
+      "text": "strafe and speak"
+    },
+    {
+      "start": 4814.82,
+      "end": 4815.28,
+      "text": "the truth"
+    },
+    {
+      "start": 4815.28,
+      "end": 4816.54,
+      "text": "1997"
+    },
+    {
+      "start": 4816.54,
       "end": 4817.98,
-      "text": "To write, to shoot, strafe and speak the truth, 1997, Entombed."
+      "text": "Entombed"
     },
     {
-      "start": 4818.8,
-      "end": 4824.92,
-      "text": "Było już mocno, było tajemniczo, teraz będzie dziwacznie i wszystko co wcześniej."
+      "start": 4817.98,
+      "end": 4819.83,
+      "text": "Było już mocno,"
     },
     {
-      "start": 4825.86,
-      "end": 4826.66,
-      "text": "Razem wzięte."
+      "start": 4819.83,
+      "end": 4820.94,
+      "text": "było tajemniczo"
     },
     {
-      "start": 4827.54,
+      "start": 4820.94,
+      "end": 4823.28,
+      "text": "Teraz będzie dziwacznie"
+    },
+    {
+      "start": 4823.28,
+      "end": 4824.18,
+      "text": "I wszystko co"
+    },
+    {
+      "start": 4824.18,
+      "end": 4824.94,
+      "text": "wcześniej"
+    },
+    {
+      "start": 4824.94,
+      "end": 4826.76,
+      "text": "Razem wzięte"
+    },
+    {
+      "start": 4826.76,
+      "end": 4829,
+      "text": "VW, moja płyta roku"
+    },
+    {
+      "start": 4829,
+      "end": 4829.98,
+      "text": "2024"
+    },
+    {
+      "start": 4829.98,
       "end": 4832.62,
-      "text": "VW, moja płyta roku 2024 i drobny wycinek."
+      "text": "I drobny wycinek"
     },
     {
-      "start": 4833.2,
-      "end": 4834.96,
-      "text": "Zespół nazywa się Mama Lek."
+      "start": 4832.62,
+      "end": 4834.2,
+      "text": "Zespół nazywa się"
     },
     {
-      "start": 5855.36,
-      "end": 5863.14,
-      "text": "Wiem, że to trochę głupia metafora, ale słuchając tej płyty miałem wrażenie, jakbym doświadczał żałobnego wyznania wielkiej stopy."
+      "start": 4834.2,
+      "end": 4835.56,
+      "text": "Mama Lek"
     },
     {
-      "start": 5863.84,
-      "end": 5868.56,
-      "text": "No to teraz będzie wyznanie pana, który pracuje w kotłowni i nie jest z tego powodu zadowolony."
+      "start": 5855.39,
+      "end": 5856.28,
+      "text": "Wiem, że to trochę"
     },
     {
-      "start": 5869.22,
-      "end": 5870.2,
+      "start": 5856.28,
+      "end": 5857.23,
+      "text": "głupia metafora,"
+    },
+    {
+      "start": 5857.23,
+      "end": 5858.39,
+      "text": "ale słuchając tej płyty"
+    },
+    {
+      "start": 5858.39,
+      "end": 5859.01,
+      "text": "miałem wrażenie,"
+    },
+    {
+      "start": 5859.01,
+      "end": 5860.39,
+      "text": "jakbym doświadczał"
+    },
+    {
+      "start": 5860.39,
+      "end": 5861.75,
+      "text": "żałobnego wyznania"
+    },
+    {
+      "start": 5861.75,
+      "end": 5863.13,
+      "text": "wielkiej stopy."
+    },
+    {
+      "start": 5863.85,
+      "end": 5864.11,
+      "text": "No to teraz będzie"
+    },
+    {
+      "start": 5864.11,
+      "end": 5865.02,
+      "text": "wyznanie pana,"
+    },
+    {
+      "start": 5865.02,
+      "end": 5866.36,
+      "text": "który pracuje w kotłowni"
+    },
+    {
+      "start": 5866.36,
+      "end": 5867.18,
+      "text": "i nie jest z tego"
+    },
+    {
+      "start": 5867.18,
+      "end": 5868.57,
+      "text": "powodu zadowolony."
+    },
+    {
+      "start": 5869.21,
+      "end": 5870.21,
       "text": "Boiler Room."
     },
     {
-      "start": 5870.2,
-      "end": 5871.8,
-      "text": "Boiler Room."
+      "start": 6237.76,
+      "end": 6238.83,
+      "text": "Wydaje mi się, że"
     },
     {
-      "start": 6236.87,
-      "end": 6244.99,
-      "text": "Wydaje mi się, że Mama Lek można albo kochać, albo nienawidzić za ich dziwność i nieszablonowość."
+      "start": 6238.83,
+      "end": 6240.2,
+      "text": "Mama Lek można albo"
     },
     {
-      "start": 6246.55,
-      "end": 6249.57,
-      "text": "Zbliżamy się do końca audycji Ciężko na sercu."
+      "start": 6240.2,
+      "end": 6242.03,
+      "text": "kochać, albo nienawidzić"
     },
     {
-      "start": 6249.89,
-      "end": 6251.31,
-      "text": "Zostały nam dwa utwory."
+      "start": 6242.03,
+      "end": 6245,
+      "text": "za ich dziwność i nieszablonowość."
     },
     {
-      "start": 6251.87,
-      "end": 6253.81,
-      "text": "Najpierwszy, ostatni ogień."
+      "start": 6246.58,
+      "end": 6246.98,
+      "text": "Zbliżamy się do końca"
     },
     {
-      "start": 6254.39,
-      "end": 6259.93,
-      "text": "Born at Night z Bowpile z ich najnowszej płyty Sunshine and Balance Beams."
+      "start": 6246.98,
+      "end": 6248.63,
+      "text": "audycji Ciężko na"
     },
     {
-      "start": 6571.84,
-      "end": 6574.28,
-      "text": "Hałda zrodzona nocą"
+      "start": 6248.63,
+      "end": 6249.56,
+      "text": "sercu."
     },
     {
-      "start": 6574.28,
-      "end": 6576.54,
-      "text": "Born at Night zespół Pile"
+      "start": 6249.9,
+      "end": 6251.3,
+      "text": "Zostały nam dwa otwory."
     },
     {
-      "start": 6576.54,
-      "end": 6584.2,
-      "text": "Na koniec"
+      "start": 6251.86,
+      "end": 6253.04,
+      "text": "Na pierwszy, ostatni"
     },
     {
-      "start": 6584.2,
-      "end": 6585.94,
-      "text": "chciałbym oddać hołd"
+      "start": 6253.04,
+      "end": 6253.82,
+      "text": "ogień."
     },
     {
-      "start": 6585.94,
-      "end": 6587.64,
-      "text": "wielkiemu muzykowi, który"
+      "start": 6254.38,
+      "end": 6255.28,
+      "text": "Born at Night."
     },
     {
-      "start": 6587.64,
-      "end": 6589.6,
-      "text": "20 sierpnia odszedł"
+      "start": 6255.84,
+      "end": 6256.48,
+      "text": "Zespołu Pyle z ich"
     },
     {
-      "start": 6589.6,
-      "end": 6590.94,
-      "text": "w wieku 51 lat"
+      "start": 6256.48,
+      "end": 6257.68,
+      "text": "najnowszej płyty"
     },
     {
-      "start": 6590.94,
-      "end": 6593.46,
-      "text": "Brent Heinz, który przez ponad"
+      "start": 6257.68,
+      "end": 6259.31,
+      "text": "Sunshine and Balanced"
     },
     {
-      "start": 6593.46,
-      "end": 6595.62,
-      "text": "20 lat zostawił masę genialnej"
+      "start": 6259.31,
+      "end": 6259.92,
+      "text": "Beams."
     },
     {
-      "start": 6595.62,
-      "end": 6597.66,
-      "text": "muzyki wraz z zespołem"
+      "start": 6259.92,
+      "end": 6260.58,
+      "text": "Zdjęcia."
     },
     {
-      "start": 6597.66,
-      "end": 6598.2,
-      "text": "Mastodon"
+      "start": 6572.92,
+      "end": 6574.92,
+      "text": "\"Hałda zrodzona nocą\","
     },
     {
-      "start": 6598.2,
-      "end": 6601.82,
-      "text": "Adam Hrynkiewicz, Michał Kowarski"
+      "start": 6574.92,
+      "end": 6576.4,
+      "text": "\"Born at night\" zespół"
     },
     {
-      "start": 6601.82,
-      "end": 6604.14,
-      "text": "to była audycja Ciężko na sercu"
+      "start": 6576.4,
+      "end": 6577.16,
+      "text": "\"Pile\"."
     },
     {
-      "start": 6604.14,
-      "end": 6606.64,
-      "text": "życzymy miłego dalszego odbioru"
+      "start": 6583.07,
+      "end": 6585.11,
+      "text": "Na koniec chciałbym"
     },
     {
-      "start": 6606.64,
-      "end": 6609.6,
-      "text": "muzyka"
+      "start": 6585.11,
+      "end": 6586.68,
+      "text": "oddać hołd wielkiemu"
+    },
+    {
+      "start": 6586.68,
+      "end": 6588.06,
+      "text": "muzykowi, który 20"
+    },
+    {
+      "start": 6588.06,
+      "end": 6589.31,
+      "text": "sierpnia odszedł w"
+    },
+    {
+      "start": 6589.31,
+      "end": 6590.91,
+      "text": "wieku 51 lat."
+    },
+    {
+      "start": 6591.51,
+      "end": 6592.3,
+      "text": "Brent Heinz, który"
+    },
+    {
+      "start": 6592.3,
+      "end": 6593.84,
+      "text": "przez ponad 20 lat"
+    },
+    {
+      "start": 6593.84,
+      "end": 6594.87,
+      "text": "zostawił masę"
+    },
+    {
+      "start": 6594.87,
+      "end": 6596.13,
+      "text": "genialnej muzyki"
+    },
+    {
+      "start": 6596.13,
+      "end": 6598.17,
+      "text": "wraz z zespołem Mastodon."
+    },
+    {
+      "start": 6599.03,
+      "end": 6599.97,
+      "text": "Adam Hrynkiewicz,"
+    },
+    {
+      "start": 6599.97,
+      "end": 6602.02,
+      "text": "Michał Kowarski. To"
+    },
+    {
+      "start": 6602.02,
+      "end": 6603.3,
+      "text": "była audycja Ciężko"
+    },
+    {
+      "start": 6603.3,
+      "end": 6604.64,
+      "text": "na sercu. Życzymy"
+    },
+    {
+      "start": 6604.64,
+      "end": 6607.01,
+      "text": "miłego dalszego odbioru."
     }
   ],
   "stats": {
-    "windowCount": 21,
-    "transcribedAudioSec": 637.81,
-    "segmentCount": 127,
-    "characterCount": 6312
-  },
-  "sourceId": "2025-08-27-nieco-lzejsze-brzmienie-ciezkiej-muzy"
+    "windowCount": 27,
+    "transcribedAudioSec": 490.26,
+    "segmentCount": 351,
+    "characterCount": 5922
+  }
 }
