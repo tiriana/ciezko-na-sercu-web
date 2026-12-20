@@ -4,570 +4,1151 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109142552,
-  "fileMtimeMs": 1789150925319.21,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0,
-      "end": 21.28
+      "start": 0.48,
+      "end": 9.24
     },
     {
       "index": 1,
-      "start": 396.48,
-      "end": 432.44
+      "start": 13.85,
+      "end": 16.77
     },
     {
       "index": 2,
-      "start": 623.01,
-      "end": 688.41
+      "start": 397.56,
+      "end": 429.2
     },
     {
       "index": 3,
-      "start": 865.22,
-      "end": 868.83
+      "start": 623.87,
+      "end": 627.05
     },
     {
       "index": 4,
-      "start": 1101.09,
-      "end": 1113.6
+      "start": 631.9,
+      "end": 686.4
     },
     {
       "index": 5,
-      "start": 1387.36,
-      "end": 1447.32
+      "start": 1236.64,
+      "end": 1244.32
     },
     {
       "index": 6,
-      "start": 1465.44,
-      "end": 1473.56
+      "start": 1375.9,
+      "end": 1379.56
     },
     {
       "index": 7,
-      "start": 1609.83,
-      "end": 1638.49
+      "start": 1389.15,
+      "end": 1392.75
     },
     {
       "index": 8,
-      "start": 1917.51,
-      "end": 1944
+      "start": 1398.3,
+      "end": 1401.86
     },
     {
       "index": 9,
-      "start": 2135.52,
-      "end": 2160.25
+      "start": 1406.49,
+      "end": 1418.13
     },
     {
       "index": 10,
-      "start": 2472.26,
-      "end": 2486.59
+      "start": 1434.72,
+      "end": 1445.78
     },
     {
       "index": 11,
-      "start": 2564.9,
-      "end": 2572.09
+      "start": 1466.33,
+      "end": 1472.45
     },
     {
       "index": 12,
-      "start": 2807.52,
-      "end": 2812.19
+      "start": 1610.72,
+      "end": 1623.68
     },
     {
       "index": 13,
-      "start": 3419.72,
-      "end": 3430.49
+      "start": 1634.36,
+      "end": 1637
     },
     {
       "index": 14,
-      "start": 3721.25,
-      "end": 3735.23
+      "start": 1918.43,
+      "end": 1926.03
     },
     {
       "index": 15,
-      "start": 3966.28,
-      "end": 3994.81
+      "start": 1936.32,
+      "end": 1943.04
     },
     {
       "index": 16,
-      "start": 4201.8,
-      "end": 4211.04
+      "start": 2136.41,
+      "end": 2159.25
     },
     {
       "index": 17,
-      "start": 4379.52,
-      "end": 4407.07
+      "start": 2473.18,
+      "end": 2485.64
     },
     {
       "index": 18,
-      "start": 4656.42,
-      "end": 4670.75
+      "start": 2808.44,
+      "end": 2811.18
     },
     {
       "index": 19,
-      "start": 4835.91,
-      "end": 4848.06
+      "start": 3420.67,
+      "end": 3428.77
     },
     {
       "index": 20,
-      "start": 5039.36,
-      "end": 5058.94
+      "start": 3723.29,
+      "end": 3734.19
     },
     {
       "index": 21,
-      "start": 5280.23,
-      "end": 5308.09
+      "start": 3968.03,
+      "end": 3993.19
     },
     {
       "index": 22,
-      "start": 5434.02,
-      "end": 5455.9
+      "start": 4202.72,
+      "end": 4209.42
     },
     {
       "index": 23,
-      "start": 5653.35,
-      "end": 5682.59
+      "start": 4380.99,
+      "end": 4391.27
     },
     {
       "index": 24,
-      "start": 5857.16,
-      "end": 5908.83
+      "start": 4402.78,
+      "end": 4406.02
     },
     {
       "index": 25,
-      "start": 6145.38,
-      "end": 6556.32
+      "start": 4659.2,
+      "end": 4669.3
     },
     {
       "index": 26,
-      "start": 6774.98,
-      "end": 6795.04
+      "start": 4837.24,
+      "end": 4846.4
+    },
+    {
+      "index": 27,
+      "start": 5040.32,
+      "end": 5058.02
+    },
+    {
+      "index": 28,
+      "start": 5281.28,
+      "end": 5307.14
+    },
+    {
+      "index": 29,
+      "start": 5436.19,
+      "end": 5437.83
+    },
+    {
+      "index": 30,
+      "start": 5452.89,
+      "end": 5454.27
+    },
+    {
+      "index": 31,
+      "start": 5654.36,
+      "end": 5666.48
+    },
+    {
+      "index": 32,
+      "start": 5676.48,
+      "end": 5677.32
+    },
+    {
+      "index": 33,
+      "start": 5858.36,
+      "end": 5871.4
+    },
+    {
+      "index": 34,
+      "start": 5875.12,
+      "end": 5907.78
+    },
+    {
+      "index": 35,
+      "start": 6146.3,
+      "end": 6169.18
+    },
+    {
+      "index": 36,
+      "start": 6186.27,
+      "end": 6195.75
+    },
+    {
+      "index": 37,
+      "start": 6198.93,
+      "end": 6203.13
+    },
+    {
+      "index": 38,
+      "start": 6210.71,
+      "end": 6234.27
+    },
+    {
+      "index": 39,
+      "start": 6238.83,
+      "end": 6251.13
+    },
+    {
+      "index": 40,
+      "start": 6258.33,
+      "end": 6272.67
+    },
+    {
+      "index": 41,
+      "start": 6277.91,
+      "end": 6289.43
+    },
+    {
+      "index": 42,
+      "start": 6297.27,
+      "end": 6323.83
+    },
+    {
+      "index": 43,
+      "start": 6331.21,
+      "end": 6339.71
+    },
+    {
+      "index": 44,
+      "start": 6348.13,
+      "end": 6356.51
+    },
+    {
+      "index": 45,
+      "start": 6365.79,
+      "end": 6396.59
+    },
+    {
+      "index": 46,
+      "start": 6399.91,
+      "end": 6426.27
+    },
+    {
+      "index": 47,
+      "start": 6426.27,
+      "end": 6440.13
+    },
+    {
+      "index": 48,
+      "start": 6446.53,
+      "end": 6456.27
+    },
+    {
+      "index": 49,
+      "start": 6474.69,
+      "end": 6486.21
+    },
+    {
+      "index": 50,
+      "start": 6500.03,
+      "end": 6536.23
+    },
+    {
+      "index": 51,
+      "start": 6541.29,
+      "end": 6555.27
+    },
+    {
+      "index": 52,
+      "start": 6776,
+      "end": 6794.02
     }
   ],
   "segments": [
     {
-      "start": 0,
-      "end": 1.5,
-      "text": "Trójka"
+      "start": 0.48,
+      "end": 3.35,
+      "text": "Trójka. Program Trzeci"
     },
     {
-      "start": 1.5,
-      "end": 5,
-      "text": "Program Trzeci Polskiego Radia"
+      "start": 3.35,
+      "end": 4.98,
+      "text": "Polskiego Radia."
     },
     {
-      "start": 5,
-      "end": 9.62,
-      "text": "Dobry wieczór"
+      "start": 7.86,
+      "end": 9.24,
+      "text": "Dobry wieczór."
     },
     {
-      "start": 9.62,
-      "end": 15.8,
-      "text": "Ciężko na sercu"
+      "start": 13.85,
+      "end": 16.77,
+      "text": "Ciężko na sercu."
     },
     {
-      "start": 15.8,
-      "end": 19.64,
-      "text": "Szwecja"
+      "start": 397.56,
+      "end": 398.75,
+      "text": "Bartek Machajewski,"
     },
     {
-      "start": 396.48,
+      "start": 398.75,
+      "end": 399.78,
+      "text": "Michał Kowarski,"
+    },
+    {
+      "start": 399.78,
+      "end": 402.35,
+      "text": "Walt Hiarta w utworze"
+    },
+    {
+      "start": 402.35,
+      "end": 404.58,
+      "text": "Sargasso z albumu"
+    },
+    {
+      "start": 404.58,
       "end": 412.22,
-      "text": "Bartek Machajewski, Michał Kowarski, Wald Hiarta w utworze Sargasso z albumu 30 maj 2025 roku."
+      "text": "30 maj 2025 roku."
     },
     {
-      "start": 412.22,
+      "start": 412.72,
+      "end": 413.24,
+      "text": "Jeśli ktoś jeszcze"
+    },
+    {
+      "start": 413.24,
+      "end": 414.43,
+      "text": "nie słysza o całości,"
+    },
+    {
+      "start": 414.43,
+      "end": 415.46,
+      "text": "bardzo serdecznie"
+    },
+    {
+      "start": 415.46,
       "end": 416.18,
-      "text": "Jeśli ktoś jeszcze nie słysza o całości, bardzo serdecznie polecam."
+      "text": "polecam."
     },
     {
       "start": 416.82,
+      "end": 417.95,
+      "text": "Ich debiut z 2011"
+    },
+    {
+      "start": 417.95,
+      "end": 419.23,
+      "text": "roku zrobił na mnie"
+    },
+    {
+      "start": 419.23,
       "end": 420.74,
-      "text": "Ich debiut z 2011 roku zrobił na mnie nie lada wrażenie."
+      "text": "nie lada wrażenie."
     },
     {
       "start": 421.34,
-      "end": 426.46,
-      "text": "Wtedy wszyscy grający na siódemkach, ósemkach, mowa oczywiście o gitarach, mówili o dżędziem."
+      "end": 422.07,
+      "text": "Wtedy wszyscy grający"
     },
     {
-      "start": 426.76,
-      "end": 429.56,
-      "text": "A panowie Szwedzi wymyślili swoją onomatopeję."
+      "start": 422.07,
+      "end": 423.79,
+      "text": "na siódemkach, ósemkach,"
     },
     {
-      "start": 430.14,
-      "end": 430.68,
-      "text": "Cała..."
+      "start": 423.79,
+      "end": 425.1,
+      "text": "mowa oczywiście o gitarach,"
     },
     {
-      "start": 430.68,
-      "end": 432.44,
-      "text": "Muzyka"
+      "start": 425.1,
+      "end": 426.2,
+      "text": "mówili o dżędzie."
     },
     {
-      "start": 623.01,
-      "end": 625.77,
-      "text": "Wildhiarta, Szwecja"
+      "start": 426.2,
+      "end": 427.2,
+      "text": "A panowie Szwedzi"
     },
     {
-      "start": 625.77,
-      "end": 627.11,
-      "text": "Polecamy"
+      "start": 427.2,
+      "end": 429.2,
+      "text": "wymyślili swoją onomatopeję."
     },
     {
-      "start": 627.11,
-      "end": 633.85,
-      "text": "I w sumie ten klimat jest dobry"
+      "start": 623.87,
+      "end": 625.98,
+      "text": "Gildhiarta, Szwecja."
     },
     {
-      "start": 633.85,
-      "end": 636.27,
-      "text": "By opowiedzieć nieco o naszych następnych bohaterach"
+      "start": 625.98,
+      "end": 627.05,
+      "text": "Polecamy!"
     },
     {
-      "start": 636.27,
-      "end": 637.33,
-      "text": "La Disput"
+      "start": 631.9,
+      "end": 633.02,
+      "text": "I w sumie ten klimat"
     },
     {
-      "start": 637.33,
-      "end": 638.83,
-      "text": "Czyli po włosku Spur"
+      "start": 633.02,
+      "end": 634.52,
+      "text": "jest dobry, by opowiedzieć"
     },
     {
-      "start": 638.83,
-      "end": 640.91,
-      "text": "Spur sam ze sobą"
+      "start": 634.52,
+      "end": 635.23,
+      "text": "nieco o naszych"
     },
     {
-      "start": 640.91,
-      "end": 642.73,
-      "text": "I głównie ze swoimi demonami"
+      "start": 635.23,
+      "end": 636.26,
+      "text": "następnych bohaterach."
     },
     {
-      "start": 642.73,
-      "end": 645.67,
-      "text": "Bardzo dobry, przemyślany, inteligentny hardcore"
+      "start": 636.42,
+      "end": 637.32,
+      "text": "La Disput."
     },
     {
-      "start": 645.67,
-      "end": 648.13,
-      "text": "Jeśli ktoś lubi na przykład Radiohead"
+      "start": 637.7,
+      "end": 638.84,
+      "text": "Czyli po włosku spór."
     },
     {
-      "start": 648.13,
-      "end": 649.39,
-      "text": "Albo Mars Volte"
+      "start": 638.84,
+      "end": 640.17,
+      "text": "Spór sam ze sobą i"
     },
     {
-      "start": 649.39,
-      "end": 651.35,
-      "text": "I raczej jest na bakier"
+      "start": 640.17,
+      "end": 641.6,
+      "text": "głównie ze swoimi"
     },
     {
-      "start": 651.35,
-      "end": 652.89,
-      "text": "Z mocnymi brzmieniami"
+      "start": 641.6,
+      "end": 642.72,
+      "text": "demonami."
     },
     {
-      "start": 652.89,
-      "end": 656.29,
-      "text": "Myślę, że La Disput to jest bardzo dobry punkt"
+      "start": 643.16,
+      "end": 644.24,
+      "text": "Bardzo dobry, przemyślany,"
     },
     {
-      "start": 656.29,
-      "end": 657.73,
-      "text": "Od którego można zacząć"
+      "start": 644.24,
+      "end": 644.93,
+      "text": "inteligentny"
     },
     {
-      "start": 657.73,
-      "end": 660.57,
-      "text": "5 września wychodzi ich najnowsza płyta"
+      "start": 644.93,
+      "end": 645.66,
+      "text": "hardcore."
     },
     {
-      "start": 660.57,
-      "end": 664.25,
-      "text": "I znamy 12 z 14 utworów"
+      "start": 646.2,
+      "end": 646.88,
+      "text": "Jeśli ktoś lubi na"
     },
     {
-      "start": 664.25,
-      "end": 667.57,
-      "text": "Otóż cały album składa się z kilku opowieści"
+      "start": 646.88,
+      "end": 648.28,
+      "text": "przykład Radiohead"
     },
     {
-      "start": 667.57,
-      "end": 670.39,
-      "text": "Niektóre mają jeden długi utwór"
+      "start": 648.28,
+      "end": 649.48,
+      "text": "albo Mars Volte i"
     },
     {
-      "start": 670.39,
-      "end": 671.91,
-      "text": "Inne mają na przykład trzy utwory"
+      "start": 649.48,
+      "end": 651.41,
+      "text": "raczej jest na bakier"
     },
     {
-      "start": 671.91,
-      "end": 675.07,
-      "text": "Jest tych opowieści na albumie pięć"
+      "start": 651.41,
+      "end": 652.88,
+      "text": "z mocnymi brzmieniami,"
     },
     {
-      "start": 675.07,
-      "end": 679.07,
-      "text": "I ostatnią zostawili na premierę albumu"
+      "start": 653.18,
+      "end": 654.13,
+      "text": "myślę, że La Disput"
     },
     {
-      "start": 679.07,
-      "end": 680.51,
-      "text": "Miesiąc"
+      "start": 654.13,
+      "end": 655.02,
+      "text": "to jest bardzo"
     },
     {
-      "start": 680.51,
-      "end": 682.11,
-      "text": "Jak mówiłem"
+      "start": 655.02,
+      "end": 656.05,
+      "text": "dobry punkt, od"
     },
     {
-      "start": 682.11,
-      "end": 684.79,
-      "text": "Przemyślany, inteligentny hardcore"
+      "start": 656.05,
+      "end": 657.68,
+      "text": "którego można zacząć."
     },
     {
-      "start": 684.79,
-      "end": 686.39,
-      "text": "Smutny hardcore"
+      "start": 657.68,
+      "end": 659.58,
+      "text": "5 września wychodzi"
     },
     {
-      "start": 686.39,
-      "end": 688.41,
-      "text": "Smutny hardcore"
+      "start": 659.58,
+      "end": 661.31,
+      "text": "ich najnowsza płyta"
     },
     {
-      "start": 865.22,
-      "end": 868.84,
-      "text": "I'm ashamed, I felt surprised."
+      "start": 661.31,
+      "end": 664.24,
+      "text": "i znamy 12 z 14 utworów."
     },
     {
-      "start": 1101.09,
-      "end": 1104.29,
-      "text": "If you will just turn to your last page of the banner this week,"
+      "start": 665.12,
+      "end": 665.8,
+      "text": "Otóż cały album składa"
     },
     {
-      "start": 1104.95,
-      "end": 1110.37,
-      "text": "you will find a series of articles by Arnold Brink on that subject."
+      "start": 665.8,
+      "end": 667.54,
+      "text": "się z kilku opowieści."
     },
     {
-      "start": 1110.37,
-      "end": 1113.59,
-      "text": "You must die. I must die."
+      "start": 668.26,
+      "end": 668.77,
+      "text": "Niektóre mają jeden"
     },
     {
-      "start": 1387.36,
-      "end": 1401.04,
-      "text": "We thank Thee for all the mercies bestowed upon us, for Thy Word and Thy Spirit, for Thy power of grace, and for Thy love as it speaks to us."
+      "start": 668.77,
+      "end": 669.88,
+      "text": "długi utwór, inne"
     },
     {
-      "start": 1403.12,
-      "end": 1424.56,
-      "text": "May we never cease seeking Thy kingdom, seeking Thy righteousness. May we wait on Thee day by day to receive with Thy hand food and drink and clothing and shelter and all things. In Jesus' name. Amen."
+      "start": 669.88,
+      "end": 670.88,
+      "text": "mają na przykład"
     },
     {
-      "start": 1425.84,
+      "start": 670.88,
+      "end": 671.9,
+      "text": "trzy utwory."
+    },
+    {
+      "start": 672.76,
+      "end": 673.51,
+      "text": "Jest tych opowieści"
+    },
+    {
+      "start": 673.51,
+      "end": 675.06,
+      "text": "na albumie pięć."
+    },
+    {
+      "start": 675.6,
+      "end": 676.98,
+      "text": "I ostatnią zostawili"
+    },
+    {
+      "start": 676.98,
+      "end": 678.98,
+      "text": "na premierę albumu."
+    },
+    {
+      "start": 680,
+      "end": 680.46,
+      "text": "Miesiąc."
+    },
+    {
+      "start": 681.54,
+      "end": 682.62,
+      "text": "Jak mówiłem, przemyślany,"
+    },
+    {
+      "start": 682.62,
+      "end": 683.67,
+      "text": "inteligentny"
+    },
+    {
+      "start": 683.67,
+      "end": 684.76,
+      "text": "hardcore."
+    },
+    {
+      "start": 685.7,
+      "end": 686.4,
+      "text": "Smutny hardcore."
+    },
+    {
+      "start": 1236.64,
+      "end": 1244.32,
+      "text": "Dziękuje za oglądanie."
+    },
+    {
+      "start": 1375.9,
+      "end": 1377.31,
+      "text": "\"The beginning of"
+    },
+    {
+      "start": 1377.31,
+      "end": 1378.67,
+      "text": "wisdom is the fear"
+    },
+    {
+      "start": 1378.67,
+      "end": 1379.56,
+      "text": "of the Lord\""
+    },
+    {
+      "start": 1389.15,
+      "end": 1391.19,
+      "text": "...i all the mercies"
+    },
+    {
+      "start": 1391.19,
+      "end": 1392.75,
+      "text": "bestowed upon us."
+    },
+    {
+      "start": 1398.3,
+      "end": 1400.06,
+      "text": "Wszystkie prawa"
+    },
+    {
+      "start": 1400.06,
+      "end": 1401.86,
+      "text": "zastrzeżone."
+    },
+    {
+      "start": 1406.49,
+      "end": 1409.16,
+      "text": "Seeking thy kingdom,"
+    },
+    {
+      "start": 1409.16,
+      "end": 1410.33,
+      "text": "seeking thy"
+    },
+    {
+      "start": 1410.33,
+      "end": 1412.21,
+      "text": "righteousness, may"
+    },
+    {
+      "start": 1412.21,
+      "end": 1414.89,
+      "text": "we wait on thee day"
+    },
+    {
+      "start": 1414.89,
+      "end": 1418.11,
+      "text": "by day to receive"
+    },
+    {
+      "start": 1418.11,
+      "end": 1418.13,
+      "text": "at thy hand food."
+    },
+    {
+      "start": 1434.72,
+      "end": 1435.56,
+      "text": "Ale mam wrażenie,"
+    },
+    {
+      "start": 1435.56,
+      "end": 1436.24,
+      "text": "że coraz więcej"
+    },
+    {
+      "start": 1436.24,
+      "end": 1437.21,
+      "text": "takiej muzyki trafia"
+    },
+    {
+      "start": 1437.21,
+      "end": 1438.56,
+      "text": "do szerszej publiczności"
+    },
+    {
+      "start": 1438.56,
+      "end": 1439.82,
+      "text": "niż powiedzmy kilka"
+    },
+    {
+      "start": 1439.82,
       "end": 1440.56,
-      "text": "La Dispute – No One Was Driving The Car, premiera 5 września. La Dispute akurat to nie dotyczy, bo to zespół, który gra taką muzykę od bardzo dawna, ale mam wrażenie, że coraz więcej takiej muzyki trafia do szerszej publiczności niż powiedzmy kilka lat temu."
+      "text": "lat temu."
     },
     {
-      "start": 1442.74,
-      "end": 1447.32,
-      "text": "Tym bardziej, kiedy zdarzają się takie perełki."
+      "start": 1442.7,
+      "end": 1442.8,
+      "text": "Tym bardziej, kiedy"
     },
     {
-      "start": 1465.44,
-      "end": 1468.76,
-      "text": "Zespół nazywa się Tubi Gentle."
+      "start": 1442.8,
+      "end": 1444.53,
+      "text": "zdarzają się takie"
     },
     {
-      "start": 1468.76,
-      "end": 1470.76,
-      "text": "By być delikatnym."
+      "start": 1444.53,
+      "end": 1445.78,
+      "text": "perełki."
     },
     {
-      "start": 1470.76,
-      "end": 1473.56,
-      "text": "Czy ja wiem?"
+      "start": 1466.33,
+      "end": 1468.14,
+      "text": "Zespół nazywa się \"To"
     },
     {
-      "start": 1609.83,
-      "end": 1612.39,
-      "text": "To jest płyta z tego roku"
+      "start": 1468.14,
+      "end": 1469.39,
+      "text": "be gentle\", by być"
     },
     {
-      "start": 1612.39,
-      "end": 1614.79,
-      "text": "A ten breakdown na koniec brzmi"
+      "start": 1469.39,
+      "end": 1471.66,
+      "text": "delikatnym, czy ja"
     },
     {
-      "start": 1614.79,
-      "end": 1616.93,
-      "text": "Jakbym cofnął się do 2008 roku"
+      "start": 1471.66,
+      "end": 1472.45,
+      "text": "wiem."
     },
     {
-      "start": 1616.93,
-      "end": 1618.17,
-      "text": "Wspaniała rzecz"
+      "start": 1610.72,
+      "end": 1611.69,
+      "text": "To jest płyta z"
     },
     {
-      "start": 1618.17,
-      "end": 1620.61,
-      "text": "Gramy pierwsze trzy utwory z płyty"
+      "start": 1611.69,
+      "end": 1613.08,
+      "text": "tego roku, a ten"
     },
     {
-      "start": 1620.61,
-      "end": 1622.19,
-      "text": "I am a spiritual being"
+      "start": 1613.08,
+      "end": 1614.26,
+      "text": "breakdown na koniec"
     },
     {
-      "start": 1622.19,
-      "end": 1623.69,
-      "text": "Having a human experience"
+      "start": 1614.26,
+      "end": 1615.53,
+      "text": "brzmi jakbym cofnął"
     },
     {
-      "start": 1623.69,
-      "end": 1636.35,
-      "text": "A tak zaczyna się utwór numer dwa"
+      "start": 1615.53,
+      "end": 1616.92,
+      "text": "się do 2008 roku."
     },
     {
-      "start": 1636.35,
-      "end": 1638.49,
-      "text": "Aleluja"
+      "start": 1617.36,
+      "end": 1618.16,
+      "text": "Wspaniała rzecz."
     },
     {
-      "start": 1917.51,
-      "end": 1923.15,
-      "text": "To be gentle. Płyta I am a spiritual being having a human experience."
+      "start": 1618.16,
+      "end": 1619.55,
+      "text": "Gramy pierwsze trzy"
+    },
+    {
+      "start": 1619.55,
+      "end": 1620.79,
+      "text": "utwory z płyty I am"
+    },
+    {
+      "start": 1620.79,
+      "end": 1621.95,
+      "text": "a spiritual being,"
+    },
+    {
+      "start": 1621.95,
+      "end": 1622.74,
+      "text": "having a human"
+    },
+    {
+      "start": 1622.74,
+      "end": 1623.68,
+      "text": "experience."
+    },
+    {
+      "start": 1634.36,
+      "end": 1635.7,
+      "text": "A tak zaczyna się"
+    },
+    {
+      "start": 1635.7,
+      "end": 1637,
+      "text": "utwór numer dwa."
+    },
+    {
+      "start": 1918.43,
+      "end": 1920.33,
+      "text": "To be gentle. Płyta"
+    },
+    {
+      "start": 1920.33,
+      "end": 1921.09,
+      "text": "I am a spiritual"
+    },
+    {
+      "start": 1921.09,
+      "end": 1922.01,
+      "text": "being having a"
+    },
+    {
+      "start": 1922.01,
+      "end": 1923.13,
+      "text": "human experience."
     },
     {
       "start": 1923.67,
-      "end": 1926.07,
-      "text": "Screamo wraca do łask, można powiedzieć."
+      "end": 1924.63,
+      "text": "Screamo wraca do łask,"
     },
     {
-      "start": 1936.25,
-      "end": 1938.77,
-      "text": "To nie jedyna świetna płyta w tej materii."
+      "start": 1924.63,
+      "end": 1926.03,
+      "text": "można powiedzieć."
+    },
+    {
+      "start": 1936.32,
+      "end": 1937.85,
+      "text": "To nie jedyna świetna"
+    },
+    {
+      "start": 1937.85,
+      "end": 1939.35,
+      "text": "płyta w tej materii,"
     },
     {
       "start": 1939.35,
-      "end": 1942.45,
-      "text": "Tym razem cofniemy się do 2024 roku."
+      "end": 1940.92,
+      "text": "tym razem cofniemy"
     },
     {
-      "start": 2135.52,
-      "end": 2141.2,
-      "text": "Frail Body Artificial Booket, jedna z moich płyt roku poprzedniego."
+      "start": 1940.92,
+      "end": 1943.04,
+      "text": "się do 2024 roku."
     },
     {
-      "start": 2141.2,
-      "end": 2158.6,
-      "text": "I skoro już jesteśmy przy rozmyciu, to może sięgnijmy po płytę, od której wydaje mi się zaczęła się ta cała rekonquista związana z ubarwianiem black metalów, inne gatunki i powracania do Screamo na przykład, Death Heaven, Sun Matter."
+      "start": 2136.41,
+      "end": 2138.58,
+      "text": "Frail Body - Artificial"
     },
     {
-      "start": 2472.26,
-      "end": 2480.4,
-      "text": "Black metal zawsze był taki mroczny, zły, a może być chodzeniem po plaży przy zachodzie słońca."
+      "start": 2138.58,
+      "end": 2139.97,
+      "text": "Booket, jedna z moich"
     },
     {
-      "start": 2480.4,
-      "end": 2486.6,
-      "text": "To wciąż jest ciężka, agresywna muzyka, ale ma w sobie sporo ciepła."
+      "start": 2139.97,
+      "end": 2141.49,
+      "text": "płyt roku poprzedniego."
     },
     {
-      "start": 2564.9,
-      "end": 2568.3,
-      "text": "Co nowego Panie kolego?"
+      "start": 2141.49,
+      "end": 2142.3,
+      "text": "I skoro już"
     },
     {
-      "start": 2568.3,
-      "end": 2572.1,
-      "text": "Co nowego Panie kolego?"
+      "start": 2142.3,
+      "end": 2144.22,
+      "text": "jesteśmy przy rozmyciu,"
     },
     {
-      "start": 2807.52,
-      "end": 2812.2,
-      "text": "Tu troszkę jak z czarno-białej pocztówki."
+      "start": 2144.22,
+      "end": 2145.14,
+      "text": "to może sięgnijmy"
     },
     {
-      "start": 3419.72,
-      "end": 3424.22,
-      "text": "Ta końcówka brzmi jakby była napisana przez Noel'a Gallaghera."
+      "start": 2145.14,
+      "end": 2146.49,
+      "text": "po płytę, od której"
     },
     {
-      "start": 3424.22,
-      "end": 3427.32,
-      "text": "Tu będzie po slowdive'owemu."
+      "start": 2146.49,
+      "end": 2148.67,
+      "text": "wydaje mi się zaczęła"
     },
     {
-      "start": 3427.32,
-      "end": 3430.5,
-      "text": "Przez cały czas jesteśmy przy Death Heaven."
+      "start": 2148.67,
+      "end": 2151.05,
+      "text": "się ta cała rekonquista"
     },
     {
-      "start": 3721.25,
-      "end": 3724.77,
-      "text": "Heaven, Death Heaven, Lonely People with Power."
+      "start": 2151.05,
+      "end": 2152.41,
+      "text": "związana z ubarwianiem"
     },
     {
-      "start": 3725.33,
-      "end": 3727.91,
-      "text": "2025 rok, ich najnowsza płyta."
+      "start": 2152.41,
+      "end": 2153.52,
+      "text": "black metalów w"
     },
     {
-      "start": 3728.85,
-      "end": 3733.69,
-      "text": "No i rok 2025 szukuje kolejną wspaniałą premierę."
+      "start": 2153.52,
+      "end": 2155.5,
+      "text": "inne gatunki i powracania"
     },
     {
-      "start": 3733.69,
-      "end": 3735.23,
-      "text": "Muzyka"
+      "start": 2155.5,
+      "end": 2156.97,
+      "text": "do Scream'u np."
     },
     {
-      "start": 3966.28,
-      "end": 3971.28,
-      "text": "-22 sierpnia wychodzi najnowszy album Deftones, Private Music."
+      "start": 2156.97,
+      "end": 2158.71,
+      "text": "Death Heaven - Sun"
     },
     {
-      "start": 3971.28,
-      "end": 3976.28,
-      "text": "W lutym 2026 jeszcze koncert w Łodzi, niestety już wyprzedany,"
+      "start": 2158.71,
+      "end": 2159.25,
+      "text": "Matter."
     },
     {
-      "start": 3976.28,
-      "end": 3981.28,
-      "text": "ale to wciąż są wspaniałe informacje, bo w końcu można z drugiej ręki poszukać biletów."
+      "start": 2473.18,
+      "end": 2474.47,
+      "text": "Black metal zawsze"
     },
     {
-      "start": 3981.28,
-      "end": 3987.28,
-      "text": "Na offie rozmawiałem z Maćkiem Jankowskim, który też jest wielkim fanem Deftones,"
+      "start": 2474.47,
+      "end": 2476.3,
+      "text": "był taki broczny, zły,"
     },
     {
-      "start": 3987.28,
-      "end": 3990.28,
-      "text": "który kawałek najchętniej byśmy usłyszeli na koncercie."
+      "start": 2476.3,
+      "end": 2478.15,
+      "text": "a może być chodzeniem"
     },
     {
-      "start": 3990.28,
-      "end": 3993.28,
-      "text": "I komisyjnie wybraliśmy ten."
+      "start": 2478.15,
+      "end": 2479.73,
+      "text": "po plaży przy zachodzie"
     },
     {
-      "start": 3993.28,
-      "end": 3994.82,
-      "text": "Zdjęcia i montaż"
+      "start": 2479.73,
+      "end": 2480.32,
+      "text": "słońca."
     },
     {
-      "start": 4201.8,
+      "start": 2481.18,
+      "end": 2481.93,
+      "text": "To wciąż jest ciężka,"
+    },
+    {
+      "start": 2481.93,
+      "end": 2483.38,
+      "text": "agresywna muzyka,"
+    },
+    {
+      "start": 2483.38,
+      "end": 2484.92,
+      "text": "ale ma w sobie sporo"
+    },
+    {
+      "start": 2484.92,
+      "end": 2485.64,
+      "text": "ciepła."
+    },
+    {
+      "start": 2808.44,
+      "end": 2810.39,
+      "text": "Tu troszkę jak z czarno-białej"
+    },
+    {
+      "start": 2810.39,
+      "end": 2811.18,
+      "text": "pocztówki."
+    },
+    {
+      "start": 3420.67,
+      "end": 3422.21,
+      "text": "Ta końcówka brzmi,"
+    },
+    {
+      "start": 3422.21,
+      "end": 3423.19,
+      "text": "jakby była napisana"
+    },
+    {
+      "start": 3423.19,
+      "end": 3424.25,
+      "text": "przez Noela Gallaghera."
+    },
+    {
+      "start": 3425.03,
+      "end": 3425.64,
+      "text": "Tu będzie po slow"
+    },
+    {
+      "start": 3425.64,
+      "end": 3426.75,
+      "text": "divewemu."
+    },
+    {
+      "start": 3427.35,
+      "end": 3427.41,
+      "text": "Przez cały czas"
+    },
+    {
+      "start": 3427.41,
+      "end": 3428.26,
+      "text": "jesteśmy przy Death"
+    },
+    {
+      "start": 3428.26,
+      "end": 3428.77,
+      "text": "Heaven."
+    },
+    {
+      "start": 3723.29,
+      "end": 3724.62,
+      "text": "\"Lonely People with"
+    },
+    {
+      "start": 3724.62,
+      "end": 3727.12,
+      "text": "Power\", 2025 rok,"
+    },
+    {
+      "start": 3727.12,
+      "end": 3728.29,
+      "text": "ich najnowsza płyta."
+    },
+    {
+      "start": 3728.29,
+      "end": 3732.29,
+      "text": "No i rok 2025 szukuje"
+    },
+    {
+      "start": 3732.29,
+      "end": 3733.6,
+      "text": "kolejną wspaniałą"
+    },
+    {
+      "start": 3733.6,
+      "end": 3734.19,
+      "text": "premierę."
+    },
+    {
+      "start": 3968.03,
+      "end": 3968.93,
+      "text": "2 sierpnia wychodzi"
+    },
+    {
+      "start": 3968.93,
+      "end": 3970.21,
+      "text": "najnowszy album Deftones,"
+    },
+    {
+      "start": 3970.21,
+      "end": 3971.35,
+      "text": "Private Music."
+    },
+    {
+      "start": 3971.81,
+      "end": 3972.99,
+      "text": "W lutym 2026"
+    },
+    {
+      "start": 3972.99,
+      "end": 3975.03,
+      "text": "jeszcze koncert w Łodzi,"
+    },
+    {
+      "start": 3975.03,
+      "end": 3976.43,
+      "text": "niestety już wyprzedany,"
+    },
+    {
+      "start": 3977.21,
+      "end": 3978.11,
+      "text": "ale to wciąż są wspaniałe"
+    },
+    {
+      "start": 3978.11,
+      "end": 3979.3,
+      "text": "informacje, bo w"
+    },
+    {
+      "start": 3979.3,
+      "end": 3980.09,
+      "text": "końcu można z"
+    },
+    {
+      "start": 3980.09,
+      "end": 3981.14,
+      "text": "drugiej ręki poszukać"
+    },
+    {
+      "start": 3981.14,
+      "end": 3981.63,
+      "text": "biletów."
+    },
+    {
+      "start": 3982.67,
+      "end": 3983.17,
+      "text": "Na OF-ie rozmawiałem"
+    },
+    {
+      "start": 3983.17,
+      "end": 3984.97,
+      "text": "z Maćkiem Jankowskim,"
+    },
+    {
+      "start": 3984.97,
+      "end": 3986.24,
+      "text": "który też jest wielkim"
+    },
+    {
+      "start": 3986.24,
+      "end": 3987.27,
+      "text": "fanem Deftones,"
+    },
+    {
+      "start": 3987.51,
+      "end": 3988.48,
+      "text": "który kawałek najchętniej"
+    },
+    {
+      "start": 3988.48,
+      "end": 3989.34,
+      "text": "byśmy usłyszeli na"
+    },
+    {
+      "start": 3989.34,
+      "end": 3990.07,
+      "text": "koncercie."
+    },
+    {
+      "start": 3990.93,
+      "end": 3992.46,
+      "text": "I komisyjnie wybraliśmy"
+    },
+    {
+      "start": 3992.46,
+      "end": 3993.19,
+      "text": "ten."
+    },
+    {
+      "start": 4202.72,
       "end": 4203.98,
-      "text": "Risk, płyta Diamond Ties"
+      "text": "Płyta Diamond Eyes"
     },
     {
       "start": 4203.98,
@@ -576,685 +1157,1809 @@
     },
     {
       "start": 4206.64,
-      "end": 4208.28,
-      "text": "Co nowego, panie kolego?"
+      "end": 4207.63,
+      "text": "Co nowego, panie"
     },
     {
-      "start": 4208.82,
+      "start": 4207.63,
+      "end": 4208.28,
+      "text": "kolego?"
+    },
+    {
+      "start": 4208.78,
       "end": 4209.42,
       "text": "Obsesja"
     },
     {
-      "start": 4209.42,
-      "end": 4211.04,
-      "text": "Obsesja"
+      "start": 4380.99,
+      "end": 4382.06,
+      "text": "No powiedzmy, że"
     },
     {
-      "start": 4379.52,
-      "end": 4388.52,
-      "text": "Z kwietnia, no powiedzmy, że nowość, Thornhill Obsession z albumu Bodies z kwietnia tego roku właśnie."
+      "start": 4382.06,
+      "end": 4382.53,
+      "text": "nowość"
     },
     {
-      "start": 4388.52,
-      "end": 4392.52,
-      "text": "Balans pomiędzy popem a dżentem."
+      "start": 4382.53,
+      "end": 4384.51,
+      "text": "Tornhill Obsession"
     },
     {
-      "start": 4402.52,
-      "end": 4407.08,
-      "text": "Choć bliżej Złotego Środka byli na debiucie."
+      "start": 4384.51,
+      "end": 4385.61,
+      "text": "z albumu Bodies"
     },
     {
-      "start": 4656.42,
-      "end": 4670.76,
-      "text": "Thornhill Human z debiutanckiej płyty, wracając do relatywnych nowości, które mogły umknąć, Tsunami Sea Spirit Box również z kwietnia."
+      "start": 4385.61,
+      "end": 4387.2,
+      "text": "Z kwietnia tego"
     },
     {
-      "start": 4835.91,
-      "end": 4844.77,
-      "text": "I dobrze, że jesteśmy przy Spirit Box, bo tak się akurat składa, że nagrali utwór wraz z Babymetal, który znalazł się na ich nowej płycie."
+      "start": 4387.2,
+      "end": 4388.09,
+      "text": "roku właśnie"
     },
     {
-      "start": 4845.15,
-      "end": 4846.39,
-      "text": "Ktoś chciałby fizyczną kopię?"
+      "start": 4388.09,
+      "end": 4389.89,
+      "text": "Balans pomiędzy popem"
     },
     {
-      "start": 5039.36,
-      "end": 5041.38,
-      "text": "Babymetal"
+      "start": 4389.89,
+      "end": 4391.27,
+      "text": "a dżentem"
     },
     {
-      "start": 5041.38,
+      "start": 4402.78,
+      "end": 4404.09,
+      "text": "choć bliżej Złotego"
+    },
+    {
+      "start": 4404.09,
+      "end": 4406.02,
+      "text": "Środka byli na debiucie."
+    },
+    {
+      "start": 4659.2,
+      "end": 4661.29,
+      "text": "z debiutanckiej płyty,"
+    },
+    {
+      "start": 4661.29,
+      "end": 4662.91,
+      "text": "wracając do relatywnych"
+    },
+    {
+      "start": 4662.91,
+      "end": 4664.59,
+      "text": "nowości, które mogły"
+    },
+    {
+      "start": 4664.59,
+      "end": 4664.98,
+      "text": "umknąć."
+    },
+    {
+      "start": 4666.1,
+      "end": 4666.79,
+      "text": "Tsunami Sea, Spirit"
+    },
+    {
+      "start": 4666.79,
+      "end": 4669.3,
+      "text": "Box, również z kwietnia."
+    },
+    {
+      "start": 4837.24,
+      "end": 4838.37,
+      "text": "Dobrze, że jesteśmy"
+    },
+    {
+      "start": 4838.37,
+      "end": 4839.42,
+      "text": "przy Spirit Box, bo"
+    },
+    {
+      "start": 4839.42,
+      "end": 4840.34,
+      "text": "tak się akurat składa,"
+    },
+    {
+      "start": 4840.34,
+      "end": 4841.14,
+      "text": "że nagrali utwór"
+    },
+    {
+      "start": 4841.14,
+      "end": 4842.39,
+      "text": "wraz z Babymetal,"
+    },
+    {
+      "start": 4842.39,
+      "end": 4843.5,
+      "text": "który znalazł się"
+    },
+    {
+      "start": 4843.5,
+      "end": 4844.76,
+      "text": "na ich nowej płycie."
+    },
+    {
+      "start": 4845.16,
+      "end": 4845.88,
+      "text": "Ktoś chciałby fizyczną"
+    },
+    {
+      "start": 4845.88,
+      "end": 4846.4,
+      "text": "kopię?"
+    },
+    {
+      "start": 5040.32,
+      "end": 5042.09,
+      "text": "Baby Metal, Mike Winn,"
+    },
+    {
+      "start": 5042.09,
       "end": 5043.4,
-      "text": "My Queen z najnowszej płyty"
+      "text": "z najnowszej płyty"
     },
     {
       "start": 5043.4,
-      "end": 5045.22,
-      "text": "Metal Forth. Jeśli ktoś"
+      "end": 5044.18,
+      "text": "Metal Forth."
     },
     {
-      "start": 5045.22,
-      "end": 5047.3,
-      "text": "chciałby od nas dostać fizyczną"
+      "start": 5044.76,
+      "end": 5045.56,
+      "text": "Jeśli ktoś chciałby"
     },
     {
-      "start": 5047.3,
+      "start": 5045.56,
+      "end": 5047.08,
+      "text": "od nas dostać fizyczną"
+    },
+    {
+      "start": 5047.08,
+      "end": 5047.98,
+      "text": "kopię płyty,"
+    },
+    {
+      "start": 5048.2,
       "end": 5049.22,
-      "text": "kopię płyty, proszę pisać na adres"
+      "text": "proszę pisać na adres"
     },
     {
       "start": 5049.22,
-      "end": 5051.72,
-      "text": "michał.kowarskim.pl"
+      "end": 5050.48,
+      "text": "michał.kowarski,"
     },
     {
-      "start": 5051.72,
-      "end": 5053.6,
-      "text": "dane kontaktowe, adres"
+      "start": 5050.48,
+      "end": 5051.7,
+      "text": "mapa polskiradu.pl."
     },
     {
-      "start": 5053.6,
-      "end": 5054.82,
-      "text": "wyślemy gdzie trzeba."
+      "start": 5052.36,
+      "end": 5053.29,
+      "text": "Dane kontaktowe, adres,"
+    },
+    {
+      "start": 5053.29,
+      "end": 5054.06,
+      "text": "wyślemy gdzie"
+    },
+    {
+      "start": 5054.06,
+      "end": 5054.78,
+      "text": "trzeba."
     },
     {
       "start": 5055.06,
-      "end": 5056.98,
-      "text": "Co nowego panie kolego? A po pogrze"
+      "end": 5055.71,
+      "text": "Co nowego, panie"
     },
     {
-      "start": 5056.98,
-      "end": 5058.94,
-      "text": "jest..."
+      "start": 5055.71,
+      "end": 5056.32,
+      "text": "kolego?"
     },
     {
-      "start": 5280.23,
-      "end": 5282.47,
+      "start": 5056.42,
+      "end": 5058.02,
+      "text": "A po pogrzeb jest..."
+    },
+    {
+      "start": 5281.28,
+      "end": 5282.46,
       "text": "After the Burial"
     },
     {
-      "start": 5282.47,
-      "end": 5284.43,
+      "start": 5282.46,
+      "end": 5284.42,
       "text": "Hum from the Hollow"
     },
     {
-      "start": 5284.43,
-      "end": 5285.55,
+      "start": 5284.42,
+      "end": 5285.54,
       "text": "Najnowszy singiel"
     },
     {
-      "start": 5285.55,
-      "end": 5288.37,
-      "text": "Prawdopodobnie zostanie odegrany 14 września"
+      "start": 5285.54,
+      "end": 5286.91,
+      "text": "Prawdopodobnie zostanie"
     },
     {
-      "start": 5288.37,
-      "end": 5289.95,
-      "text": "W progresji, gdyż wtedy panowie"
+      "start": 5286.91,
+      "end": 5288.36,
+      "text": "odegrany 14 września"
     },
     {
-      "start": 5289.95,
-      "end": 5291.83,
+      "start": 5288.36,
+      "end": 5288.98,
+      "text": "w progresji"
+    },
+    {
+      "start": 5288.98,
+      "end": 5289.96,
+      "text": "Gdyż wtedy panowie"
+    },
+    {
+      "start": 5289.96,
+      "end": 5291.84,
       "text": "Zagoszczą w stolicy"
     },
     {
-      "start": 5291.83,
-      "end": 5295.03,
-      "text": "I mam nadzieję, że zagrają też ten utwór"
+      "start": 5291.84,
+      "end": 5293.92,
+      "text": "I mam nadzieję, że"
     },
     {
-      "start": 5295.03,
-      "end": 5300.87,
-      "text": "To nie jest moja sprawka"
+      "start": 5293.92,
+      "end": 5295.04,
+      "text": "zagrają też ten utwór"
     },
     {
-      "start": 5300.87,
-      "end": 5302.39,
+      "start": 5295.04,
+      "end": 5298.81,
+      "text": "To nie jest moja"
+    },
+    {
+      "start": 5298.81,
+      "end": 5300.88,
+      "text": "sprawka"
+    },
+    {
+      "start": 5300.88,
+      "end": 5302.38,
       "text": "Naprawdę ten klakson"
     },
     {
-      "start": 5302.39,
-      "end": 5303.43,
-      "text": "Znalazł się na płycie"
+      "start": 5302.38,
+      "end": 5303.42,
+      "text": "znalazł się na płycie"
     },
     {
-      "start": 5303.43,
-      "end": 5304.75,
+      "start": 5303.42,
+      "end": 5304.76,
       "text": "Ale breakdown po"
     },
     {
-      "start": 5304.75,
-      "end": 5306.69,
+      "start": 5304.76,
+      "end": 5307.14,
       "text": "Wybitny"
     },
     {
-      "start": 5306.69,
-      "end": 5308.09,
-      "text": "To nie jest moja sprawka"
+      "start": 5436.19,
+      "end": 5437.83,
+      "text": "raz jeszcze"
     },
     {
-      "start": 5435.02,
-      "end": 5437.34,
-      "text": "After the burial, raz jeszcze."
+      "start": 5452.89,
+      "end": 5454.27,
+      "text": "Cześć na Horyzoncie!"
     },
     {
-      "start": 5438.34,
-      "end": 5438.7,
-      "text": "Oho."
+      "start": 5654.36,
+      "end": 5655.56,
+      "text": "Polecam teledysk do"
     },
     {
-      "start": 5452.16,
-      "end": 5454.24,
-      "text": "Uwaga, Czesi na horyzoncie."
+      "start": 5655.56,
+      "end": 5656.32,
+      "text": "tego utworu"
     },
     {
-      "start": 5454.24,
-      "end": 5455.9,
-      "text": "I'm coming!"
+      "start": 5656.32,
+      "end": 5658,
+      "text": "Mówiąc delikatnie,"
     },
     {
-      "start": 5653.35,
-      "end": 5656.31,
-      "text": "Polecam teledysk do tego utworu"
+      "start": 5658,
+      "end": 5658.8,
+      "text": "z humorkiem"
     },
     {
-      "start": 5656.31,
-      "end": 5658.81,
-      "text": "Mówiąc delikatnie, z humorkiem"
+      "start": 5658.8,
+      "end": 5659.98,
+      "text": "Abbey Falls i utwór"
     },
     {
-      "start": 5658.81,
-      "end": 5660.69,
-      "text": "Abbey Falls i utwór Black Void"
+      "start": 5659.98,
+      "end": 5660.68,
+      "text": "Black Void"
     },
     {
-      "start": 5660.69,
-      "end": 5662.29,
-      "text": "Made in Czech Republic"
+      "start": 5660.68,
+      "end": 5661.61,
+      "text": "Made in Czech"
     },
     {
-      "start": 5662.29,
-      "end": 5665.45,
-      "text": "Co nowego, panie kolego"
+      "start": 5661.61,
+      "end": 5662.3,
+      "text": "Republic"
     },
     {
-      "start": 5665.45,
-      "end": 5666.47,
+      "start": 5662.3,
+      "end": 5665.08,
+      "text": "Co nowego, panie"
+    },
+    {
+      "start": 5665.08,
+      "end": 5665.46,
+      "text": "kolego"
+    },
+    {
+      "start": 5665.46,
+      "end": 5666.48,
       "text": "Jutro uciekamy"
     },
     {
-      "start": 5681.85,
-      "end": 5682.59,
+      "start": 5676.48,
+      "end": 5677.32,
+      "text": "Kolego"
+    },
+    {
+      "start": 5858.36,
+      "end": 5859.37,
+      "text": "Album Tomorrow We"
+    },
+    {
+      "start": 5859.37,
+      "end": 5860.94,
+      "text": "Escape okaże się 10"
+    },
+    {
+      "start": 5860.94,
+      "end": 5861.56,
+      "text": "września."
+    },
+    {
+      "start": 5862.32,
+      "end": 5862.66,
+      "text": "Horror."
+    },
+    {
+      "start": 5863.32,
+      "end": 5863.98,
+      "text": "I na albumie znajdą"
+    },
+    {
+      "start": 5863.98,
+      "end": 5865.36,
+      "text": "się takie marki jak"
+    },
+    {
+      "start": 5865.36,
+      "end": 5866.82,
+      "text": "chociażby Chelsea"
+    },
+    {
+      "start": 5866.82,
+      "end": 5868.26,
+      "text": "Wolf czy Greg Pucciato,"
+    },
+    {
+      "start": 5868.42,
+      "end": 5869.43,
+      "text": "także myślę, że"
+    },
+    {
+      "start": 5869.43,
+      "end": 5870.6,
+      "text": "warto na tę płytę"
+    },
+    {
+      "start": 5870.6,
+      "end": 5871.4,
+      "text": "czekać."
+    },
+    {
+      "start": 5875.12,
+      "end": 5875.72,
+      "text": "że teraz już w"
+    },
+    {
+      "start": 5875.72,
+      "end": 5877.87,
+      "text": "ogóle ciężko nie"
+    },
+    {
+      "start": 5877.87,
+      "end": 5879.34,
+      "text": "będzie."
+    },
+    {
+      "start": 5879.84,
+      "end": 5880.92,
+      "text": "Będzie miło i przyjemnie."
+    },
+    {
+      "start": 5881.86,
+      "end": 5882.54,
+      "text": "Ja wiem, że ten utwór"
+    },
+    {
+      "start": 5882.54,
+      "end": 5883.94,
+      "text": "trochę odstaje,"
+    },
+    {
+      "start": 5884.12,
+      "end": 5885.11,
+      "text": "ale musimy jakoś wylądować"
+    },
+    {
+      "start": 5885.11,
+      "end": 5885.96,
+      "text": "na wywiadzie z Danem"
+    },
+    {
+      "start": 5885.96,
+      "end": 5886.72,
+      "text": "Barretem z Heaven"
+    },
+    {
+      "start": 5886.72,
+      "end": 5887.3,
+      "text": "Is Life."
+    },
+    {
+      "start": 5887.3,
+      "end": 5888.62,
+      "text": "Poza tym szalenie"
+    },
+    {
+      "start": 5888.62,
+      "end": 5890.28,
+      "text": "mnie ekscytuje, że"
+    },
+    {
+      "start": 5890.28,
+      "end": 5891.14,
+      "text": "Dust,"
+    },
+    {
+      "start": 5891.42,
+      "end": 5892.52,
+      "text": "australijski postpunkowy"
+    },
+    {
+      "start": 5892.52,
+      "end": 5893.6,
+      "text": "zespół zapowiedział"
+    },
+    {
+      "start": 5893.6,
+      "end": 5894.82,
+      "text": "debiutancki album."
+    },
+    {
+      "start": 5895.22,
+      "end": 5896.09,
+      "text": "W końcu, bo działają"
+    },
+    {
+      "start": 5896.09,
+      "end": 5897.3,
+      "text": "już od kilku lat."
+    },
+    {
+      "start": 5898.04,
+      "end": 5898.66,
+      "text": "I teraz apel."
+    },
+    {
+      "start": 5899.44,
+      "end": 5900.02,
+      "text": "Panie Arturze,"
+    },
+    {
+      "start": 5900.02,
+      "end": 5901.55,
+      "text": "jeśli jakimś cudem"
+    },
+    {
+      "start": 5901.55,
+      "end": 5903.1,
+      "text": "wraca pan skądś,"
+    },
+    {
+      "start": 5903.34,
+      "end": 5904.25,
+      "text": "słucha trójki, ten"
+    },
+    {
+      "start": 5904.25,
+      "end": 5905.23,
+      "text": "zespół powinien"
+    },
+    {
+      "start": 5905.23,
+      "end": 5906.7,
+      "text": "wystąpić nam w festiwalu"
+    },
+    {
+      "start": 5906.7,
+      "end": 5907.28,
+      "text": "za rok."
+    },
+    {
+      "start": 5907.28,
+      "end": 5907.78,
       "text": "Muzyka"
     },
     {
-      "start": 5857.16,
-      "end": 5859.82,
-      "text": "Album Tomorrow We Escape"
+      "start": 6146.3,
+      "end": 6147.82,
+      "text": "Niebo zawali się 10"
     },
     {
-      "start": 5859.82,
-      "end": 5861.56,
-      "text": "Okaże się 10 września"
+      "start": 6147.82,
+      "end": 6148.78,
+      "text": "października,"
     },
     {
-      "start": 5861.56,
-      "end": 5862.68,
-      "text": "Horror"
+      "start": 6148.78,
+      "end": 6150.02,
+      "text": "ponieważ debiutancka"
     },
     {
-      "start": 5862.68,
-      "end": 5865.12,
-      "text": "I na albumie znajdą się takie marki"
+      "start": 6150.02,
+      "end": 6151.1,
+      "text": "płyta zespołu Dust"
     },
     {
-      "start": 5865.12,
-      "end": 5867.2,
-      "text": "Jak chociażby Chelsea Wolf"
+      "start": 6151.1,
+      "end": 6151.94,
+      "text": "ukaże się właśnie"
     },
     {
-      "start": 5867.2,
-      "end": 5868.26,
-      "text": "Czy Greg Pucciato"
-    },
-    {
-      "start": 5868.26,
-      "end": 5871.48,
-      "text": "Także myślę, że warto na tę płytę czekać"
-    },
-    {
-      "start": 5871.48,
-      "end": 5876.1,
-      "text": "No dobrze"
-    },
-    {
-      "start": 5876.1,
-      "end": 5879.36,
-      "text": "Myślę, że teraz już w ogóle ciężko nie będzie"
-    },
-    {
-      "start": 5879.36,
-      "end": 5881,
-      "text": "Będzie miło i przyjemnie"
-    },
-    {
-      "start": 5881,
-      "end": 5883.94,
-      "text": "Ja wiem, że ten utwór trochę odstaje"
-    },
-    {
-      "start": 5883.94,
-      "end": 5885.26,
-      "text": "Ale musimy jakoś wylądować"
-    },
-    {
-      "start": 5885.26,
-      "end": 5887.32,
-      "text": "Na wywiadzie z Danem Baretem z Heaven Is Life"
-    },
-    {
-      "start": 5887.32,
-      "end": 5890.02,
-      "text": "Poza tym szalenie mnie ekscytuje"
-    },
-    {
-      "start": 5890.02,
-      "end": 5893.12,
-      "text": "Że Dust, australijski postpunkowy zespół"
-    },
-    {
-      "start": 5893.12,
-      "end": 5894.82,
-      "text": "Zapowiedział debiutancki album"
-    },
-    {
-      "start": 5894.82,
-      "end": 5897.32,
-      "text": "W końcu, bo działają już od kilku lat"
-    },
-    {
-      "start": 5897.32,
-      "end": 5898.68,
-      "text": "I teraz apel"
-    },
-    {
-      "start": 5898.68,
-      "end": 5900.12,
-      "text": "Panie Arturze"
-    },
-    {
-      "start": 5900.12,
-      "end": 5903.12,
-      "text": "Jeśli jakimś cudem wraca pan skądś"
-    },
-    {
-      "start": 5903.12,
-      "end": 5904.04,
-      "text": "Słucha trójki"
-    },
-    {
-      "start": 5904.04,
-      "end": 5907.3,
-      "text": "Ten zespół powinien wystąpić nam w festiwalu za rok"
-    },
-    {
-      "start": 6146.38,
+      "start": 6151.94,
       "end": 6153.02,
-      "text": "Niebo zawali się 10 października, ponieważ debiutancka płyta zespołu Dust ukaże się właśnie 10 października."
+      "text": "10 października."
     },
     {
-      "start": 6153.9,
+      "start": 6153.88,
+      "end": 6154.75,
+      "text": "Sky is falling. Taki"
+    },
+    {
+      "start": 6154.75,
+      "end": 6156.43,
+      "text": "nosi tytuł. Parafrazując"
+    },
+    {
+      "start": 6156.43,
+      "end": 6157.88,
+      "text": "z angielskiego, nie"
+    },
+    {
+      "start": 6157.88,
       "end": 6159.46,
-      "text": "Sky is falling. Taki nosi tytuł. Parafrazując z angielskiego, nie umiem się doczekać."
+      "text": "umiem się doczekać."
     },
     {
-      "start": 6162.82,
+      "start": 6162.42,
+      "end": 6162.43,
+      "text": "I teraz myślę, że"
+    },
+    {
+      "start": 6162.43,
+      "end": 6164.98,
+      "text": "możemy się wyciszyć."
+    },
+    {
+      "start": 6164.98,
+      "end": 6166.43,
+      "text": "Za chwil parę wywiad"
+    },
+    {
+      "start": 6166.43,
+      "end": 6167.7,
+      "text": "z Danem Baretten z"
+    },
+    {
+      "start": 6167.7,
       "end": 6169.18,
-      "text": "I teraz myślę, że możemy się wyciszyć. Za chwil parę wywiad z Danem Baretten z Have a Nice Life."
+      "text": "Have a Nice Life."
     },
     {
-      "start": 6175.38,
-      "end": 6195.76,
-      "text": "Porażka niekoniecznie czyni nas silniejszymi, ale uczy i powoduje, że jest się mądrzejszym."
+      "start": 6186.27,
+      "end": 6189.39,
+      "text": "Porażka niekoniecznie"
     },
     {
-      "start": 6198.94,
-      "end": 6202.92,
-      "text": "Dla mnie sposobem na kontaktowanie się z rzeczywistością są te drobne porażki."
+      "start": 6189.39,
+      "end": 6192.99,
+      "text": "czyni nas silniejszymi,"
     },
     {
-      "start": 6205.38,
-      "end": 6218.18,
-      "text": "Masz pomysł, próbujesz go zderzyć z rzeczywistością, nie udaje się, ale to pokazuje, co zmienić, by ten pomysł zadziałał."
+      "start": 6192.99,
+      "end": 6194.17,
+      "text": "ale uczy i powoduje,"
     },
     {
-      "start": 6218.52,
-      "end": 6220.16,
-      "text": "Nie powinniśmy bać się porażek."
+      "start": 6194.17,
+      "end": 6195.75,
+      "text": "że jest się mądrzejszym."
     },
     {
-      "start": 6220.34,
-      "end": 6225.76,
-      "text": "Porażki kształtują. Te życiowe, emocjonalne. Wiele z nich przeżywałeś mocno."
+      "start": 6198.93,
+      "end": 6200.91,
+      "text": "się z rzeczywistością"
     },
     {
-      "start": 6225.76,
-      "end": 6231.94,
-      "text": "W szczególności te, które nawiązują do pierwszej płyty Have a Nice Life czy do solowej płyty Girls'a Korea."
+      "start": 6200.91,
+      "end": 6203.13,
+      "text": "są te drobne porażki."
     },
     {
-      "start": 6232.72,
-      "end": 6234.28,
-      "text": "Czy te emocje dalej są w tobie żywe?"
+      "start": 6210.71,
+      "end": 6212.09,
+      "text": "Masz pomysł, próbujesz"
     },
     {
-      "start": 6234.78,
-      "end": 6245.14,
-      "text": "Wydaje mi się, że nie odczuwam tych emocji w ten sam sposób, ale wydaje mi się, że utrzymuje się we mnie pewien poziom wrażliwości."
+      "start": 6212.09,
+      "end": 6213.88,
+      "text": "go zderzyć z rzeczywistością,"
     },
     {
-      "start": 6245.72,
-      "end": 6248.08,
-      "text": "Inne emocje przyszły i wypełniły ich miejsce."
+      "start": 6213.88,
+      "end": 6214.93,
+      "text": "nie udaje się, ale"
     },
     {
-      "start": 6248.56,
-      "end": 6251.12,
-      "text": "Kontekst, w którym pojawiają się emocje, się zmienia."
+      "start": 6214.93,
+      "end": 6216.33,
+      "text": "to pokazuje co zmienić,"
     },
     {
-      "start": 6251.54,
-      "end": 6261.74,
-      "text": "Wydaje mi się, że życie się zmienia, przez co inaczej patrzę na rzeczy z tamtego okresu."
+      "start": 6216.33,
+      "end": 6218.19,
+      "text": "by ten pomysł zadziałał."
     },
     {
-      "start": 6262.14,
-      "end": 6263.58,
-      "text": "Na pewno dojrzałem jako osoba."
+      "start": 6218.19,
+      "end": 6219.25,
+      "text": "Nie powinniśmy bać"
     },
     {
-      "start": 6263.96,
-      "end": 6265.36,
-      "text": "Wydaje mi się, że mogę więcej."
+      "start": 6219.25,
+      "end": 6220.19,
+      "text": "się porażek."
     },
     {
-      "start": 6265.56,
-      "end": 6272.5,
-      "text": "Jestem bardziej efektywny, choć problemy, które próbowałem wyrazić na pierwszych płytach, wciąż o nich myślę i staram się o nich mówić."
+      "start": 6220.35,
+      "end": 6221.55,
+      "text": "Porażki kształtują"
     },
     {
-      "start": 6272.5,
-      "end": 6285.5,
-      "text": "Trzeba jednak mieć nadzieję, że każdego roku, miesiąca stajesz się inną, lepszą osobą, ucząc się jak działać, jak działa świat."
+      "start": 6221.55,
+      "end": 6223.63,
+      "text": "te życiowe, emocjonalne."
     },
     {
-      "start": 6286.02,
-      "end": 6289.44,
-      "text": "Można powiedzieć, że jest trochę tak samo, a trochę inaczej."
+      "start": 6223.63,
+      "end": 6225.01,
+      "text": "Wiele z nich przeżywałeś"
     },
     {
-      "start": 6296.84,
-      "end": 6300.78,
-      "text": "Tutaj chciałbym się zaczepić o tę produktywność, efektywność."
+      "start": 6225.01,
+      "end": 6226.42,
+      "text": "mocno, w szczególności"
     },
     {
-      "start": 6301.44,
-      "end": 6308.3,
-      "text": "Słuchałem kilku odcinków Twojego podcastu The Dan Barrett Show i motywem przewodnim tego podcastu jest właśnie produktywność."
+      "start": 6226.42,
+      "end": 6227.61,
+      "text": "te, które nawiązują"
     },
     {
-      "start": 6309.16,
-      "end": 6314.04,
-      "text": "Jak wyciskać jak najwięcej z dnia, interesów, życia i tak dalej."
+      "start": 6227.61,
+      "end": 6228.67,
+      "text": "do pierwszej płyty"
     },
     {
-      "start": 6314.96,
-      "end": 6318.56,
-      "text": "Czuję tu pewien dysonans z tym, co Heaven Is Life wyraża swoją muzyką."
+      "start": 6228.67,
+      "end": 6229.67,
+      "text": "Heaven Is Life czy"
     },
     {
-      "start": 6319.02,
-      "end": 6323.82,
-      "text": "Czy bycie efektywnym nie jest ucieczką od tych ciężkich emocji, które od czasu do czasu się pojawiają?"
+      "start": 6229.67,
+      "end": 6230.6,
+      "text": "do solowej płyty"
     },
     {
-      "start": 6323.82,
-      "end": 6335.46,
-      "text": "Te emocje nigdy nie odeszły. Raczej nauczyłem się, jak sobie z nimi radzić."
+      "start": 6230.6,
+      "end": 6232.15,
+      "text": "Girls'a Korea. Czy"
     },
     {
-      "start": 6336.04,
-      "end": 6339.68,
-      "text": "Zawsze bardzo interesowało mnie to, jak robić rzeczy dobrze, efektywnie."
+      "start": 6232.15,
+      "end": 6233.27,
+      "text": "te emocje dalej są"
     },
     {
-      "start": 6348.02,
-      "end": 6353.1,
-      "text": "Punktem zwrotnym było dla mnie uświadomienie sobie, że mogę mieć takie samo podejście względem siebie."
+      "start": 6233.27,
+      "end": 6234.27,
+      "text": "w tobie żywe?"
     },
     {
-      "start": 6353.44,
-      "end": 6356.54,
-      "text": "Musiałem się nauczyć wielu rzeczy, które innym przychodzą naturalnie."
+      "start": 6238.83,
+      "end": 6239.64,
+      "text": "Wydaje mi się, że"
     },
     {
-      "start": 6365.56,
-      "end": 6370,
-      "text": "Jak rozmawiać z ludźmi, tworzyć relacje, jak radzić sobie z silnymi emocjami."
+      "start": 6239.64,
+      "end": 6240.46,
+      "text": "nie odczuwam tych"
     },
     {
-      "start": 6370.38,
-      "end": 6373.66,
-      "text": "Wciąż uczę się, jak rozmawiać o trudnych rzeczach z osobami bliskimi."
+      "start": 6240.46,
+      "end": 6241.16,
+      "text": "emocji w ten sam"
     },
     {
-      "start": 6373.66,
-      "end": 6377.66,
-      "text": "To ciągła nauka, ale podoba mi się samodoskonalenie."
+      "start": 6241.16,
+      "end": 6242.09,
+      "text": "sposób, ale wydaje"
     },
     {
-      "start": 6378.58,
-      "end": 6379.32,
+      "start": 6242.09,
+      "end": 6243.05,
+      "text": "mi się, że utrzymuje"
+    },
+    {
+      "start": 6243.05,
+      "end": 6243.87,
+      "text": "się we mnie pewien"
+    },
+    {
+      "start": 6243.87,
+      "end": 6245.13,
+      "text": "poziom wrażliwości."
+    },
+    {
+      "start": 6245.13,
+      "end": 6246.42,
+      "text": "Inne emocje przyszły"
+    },
+    {
+      "start": 6246.42,
+      "end": 6247.31,
+      "text": "i wypełniły ich"
+    },
+    {
+      "start": 6247.31,
+      "end": 6248.07,
+      "text": "miejsce."
+    },
+    {
+      "start": 6248.55,
+      "end": 6249.11,
+      "text": "Kontekst, w którym"
+    },
+    {
+      "start": 6249.11,
+      "end": 6250.29,
+      "text": "pojawiają się emocje,"
+    },
+    {
+      "start": 6250.29,
+      "end": 6251.13,
+      "text": "się zmienia."
+    },
+    {
+      "start": 6258.33,
+      "end": 6258.95,
+      "text": "patrzę na rzeczy z"
+    },
+    {
+      "start": 6258.95,
+      "end": 6261.73,
+      "text": "tamtego okresu."
+    },
+    {
+      "start": 6261.73,
+      "end": 6262.75,
+      "text": "Na pewno dojrzałem"
+    },
+    {
+      "start": 6262.75,
+      "end": 6263.9,
+      "text": "jako osoba. Wydaje"
+    },
+    {
+      "start": 6263.9,
+      "end": 6264.63,
+      "text": "mi się, że mogę"
+    },
+    {
+      "start": 6264.63,
+      "end": 6265.49,
+      "text": "więcej. Jestem"
+    },
+    {
+      "start": 6265.49,
+      "end": 6266.6,
+      "text": "bardziej efektywny,"
+    },
+    {
+      "start": 6266.6,
+      "end": 6267.34,
+      "text": "choć problemy,"
+    },
+    {
+      "start": 6267.34,
+      "end": 6268.59,
+      "text": "które próbowałem wyrazić"
+    },
+    {
+      "start": 6268.59,
+      "end": 6270.01,
+      "text": "na pierwszych płytach,"
+    },
+    {
+      "start": 6270.01,
+      "end": 6271.11,
+      "text": "wciąż o nich myślę"
+    },
+    {
+      "start": 6271.11,
+      "end": 6272.1,
+      "text": "i staram się o nich"
+    },
+    {
+      "start": 6272.1,
+      "end": 6272.67,
+      "text": "mówić."
+    },
+    {
+      "start": 6277.91,
+      "end": 6278.95,
+      "text": "Trzeba jednak mieć"
+    },
+    {
+      "start": 6278.95,
+      "end": 6280.17,
+      "text": "nadzieję, że każdego"
+    },
+    {
+      "start": 6280.17,
+      "end": 6281.53,
+      "text": "roku, miesiąca stajesz"
+    },
+    {
+      "start": 6281.53,
+      "end": 6282.49,
+      "text": "się inną, lepszą"
+    },
+    {
+      "start": 6282.49,
+      "end": 6283.44,
+      "text": "osobą, ucząc się"
+    },
+    {
+      "start": 6283.44,
+      "end": 6284.4,
+      "text": "jak działać, jak"
+    },
+    {
+      "start": 6284.4,
+      "end": 6285.49,
+      "text": "działa świat."
+    },
+    {
+      "start": 6285.99,
+      "end": 6286.69,
+      "text": "Można powiedzieć,"
+    },
+    {
+      "start": 6286.69,
+      "end": 6287.74,
+      "text": "że jest trochę tak"
+    },
+    {
+      "start": 6287.74,
+      "end": 6289.43,
+      "text": "samo, a trochę inaczej."
+    },
+    {
+      "start": 6297.27,
+      "end": 6300.79,
+      "text": "produktywność, efektywność."
+    },
+    {
+      "start": 6301.43,
+      "end": 6302.19,
+      "text": "Słuchałem kilku odcinków"
+    },
+    {
+      "start": 6302.19,
+      "end": 6303.15,
+      "text": "twojego podcastu"
+    },
+    {
+      "start": 6303.15,
+      "end": 6303.98,
+      "text": "The Dan Barrett"
+    },
+    {
+      "start": 6303.98,
+      "end": 6304.87,
+      "text": "Show i motywem"
+    },
+    {
+      "start": 6304.87,
+      "end": 6305.99,
+      "text": "przewodnim tego"
+    },
+    {
+      "start": 6305.99,
+      "end": 6306.27,
+      "text": "podcastu,"
+    },
+    {
+      "start": 6306.27,
+      "end": 6307.27,
+      "text": "to jest właśnie"
+    },
+    {
+      "start": 6307.27,
+      "end": 6308.31,
+      "text": "produktywność."
+    },
+    {
+      "start": 6309.15,
+      "end": 6310.07,
+      "text": "Jak wyciskać jak"
+    },
+    {
+      "start": 6310.07,
+      "end": 6310.43,
+      "text": "najwięcej"
+    },
+    {
+      "start": 6310.43,
+      "end": 6312.19,
+      "text": "z dnia, interesów,"
+    },
+    {
+      "start": 6312.49,
+      "end": 6314.03,
+      "text": "życia i tak dalej."
+    },
+    {
+      "start": 6314.95,
+      "end": 6316.13,
+      "text": "Czuję tu pewien dysonans"
+    },
+    {
+      "start": 6316.13,
+      "end": 6317.18,
+      "text": "z tym, co Heaven Is"
+    },
+    {
+      "start": 6317.18,
+      "end": 6318.13,
+      "text": "Life wyraża swoją"
+    },
+    {
+      "start": 6318.13,
+      "end": 6318.55,
+      "text": "muzyką."
+    },
+    {
+      "start": 6319.01,
+      "end": 6319.93,
+      "text": "Czy bycie efektywnym"
+    },
+    {
+      "start": 6319.93,
+      "end": 6320.25,
+      "text": "nie jest"
+    },
+    {
+      "start": 6320.25,
+      "end": 6321.17,
+      "text": "ucieczką od tych"
+    },
+    {
+      "start": 6321.17,
+      "end": 6322.23,
+      "text": "ciężkich emocji,"
+    },
+    {
+      "start": 6322.35,
+      "end": 6322.86,
+      "text": "które od czasu do"
+    },
+    {
+      "start": 6322.86,
+      "end": 6323.83,
+      "text": "czasu się pojawiają?"
+    },
+    {
+      "start": 6331.21,
+      "end": 6332.61,
+      "text": "Te emocje nigdy nie"
+    },
+    {
+      "start": 6332.61,
+      "end": 6333.11,
+      "text": "odeszły."
+    },
+    {
+      "start": 6333.35,
+      "end": 6334.26,
+      "text": "Raczej nauczyłem"
+    },
+    {
+      "start": 6334.26,
+      "end": 6335.05,
+      "text": "się, jak sobie z nimi"
+    },
+    {
+      "start": 6335.05,
+      "end": 6335.49,
+      "text": "radzić."
+    },
+    {
+      "start": 6336.03,
+      "end": 6336.57,
+      "text": "Zawsze bardzo"
+    },
+    {
+      "start": 6336.57,
+      "end": 6337.37,
+      "text": "interesowało mnie"
+    },
+    {
+      "start": 6337.37,
+      "end": 6337.57,
+      "text": "to,"
+    },
+    {
+      "start": 6337.71,
+      "end": 6338.62,
+      "text": "jak robić rzeczy"
+    },
+    {
+      "start": 6338.62,
+      "end": 6339.71,
+      "text": "dobrze, efektywnie."
+    },
+    {
+      "start": 6348.13,
+      "end": 6349.04,
+      "text": "Punktem zwrotnym"
+    },
+    {
+      "start": 6349.04,
+      "end": 6349.53,
+      "text": "było dla mnie"
+    },
+    {
+      "start": 6349.53,
+      "end": 6350.59,
+      "text": "uświadomienie sobie,"
+    },
+    {
+      "start": 6350.59,
+      "end": 6351.27,
+      "text": "że mogę mieć"
+    },
+    {
+      "start": 6351.27,
+      "end": 6352.19,
+      "text": "takie samo podejście"
+    },
+    {
+      "start": 6352.19,
+      "end": 6353.09,
+      "text": "względem siebie."
+    },
+    {
+      "start": 6353.45,
+      "end": 6354.03,
+      "text": "Musiałem się nauczyć"
+    },
+    {
+      "start": 6354.03,
+      "end": 6354.75,
+      "text": "wielu rzeczy,"
+    },
+    {
+      "start": 6354.89,
+      "end": 6355.81,
+      "text": "które innym przychodzą"
+    },
+    {
+      "start": 6355.81,
+      "end": 6356.51,
+      "text": "naturalnie."
+    },
+    {
+      "start": 6365.79,
+      "end": 6366.73,
+      "text": "rozmawiać z ludźmi,"
+    },
+    {
+      "start": 6366.73,
+      "end": 6367.63,
+      "text": "tworzyć relacje,"
+    },
+    {
+      "start": 6368.07,
+      "end": 6368.98,
+      "text": "jak radzić sobie z"
+    },
+    {
+      "start": 6368.98,
+      "end": 6369.47,
+      "text": "silnymi emocjami."
+    },
+    {
+      "start": 6370.39,
+      "end": 6371.31,
+      "text": "Wciąż uczę się, jak"
+    },
+    {
+      "start": 6371.31,
+      "end": 6371.79,
+      "text": "rozmawiać"
+    },
+    {
+      "start": 6371.79,
+      "end": 6372.7,
+      "text": "o trudnych rzeczach"
+    },
+    {
+      "start": 6372.7,
+      "end": 6373.69,
+      "text": "z osobami bliskimi."
+    },
+    {
+      "start": 6374.09,
+      "end": 6376.51,
+      "text": "To ciągła nauka,"
+    },
+    {
+      "start": 6376.51,
+      "end": 6377.41,
+      "text": "ale podoba mi się"
+    },
+    {
+      "start": 6377.41,
+      "end": 6378.39,
+      "text": "samo doskonalenie."
+    },
+    {
+      "start": 6378.59,
+      "end": 6379.31,
       "text": "Zawsze to lubiłem."
     },
     {
-      "start": 6379.84,
-      "end": 6385.84,
-      "text": "Teraz wygląda to trochę inaczej, ale jest to dużo więcej niż ucieczka, bo te emocje zawsze gdzieś w nas są."
+      "start": 6379.53,
+      "end": 6380.44,
+      "text": "Teraz wygląda to"
     },
     {
-      "start": 6386.36,
-      "end": 6388.64,
-      "text": "Pozostaje kwestia tego, jak sobie z nimi radzić."
+      "start": 6380.44,
+      "end": 6381.37,
+      "text": "trochę inaczej,"
     },
     {
-      "start": 6391.24,
-      "end": 6396.58,
-      "text": "Często zdarzają mi się trudne dni, w których się wyłączam, ale to po prostu ludzkie, część naszej natury."
+      "start": 6381.53,
+      "end": 6382.44,
+      "text": "ale jest to dużo"
     },
     {
-      "start": 6396.94,
-      "end": 6407.32,
-      "text": "Jakiś czas temu widziałem post na twoim Instagramie, gdzie siadasz z gitarą przed kamerą i mówisz, nowa piosenka, Girls of Korea."
+      "start": 6382.44,
+      "end": 6383.57,
+      "text": "więcej niż ucieczka,"
     },
     {
-      "start": 6408.16,
-      "end": 6412.94,
-      "text": "I zanim zaczynasz grać, twoje dzieci wpadają w kadr, zaczynają cię przytulać."
+      "start": 6383.67,
+      "end": 6384.71,
+      "text": "bo te emocje zawsze"
     },
     {
-      "start": 6413.04,
-      "end": 6415.54,
-      "text": "Jest to po prostu scena rozczulająca."
+      "start": 6384.71,
+      "end": 6385.83,
+      "text": "gdzieś w nas są."
     },
     {
-      "start": 6416.74,
-      "end": 6421.28,
-      "text": "Jesteś przedsiębiorcą z sukcesami, muzykiem z sukcesami."
+      "start": 6386.39,
+      "end": 6386.86,
+      "text": "Pozostaje kwestia"
     },
     {
-      "start": 6421.8,
-      "end": 6423.18,
+      "start": 6386.86,
+      "end": 6387.35,
+      "text": "tego,"
+    },
+    {
+      "start": 6387.47,
+      "end": 6388.07,
+      "text": "jak sobie z nimi"
+    },
+    {
+      "start": 6388.07,
+      "end": 6388.63,
+      "text": "radzić."
+    },
+    {
+      "start": 6391.17,
+      "end": 6392.19,
+      "text": "Często zdarzają mi"
+    },
+    {
+      "start": 6392.19,
+      "end": 6393.07,
+      "text": "się trudne dni,"
+    },
+    {
+      "start": 6393.23,
+      "end": 6394.19,
+      "text": "w których się wyłączam,"
+    },
+    {
+      "start": 6394.33,
+      "end": 6394.84,
+      "text": "ale to po prostu"
+    },
+    {
+      "start": 6394.84,
+      "end": 6395.49,
+      "text": "ludzkie,"
+    },
+    {
+      "start": 6395.63,
+      "end": 6396.59,
+      "text": "część naszej natury."
+    },
+    {
+      "start": 6399.91,
+      "end": 6400.93,
+      "text": "Jakiś czas temu"
+    },
+    {
+      "start": 6400.93,
+      "end": 6401.69,
+      "text": "widziałem post na"
+    },
+    {
+      "start": 6401.69,
+      "end": 6402.59,
+      "text": "twoim Instagramie,"
+    },
+    {
+      "start": 6402.73,
+      "end": 6403.95,
+      "text": "gdzie siadasz z gitarą"
+    },
+    {
+      "start": 6403.95,
+      "end": 6404.65,
+      "text": "przed kamerą"
+    },
+    {
+      "start": 6404.65,
+      "end": 6405.79,
+      "text": "i mówisz"
+    },
+    {
+      "start": 6405.79,
+      "end": 6406.91,
+      "text": "nowa piosenka Girls"
+    },
+    {
+      "start": 6406.91,
+      "end": 6407.33,
+      "text": "of Korea."
+    },
+    {
+      "start": 6408.17,
+      "end": 6409.14,
+      "text": "I zanim zaczynasz"
+    },
+    {
+      "start": 6409.14,
+      "end": 6409.65,
+      "text": "grać,"
+    },
+    {
+      "start": 6409.75,
+      "end": 6411.05,
+      "text": "twoje dzieci wpadają"
+    },
+    {
+      "start": 6411.05,
+      "end": 6411.61,
+      "text": "w kadr,"
+    },
+    {
+      "start": 6411.85,
+      "end": 6412.93,
+      "text": "zaczynają cię przytulać."
+    },
+    {
+      "start": 6413.05,
+      "end": 6413.78,
+      "text": "Jest to po prostu"
+    },
+    {
+      "start": 6413.78,
+      "end": 6415.55,
+      "text": "scena rozczulająca."
+    },
+    {
+      "start": 6416.75,
+      "end": 6418.57,
+      "text": "Jesteś przedsiębiorcą"
+    },
+    {
+      "start": 6418.57,
+      "end": 6419.65,
+      "text": "z sukcesami,"
+    },
+    {
+      "start": 6420.15,
+      "end": 6421.27,
+      "text": "muzykiem z sukcesami."
+    },
+    {
+      "start": 6421.77,
+      "end": 6423.17,
       "text": "Masz wspaniałą rodzinę."
     },
     {
-      "start": 6424.22,
-      "end": 6425.86,
-      "text": "Proste pytanie, czy jesteś szczęśliwy?"
+      "start": 6424.19,
+      "end": 6425.1,
+      "text": "Proste pytanie, czy"
     },
     {
-      "start": 6427.68,
-      "end": 6432.02,
-      "text": "Jestem w momencie swojego życia, w którym nie mam żadnych hormonalnych dysproporcji w mózgu."
+      "start": 6425.1,
+      "end": 6425.83,
+      "text": "jesteś szczęśliwy?"
     },
     {
-      "start": 6432.2,
-      "end": 6433.9,
-      "text": "Nic strasznego się w moim życiu nie dzieje."
+      "start": 6425.83,
+      "end": 6426.27,
+      "text": "My..."
     },
     {
-      "start": 6434.42,
-      "end": 6436.7,
-      "text": "W pewnym momencie szczęście staje się wyborem."
+      "start": 6426.27,
+      "end": 6427.83,
+      "text": "Jestem w momencie"
     },
     {
-      "start": 6437.06,
-      "end": 6439.32,
-      "text": "Jestem szczęśliwy, ale nie spoczywam na laurach."
+      "start": 6427.83,
+      "end": 6429.28,
+      "text": "swojego życia, w"
     },
     {
-      "start": 6439.6,
-      "end": 6440.14,
+      "start": 6429.28,
+      "end": 6430.25,
+      "text": "którym nie mam żadnych"
+    },
+    {
+      "start": 6430.25,
+      "end": 6431.5,
+      "text": "hormonalnych dysproporcji"
+    },
+    {
+      "start": 6431.5,
+      "end": 6432.03,
+      "text": "w mózgu."
+    },
+    {
+      "start": 6432.19,
+      "end": 6432.78,
+      "text": "Nic strasznego się"
+    },
+    {
+      "start": 6432.78,
+      "end": 6433.38,
+      "text": "w moim życiu nie"
+    },
+    {
+      "start": 6433.38,
+      "end": 6433.91,
+      "text": "dzieje."
+    },
+    {
+      "start": 6434.43,
+      "end": 6434.89,
+      "text": "W pewnym momencie"
+    },
+    {
+      "start": 6434.89,
+      "end": 6435.99,
+      "text": "szczęście staje się"
+    },
+    {
+      "start": 6435.99,
+      "end": 6436.71,
+      "text": "wyborem."
+    },
+    {
+      "start": 6437.05,
+      "end": 6437.72,
+      "text": "Jestem szczęśliwy,"
+    },
+    {
+      "start": 6437.72,
+      "end": 6438.55,
+      "text": "ale nie spoczywam"
+    },
+    {
+      "start": 6438.55,
+      "end": 6439.33,
+      "text": "na laurach."
+    },
+    {
+      "start": 6439.59,
+      "end": 6440.13,
       "text": "Taki jestem."
     },
     {
-      "start": 6446.58,
-      "end": 6449.68,
-      "text": "Zawsze zwracam uwagę na rzeczy, które mógłbym robić lepiej."
+      "start": 6446.53,
+      "end": 6448.09,
+      "text": "które mógłbym robić"
     },
     {
-      "start": 6449.92,
-      "end": 6451.46,
-      "text": "Mam tendencję do skupiania się na tym."
+      "start": 6448.09,
+      "end": 6449.69,
+      "text": "lepiej."
     },
     {
-      "start": 6451.46,
-      "end": 6456.28,
-      "text": "Tak naprawdę szczęście sprowadza się do skupiania się na rzeczach, które lubisz i które idą dobrze."
+      "start": 6449.93,
+      "end": 6450.84,
+      "text": "Mam tendencję do skupiania"
     },
     {
-      "start": 6474.78,
-      "end": 6480.86,
-      "text": "Na przykład, każdego ranka, kiedy robię śniadanie dla żony i dzieci, w kuchni leży notes, w którym zapisuję."
+      "start": 6450.84,
+      "end": 6451.45,
+      "text": "się na tym."
     },
     {
-      "start": 6480.86,
-      "end": 6483.16,
-      "text": "Każdego dnia, za co jestem wdzięczny."
+      "start": 6451.91,
+      "end": 6452.91,
+      "text": "Tak naprawdę szczęście"
     },
     {
-      "start": 6483.6,
-      "end": 6486.28,
-      "text": "Kiedy wychodzę z biura kilka godzin później, robię to samo."
+      "start": 6452.91,
+      "end": 6454.06,
+      "text": "sprowadza się do skupiania"
     },
     {
-      "start": 6500.14,
-      "end": 6506.58,
-      "text": "W pewnym momencie zaczynasz naprawdę doceniać, że masz tyle jedzenia, ile potrzebujesz, że masz ciepłe, suche łóżko."
+      "start": 6454.06,
+      "end": 6454.81,
+      "text": "się na rzeczach,"
     },
     {
-      "start": 6507.2,
-      "end": 6510.26,
-      "text": "Jak wspominałeś, mam wspaniałą rodzinę, ale bycie szczęśliwym"
+      "start": 6454.81,
+      "end": 6455.41,
+      "text": "które lubisz i"
     },
     {
-      "start": 6510.26,
-      "end": 6511.46,
+      "start": 6455.41,
+      "end": 6456.27,
+      "text": "które idą dobrze."
+    },
+    {
+      "start": 6474.69,
+      "end": 6474.92,
+      "text": "śniadanie dla żony"
+    },
+    {
+      "start": 6474.92,
+      "end": 6478.87,
+      "text": "i dzieci, w kuchni"
+    },
+    {
+      "start": 6478.87,
+      "end": 6479.67,
+      "text": "leży notes, w"
+    },
+    {
+      "start": 6479.67,
+      "end": 6480.85,
+      "text": "którym zapisuję."
+    },
+    {
+      "start": 6481.03,
+      "end": 6482,
+      "text": "Każdego dnia, za co"
+    },
+    {
+      "start": 6482,
+      "end": 6483.13,
+      "text": "jestem wdzięczny."
+    },
+    {
+      "start": 6483.61,
+      "end": 6484.19,
+      "text": "Kiedy wychodzę z biura"
+    },
+    {
+      "start": 6484.19,
+      "end": 6484.82,
+      "text": "kilka godzin"
+    },
+    {
+      "start": 6484.82,
+      "end": 6485.72,
+      "text": "później, robię to"
+    },
+    {
+      "start": 6485.72,
+      "end": 6486.21,
+      "text": "samo."
+    },
+    {
+      "start": 6500.03,
+      "end": 6501.26,
+      "text": "tyle jedzenia, ile"
+    },
+    {
+      "start": 6501.26,
+      "end": 6504.83,
+      "text": "potrzebujesz."
+    },
+    {
+      "start": 6505.03,
+      "end": 6505.69,
+      "text": "Że masz ciepłe,"
+    },
+    {
+      "start": 6505.69,
+      "end": 6506.57,
+      "text": "suche łóżko."
+    },
+    {
+      "start": 6507.19,
+      "end": 6508.03,
+      "text": "Jak wspominałeś,"
+    },
+    {
+      "start": 6508.03,
+      "end": 6509.17,
+      "text": "mam wspaniałą rodzinę,"
+    },
+    {
+      "start": 6509.17,
+      "end": 6510.12,
+      "text": "ale bycie szczęśliwym"
+    },
+    {
+      "start": 6510.12,
+      "end": 6511.45,
       "text": "jest po prostu wyrazem."
     },
     {
-      "start": 6511.9,
-      "end": 6513.02,
+      "start": 6511.91,
+      "end": 6513.03,
       "text": "Tak naprawdę to nawyki."
     },
     {
-      "start": 6513.14,
-      "end": 6516.46,
-      "text": "W pewnym momencie życia podejmujesz decyzję, że chcesz być szczęśliwym."
+      "start": 6513.13,
+      "end": 6513.79,
+      "text": "W pewnym momencie"
     },
     {
-      "start": 6516.8,
-      "end": 6518.64,
-      "text": "Trzeba w niej wytrwać i o nią dbać."
+      "start": 6513.79,
+      "end": 6514.62,
+      "text": "życia podejmujesz"
     },
     {
-      "start": 6519.14,
-      "end": 6526.4,
-      "text": "Czy przez to podejście nie miewasz problemów z komponowaniem, czy pisaniem, no, jednak smucnych piosenek?"
+      "start": 6514.62,
+      "end": 6515.44,
+      "text": "decyzję, że chcesz"
     },
     {
-      "start": 6526.4,
-      "end": 6533.14,
-      "text": "Nie mam z tym problemu."
+      "start": 6515.44,
+      "end": 6516.37,
+      "text": "być szczęśliwym."
     },
     {
-      "start": 6533.28,
-      "end": 6536.2,
-      "text": "Wydaje mi się, że to mit, że trzeba być w depresji, żeby pisać."
+      "start": 6516.79,
+      "end": 6517.69,
+      "text": "Trzeba w niej wytrwać"
     },
     {
-      "start": 6543.2,
-      "end": 6548.24,
-      "text": "Ale nawet jeśli czułbym się dokładnie tak samo, nie chciałbym nagrywać w kółko tej samej płyty."
+      "start": 6517.69,
+      "end": 6518.65,
+      "text": "i o nią dbać."
     },
     {
-      "start": 6548.68,
-      "end": 6549.52,
+      "start": 6519.15,
+      "end": 6519.89,
+      "text": "Czy przez to podejście"
+    },
+    {
+      "start": 6519.89,
+      "end": 6521.15,
+      "text": "nie miewasz problemów"
+    },
+    {
+      "start": 6521.15,
+      "end": 6522.29,
+      "text": "z komponowaniem,"
+    },
+    {
+      "start": 6522.29,
+      "end": 6524.14,
+      "text": "czy pisaniem, no"
+    },
+    {
+      "start": 6524.14,
+      "end": 6526.39,
+      "text": "jednak smutnych piosenek?"
+    },
+    {
+      "start": 6526.39,
+      "end": 6529.59,
+      "text": "Nie mam z tym"
+    },
+    {
+      "start": 6529.59,
+      "end": 6533.15,
+      "text": "problemu."
+    },
+    {
+      "start": 6533.29,
+      "end": 6533.94,
+      "text": "Wydaje mi się, że"
+    },
+    {
+      "start": 6533.94,
+      "end": 6534.74,
+      "text": "to mit, że trzeba"
+    },
+    {
+      "start": 6534.74,
+      "end": 6535.47,
+      "text": "być w depresji,"
+    },
+    {
+      "start": 6535.47,
+      "end": 6536.23,
+      "text": "żeby pisać."
+    },
+    {
+      "start": 6541.29,
+      "end": 6542.87,
+      "text": "się dokładnie tak"
+    },
+    {
+      "start": 6542.87,
+      "end": 6546.27,
+      "text": "samo, nie chciałbym."
+    },
+    {
+      "start": 6546.27,
+      "end": 6549.4,
       "text": "Znudziłoby mnie to."
     },
     {
-      "start": 6549.86,
-      "end": 6552.62,
-      "text": "Kiedy tworzymy muzykę, zawsze staramy się robić coś innego."
+      "start": 6549.4,
+      "end": 6550.51,
+      "text": "Kiedy tworzymy muzykę,"
     },
     {
-      "start": 6555.84,
-      "end": 6556.32,
-      "text": "Muzyka"
+      "start": 6550.51,
+      "end": 6553.02,
+      "text": "zawsze staramy się"
     },
     {
-      "start": 6774.98,
-      "end": 6780.64,
-      "text": "Hi, this is Dan. Hi, this is Tim from Have a Nice Life and you're listening to Troika."
+      "start": 6553.02,
+      "end": 6555.27,
+      "text": "robić coś innego."
     },
     {
-      "start": 6781.2,
+      "start": 6776,
+      "end": 6776.78,
+      "text": "Dzień dobry, to"
+    },
+    {
+      "start": 6776.78,
+      "end": 6777.26,
+      "text": "jest Dan."
+    },
+    {
+      "start": 6777.34,
+      "end": 6777.83,
+      "text": "Dzień dobry, to"
+    },
+    {
+      "start": 6777.83,
+      "end": 6778.16,
+      "text": "jest Tim."
+    },
+    {
+      "start": 6778.22,
+      "end": 6779.28,
+      "text": "Dzień dobry, a Ty"
+    },
+    {
+      "start": 6779.28,
+      "end": 6780.62,
+      "text": "słuchasz Troika."
+    },
+    {
+      "start": 6781.18,
+      "end": 6782.52,
+      "text": "Dan i Tim, reuni"
+    },
+    {
+      "start": 6782.52,
       "end": 6783.92,
-      "text": "Dan and Tim, Reunited by Faith."
+      "text": "się z wierzątkiem."
     },
     {
-      "start": 6784.8,
+      "start": 6784.82,
+      "end": 6785.44,
+      "text": "Bartek Machajewski,"
+    },
+    {
+      "start": 6785.44,
+      "end": 6786.82,
+      "text": "Michał Kowarski,"
+    },
+    {
+      "start": 6786.82,
+      "end": 6788.48,
+      "text": "ciężko na sercu, po"
+    },
+    {
+      "start": 6788.48,
+      "end": 6789.54,
+      "text": "godzinie drugiej,"
+    },
+    {
+      "start": 6789.54,
       "end": 6790.46,
-      "text": "Bartek Machajewski, Michał Kowarski, Ciężko na sercu, po godzinie drugiej, Strefa Dread."
+      "text": "Strefa Dread."
     },
     {
       "start": 6791.22,
-      "end": 6793.52,
-      "text": "Życzymy miłego dalszego odbioru."
+      "end": 6792.82,
+      "text": "Życzymy miłego dalszego"
     },
     {
-      "start": 6793.52,
-      "end": 6795.04,
-      "text": "Muzyka"
+      "start": 6792.82,
+      "end": 6794.02,
+      "text": "odbioru."
     }
   ],
   "stats": {
-    "windowCount": 27,
-    "transcribedAudioSec": 1010.69,
-    "segmentCount": 221,
-    "characterCount": 10286
-  },
-  "sourceId": "2025-08-13-ciezkie-brzmienie-z-roznych-stron-swiata"
+    "windowCount": 53,
+    "transcribedAudioSec": 707.36,
+    "segmentCount": 535,
+    "characterCount": 9025
+  }
 }
