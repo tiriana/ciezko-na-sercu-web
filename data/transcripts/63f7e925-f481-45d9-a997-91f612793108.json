@@ -4,139 +4,420 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109525775,
-  "fileMtimeMs": 1789150990917.1733,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 1.5099999999999998,
-      "end": 7.45
+      "start": 3.84,
+      "end": 5.76
     },
     {
       "index": 1,
-      "start": 376.07,
-      "end": 607.04
+      "start": 377.47,
+      "end": 606.15
     },
     {
       "index": 2,
-      "start": 915.78,
-      "end": 936.19
+      "start": 916.99,
+      "end": 933.59
     },
     {
       "index": 3,
-      "start": 1126.31,
-      "end": 1222.68
+      "start": 1128.96,
+      "end": 1221.22
     },
     {
       "index": 4,
-      "start": 1555.49,
-      "end": 1609.66
+      "start": 1558.91,
+      "end": 1607.97
     },
     {
       "index": 5,
-      "start": 2001.67,
-      "end": 2068.25
+      "start": 2002.56,
+      "end": 2066.4
     },
     {
       "index": 6,
-      "start": 2789.99,
-      "end": 2932.89
+      "start": 2791.2,
+      "end": 2931.36
     },
     {
       "index": 7,
-      "start": 3265.22,
-      "end": 3328.25
+      "start": 3266.08,
+      "end": 3327.3
     },
     {
       "index": 8,
-      "start": 3908.9,
-      "end": 3948.96
+      "start": 3910.24,
+      "end": 3947.56
     },
     {
       "index": 9,
-      "start": 4189.57,
-      "end": 4234.11
+      "start": 4190.52,
+      "end": 4231.4
     },
     {
       "index": 10,
-      "start": 4625.92,
-      "end": 4851.32
+      "start": 4626.91,
+      "end": 4797.01
     },
     {
       "index": 11,
-      "start": 4951.01,
-      "end": 5353.79
+      "start": 4800.25,
+      "end": 4825.09
     },
     {
       "index": 12,
-      "start": 5562.72,
-      "end": 5777.02
+      "start": 4829.83,
+      "end": 4831.99
     },
     {
       "index": 13,
-      "start": 6138.47,
-      "end": 6469.28
+      "start": 4835.15,
+      "end": 4845.19
     },
     {
       "index": 14,
-      "start": 6641.73,
-      "end": 6699.32
+      "start": 4953.05,
+      "end": 4979.35
+    },
+    {
+      "index": 15,
+      "start": 4983.05,
+      "end": 5000.15
+    },
+    {
+      "index": 16,
+      "start": 5003.55,
+      "end": 5018.45
+    },
+    {
+      "index": 17,
+      "start": 5023.19,
+      "end": 5054.45
+    },
+    {
+      "index": 18,
+      "start": 5058.45,
+      "end": 5265.25
+    },
+    {
+      "index": 19,
+      "start": 5268.45,
+      "end": 5274.59
+    },
+    {
+      "index": 20,
+      "start": 5281.17,
+      "end": 5323.73
+    },
+    {
+      "index": 21,
+      "start": 5327.69,
+      "end": 5331.03
+    },
+    {
+      "index": 22,
+      "start": 5334.95,
+      "end": 5347.93
+    },
+    {
+      "index": 23,
+      "start": 5565.02,
+      "end": 5680.6
+    },
+    {
+      "index": 24,
+      "start": 5683.72,
+      "end": 5775.86
+    },
+    {
+      "index": 25,
+      "start": 6140.28,
+      "end": 6203.78
+    },
+    {
+      "index": 26,
+      "start": 6207.26,
+      "end": 6298.46
+    },
+    {
+      "index": 27,
+      "start": 6302.54,
+      "end": 6304.14
+    },
+    {
+      "index": 28,
+      "start": 6308.14,
+      "end": 6327.44
+    },
+    {
+      "index": 29,
+      "start": 6330.68,
+      "end": 6367
+    },
+    {
+      "index": 30,
+      "start": 6370.68,
+      "end": 6382.28
+    },
+    {
+      "index": 31,
+      "start": 6387.82,
+      "end": 6391.6
+    },
+    {
+      "index": 32,
+      "start": 6396.04,
+      "end": 6416.26
+    },
+    {
+      "index": 33,
+      "start": 6422.04,
+      "end": 6451.36
+    },
+    {
+      "index": 34,
+      "start": 6455.34,
+      "end": 6466.92
+    },
+    {
+      "index": 35,
+      "start": 6642.62,
+      "end": 6679.82
+    },
+    {
+      "index": 36,
+      "start": 6684.02,
+      "end": 6695.84
     }
   ],
   "segments": [
     {
-      "start": 1.51,
-      "end": 5.11,
-      "text": "Ciężko na sercu"
+      "start": 3.84,
+      "end": 5.76,
+      "text": "On na sercu"
     },
     {
-      "start": 5.11,
-      "end": 7.45,
-      "text": "Ciężko na sercu"
+      "start": 377.47,
+      "end": 378.61,
+      "text": "Dobry wieczór Państwu,"
     },
     {
-      "start": 376.97,
+      "start": 378.61,
+      "end": 380.18,
+      "text": "kłania się Jarek Szubrycht,"
+    },
+    {
+      "start": 380.18,
+      "end": 381.14,
+      "text": "prowadzący audycję"
+    },
+    {
+      "start": 381.14,
       "end": 382.27,
-      "text": "Dobry wieczór Państwu. Kłania się Jarek Szubrycht, prowadzący audycję Ciężko na Sercu."
+      "text": "Ciężko na sercu."
     },
     {
       "start": 383.07,
+      "end": 383.34,
+      "text": "Witam w imieniu"
+    },
+    {
+      "start": 383.34,
+      "end": 384.94,
+      "text": "własnym oraz Mariusza"
+    },
+    {
+      "start": 384.94,
+      "end": 386.17,
+      "text": "Owczarka, który"
+    },
+    {
+      "start": 386.17,
+      "end": 387.41,
+      "text": "jest w tej audycji"
+    },
+    {
+      "start": 387.41,
       "end": 388.39,
-      "text": "Witam w imieniu własnym oraz Mariusza Owczarka, który jest w tej audycji wydawcą."
+      "text": "wydawcą."
     },
     {
       "start": 389.27,
+      "end": 389.56,
+      "text": "Dzisiaj nie sposób"
+    },
+    {
+      "start": 389.56,
+      "end": 391.36,
+      "text": "nie nawiązać do wydarzenia,"
+    },
+    {
+      "start": 391.36,
+      "end": 392.71,
+      "text": "które miało miejsce"
+    },
+    {
+      "start": 392.71,
+      "end": 394,
+      "text": "w ubiegły weekend w"
+    },
+    {
+      "start": 394,
       "end": 395.01,
-      "text": "Dzisiaj nie sposób nie nawiązać do wydarzenia, które miało miejsce w ubiegły weekend w Birmingham,"
+      "text": "Birmingham,"
     },
     {
       "start": 395.93,
-      "end": 404.55,
-      "text": "a więc do koncertu Back to the Beginning, w którym Ozzy Osbourne pożegnał się ze sceną i z kolegami z Black Sabbath."
+      "end": 396.39,
+      "text": "a więc do koncertu"
     },
     {
-      "start": 405.03,
+      "start": 396.39,
+      "end": 397.22,
+      "text": "Back to the"
+    },
+    {
+      "start": 397.22,
+      "end": 399,
+      "text": "Beginning, w którym"
+    },
+    {
+      "start": 399,
+      "end": 401.01,
+      "text": "Ozzy Osbourne pożegnał"
+    },
+    {
+      "start": 401.01,
+      "end": 402.29,
+      "text": "się ze sceną i z"
+    },
+    {
+      "start": 402.29,
+      "end": 403.59,
+      "text": "kolegami z Black"
+    },
+    {
+      "start": 403.59,
+      "end": 404.57,
+      "text": "Sabbath."
+    },
+    {
+      "start": 405.09,
+      "end": 406.5,
+      "text": "Nie byłem w Villa"
+    },
+    {
+      "start": 406.5,
+      "end": 409.13,
+      "text": "Park i oczywiście zazdroszczę"
+    },
+    {
+      "start": 409.13,
       "end": 410.65,
-      "text": "Nie byłem w Villa Park i oczywiście zazdroszczę tym, co byli."
+      "text": "tym, co byli."
     },
     {
       "start": 411.39,
+      "end": 412.05,
+      "text": "Nie oglądałem też"
+    },
+    {
+      "start": 412.05,
+      "end": 413.76,
+      "text": "streamingu online,"
+    },
+    {
+      "start": 413.76,
+      "end": 415.08,
+      "text": "bo byłem wtedy na"
+    },
+    {
+      "start": 415.08,
+      "end": 417.42,
+      "text": "koncercie m.in. zespołu"
+    },
+    {
+      "start": 417.42,
+      "end": 418.82,
+      "text": "Vojvod w Lublinie"
+    },
+    {
+      "start": 418.82,
       "end": 421.05,
-      "text": "Nie oglądałem też streamingu online, bo byłem wtedy na koncercie m.in. zespołu Vojvod w Lublinie na innych brzmieniach."
+      "text": "na innych brzmieniach."
     },
     {
-      "start": 421.91,
+      "start": 421.93,
+      "end": 422.32,
+      "text": "Pewnie jeszcze"
+    },
+    {
+      "start": 422.32,
+      "end": 423.18,
+      "text": "kiedyś ten"
+    },
+    {
+      "start": 423.18,
+      "end": 424.93,
+      "text": "streaming, relacje"
+    },
+    {
+      "start": 424.93,
+      "end": 426.36,
+      "text": "z tego wydarzenia"
+    },
+    {
+      "start": 426.36,
+      "end": 427.91,
+      "text": "zobaczę, na pewno"
+    },
+    {
+      "start": 427.91,
       "end": 429.29,
-      "text": "Pewnie jeszcze kiedyś ten streaming, relacje z tego wydarzenia zobaczę, na pewno będę chciał."
+      "text": "będę chciał."
     },
     {
-      "start": 429.45,
-      "end": 440.21,
-      "text": "Nie mogę jednak się zgodzić z narracją, zarówno tą oficjalną, jak i występującą w relacjach bliższych i dalszych znajomych,"
+      "start": 429.97,
+      "end": 430.84,
+      "text": "Nie mogę jednak się"
     },
     {
-      "start": 440.75,
-      "end": 443.29,
+      "start": 430.84,
+      "end": 432.71,
+      "text": "zgodzić z narracją."
+    },
+    {
+      "start": 432.71,
+      "end": 434.71,
+      "text": "Zarówno tą oficjalną,"
+    },
+    {
+      "start": 434.71,
+      "end": 436.31,
+      "text": "jak i występującą w"
+    },
+    {
+      "start": 436.31,
+      "end": 438.21,
+      "text": "relacjach bliższych"
+    },
+    {
+      "start": 438.21,
+      "end": 440.23,
+      "text": "i dalszych znajomych,"
+    },
+    {
+      "start": 440.23,
+      "end": 443.27,
       "text": "że wszyscy tam byli."
     },
     {
@@ -145,39 +426,124 @@
       "text": "No więc nie byli."
     },
     {
-      "start": 445.87,
+      "start": 445.85,
+      "end": 446.62,
+      "text": "Koncert Back to the"
+    },
+    {
+      "start": 446.62,
+      "end": 447.47,
+      "text": "Beginning"
+    },
+    {
+      "start": 447.47,
+      "end": 449.76,
+      "text": "rzeczywiście pełen"
+    },
+    {
+      "start": 449.76,
       "end": 451.27,
-      "text": "Koncert Back to the Beginning rzeczywiście pełen był gwiazd,"
+      "text": "był gwiazd,"
     },
     {
       "start": 451.27,
-      "end": 458.69,
-      "text": "ale był celebracją amerykańskiego metalowego, czy nawet szerzej rockowego imperializmu."
+      "end": 452.71,
+      "text": "ale był celebracją"
     },
     {
-      "start": 459.27,
-      "end": 463.75,
-      "text": "Był wypadkową znajomości i sympatii Sharon Osbourne i Toma Morello,"
+      "start": 452.71,
+      "end": 454.17,
+      "text": "amerykańskiego"
     },
     {
-      "start": 463.89,
+      "start": 454.17,
+      "end": 455.32,
+      "text": "metalowego, czy"
+    },
+    {
+      "start": 455.32,
+      "end": 457.21,
+      "text": "nawet szerzej rockowego"
+    },
+    {
+      "start": 457.21,
+      "end": 458.67,
+      "text": "imperializmu."
+    },
+    {
+      "start": 459.51,
+      "end": 460.51,
+      "text": "Był wypadkową znajomości"
+    },
+    {
+      "start": 460.51,
+      "end": 461.78,
+      "text": "i sympatii Sharon"
+    },
+    {
+      "start": 461.78,
+      "end": 462.86,
+      "text": "Osbourne i Toma"
+    },
+    {
+      "start": 462.86,
+      "end": 465.15,
+      "text": "Morello, czyli dyrektora"
+    },
+    {
+      "start": 465.15,
       "end": 467.49,
-      "text": "czyli dyrektora muzycznego tej imprezy."
+      "text": "muzycznego tej imprezy."
     },
     {
       "start": 468.15,
-      "end": 470.83,
-      "text": "Z Europy załapała się właściwie tylko Gojira,"
+      "end": 468.71,
+      "text": "Z Europy załapała"
     },
     {
-      "start": 471.55,
+      "start": 468.71,
+      "end": 470.12,
+      "text": "się właściwie tylko"
+    },
+    {
+      "start": 470.12,
+      "end": 471.74,
+      "text": "Gojira, bo po otwarciu"
+    },
+    {
+      "start": 471.74,
+      "end": 473.08,
+      "text": "Igrzysk Olimpijskich"
+    },
+    {
+      "start": 473.08,
+      "end": 474.35,
+      "text": "w Paryżu nie sposób"
+    },
+    {
+      "start": 474.35,
       "end": 476.15,
-      "text": "bo po otwarciu Igrzysk Olimpijskich w Paryżu nie sposób ich zignorować."
+      "text": "ich zignorować."
     },
     {
-      "start": 476.27,
+      "start": 476.15,
+      "end": 478.27,
+      "text": "Był też K.K. Downing,"
+    },
+    {
+      "start": 478.27,
+      "end": 479.66,
+      "text": "gitarzysta Judas"
+    },
+    {
+      "start": 479.66,
+      "end": 481.23,
+      "text": "Priest, skłócony z"
+    },
+    {
+      "start": 481.23,
       "end": 483.05,
-      "text": "Był też K.K. Downing, gitarzysta Judas Priest, skłócony z własnym zespołem."
+      "text": "własnym zespołem."
     },
     {
       "start": 483.93,
@@ -186,1080 +552,4974 @@
     },
     {
       "start": 486.15,
-      "end": 487.89,
-      "text": "Moim zdaniem oczywiście."
+      "end": 486.88,
+      "text": "Moim zdaniem"
+    },
+    {
+      "start": 486.88,
+      "end": 487.91,
+      "text": "oczywiście."
     },
     {
       "start": 488.71,
-      "end": 490.67,
-      "text": "Nie wiem nawet od czego zacząć,"
+      "end": 489.32,
+      "text": "Nie wiem nawet od"
     },
     {
-      "start": 491.23,
-      "end": 498.33,
-      "text": "ale choć audycje zacząłem od utworu Black Sabbath w wykonaniu naszego Vadera,"
+      "start": 489.32,
+      "end": 490.98,
+      "text": "czego zacząć, ale"
     },
     {
-      "start": 498.47,
+      "start": 490.98,
+      "end": 492.93,
+      "text": "choć audycję zacząłem"
+    },
+    {
+      "start": 492.93,
+      "end": 494.29,
+      "text": "od utworu Black"
+    },
+    {
+      "start": 494.29,
+      "end": 496.14,
+      "text": "Sabbath w wykonaniu"
+    },
+    {
+      "start": 496.14,
+      "end": 497.47,
+      "text": "naszego filmu."
+    },
+    {
+      "start": 497.47,
+      "end": 499.03,
+      "text": "Wejdera, żeby pokazać,"
+    },
+    {
+      "start": 499.03,
       "end": 500.71,
-      "text": "żeby pokazać, że Polak potrafi,"
+      "text": "że Polak potrafi."
     },
     {
-      "start": 501.13,
-      "end": 506.37,
-      "text": "nie mam złudzeń, że dla wszystkich tam miejsca by i tak nie było."
+      "start": 500.71,
+      "end": 502.21,
+      "text": "Nie mam złudzeń, że"
     },
     {
-      "start": 507.07,
-      "end": 510.05,
-      "text": "Taki Vader na przykład od dekad wojujący w Undergroundzie"
+      "start": 502.21,
+      "end": 503.75,
+      "text": "dla wszystkich tam"
     },
     {
-      "start": 510.05,
-      "end": 514.81,
-      "text": "nie miał szans na zaproszenie na taką imprezę,"
+      "start": 503.75,
+      "end": 505.06,
+      "text": "miejsca by i tak"
     },
     {
-      "start": 514.81,
-      "end": 519.69,
-      "text": "ale już Behemoth byłbym sobie w stanie wyobrazić."
+      "start": 505.06,
+      "end": 507.29,
+      "text": "nie było. Taki Wejder"
     },
     {
-      "start": 520.39,
-      "end": 523.59,
-      "text": "Tylko no właśnie, nie dość, że są z Europy,"
+      "start": 507.29,
+      "end": 508.85,
+      "text": "na przykład od dekad"
     },
     {
-      "start": 524.11,
-      "end": 528.41,
-      "text": "to jeszcze reprezentują ekstremalne obrzeża metalu,"
+      "start": 508.85,
+      "end": 509.68,
+      "text": "wojujący w"
     },
     {
-      "start": 529.09,
-      "end": 532.85,
-      "text": "zupełnie na back to the beginning pominięte,"
+      "start": 509.68,
+      "end": 511.25,
+      "text": "Undergroundzie nie"
     },
     {
-      "start": 533.23,
-      "end": 534.67,
-      "text": "tak jakby metal po Slayerze,"
+      "start": 511.25,
+      "end": 513.22,
+      "text": "miał szans na zaproszenie"
     },
     {
-      "start": 534.67,
+      "start": 513.22,
+      "end": 514.79,
+      "text": "na taką imprezę,"
+    },
+    {
+      "start": 514.79,
+      "end": 516.92,
+      "text": "ale już behemot byłbym"
+    },
+    {
+      "start": 516.92,
+      "end": 519.67,
+      "text": "sobie w stanie wyobrazić."
+    },
+    {
+      "start": 520.19,
+      "end": 521.7,
+      "text": "Tylko no właśnie,"
+    },
+    {
+      "start": 521.7,
+      "end": 523.02,
+      "text": "nie dość, że są z"
+    },
+    {
+      "start": 523.02,
+      "end": 524.62,
+      "text": "Europy, to jeszcze"
+    },
+    {
+      "start": 524.62,
+      "end": 526.84,
+      "text": "reprezentują ekstremalne"
+    },
+    {
+      "start": 526.84,
+      "end": 529.28,
+      "text": "obrzeża metalu. Zupełnie"
+    },
+    {
+      "start": 529.28,
+      "end": 530.5,
+      "text": "na back to the"
+    },
+    {
+      "start": 530.5,
+      "end": 533.16,
+      "text": "beginning pominięte."
+    },
+    {
+      "start": 533.16,
+      "end": 534.42,
+      "text": "Tak jakby metal po"
+    },
+    {
+      "start": 534.42,
+      "end": 537.23,
+      "text": "Slayerze, no może ewentualnie"
+    },
+    {
+      "start": 537.23,
+      "end": 539.19,
+      "text": "po Slipknot zakończył"
+    },
+    {
+      "start": 539.19,
       "end": 540.97,
-      "text": "no może ewentualnie po Slipknot zakończył swoją opowieść."
+      "text": "swoją opowieść."
     },
     {
-      "start": 541.65,
-      "end": 543.21,
-      "text": "Droga Sharon, drogi Tomie,"
+      "start": 541.41,
+      "end": 542.79,
+      "text": "Droga Sharon, drogi"
     },
     {
-      "start": 543.31,
-      "end": 547.09,
-      "text": "pozwólcie zatem, że ja tu dociężko na sercu zaproszę"
+      "start": 542.79,
+      "end": 544.54,
+      "text": "Tomie, pozwólcie zatem,"
     },
     {
-      "start": 547.09,
-      "end": 548.91,
+      "start": 544.54,
+      "end": 545.6,
+      "text": "że ja tu dociężko"
+    },
+    {
+      "start": 545.6,
+      "end": 546.73,
+      "text": "na sercu zaproszę"
+    },
+    {
+      "start": 546.73,
+      "end": 548.76,
       "text": "dzisiaj kilku artystów,"
     },
     {
-      "start": 549.03,
-      "end": 551.05,
-      "text": "którzy powinni być w Birmingham,"
+      "start": 548.76,
+      "end": 549.68,
+      "text": "którzy powinni być"
     },
     {
-      "start": 551.81,
-      "end": 553.17,
-      "text": "wielkich, nieobecnych,"
+      "start": 549.68,
+      "end": 551.96,
+      "text": "w Birmingham, wielkich,"
     },
     {
-      "start": 553.65,
-      "end": 557.21,
-      "text": "nawet jeżeli znacznie mniejszych w komercyjnym sensie"
+      "start": 551.96,
+      "end": 553.54,
+      "text": "nieobecnych, nawet"
     },
     {
-      "start": 557.21,
+      "start": 553.54,
+      "end": 554.58,
+      "text": "jeżeli znacznie"
+    },
+    {
+      "start": 554.58,
+      "end": 556.57,
+      "text": "mniejszych w komercyjnym"
+    },
+    {
+      "start": 556.57,
+      "end": 557.65,
+      "text": "sensie od na"
+    },
+    {
+      "start": 557.65,
       "end": 559.85,
-      "text": "od na przykład Guns N' Roses"
+      "text": "przykład Guns N' Roses"
     },
     {
       "start": 559.85,
+      "end": 562.07,
+      "text": "i paru innych nazw"
+    },
+    {
+      "start": 562.07,
       "end": 563.75,
-      "text": "i paru innych nazw i nazwisk."
+      "text": "i nazwisk."
     },
     {
       "start": 563.75,
-      "end": 568.27,
-      "text": "Druga część audycji należeć będzie natomiast do fińskiej grupy Beherit,"
+      "end": 565.3,
+      "text": "Druga część audycji"
     },
     {
-      "start": 568.93,
-      "end": 573.71,
-      "text": "no ale tych to akurat na pożegnaniu Ozziego Osborne'a ze sceną"
+      "start": 565.3,
+      "end": 566.55,
+      "text": "należeć będzie"
     },
     {
-      "start": 573.71,
-      "end": 578.55,
-      "text": "nikt przy zdrowych zmysłach by się nie spodziewał."
+      "start": 566.55,
+      "end": 568.2,
+      "text": "natomiast do fińskiej"
     },
     {
-      "start": 579.21,
-      "end": 582.13,
-      "text": "Zacznijmy jednak od Black Sabbath'a do Ozziego,"
+      "start": 568.2,
+      "end": 569.72,
+      "text": "grupy Beherit, no"
     },
     {
-      "start": 582.45,
-      "end": 588.19,
-      "text": "od tego długu, który właściwie cały metal u nich zaciągnął."
+      "start": 569.72,
+      "end": 571.1,
+      "text": "ale tych to akurat"
+    },
+    {
+      "start": 571.1,
+      "end": 572.72,
+      "text": "na pożegnaniu Ozziego"
+    },
+    {
+      "start": 572.72,
+      "end": 574.18,
+      "text": "Osborne'a ze sceną"
+    },
+    {
+      "start": 574.18,
+      "end": 575.64,
+      "text": "nikt przy zdrowych"
+    },
+    {
+      "start": 575.64,
+      "end": 577.08,
+      "text": "zmysłach by się nie"
+    },
+    {
+      "start": 577.08,
+      "end": 578.57,
+      "text": "spodziewał."
+    },
+    {
+      "start": 579.19,
+      "end": 580.78,
+      "text": "Zacznijmy jednak od"
+    },
+    {
+      "start": 580.78,
+      "end": 582.32,
+      "text": "Black Sabbath, od"
+    },
+    {
+      "start": 582.32,
+      "end": 584.39,
+      "text": "Ozziego, od tego długu,"
+    },
+    {
+      "start": 584.39,
+      "end": 585.7,
+      "text": "który właściwie"
+    },
+    {
+      "start": 585.7,
+      "end": 587.02,
+      "text": "cały metal u nich"
+    },
+    {
+      "start": 587.02,
+      "end": 588.25,
+      "text": "zaciągnął."
     },
     {
       "start": 588.59,
-      "end": 591.09,
-      "text": "Zacznijmy od Merciful Fate,"
+      "end": 590.34,
+      "text": "Zacznijmy od Merciful"
     },
     {
-      "start": 591.63,
-      "end": 595.37,
-      "text": "bo brak Merciful Fate lub Kinga Diamond'a solo"
+      "start": 590.34,
+      "end": 592.54,
+      "text": "Fate, bo brak Merciful"
     },
     {
-      "start": 595.37,
+      "start": 592.54,
+      "end": 594.74,
+      "text": "Fate lub Kinga Daimonda"
+    },
+    {
+      "start": 594.74,
+      "end": 596.5,
+      "text": "solo na koncercie w"
+    },
+    {
+      "start": 596.5,
+      "end": 598.27,
+      "text": "Birmingham uważam"
+    },
+    {
+      "start": 598.27,
       "end": 599.77,
-      "text": "na koncercie w Birmingham uważam za skandal."
+      "text": "za skandal."
     },
     {
-      "start": 600.61,
-      "end": 605.15,
-      "text": "Przecież Come to the Sabbath powinno tę imprezę otwierać."
+      "start": 600.41,
+      "end": 601.24,
+      "text": "Przecież Come to"
     },
     {
-      "start": 605.15,
-      "end": 607.05,
+      "start": 601.24,
+      "end": 603.02,
+      "text": "the Sabbath powinno"
+    },
+    {
+      "start": 603.02,
+      "end": 605.17,
+      "text": "tę imprezę otwierać."
+    },
+    {
+      "start": 605.17,
+      "end": 606.15,
       "text": "Muzyka"
     },
     {
-      "start": 915.78,
-      "end": 923.32,
-      "text": "A jak już przybyłeś, człowieku, na sabat, to dobrze wiedzieć, jak się zachować."
+      "start": 916.99,
+      "end": 917.92,
+      "text": "A jak już przybyłeś,"
     },
     {
-      "start": 923.86,
-      "end": 927.36,
-      "text": "Po pierwsze, primo, ustępujemy miejsca starszym."
+      "start": 917.92,
+      "end": 920.11,
+      "text": "człowieku, na sabat,"
     },
     {
-      "start": 927.9,
-      "end": 929.84,
-      "text": "Po drugie, primo, nie siorbiemy."
+      "start": 920.11,
+      "end": 921.4,
+      "text": "to dobrze wiedzieć,"
     },
     {
-      "start": 930.38,
-      "end": 933.6,
-      "text": "Po trzecie, wreszcie, nie palimy czarownic."
+      "start": 921.4,
+      "end": 923.31,
+      "text": "jak się zachować."
     },
     {
-      "start": 1126.31,
-      "end": 1140.83,
-      "text": "To był Venom z płyty Black Metal. Piosenka o tym, że nie powinno się palić czarownic. Kiedy po raz pierwszy jej wysłuchałem w wieku nastoletnim, wziąłem to sobie do serca i do tej pory żadnej nie spaliłem."
+      "start": 923.87,
+      "end": 924.96,
+      "text": "Po pierwsze, primo,"
     },
     {
-      "start": 1140.83,
-      "end": 1153.89,
-      "text": "Czy można sobie wyobrazić thrash Black Death Metal bez Venom? Ja nie potrafię. A czy można sobie wyobrazić Venom bez Black Sabbath? Oczywiście nie."
+      "start": 924.96,
+      "end": 926.38,
+      "text": "ustępujemy miejsca"
     },
     {
-      "start": 1154.47,
-      "end": 1174.31,
-      "text": "Wpływ muzyki Black Sabbath na metal we wszystkich jego odcieniach i odmianach był i jest i pozostanie przeogromny i wystarczy rzucić kamieniem w dowolnym kierunku, by trafić w zespół, który mógłby na koncercie Back to the Beginning wystąpić."
+      "start": 926.38,
+      "end": 927.37,
+      "text": "starszym."
     },
     {
-      "start": 1174.31,
-      "end": 1186.11,
-      "text": "No bo czy zamiast wspomnianych już Gunsów albo typa z Disturbed albo Freda Darsta nie powinien tam na przykład się pojawić Tom Warrior?"
+      "start": 927.91,
+      "end": 928.65,
+      "text": "Po drugie, primo,"
     },
     {
-      "start": 1187.05,
-      "end": 1202.53,
-      "text": "Dzisiaj pewnie przyjechałby z Tryptikonem, wiadomo, bo Celtic Frost nie istnieje, ale przecież to właśnie Celtic Frost wziął od Black Sabbath wszystko co najlepsze, przetworzył po swojemu i podał dalej."
+      "start": 928.65,
+      "end": 929.83,
+      "text": "nie siorbiemy."
     },
     {
-      "start": 1202.93,
-      "end": 1211.81,
-      "text": "Zarówno na wybitnych płytach z lat osiemdziesiątych, jak i na fantastycznym albumie Monoteist, który jest najlepszym."
+      "start": 930.39,
+      "end": 931.64,
+      "text": "Po trzecie, wreszcie,"
     },
     {
-      "start": 1211.81,
-      "end": 1220.69,
-      "text": "Niektórzy twierdzą nawet, że jedynym w świecie metalu dowodem na to, że comebacki po latach mają sens."
+      "start": 931.64,
+      "end": 933.59,
+      "text": "nie palimy czarownic."
     },
     {
-      "start": 1555.49,
-      "end": 1562.07,
-      "text": "To był Celtic Frost, utwór A Dying God Coming into Human Flesh."
+      "start": 1128.96,
+      "end": 1130.2,
+      "text": "Metal. Piosenka o"
+    },
+    {
+      "start": 1130.2,
+      "end": 1131.71,
+      "text": "tym, że nie powinno"
+    },
+    {
+      "start": 1131.71,
+      "end": 1133.7,
+      "text": "się palić czarownic."
+    },
+    {
+      "start": 1134.2,
+      "end": 1134.37,
+      "text": "Kiedy po raz"
+    },
+    {
+      "start": 1134.37,
+      "end": 1135.83,
+      "text": "pierwszy jej wysłuchałem"
+    },
+    {
+      "start": 1135.83,
+      "end": 1137.16,
+      "text": "w wieku nastoletnim,"
+    },
+    {
+      "start": 1137.26,
+      "end": 1138.28,
+      "text": "wziąłem to sobie do"
+    },
+    {
+      "start": 1138.28,
+      "end": 1139.33,
+      "text": "serca i do tej pory"
+    },
+    {
+      "start": 1139.33,
+      "end": 1140.82,
+      "text": "żadnej nie spaliłem."
+    },
+    {
+      "start": 1140.82,
+      "end": 1143.14,
+      "text": "Czy można sobie wyobrazić"
+    },
+    {
+      "start": 1143.14,
+      "end": 1144.96,
+      "text": "thrash, black death"
+    },
+    {
+      "start": 1144.96,
+      "end": 1146.94,
+      "text": "metal bez Venom?"
+    },
+    {
+      "start": 1147.28,
+      "end": 1148.52,
+      "text": "Ja nie potrafię."
+    },
+    {
+      "start": 1149.12,
+      "end": 1149.39,
+      "text": "A czy można sobie"
+    },
+    {
+      "start": 1149.39,
+      "end": 1150.45,
+      "text": "wyobrazić Venom bez"
+    },
+    {
+      "start": 1150.45,
+      "end": 1151.44,
+      "text": "Black Sabbath?"
+    },
+    {
+      "start": 1152.08,
+      "end": 1153.84,
+      "text": "Oczywiście nie."
+    },
+    {
+      "start": 1154.6,
+      "end": 1156.19,
+      "text": "Wpływ muzyki Black"
+    },
+    {
+      "start": 1156.19,
+      "end": 1157.56,
+      "text": "Sabbath na metal we"
+    },
+    {
+      "start": 1157.56,
+      "end": 1159.82,
+      "text": "wszystkich jego odcieniach"
+    },
+    {
+      "start": 1159.82,
+      "end": 1160.58,
+      "text": "i odmianach"
+    },
+    {
+      "start": 1160.58,
+      "end": 1163.54,
+      "text": "był i jest i pozostanie"
+    },
+    {
+      "start": 1163.54,
+      "end": 1165.22,
+      "text": "przeogromny."
+    },
+    {
+      "start": 1165.22,
+      "end": 1166.34,
+      "text": "I wystarczy rzucić"
+    },
+    {
+      "start": 1166.34,
+      "end": 1167.6,
+      "text": "kamieniem w dowolnym"
+    },
+    {
+      "start": 1167.6,
+      "end": 1169.12,
+      "text": "kierunku, by trafić"
+    },
+    {
+      "start": 1169.12,
+      "end": 1170.06,
+      "text": "w zespół,"
+    },
+    {
+      "start": 1170.18,
+      "end": 1171.83,
+      "text": "który mógłby na koncercie"
+    },
+    {
+      "start": 1171.83,
+      "end": 1172.56,
+      "text": "Back to the"
+    },
+    {
+      "start": 1172.56,
+      "end": 1174.3,
+      "text": "Beginning wystąpić."
+    },
+    {
+      "start": 1175.2,
+      "end": 1175.78,
+      "text": "No bo czy zamiast"
+    },
+    {
+      "start": 1175.78,
+      "end": 1178.01,
+      "text": "wspomnianych już Gansów"
+    },
+    {
+      "start": 1178.01,
+      "end": 1179.98,
+      "text": "albo typa z Disturbed"
+    },
+    {
+      "start": 1179.98,
+      "end": 1181.37,
+      "text": "albo Freda Darsta"
+    },
+    {
+      "start": 1181.37,
+      "end": 1182.85,
+      "text": "nie powinien tam na"
+    },
+    {
+      "start": 1182.85,
+      "end": 1184.58,
+      "text": "przykład się pojawić"
+    },
+    {
+      "start": 1184.58,
+      "end": 1186.06,
+      "text": "Tom Warrior?"
+    },
+    {
+      "start": 1187.04,
+      "end": 1188,
+      "text": "Dzisiaj pewnie przyjechałby"
+    },
+    {
+      "start": 1188,
+      "end": 1189.18,
+      "text": "z Tryptikonem."
+    },
+    {
+      "start": 1189.66,
+      "end": 1191.25,
+      "text": "Wiadomo, bo Celtic"
+    },
+    {
+      "start": 1191.25,
+      "end": 1193.08,
+      "text": "Frost nie istnieje."
+    },
+    {
+      "start": 1193.58,
+      "end": 1194.08,
+      "text": "Ale przecież to"
+    },
+    {
+      "start": 1194.08,
+      "end": 1195.17,
+      "text": "właśnie Celtic"
+    },
+    {
+      "start": 1195.17,
+      "end": 1195.95,
+      "text": "Frost wziął od"
+    },
+    {
+      "start": 1195.95,
+      "end": 1196.84,
+      "text": "Black Sabbath"
+    },
+    {
+      "start": 1196.84,
+      "end": 1198.96,
+      "text": "wszystko co najlepsze,"
+    },
+    {
+      "start": 1199.4,
+      "end": 1201.03,
+      "text": "przetworzył po swojemu"
+    },
+    {
+      "start": 1201.03,
+      "end": 1202.54,
+      "text": "i podał dalej."
+    },
+    {
+      "start": 1202.96,
+      "end": 1204.28,
+      "text": "Zarówno na wybitnych"
+    },
+    {
+      "start": 1204.28,
+      "end": 1206.36,
+      "text": "płytach z lat osiemdziesiątych,"
+    },
+    {
+      "start": 1206.42,
+      "end": 1208.21,
+      "text": "jak i na fantastycznym"
+    },
+    {
+      "start": 1208.21,
+      "end": 1210.15,
+      "text": "albumie Monoteist,"
+    },
+    {
+      "start": 1210.15,
+      "end": 1211.82,
+      "text": "który jest najlepszym."
+    },
+    {
+      "start": 1211.9,
+      "end": 1213.18,
+      "text": "Niektórzy twierdzą"
+    },
+    {
+      "start": 1213.18,
+      "end": 1214.55,
+      "text": "nawet, że jedynym w"
+    },
+    {
+      "start": 1214.55,
+      "end": 1215.68,
+      "text": "świecie metalu"
+    },
+    {
+      "start": 1215.68,
+      "end": 1217.47,
+      "text": "dowodem na to, że"
+    },
+    {
+      "start": 1217.47,
+      "end": 1219.41,
+      "text": "comebacki po latach"
+    },
+    {
+      "start": 1219.41,
+      "end": 1220.68,
+      "text": "mają sens."
+    },
+    {
+      "start": 1220.68,
+      "end": 1221.22,
+      "text": "Muzyka"
+    },
+    {
+      "start": 1558.91,
+      "end": 1560.57,
+      "text": "A Dying God Coming"
+    },
+    {
+      "start": 1560.57,
+      "end": 1562.09,
+      "text": "Into Human Flesh."
     },
     {
       "start": 1562.79,
-      "end": 1569.23,
-      "text": "Ze Szwajcarii przenosimy się do Szwecji, gdzie czeka na nas arcyponury zespół Candlemas,"
+      "end": 1563.93,
+      "text": "Ze Szwajcarii przenosimy"
+    },
+    {
+      "start": 1563.93,
+      "end": 1565.19,
+      "text": "się do Szwecji,"
+    },
+    {
+      "start": 1565.87,
+      "end": 1566.69,
+      "text": "gdzie czeka na nas"
+    },
+    {
+      "start": 1566.69,
+      "end": 1568.29,
+      "text": "arcyponury zespół"
+    },
+    {
+      "start": 1568.29,
+      "end": 1569.21,
+      "text": "Candlemas,"
     },
     {
       "start": 1569.83,
+      "end": 1570.98,
+      "text": "świętujący właśnie"
+    },
+    {
+      "start": 1570.98,
+      "end": 1572.44,
+      "text": "cztery dekady na"
+    },
+    {
+      "start": 1572.44,
       "end": 1573.47,
-      "text": "świętujący właśnie cztery dekady na scenie."
+      "text": "scenie."
     },
     {
       "start": 1574.27,
-      "end": 1580.35,
-      "text": "Uważa się ich za pionierów i mistrzów doom metalu obok Pentagram, St. Vitus i Trouble,"
+      "end": 1575.51,
+      "text": "Uważa się ich za pionierów"
     },
     {
-      "start": 1580.35,
+      "start": 1575.51,
+      "end": 1577.81,
+      "text": "i mistrzów doom metalu"
+    },
+    {
+      "start": 1577.81,
+      "end": 1579.46,
+      "text": "obok Pentagram, St."
+    },
+    {
+      "start": 1579.46,
+      "end": 1580.39,
+      "text": "Vitus i Trouble,"
+    },
+    {
+      "start": 1581.29,
+      "end": 1582.24,
+      "text": "ale wiadomo, że nie"
+    },
+    {
+      "start": 1582.24,
+      "end": 1584.19,
+      "text": "byłoby żadnego doom'u,"
+    },
+    {
+      "start": 1584.27,
+      "end": 1585.22,
+      "text": "gdyby nie Black"
+    },
+    {
+      "start": 1585.22,
       "end": 1586.05,
-      "text": "ale wiadomo, że nie byłoby żadnego domu, gdyby nie Black Sabbath."
+      "text": "Sabbath."
     },
     {
-      "start": 1586.73,
-      "end": 1590.65,
-      "text": "Candlemas mimo zmian składu do dziś trzymają formę,"
+      "start": 1586.55,
+      "end": 1587.72,
+      "text": "Candlemas mimo"
+    },
+    {
+      "start": 1587.72,
+      "end": 1589.29,
+      "text": "zmian składu do dziś"
+    },
+    {
+      "start": 1589.29,
+      "end": 1590.67,
+      "text": "trzymają formę,"
     },
     {
       "start": 1590.85,
-      "end": 1595.71,
-      "text": "ale ja uwielbiam przede wszystkim ten czas, kiedy za mikrofonem stał"
+      "end": 1591.59,
+      "text": "ale ja uwielbiam"
     },
     {
-      "start": 1595.71,
+      "start": 1591.59,
+      "end": 1592.62,
+      "text": "przede wszystkim"
+    },
+    {
+      "start": 1592.62,
+      "end": 1593.29,
+      "text": "ten czas,"
+    },
+    {
+      "start": 1593.47,
+      "end": 1595.24,
+      "text": "kiedy za mikrofonem"
+    },
+    {
+      "start": 1595.24,
+      "end": 1599.27,
+      "text": "stał i zaklęcia rzucał"
+    },
+    {
+      "start": 1599.27,
+      "end": 1601.39,
+      "text": "mroczny mnich Mesajach"
+    },
+    {
+      "start": 1601.39,
       "end": 1602.67,
-      "text": "i zaklęcia rzucał mroczny mnich Mesajach Markolin."
+      "text": "Markolin."
     },
     {
-      "start": 1602.67,
-      "end": 1607.53,
-      "text": "Na przykład album Nightfall, który brzmiał mniej więcej tak."
+      "start": 1603.31,
+      "end": 1604.13,
+      "text": "Na przykład album"
     },
     {
-      "start": 2001.67,
-      "end": 2016.97,
-      "text": "Skoro powiedziało się A, trzeba powiedzieć B. Skoro już o doom metalu mowa, wróćmy na chwilę do Wielkiej Brytanii, a więc do ojczyzny Black Sabbath, gdzie najłatwiej znaleźć ich potomków."
+      "start": 1604.13,
+      "end": 1606.31,
+      "text": "Nightfall, który brzmiał"
     },
     {
-      "start": 2016.97,
-      "end": 2039.77,
-      "text": "I o pomstę do piekła woła fakt, że właściwie ich w Birmingham w miniony weekend nie było. Lata 90. w Wielkiej Brytanii to dominacja takiej odmiany doom'u, która łączyła też elementy rocka gotyckiego z jednej strony i na przykład death metalu z drugiej."
+      "start": 1606.31,
+      "end": 1607.97,
+      "text": "mniej więcej tak..."
     },
     {
-      "start": 2040.17,
-      "end": 2049.77,
-      "text": "Trzej Królowie tej sceny to przez chwilę, bo potem rozjechali się w innych kierunkach, My Dying Bride, Paradise Lost i Anatema."
+      "start": 2002.56,
+      "end": 2003.78,
+      "text": "Skoro powiedziało"
     },
     {
-      "start": 2050.59,
-      "end": 2057.65,
-      "text": "Zaprezentuję dzisiaj nagrania pierwszych dwóch ze wspomnianych grup, a więc My Dying Bride i Paradise Lost."
+      "start": 2003.78,
+      "end": 2004.99,
+      "text": "się A, trzeba"
     },
     {
-      "start": 2058.29,
-      "end": 2066.41,
-      "text": "Piosenki z czasów, kiedy nie wyparliby się odpisywania od Black Sabbath nawet za 300 srebrników."
+      "start": 2004.99,
+      "end": 2006.72,
+      "text": "powiedzieć B."
     },
     {
-      "start": 2067.53,
-      "end": 2068.25,
-      "text": "Muzyka"
+      "start": 2007.36,
+      "end": 2007.84,
+      "text": "Skoro już o doom"
     },
     {
-      "start": 2789.99,
-      "end": 2812.39,
-      "text": "Teraz będzie zespół też brytyjski, którego co prawda na Back to the Beginning nie mogło być, bo nie istnieje od ponad dekady, ale po pierwsze takie zaproszenie mogłoby być impulsem do ich reaktywacji, czego sobie i Państwu bardzo życzę, bo brakuje ich na scenie."
+      "start": 2007.84,
+      "end": 2009.34,
+      "text": "metalu mowa, wróćmy"
     },
     {
-      "start": 2812.39,
-      "end": 2838.05,
-      "text": "A po drugie to właśnie tej grupie i jej liderowi zawdzięczamy w dużej mierze to, że w czasach dla Black Sabbath i takiej muzyki chudych, kiedy nie było koniunktury na takie dźwięki, kiedy wiele już zdążyło o niej zapomnieć, właśnie ten pan i jego kompani dbali o dziedzictwo kwartetu z Birmingham."
+      "start": 2009.34,
+      "end": 2011,
+      "text": "na chwilę do Wielkiej"
     },
     {
-      "start": 2838.05,
-      "end": 2854.77,
-      "text": "Mowa oczywiście o Cathedral i o frontmanie Cathedral, liderze zespołu Lee Dorianie, który u progu lat dziewięćdziesiątych znudził się swoim środowiskiem naturalnym, znudził się punkiem i grindem."
+      "start": 2011,
+      "end": 2011.94,
+      "text": "Brytanii,"
     },
     {
-      "start": 2854.77,
-      "end": 2875.77,
-      "text": "My pamiętamy doskonale, że ten człowiek przyszedł do nas z naipą def, znudził się wyścigami, znudził się hałasami, by powrócić do korzeni metalu, do smolistych, surowych riffów, do ciężaru, do właśnie czysto sabatowskich dźwięków."
+      "start": 2012.2,
+      "end": 2013.14,
+      "text": "a więc do ojczyzny"
     },
     {
-      "start": 2875.77,
-      "end": 2891.77,
-      "text": "Nie tylko grał je ze swoim zespołem i grał wspaniale, ale też wydawał w założonej przez siebie wytwórni Rise Above, która wylansowała m.in. takie zespoły jak Orange Goblin, Electric Wizard czy Ghost."
+      "start": 2013.14,
+      "end": 2014.59,
+      "text": "Black Sabbath,"
     },
     {
-      "start": 2891.77,
-      "end": 2900.53,
-      "text": "Tak jest ten Ghost. Cały właściwy Rise Above to jest jeden wielki sabatkor."
+      "start": 2014.59,
+      "end": 2015.84,
+      "text": "gdzie najłatwiej znaleźć"
     },
     {
-      "start": 2901.47,
-      "end": 2917.41,
-      "text": "Ktoś mógłby powiedzieć, że wymieniam tu nazwę, wymyślam dziwadła, których nikt nie zna, że nie zostali zaproszeni, bo bogowie z Black Sabbath nawet nie wiedzą o istnieniu takiego undergroundowego planktonu."
+      "start": 2015.84,
+      "end": 2016.98,
+      "text": "ich potomków"
     },
     {
-      "start": 2918.45,
-      "end": 2931.37,
-      "text": "Owszem, wiedzą, bo piosenkę Cathedral zatytułowaną Utopian Blaster, pochodzącą ze znakomitej płyty The Carnival Bizarre, nagrywał z nimi sam Tony Iommi."
+      "start": 2016.98,
+      "end": 2019.06,
+      "text": "i o pomstę do piekła"
     },
     {
-      "start": 2931.37,
-      "end": 2932.89,
-      "text": "Muzyka"
+      "start": 2019.06,
+      "end": 2020.62,
+      "text": "woła fakt, że"
     },
     {
-      "start": 3266.1,
-      "end": 3292.38,
-      "text": "Upominam się tu głównie o przedstawicieli europejskiej sceny, brutalnie przez Sharon i Toma, pominiętych na pożegnaniu Ozziego, a przecież powinni tam być i Judasi, i Phil Campbell, czyli gitarzysta Motorhead, i Scorpions mogliby się pojawić, i Halloween, i wielu, wielu innych, ale prawda jest taka, że wielu znakomitych składów z Ameryki też zabrakło."
+      "start": 2020.62,
+      "end": 2021.79,
+      "text": "właściwie ich w"
     },
     {
-      "start": 3292.94,
+      "start": 2021.79,
+      "end": 2023.6,
+      "text": "Birmingham w miniony"
+    },
+    {
+      "start": 2023.6,
+      "end": 2025.54,
+      "text": "weekend nie było."
+    },
+    {
+      "start": 2026.32,
+      "end": 2027.87,
+      "text": "Lata dziewięćdziesiąte"
+    },
+    {
+      "start": 2027.87,
+      "end": 2029.11,
+      "text": "w Wielkiej Brytanii"
+    },
+    {
+      "start": 2029.11,
+      "end": 2030.39,
+      "text": "to dominacja takiej"
+    },
+    {
+      "start": 2030.39,
+      "end": 2031.66,
+      "text": "odmiany doom'u,"
+    },
+    {
+      "start": 2031.8,
+      "end": 2033.01,
+      "text": "która łączyła też"
+    },
+    {
+      "start": 2033.01,
+      "end": 2035.1,
+      "text": "elementy rocka gotyckiego"
+    },
+    {
+      "start": 2035.1,
+      "end": 2036.57,
+      "text": "z jednej strony i"
+    },
+    {
+      "start": 2036.57,
+      "end": 2037.93,
+      "text": "na przykład death"
+    },
+    {
+      "start": 2037.93,
+      "end": 2039.72,
+      "text": "metalu z drugiej."
+    },
+    {
+      "start": 2040.16,
+      "end": 2041.1,
+      "text": "Trzej królowie tej"
+    },
+    {
+      "start": 2041.1,
+      "end": 2042.13,
+      "text": "sceny to przez"
+    },
+    {
+      "start": 2042.13,
+      "end": 2043.37,
+      "text": "chwilę, bo potem"
+    },
+    {
+      "start": 2043.37,
+      "end": 2044.74,
+      "text": "rozjechali się w"
+    },
+    {
+      "start": 2044.74,
+      "end": 2046.14,
+      "text": "innych kierunkach,"
+    },
+    {
+      "start": 2046.68,
+      "end": 2047.56,
+      "text": "My Dying Bright,"
+    },
+    {
+      "start": 2047.56,
+      "end": 2049.07,
+      "text": "Paradise Lost i"
+    },
+    {
+      "start": 2049.07,
+      "end": 2049.78,
+      "text": "Anatema."
+    },
+    {
+      "start": 2050.64,
+      "end": 2050.87,
+      "text": "Zaprezentuję"
+    },
+    {
+      "start": 2050.87,
+      "end": 2051.95,
+      "text": "dzisiaj nagrania"
+    },
+    {
+      "start": 2051.95,
+      "end": 2053.32,
+      "text": "pierwszych dwóch ze"
+    },
+    {
+      "start": 2053.32,
+      "end": 2054.86,
+      "text": "wspomnianych grup,"
+    },
+    {
+      "start": 2054.98,
+      "end": 2055.99,
+      "text": "a więc My Dying"
+    },
+    {
+      "start": 2055.99,
+      "end": 2057.37,
+      "text": "Bright i Paradise"
+    },
+    {
+      "start": 2057.37,
+      "end": 2057.66,
+      "text": "Lost."
+    },
+    {
+      "start": 2058.5,
+      "end": 2059.36,
+      "text": "Piosenki z czasów,"
+    },
+    {
+      "start": 2059.36,
+      "end": 2061.06,
+      "text": "kiedy nie wyparliby"
+    },
+    {
+      "start": 2061.06,
+      "end": 2062.67,
+      "text": "się odpisywania od"
+    },
+    {
+      "start": 2062.67,
+      "end": 2064.34,
+      "text": "Black Sabbath nawet"
+    },
+    {
+      "start": 2064.34,
+      "end": 2066.4,
+      "text": "za 300 srebrników."
+    },
+    {
+      "start": 2791.2,
+      "end": 2792.55,
+      "text": "Teraz będzie zespół"
+    },
+    {
+      "start": 2792.55,
+      "end": 2793.76,
+      "text": "też brytyjski,"
+    },
+    {
+      "start": 2793.76,
+      "end": 2795.38,
+      "text": "którego co prawda"
+    },
+    {
+      "start": 2795.38,
+      "end": 2796.1,
+      "text": "na back to the"
+    },
+    {
+      "start": 2796.1,
+      "end": 2797.58,
+      "text": "beginning nie mogło"
+    },
+    {
+      "start": 2797.58,
+      "end": 2799.02,
+      "text": "być, bo nie istnieje"
+    },
+    {
+      "start": 2799.02,
+      "end": 2800.18,
+      "text": "od ponad dekady."
+    },
+    {
+      "start": 2801.26,
+      "end": 2801.43,
+      "text": "Ale po pierwsze"
+    },
+    {
+      "start": 2801.43,
+      "end": 2803.04,
+      "text": "takie zaproszenie"
+    },
+    {
+      "start": 2803.04,
+      "end": 2804.47,
+      "text": "mogłoby być impulsem"
+    },
+    {
+      "start": 2804.47,
+      "end": 2806.22,
+      "text": "do ich reaktywacji,"
+    },
+    {
+      "start": 2806.22,
+      "end": 2808.44,
+      "text": "czego sobie i Państwu"
+    },
+    {
+      "start": 2808.44,
+      "end": 2810.28,
+      "text": "bardzo życzę, bo"
+    },
+    {
+      "start": 2810.28,
+      "end": 2812.38,
+      "text": "brakuje ich na scenie."
+    },
+    {
+      "start": 2812.38,
+      "end": 2813.44,
+      "text": "A po drugie to"
+    },
+    {
+      "start": 2813.44,
+      "end": 2815.1,
+      "text": "właśnie tej grupie"
+    },
+    {
+      "start": 2815.1,
+      "end": 2817.32,
+      "text": "i jej liderowi zawdzięczamy"
+    },
+    {
+      "start": 2817.32,
+      "end": 2818.86,
+      "text": "w dużej mierze to,"
+    },
+    {
+      "start": 2818.86,
+      "end": 2820.12,
+      "text": "że w czasach dla"
+    },
+    {
+      "start": 2820.12,
+      "end": 2821.4,
+      "text": "Black Sabbath i"
+    },
+    {
+      "start": 2821.4,
+      "end": 2823.7,
+      "text": "takiej muzyki chudych,"
+    },
+    {
+      "start": 2823.7,
+      "end": 2825.31,
+      "text": "kiedy nie było koniunktury"
+    },
+    {
+      "start": 2825.31,
+      "end": 2826.44,
+      "text": "na takie dźwięki,"
+    },
+    {
+      "start": 2826.44,
+      "end": 2828.37,
+      "text": "kiedy wiele już zdążyło"
+    },
+    {
+      "start": 2828.37,
+      "end": 2830.27,
+      "text": "o niej zapomnieć,"
+    },
+    {
+      "start": 2830.27,
+      "end": 2831.75,
+      "text": "właśnie ten pan i"
+    },
+    {
+      "start": 2831.75,
+      "end": 2833.71,
+      "text": "jego kompani dbali"
+    },
+    {
+      "start": 2833.71,
+      "end": 2836.18,
+      "text": "o dziedzictwo kwartetu"
+    },
+    {
+      "start": 2836.18,
+      "end": 2838.04,
+      "text": "z Birmingham."
+    },
+    {
+      "start": 2838.04,
+      "end": 2839.82,
+      "text": "Mowa oczywiście o"
+    },
+    {
+      "start": 2839.82,
+      "end": 2841.58,
+      "text": "cathedral i o frontmanie"
+    },
+    {
+      "start": 2841.58,
+      "end": 2843.34,
+      "text": "cathedral, liderze"
+    },
+    {
+      "start": 2843.34,
+      "end": 2845.26,
+      "text": "zespołu Lee Dorianie,"
+    },
+    {
+      "start": 2845.26,
+      "end": 2846.62,
+      "text": "który u progu lat"
+    },
+    {
+      "start": 2846.62,
+      "end": 2848.43,
+      "text": "dziewięćdziesiątych"
+    },
+    {
+      "start": 2848.43,
+      "end": 2849.86,
+      "text": "znudził się swoim"
+    },
+    {
+      "start": 2849.86,
+      "end": 2851.02,
+      "text": "środowiskiem"
+    },
+    {
+      "start": 2851.02,
+      "end": 2853.06,
+      "text": "naturalnym, znudził"
+    },
+    {
+      "start": 2853.06,
+      "end": 2854.76,
+      "text": "się punkiem i grindem."
+    },
+    {
+      "start": 2854.76,
+      "end": 2856.76,
+      "text": "Pamiętamy doskonale,"
+    },
+    {
+      "start": 2856.76,
+      "end": 2858.97,
+      "text": "że ten człowiek przyszedł"
+    },
+    {
+      "start": 2858.97,
+      "end": 2860.84,
+      "text": "do nas z Naipon Def,"
+    },
+    {
+      "start": 2860.84,
+      "end": 2862.77,
+      "text": "znudził się wyścigami,"
+    },
+    {
+      "start": 2862.77,
+      "end": 2864.84,
+      "text": "znudził się hałasami,"
+    },
+    {
+      "start": 2864.84,
+      "end": 2866.67,
+      "text": "by powrócić do korzeni"
+    },
+    {
+      "start": 2866.67,
+      "end": 2868.87,
+      "text": "metalu, do smolistych,"
+    },
+    {
+      "start": 2868.87,
+      "end": 2870.68,
+      "text": "surowych riffów, do"
+    },
+    {
+      "start": 2870.68,
+      "end": 2872.6,
+      "text": "ciężaru, do właśnie"
+    },
+    {
+      "start": 2872.6,
+      "end": 2874.28,
+      "text": "czysto sabatowskich"
+    },
+    {
+      "start": 2874.28,
+      "end": 2875.78,
+      "text": "dźwięków."
+    },
+    {
+      "start": 2875.78,
+      "end": 2877.13,
+      "text": "Nie tylko grał je"
+    },
+    {
+      "start": 2877.13,
+      "end": 2878.81,
+      "text": "ze swoim zespołem i"
+    },
+    {
+      "start": 2878.81,
+      "end": 2880.4,
+      "text": "grał wspaniale, ale"
+    },
+    {
+      "start": 2880.4,
+      "end": 2882.28,
+      "text": "też wydawał w założonej"
+    },
+    {
+      "start": 2882.28,
+      "end": 2884.1,
+      "text": "przez siebie wytwórni"
+    },
+    {
+      "start": 2884.1,
+      "end": 2885.87,
+      "text": "Rise Above, która"
+    },
+    {
+      "start": 2885.87,
+      "end": 2887.67,
+      "text": "wylansowała m.in."
+    },
+    {
+      "start": 2887.67,
+      "end": 2889.02,
+      "text": "takie zespoły jak"
+    },
+    {
+      "start": 2889.02,
+      "end": 2890.29,
+      "text": "Orange Goblin,"
+    },
+    {
+      "start": 2890.29,
+      "end": 2891.84,
+      "text": "Electric Wizard czy"
+    },
+    {
+      "start": 2891.84,
+      "end": 2892.68,
+      "text": "Ghost."
+    },
+    {
+      "start": 2892.68,
+      "end": 2895.12,
+      "text": "Tak jest ten Ghost."
+    },
+    {
+      "start": 2895.12,
+      "end": 2896.91,
+      "text": "Cały właściwie Rise"
+    },
+    {
+      "start": 2896.91,
+      "end": 2898.76,
+      "text": "Above to jest jeden"
+    },
+    {
+      "start": 2898.76,
+      "end": 2900.54,
+      "text": "wielki sabatkor."
+    },
+    {
+      "start": 2901.68,
+      "end": 2901.85,
+      "text": "Ktoś mógłby"
+    },
+    {
+      "start": 2901.85,
+      "end": 2903.98,
+      "text": "powiedzieć, że wymieniam"
+    },
+    {
+      "start": 2903.98,
+      "end": 2905.34,
+      "text": "tu nazwy, wymyślam"
+    },
+    {
+      "start": 2905.34,
+      "end": 2907.03,
+      "text": "dziwadła, których nikt"
+    },
+    {
+      "start": 2907.03,
+      "end": 2908.07,
+      "text": "nie zna, że nie"
+    },
+    {
+      "start": 2908.07,
+      "end": 2909.63,
+      "text": "zostali zaproszeni,"
+    },
+    {
+      "start": 2909.63,
+      "end": 2911.2,
+      "text": "bo bogowie z badaniem."
+    },
+    {
+      "start": 2911.2,
+      "end": 2912.09,
+      "text": "Black Sabbath nawet"
+    },
+    {
+      "start": 2912.09,
+      "end": 2914.22,
+      "text": "nie wiedzą o istnieniu"
+    },
+    {
+      "start": 2914.22,
+      "end": 2916.32,
+      "text": "takiego undergroundowego"
+    },
+    {
+      "start": 2916.32,
+      "end": 2917.38,
+      "text": "planktonu."
+    },
+    {
+      "start": 2918.46,
+      "end": 2919.31,
+      "text": "Owszem, wiedzą, bo"
+    },
+    {
+      "start": 2919.31,
+      "end": 2921.16,
+      "text": "piosenkę Cathedral"
+    },
+    {
+      "start": 2921.16,
+      "end": 2922.74,
+      "text": "zatytułowaną Utopian"
+    },
+    {
+      "start": 2922.74,
+      "end": 2923.48,
+      "text": "Blaster,"
+    },
+    {
+      "start": 2923.48,
+      "end": 2925.27,
+      "text": "pochodzącą ze znakomitej"
+    },
+    {
+      "start": 2925.27,
+      "end": 2926.6,
+      "text": "płyty The Carnival"
+    },
+    {
+      "start": 2926.6,
+      "end": 2928.7,
+      "text": "Bizarre, nagrywał z"
+    },
+    {
+      "start": 2928.7,
+      "end": 2931.36,
+      "text": "nimi sam Tony Iommi."
+    },
+    {
+      "start": 3266.08,
+      "end": 3267.37,
+      "text": "Upominam się tu głównie"
+    },
+    {
+      "start": 3267.37,
+      "end": 3268.4,
+      "text": "o przedstawicieli"
+    },
+    {
+      "start": 3268.4,
+      "end": 3269.65,
+      "text": "europejskiej sceny,"
+    },
+    {
+      "start": 3269.65,
+      "end": 3270.46,
+      "text": "brutalnie przez"
+    },
+    {
+      "start": 3270.46,
+      "end": 3272.23,
+      "text": "Sharon i Toma, pominiętych"
+    },
+    {
+      "start": 3272.23,
+      "end": 3274.07,
+      "text": "na pożegnaniu Ozziego,"
+    },
+    {
+      "start": 3274.07,
+      "end": 3275.47,
+      "text": "a przecież powinni"
+    },
+    {
+      "start": 3275.47,
+      "end": 3276.84,
+      "text": "tam być i Judasi, i"
+    },
+    {
+      "start": 3276.84,
+      "end": 3278.24,
+      "text": "Phil Campbell,"
+    },
+    {
+      "start": 3278.24,
+      "end": 3279.36,
+      "text": "czyli gitarzysta"
+    },
+    {
+      "start": 3279.36,
+      "end": 3281.22,
+      "text": "Motorhead, i Scorpions"
+    },
+    {
+      "start": 3281.22,
+      "end": 3282.74,
+      "text": "mogliby się pojawić,"
+    },
+    {
+      "start": 3282.74,
+      "end": 3283.78,
+      "text": "i Halloween, i"
+    },
+    {
+      "start": 3283.78,
+      "end": 3285.37,
+      "text": "wielu, wielu innych,"
+    },
+    {
+      "start": 3285.37,
+      "end": 3286.77,
+      "text": "ale prawda jest"
+    },
+    {
+      "start": 3286.77,
+      "end": 3289.27,
+      "text": "taka, że wielu znakomitych"
+    },
+    {
+      "start": 3289.27,
+      "end": 3290.83,
+      "text": "składów z Ameryki"
+    },
+    {
+      "start": 3290.83,
+      "end": 3292.36,
+      "text": "też zabrakło."
+    },
+    {
+      "start": 3292.98,
+      "end": 3294.82,
+      "text": "Zamiast tych wypłowiałych"
+    },
+    {
+      "start": 3294.82,
+      "end": 3296.34,
+      "text": "gwiazd rocka powinien"
+    },
+    {
+      "start": 3296.34,
+      "end": 3297.46,
+      "text": "tam być przecież"
+    },
+    {
+      "start": 3297.46,
+      "end": 3298.98,
+      "text": "Pentagram, powinien"
+    },
+    {
+      "start": 3298.98,
+      "end": 3300.74,
+      "text": "być I Hate God, Corrosion"
+    },
+    {
+      "start": 3300.74,
+      "end": 3302.34,
+      "text": "of Conformity, muzycy"
+    },
+    {
+      "start": 3302.34,
+      "end": 3303.46,
+      "text": "byli muzycy typu"
+    },
+    {
+      "start": 3303.46,
+      "end": 3304.77,
+      "text": "negative ze swoim"
+    },
+    {
+      "start": 3304.77,
+      "end": 3305.78,
+      "text": "nowym składem,"
+    },
+    {
+      "start": 3305.78,
+      "end": 3306.82,
+      "text": "czyli Sun Don't"
+    },
+    {
+      "start": 3306.82,
       "end": 3307.52,
-      "text": "Zamiast tych wypłowiałych gwiazd rocka, powinien tam być przecież Pentagram, powinien być I Hate God, Corrosion of Conformity, muzycy byli muzycy typu negative ze swoim nowym składem, czyli Sun Don't Shine."
+      "text": "Shine."
     },
     {
-      "start": 3308.24,
+      "start": 3308.18,
+      "end": 3309.6,
+      "text": "Przede wszystkim"
+    },
+    {
+      "start": 3309.6,
+      "end": 3311.12,
+      "text": "jednak powinno być"
+    },
+    {
+      "start": 3311.12,
+      "end": 3312.69,
+      "text": "Neurosis. Co to w"
+    },
+    {
+      "start": 3312.69,
+      "end": 3315.02,
+      "text": "ogóle jest za pożegnanie?"
+    },
+    {
+      "start": 3315.02,
+      "end": 3316.26,
+      "text": "Black Sabbath bez"
+    },
+    {
+      "start": 3316.26,
+      "end": 3317.74,
+      "text": "Neurosis, czy tam"
+    },
+    {
+      "start": 3317.74,
+      "end": 3319.07,
+      "text": "tego, co z zespołu"
+    },
+    {
+      "start": 3319.07,
       "end": 3320.24,
-      "text": "Przede wszystkim jednak powinno być Neurosis. Co to w ogóle jest za pożegnanie? Black Sabbath bez Neurosis, czy tam tego, co z zespołu pozostało?"
+      "text": "pozostało?"
     },
     {
-      "start": 3320.66,
+      "start": 3320.82,
+      "end": 3321.67,
+      "text": "Bo tak, może Black"
+    },
+    {
+      "start": 3321.67,
+      "end": 3324.06,
+      "text": "Sabbath ma wielu sławniejszych"
+    },
+    {
+      "start": 3324.06,
+      "end": 3325.62,
+      "text": "uczniów, ale czy ma"
+    },
+    {
+      "start": 3325.62,
       "end": 3326.64,
-      "text": "Bo tak, może Black Sabbath ma wielu sławniejszych uczniów, ale czy ma lepszych?"
+      "text": "lepszych?"
     },
     {
-      "start": 3908.9,
+      "start": 3326.64,
+      "end": 3327.3,
+      "text": "Nie."
+    },
+    {
+      "start": 3910.24,
+      "end": 3911.05,
+      "text": "Dobra, skoro już"
+    },
+    {
+      "start": 3911.05,
+      "end": 3912.11,
+      "text": "jesteśmy w Ameryce,"
+    },
+    {
+      "start": 3912.11,
+      "end": 3913.57,
+      "text": "to jeszcze jeden zespół"
+    },
+    {
+      "start": 3913.57,
+      "end": 3914.32,
+      "text": "stamtąd."
+    },
+    {
+      "start": 3915.6,
+      "end": 3916.17,
+      "text": "Narzekałem, że na"
+    },
+    {
+      "start": 3916.17,
+      "end": 3917.22,
+      "text": "Back to the"
+    },
+    {
+      "start": 3917.22,
+      "end": 3918.98,
+      "text": "Beginning nie było"
+    },
+    {
+      "start": 3918.98,
+      "end": 3919.72,
+      "text": "przedstawicieli"
+    },
+    {
+      "start": 3919.72,
+      "end": 3920.88,
+      "text": "sceny ekstremalnej."
+    },
+    {
+      "start": 3921.54,
+      "end": 3922.12,
+      "text": "I tak, jest mi z"
+    },
+    {
+      "start": 3922.12,
+      "end": 3923.83,
+      "text": "tego powodu bardzo"
+    },
+    {
+      "start": 3923.83,
       "end": 3924.7,
-      "text": "Dobra, skoro już jesteśmy w Ameryce, to jeszcze jeden zespół stamtąd. Narzekałem, że na Back to the Beginning nie było przedstawicieli sceny ekstremalnej i tak, jest mi z tego powodu bardzo przykro."
+      "text": "przykro."
     },
     {
-      "start": 3925.52,
-      "end": 3947,
-      "text": "Wierzę, że części z Państwa również i zamierzam sobie i Wam to wynagrodzić, prezentując nagranie grupy Autopsy. Grupy, która gra plugawy death metal, gra go pięknie, no ale jeśli takie In the Grip of Winter nie brzmi jak głębokie ukłony dla sabatów, to ja nie wiem co brzmi."
+      "start": 3926.08,
+      "end": 3926.64,
+      "text": "Wierzę, że części z"
     },
     {
-      "start": 4190.41,
-      "end": 4207.01,
-      "text": "Lista tych, których zabrakło na Back to the Beginning jest bardzo długa. Koncert trwał ponad 8 godzin, ale pewnie mógłby trwać 8 dni i sądzę, że niezbędnie konieczne są kolejne edycje tej inicjatywy."
+      "start": 3926.64,
+      "end": 3928.64,
+      "text": "Państwa również."
     },
     {
-      "start": 4207.01,
-      "end": 4231.79,
-      "text": "Może z Ozim, jeśli da radę, ale może i bez niego, ale dla niego na przykład. Mam nadzieję, że do tego dojdzie i znając Sharon nie wykluczałbym takiej ewentualności, więc wierzę, że na którejś z kolei edycji Back to the Beginning pojawi się również nasza rodzima grupa Mech."
+      "start": 3929.2,
+      "end": 3930.25,
+      "text": "I zamierzam sobie i"
     },
     {
-      "start": 4231.79,
-      "end": 4234.11,
-      "text": "Dzień dobry."
+      "start": 3930.25,
+      "end": 3932.14,
+      "text": "Wam to wynagrodzić,"
     },
     {
-      "start": 4625.92,
-      "end": 4636.68,
-      "text": "W ten oto płynny nomen omen sposób przechodzimy do drugiej części dzisiejszej audycji, do części poświęconej innej legendzie."
+      "start": 3932.14,
+      "end": 3933.66,
+      "text": "prezentując nagranie"
     },
     {
-      "start": 4636.68,
-      "end": 4656.36,
-      "text": "Legendzie w porównaniu z Black Sabbath kieszonkowych rozmiarów, ale zespół to bardzo ważny dla ekstremalnego undergroundu i Marco Lajho, lider Beherit, na pewno Brudershaft z Diabłem pił."
+      "start": 3933.66,
+      "end": 3934.94,
+      "text": "grupy Autopsy."
     },
     {
-      "start": 4656.36,
-      "end": 4675.38,
-      "text": "Marco Lajho, znany w podziemiu przynajmniej na początku działalności jako Nuclear Holocaust of Vengeance, założył swój zespół w Finlandii pod koniec lat osiemdziesiątych i przez chwilę był jednym z przodowników tamtejszej sceny."
+      "start": 3935.52,
+      "end": 3936.09,
+      "text": "Grupy, która gra"
     },
     {
-      "start": 4675.38,
-      "end": 4685.24,
-      "text": "Zespół był bardzo aktywny w undergroundzie i zarazem był tak ekstremalny, że bardziej już nie można było, a przynajmniej wtedy nam się tak wydawało."
+      "start": 3936.09,
+      "end": 3937.56,
+      "text": "plugawy death metal,"
     },
     {
-      "start": 4686.04,
-      "end": 4697.26,
-      "text": "Spotkałem się z Marco na zapleczu Mystic Festival w czerwcu bieżącego roku w jego garderobie tuż po fantastycznym koncercie."
+      "start": 3937.56,
+      "end": 3938.78,
+      "text": "gra go pięknie."
     },
     {
-      "start": 4697.9,
-      "end": 4716.78,
-      "text": "Powitał mnie dość powściągliwie, ale zmienił nastawienie, kiedy dowiedział się, że właściwie to się znamy, bo robiłem wywiad z Beherit korespondencyjnie, wysyłając pytania listem i czekając kilka tygodni na odpowiedź 35 lat temu."
+      "start": 3939.06,
+      "end": 3940.41,
+      "text": "No ale jeśli takie"
     },
     {
-      "start": 4717.3,
-      "end": 4730.72,
-      "text": "Beherit był jeszcze wtedy przed pierwszą płytą, ja wydawałem kserowanego Zina, obaj byliśmy nieustraszonymi wojownikami formującej się dopiero ekstremalnej międzynarodówki."
+      "start": 3940.41,
+      "end": 3941.4,
+      "text": "In the Grip of"
     },
     {
-      "start": 4731.5,
-      "end": 4742.88,
-      "text": "A więc zrobiło się od razu miło, pierwsze lody pękły i tę rozmowę po latach w Gdańsku zacząłem od pytania, jak do tego doszło."
+      "start": 3941.4,
+      "end": 3942.66,
+      "text": "Winter nie brzmi"
     },
     {
-      "start": 4742.88,
-      "end": 4751.58,
-      "text": "Skąd smarkacze z Finlandii pod koniec lat 80. wiedzieli, czego chcą, kiedy zakładali zespół?"
+      "start": 3942.66,
+      "end": 3944.19,
+      "text": "jak głębokie ukłony"
     },
     {
-      "start": 4751.72,
-      "end": 4761.66,
-      "text": "Przed Beherit miałem inne projekty, w których grałem przede wszystkim kowery, takich grup jak Celtic Frost."
+      "start": 3944.19,
+      "end": 3945.78,
+      "text": "dla sabatów, to ja"
     },
     {
-      "start": 4764.34,
-      "end": 4778.92,
-      "text": "Beherit powstał w 1989 roku, założony przez ludzi, których połączyło zainteresowanie tworzeniem muzyki, brutalniejszej od thrash czy death metalu,"
+      "start": 3945.78,
+      "end": 3947.56,
+      "text": "nie wiem co brzmi."
     },
     {
-      "start": 4779.24,
-      "end": 4785.78,
-      "text": "charakterystycznego dla tamtego pokolenia."
+      "start": 4190.52,
+      "end": 4192.06,
+      "text": "Lista tych, których"
     },
     {
-      "start": 4788.72,
-      "end": 4797.02,
-      "text": "Mówiąc szczerze, nie wiedzieliśmy nawet, czy to death metal, czy black, dla nas to był po prostu brutalny metal, muzyka ekstremalna."
+      "start": 4192.06,
+      "end": 4193.31,
+      "text": "zabrakło na Back to"
     },
     {
-      "start": 4800.32,
-      "end": 4809.72,
-      "text": "Oryginalny skład Beherit, obecny zresztą też, fascynował się na przykład wydawnictwami brazylijskiej wytwórni Kokumelo,"
+      "start": 4193.31,
+      "end": 4194.56,
+      "text": "the Beginning jest"
     },
     {
-      "start": 4809.72,
-      "end": 4817.2,
-      "text": "a więc z takimi zespołami jak Sarkofago, Stara Sepultura, Volcano czy Chakal."
+      "start": 4194.56,
+      "end": 4195.97,
+      "text": "bardzo długa. Koncert"
     },
     {
-      "start": 4818.74,
-      "end": 4824.72,
-      "text": "Byliśmy po prostu fanami, którzy chcieli stworzyć podobną atmosferę we własnej muzyce."
+      "start": 4195.97,
+      "end": 4198.07,
+      "text": "trwał ponad 8 godzin,"
     },
     {
-      "start": 4829.84,
-      "end": 4831.98,
-      "text": "Poznawaliśmy ją dzięki wymianie kaset."
+      "start": 4198.07,
+      "end": 4199.58,
+      "text": "ale pewnie mógłby"
     },
     {
-      "start": 4835.16,
-      "end": 4839.96,
-      "text": "Byliśmy fanami, którzy chcą grać jak i ukochane zespoły."
+      "start": 4199.58,
+      "end": 4201.48,
+      "text": "trwać 8 dni i sądzę,"
     },
     {
-      "start": 4850.96,
-      "end": 4851.32,
-      "text": "DZIENNIKARZ"
+      "start": 4201.48,
+      "end": 4203.6,
+      "text": "że niezbędnie konieczne"
     },
     {
-      "start": 4951.01,
-      "end": 4974.65,
-      "text": "Beherit bardzo szybko zdobył status grupy kultowej. Wszędzie ich było pełno, w zinach roiło się od wywiadów i recenzji. Z dzisiejszej perspektywy trudno właściwie wytłumaczyć jak można zdobyć fanów na świecie, nie ruszając się poza drogę na najbliższą pocztę we własnym miasteczku."
+      "start": 4203.6,
+      "end": 4205.11,
+      "text": "są kolejne edycje"
     },
     {
-      "start": 4975.85,
+      "start": 4205.11,
+      "end": 4207.02,
+      "text": "tej inicjatywy."
+    },
+    {
+      "start": 4207.02,
+      "end": 4208.41,
+      "text": "Może z Ozim, jeśli"
+    },
+    {
+      "start": 4208.41,
+      "end": 4209.76,
+      "text": "da radę, ale może i"
+    },
+    {
+      "start": 4209.76,
+      "end": 4211.14,
+      "text": "bez niego, ale dla"
+    },
+    {
+      "start": 4211.14,
+      "end": 4212.86,
+      "text": "niego na przykład."
+    },
+    {
+      "start": 4212.86,
+      "end": 4214.6,
+      "text": "Mam nadzieję, że do"
+    },
+    {
+      "start": 4214.6,
+      "end": 4216.47,
+      "text": "tego dojdzie i znając"
+    },
+    {
+      "start": 4216.47,
+      "end": 4218.73,
+      "text": "Szaron nie wykluczałbym"
+    },
+    {
+      "start": 4218.73,
+      "end": 4221,
+      "text": "takiej ewentualności,"
+    },
+    {
+      "start": 4221,
+      "end": 4222.8,
+      "text": "więc wierzę, że na"
+    },
+    {
+      "start": 4222.8,
+      "end": 4224.67,
+      "text": "którejś z kolei edycji"
+    },
+    {
+      "start": 4224.67,
+      "end": 4225.62,
+      "text": "Back to the"
+    },
+    {
+      "start": 4225.62,
+      "end": 4227.21,
+      "text": "Beginning pojawi"
+    },
+    {
+      "start": 4227.21,
+      "end": 4228.81,
+      "text": "się również nasza"
+    },
+    {
+      "start": 4228.81,
+      "end": 4231.4,
+      "text": "rodzima grupa mężczyzn."
+    },
+    {
+      "start": 4626.91,
+      "end": 4628.73,
+      "text": "W ten oto płynny nomen"
+    },
+    {
+      "start": 4628.73,
+      "end": 4630.49,
+      "text": "omen sposób przechodzimy"
+    },
+    {
+      "start": 4630.49,
+      "end": 4631.37,
+      "text": "do drugiej części"
+    },
+    {
+      "start": 4631.37,
+      "end": 4633.13,
+      "text": "dzisiejszej audycji,"
+    },
+    {
+      "start": 4633.13,
+      "end": 4635.11,
+      "text": "do części poświęconej"
+    },
+    {
+      "start": 4635.11,
+      "end": 4636.69,
+      "text": "innej legendzie."
+    },
+    {
+      "start": 4636.69,
+      "end": 4638.7,
+      "text": "Legendzie w porównaniu"
+    },
+    {
+      "start": 4638.7,
+      "end": 4641.37,
+      "text": "z Black Sabbath kieszonkowych"
+    },
+    {
+      "start": 4641.37,
+      "end": 4643.39,
+      "text": "rozmiarów, ale zespół"
+    },
+    {
+      "start": 4643.39,
+      "end": 4645.03,
+      "text": "to bardzo ważny dla"
+    },
+    {
+      "start": 4645.03,
+      "end": 4646.34,
+      "text": "ekstremalnego"
+    },
+    {
+      "start": 4646.34,
+      "end": 4647.93,
+      "text": "undergroundu i"
+    },
+    {
+      "start": 4647.93,
+      "end": 4650.82,
+      "text": "Marco Lajho, lider"
+    },
+    {
+      "start": 4650.82,
+      "end": 4652.98,
+      "text": "Beherit, na pewno"
+    },
+    {
+      "start": 4652.98,
+      "end": 4655.47,
+      "text": "Brudershaft z Diabłem"
+    },
+    {
+      "start": 4655.47,
+      "end": 4656.37,
+      "text": "pił."
+    },
+    {
+      "start": 4656.37,
+      "end": 4657.91,
+      "text": "Marco Lajho, znany"
+    },
+    {
+      "start": 4657.91,
+      "end": 4659.89,
+      "text": "w podziemiu przynajmniej"
+    },
+    {
+      "start": 4659.89,
+      "end": 4661.89,
+      "text": "na początku działalności"
+    },
+    {
+      "start": 4661.89,
+      "end": 4663.02,
+      "text": "jako Nuclear"
+    },
+    {
+      "start": 4663.02,
+      "end": 4665.06,
+      "text": "Holocaust of Vengeance,"
+    },
+    {
+      "start": 4665.06,
+      "end": 4666.41,
+      "text": "założył swój zespół"
+    },
+    {
+      "start": 4666.41,
+      "end": 4668.13,
+      "text": "w Finlandii pod koniec"
+    },
+    {
+      "start": 4668.13,
+      "end": 4670.09,
+      "text": "lat osiemdziesiątych"
+    },
+    {
+      "start": 4670.09,
+      "end": 4671.64,
+      "text": "i przez chwilę był"
+    },
+    {
+      "start": 4671.64,
+      "end": 4673.57,
+      "text": "jednym z przodowników"
+    },
+    {
+      "start": 4673.57,
+      "end": 4675.37,
+      "text": "tamtejszej sceny."
+    },
+    {
+      "start": 4675.91,
+      "end": 4676.48,
+      "text": "Zespół był bardzo"
+    },
+    {
+      "start": 4676.48,
+      "end": 4677.07,
+      "text": "aktywny w"
+    },
+    {
+      "start": 4677.07,
+      "end": 4678.25,
+      "text": "undergroundzie i"
+    },
+    {
+      "start": 4678.25,
+      "end": 4680.12,
+      "text": "zarazem był tak ekstremalny,"
+    },
+    {
+      "start": 4680.12,
+      "end": 4681.37,
+      "text": "że bardziej już nie"
+    },
+    {
+      "start": 4681.37,
+      "end": 4683.12,
+      "text": "można było, a przynajmniej"
+    },
+    {
+      "start": 4683.12,
+      "end": 4684.16,
+      "text": "wtedy nam się tak"
+    },
+    {
+      "start": 4684.16,
+      "end": 4685.23,
+      "text": "wydawało."
+    },
+    {
+      "start": 4685.83,
+      "end": 4687.18,
+      "text": "Spotkałem się z"
+    },
+    {
+      "start": 4687.18,
+      "end": 4688.74,
+      "text": "Marco na zapleczu"
+    },
+    {
+      "start": 4688.74,
+      "end": 4691.01,
+      "text": "Mystic Festival w czerwcu"
+    },
+    {
+      "start": 4691.01,
+      "end": 4692.48,
+      "text": "bieżącego roku w"
+    },
+    {
+      "start": 4692.48,
+      "end": 4694.26,
+      "text": "jego garderobie tuż"
+    },
+    {
+      "start": 4694.26,
+      "end": 4696.1,
+      "text": "po fantastycznym"
+    },
+    {
+      "start": 4696.1,
+      "end": 4697.27,
+      "text": "koncercie."
+    },
+    {
+      "start": 4697.83,
+      "end": 4699.05,
+      "text": "Powitał mnie dość"
+    },
+    {
+      "start": 4699.05,
+      "end": 4700.51,
+      "text": "powściągliwie, ale"
+    },
+    {
+      "start": 4700.51,
+      "end": 4702.13,
+      "text": "zmienił nastawienie,"
+    },
+    {
+      "start": 4702.13,
+      "end": 4703.35,
+      "text": "kiedy dowiedział"
+    },
+    {
+      "start": 4703.35,
+      "end": 4704.65,
+      "text": "się, że właściwie"
+    },
+    {
+      "start": 4704.65,
+      "end": 4705.77,
+      "text": "to się znamy, bo"
+    },
+    {
+      "start": 4705.77,
+      "end": 4707.44,
+      "text": "robiłem wywiad z Beherit"
+    },
+    {
+      "start": 4707.44,
+      "end": 4709.27,
+      "text": "korespondencyjnie,"
+    },
+    {
+      "start": 4709.27,
+      "end": 4710.17,
+      "text": "wysyłając pytania"
+    },
+    {
+      "start": 4710.17,
+      "end": 4711.2,
+      "text": "listem i czekając"
+    },
+    {
+      "start": 4711.2,
+      "end": 4712.74,
+      "text": "kilka tygodni na"
+    },
+    {
+      "start": 4712.74,
+      "end": 4715.47,
+      "text": "odpowiedź 35 lat"
+    },
+    {
+      "start": 4715.47,
+      "end": 4716.77,
+      "text": "temu."
+    },
+    {
+      "start": 4716.83,
+      "end": 4718.1,
+      "text": "Beherit był jeszcze"
+    },
+    {
+      "start": 4718.1,
+      "end": 4719.51,
+      "text": "wtedy przed pierwszą"
+    },
+    {
+      "start": 4719.51,
+      "end": 4720.77,
+      "text": "płytą, ja wydawałem"
+    },
+    {
+      "start": 4720.77,
+      "end": 4722.29,
+      "text": "kserowanego zina."
+    },
+    {
+      "start": 4722.29,
+      "end": 4725.04,
+      "text": "Obaj byliśmy nieustraszonymi"
+    },
+    {
+      "start": 4725.04,
+      "end": 4727.12,
+      "text": "wojownikami formującej"
+    },
+    {
+      "start": 4727.12,
+      "end": 4728.27,
+      "text": "się dopiero"
+    },
+    {
+      "start": 4728.27,
+      "end": 4730.95,
+      "text": "ekstremalnej międzynarodówki,"
+    },
+    {
+      "start": 4730.95,
+      "end": 4732.33,
+      "text": "a więc zrobiło się"
+    },
+    {
+      "start": 4732.33,
+      "end": 4734.93,
+      "text": "od razu miło. Pierwsze"
+    },
+    {
+      "start": 4734.93,
+      "end": 4736.73,
+      "text": "lody pękły i tę"
+    },
+    {
+      "start": 4736.73,
+      "end": 4738.67,
+      "text": "rozmowę po latach w"
+    },
+    {
+      "start": 4738.67,
+      "end": 4740.21,
+      "text": "Gdańsku zacząłem od"
+    },
+    {
+      "start": 4740.21,
+      "end": 4741.26,
+      "text": "pytania, jak do"
+    },
+    {
+      "start": 4741.26,
+      "end": 4743.39,
+      "text": "tego doszło. Skąd"
+    },
+    {
+      "start": 4743.39,
+      "end": 4745.75,
+      "text": "smarkacze z Finlandii"
+    },
+    {
+      "start": 4745.75,
+      "end": 4746.91,
+      "text": "pod koniec?"
+    },
+    {
+      "start": 4746.91,
+      "end": 4747.99,
+      "text": "Z lat osiemdziesiątych"
+    },
+    {
+      "start": 4747.99,
+      "end": 4749.35,
+      "text": "wiedzieli, czego chcą,"
+    },
+    {
+      "start": 4749.35,
+      "end": 4751.57,
+      "text": "kiedy zakładali zespół."
+    },
+    {
+      "start": 4751.57,
+      "end": 4753.41,
+      "text": "Przed Beherit miałem"
+    },
+    {
+      "start": 4753.41,
+      "end": 4754.95,
+      "text": "inne projekty, w"
+    },
+    {
+      "start": 4754.95,
+      "end": 4756.38,
+      "text": "których grałem"
+    },
+    {
+      "start": 4756.38,
+      "end": 4758.57,
+      "text": "przede wszystkim kowery,"
+    },
+    {
+      "start": 4758.57,
+      "end": 4760.04,
+      "text": "takich grup jak"
+    },
+    {
+      "start": 4760.04,
+      "end": 4761.65,
+      "text": "Celtic Frost."
+    },
+    {
+      "start": 4764.13,
+      "end": 4764.84,
+      "text": "Beherit powstał w"
+    },
+    {
+      "start": 4764.84,
+      "end": 4769.49,
+      "text": "1989 roku, założony"
+    },
+    {
+      "start": 4769.49,
+      "end": 4770.66,
+      "text": "przez ludzi,"
+    },
+    {
+      "start": 4770.66,
+      "end": 4773.66,
+      "text": "których połączyło zainteresowanie"
+    },
+    {
+      "start": 4773.66,
+      "end": 4775.35,
+      "text": "tworzeniem muzyki."
+    },
+    {
+      "start": 4776.91,
+      "end": 4778.67,
+      "text": "Brutalniejszej od"
+    },
+    {
+      "start": 4778.67,
+      "end": 4780.23,
+      "text": "thrash czy death"
+    },
+    {
+      "start": 4780.23,
+      "end": 4783.21,
+      "text": "metalu, charakterystycznego"
+    },
+    {
+      "start": 4783.21,
+      "end": 4785.79,
+      "text": "dla tamtego pokolenia."
+    },
+    {
+      "start": 4788.65,
+      "end": 4789.07,
+      "text": "nie wiedzieliśmy"
+    },
+    {
+      "start": 4789.07,
+      "end": 4790.89,
+      "text": "nawet, czy to death"
+    },
+    {
+      "start": 4790.89,
+      "end": 4792.7,
+      "text": "metal czy black,"
+    },
+    {
+      "start": 4792.7,
+      "end": 4793.65,
+      "text": "dla nas to był po"
+    },
+    {
+      "start": 4793.65,
+      "end": 4794.77,
+      "text": "prostu brutalny"
+    },
+    {
+      "start": 4794.77,
+      "end": 4797.01,
+      "text": "metal, muzyka ekstremalna."
+    },
+    {
+      "start": 4800.25,
+      "end": 4802.48,
+      "text": "Oryginalny skład Beherit,"
+    },
+    {
+      "start": 4802.48,
+      "end": 4804.3,
+      "text": "obecny zresztą też,"
+    },
+    {
+      "start": 4804.3,
+      "end": 4805.47,
+      "text": "fascynował się na"
+    },
+    {
+      "start": 4805.47,
+      "end": 4807.41,
+      "text": "przykład wydawnictwami"
+    },
+    {
+      "start": 4807.41,
+      "end": 4809.32,
+      "text": "brazylijskiej wytwórni"
+    },
+    {
+      "start": 4809.32,
+      "end": 4810.59,
+      "text": "Kogumelo."
+    },
+    {
+      "start": 4811.59,
+      "end": 4812.45,
+      "text": "A więc takimi zespołami"
+    },
+    {
+      "start": 4812.45,
+      "end": 4814.4,
+      "text": "jak Sarkofago, Stara"
+    },
+    {
+      "start": 4814.4,
+      "end": 4815.94,
+      "text": "Sepultura, Volcano"
+    },
+    {
+      "start": 4815.94,
+      "end": 4817.19,
+      "text": "czy Chakal."
+    },
+    {
+      "start": 4818.67,
+      "end": 4819.9,
+      "text": "Byliśmy po prostu"
+    },
+    {
+      "start": 4819.9,
+      "end": 4821.58,
+      "text": "fanami, którzy chcieli"
+    },
+    {
+      "start": 4821.58,
+      "end": 4822.79,
+      "text": "stworzyć podobną"
+    },
+    {
+      "start": 4822.79,
+      "end": 4824.24,
+      "text": "atmosferę we własnej"
+    },
+    {
+      "start": 4824.24,
+      "end": 4825.09,
+      "text": "muzyce."
+    },
+    {
+      "start": 4829.83,
+      "end": 4831.99,
+      "text": "dzięki wymianie kaset."
+    },
+    {
+      "start": 4835.15,
+      "end": 4836.01,
+      "text": "Byliśmy fanami,"
+    },
+    {
+      "start": 4836.01,
+      "end": 4837.64,
+      "text": "którzy chcą grać,"
+    },
+    {
+      "start": 4837.64,
+      "end": 4839.95,
+      "text": "jak i ukochane zespoły."
+    },
+    {
+      "start": 4839.95,
+      "end": 4842.04,
+      "text": "To było takie bandy,"
+    },
+    {
+      "start": 4842.04,
+      "end": 4845.19,
+      "text": "które naprawdę kochaliśmy."
+    },
+    {
+      "start": 4953.05,
+      "end": 4954.43,
+      "text": "Bardzo szybko zdobył"
+    },
+    {
+      "start": 4954.43,
+      "end": 4956.73,
+      "text": "status grupy kultowej,"
+    },
+    {
+      "start": 4956.73,
+      "end": 4957.85,
+      "text": "wszędzie ich było"
+    },
+    {
+      "start": 4957.85,
+      "end": 4959.17,
+      "text": "pełno, w zinach roiło"
+    },
+    {
+      "start": 4959.17,
+      "end": 4960.77,
+      "text": "się od wywiadów i"
+    },
+    {
+      "start": 4960.77,
+      "end": 4961.61,
+      "text": "recenzji."
+    },
+    {
+      "start": 4961.61,
+      "end": 4963.27,
+      "text": "Z dzisiejszej perspektywy"
+    },
+    {
+      "start": 4963.27,
+      "end": 4965.15,
+      "text": "trudno właściwie wytłumaczyć"
+    },
+    {
+      "start": 4965.15,
+      "end": 4966.17,
+      "text": "jak można zdobyć"
+    },
+    {
+      "start": 4966.17,
+      "end": 4967.49,
+      "text": "fanów na świecie,"
+    },
+    {
+      "start": 4967.49,
+      "end": 4969.51,
+      "text": "nie ruszając się poza"
+    },
+    {
+      "start": 4969.51,
+      "end": 4971.41,
+      "text": "drogę na najbliższą"
+    },
+    {
+      "start": 4971.41,
+      "end": 4973.08,
+      "text": "pocztę we własnym"
+    },
+    {
+      "start": 4973.08,
+      "end": 4974.67,
+      "text": "miasteczku."
+    },
+    {
+      "start": 4975.69,
+      "end": 4976.75,
+      "text": "Czas przed upowszechnieniem"
+    },
+    {
+      "start": 4976.75,
+      "end": 4978.11,
+      "text": "się internetu był"
+    },
+    {
+      "start": 4978.11,
+      "end": 4979.35,
+      "text": "zupełnie inny."
+    },
+    {
+      "start": 4983.05,
+      "end": 4984.82,
+      "text": "Nie da się go porównać"
+    },
+    {
+      "start": 4984.82,
+      "end": 4986.75,
+      "text": "z tym, co mamy dziś."
+    },
+    {
+      "start": 4986.75,
+      "end": 4988.62,
+      "text": "W tamtym czasie"
+    },
+    {
+      "start": 4988.62,
+      "end": 4991.79,
+      "text": "było mnóstwo podziemnych"
+    },
+    {
+      "start": 4991.79,
+      "end": 4994.61,
+      "text": "fanzinów, ale recenzje"
+    },
+    {
+      "start": 4994.61,
+      "end": 4996.22,
+      "text": "pojawiały się po"
+    },
+    {
+      "start": 4996.22,
+      "end": 4997.98,
+      "text": "wielu tygodniach"
+    },
+    {
+      "start": 4997.98,
       "end": 5000.15,
-      "text": "Czas przed upowszechnieniem się internetu był zupełnie inny. Nie da się go porównać z tym, co mamy dziś. W tamtym czasie było mnóstwo podziemnych fanzinów, ale recenzje pojawiały się po wielu tygodniach albo i miesiącach."
+      "text": "albo i miesiącach."
     },
     {
-      "start": 5002.69,
-      "end": 5018.59,
-      "text": "Kiedy wreszcie mogliśmy je przeczytać, zajmowaliśmy się już kolejnym materiałem. Dzisiaj jest zupełnie inaczej. Bardzo trudno to porównać. Po kilku sekundach dostajesz kciuk w górę lub kciuk w dół w mediach społecznościowych."
+      "start": 5003.55,
+      "end": 5005.03,
+      "text": "je przeczytać, zajmowaliśmy"
     },
     {
-      "start": 5023.71,
-      "end": 5039.69,
-      "text": "W tamtym czasie byłem bardzo aktywny na scenie. Wymieniałem kasety z całym światem, więc byłem w dobrym położeniu, bo mogłem łatwo rozpowszechniać muzykę Beherit i udzielać wielu wywiadów."
+      "start": 5005.03,
+      "end": 5006.48,
+      "text": "się już kolejnym"
     },
     {
-      "start": 5039.69,
-      "end": 5054.69,
-      "text": "To nam bardzo pomogło. Dzisiaj jest trudniej, bo mamy tysiące, tysiące, tysiące zespołów, a 35 lat temu była ledwie garstka podobnie brzmiąc."
+      "start": 5006.48,
+      "end": 5007.95,
+      "text": "materiałem."
     },
     {
-      "start": 5058.69,
+      "start": 5009.75,
+      "end": 5010.35,
+      "text": "Dzisiaj jest"
+    },
+    {
+      "start": 5010.35,
+      "end": 5011.37,
+      "text": "zupełnie inaczej."
+    },
+    {
+      "start": 5011.37,
+      "end": 5012.51,
+      "text": "Bardzo trudno to"
+    },
+    {
+      "start": 5012.51,
+      "end": 5013.45,
+      "text": "porównać."
+    },
+    {
+      "start": 5013.45,
+      "end": 5014.51,
+      "text": "Po kilku sekundach"
+    },
+    {
+      "start": 5014.51,
+      "end": 5015.87,
+      "text": "dostajesz kciuk w górę"
+    },
+    {
+      "start": 5015.87,
+      "end": 5016.54,
+      "text": "lub kciuk w dół w"
+    },
+    {
+      "start": 5016.54,
+      "end": 5018.45,
+      "text": "mediach społecznościowych."
+    },
+    {
+      "start": 5023.19,
+      "end": 5023.27,
+      "text": "W tamtym czasie byłem"
+    },
+    {
+      "start": 5023.27,
+      "end": 5025.07,
+      "text": "bardzo aktywny na"
+    },
+    {
+      "start": 5025.07,
+      "end": 5026.95,
+      "text": "scenie."
+    },
+    {
+      "start": 5029.37,
+      "end": 5031.15,
+      "text": "z całym światem,"
+    },
+    {
+      "start": 5031.15,
+      "end": 5033.27,
+      "text": "więc byłem w dobrym"
+    },
+    {
+      "start": 5033.27,
+      "end": 5035.35,
+      "text": "położeniu, bo mogłem"
+    },
+    {
+      "start": 5035.35,
+      "end": 5036.75,
+      "text": "łatwo rozpowszechniać"
+    },
+    {
+      "start": 5036.75,
+      "end": 5038.44,
+      "text": "muzykę Beherit i udzielać"
+    },
+    {
+      "start": 5038.44,
+      "end": 5039.73,
+      "text": "wielu wywiadów."
+    },
+    {
+      "start": 5039.75,
+      "end": 5042.25,
+      "text": "To nam bardzo pomogło."
+    },
+    {
+      "start": 5043.45,
+      "end": 5044.51,
+      "text": "Dzisiaj jest trudniej,"
+    },
+    {
+      "start": 5044.51,
+      "end": 5045.94,
+      "text": "bo mamy tysiące,"
+    },
+    {
+      "start": 5045.94,
+      "end": 5048.75,
+      "text": "tysiące, tysiące zespołów,"
+    },
+    {
+      "start": 5048.75,
+      "end": 5050.69,
+      "text": "a 35 lat temu była"
+    },
+    {
+      "start": 5050.69,
+      "end": 5052.52,
+      "text": "ledwie garstka"
+    },
+    {
+      "start": 5052.52,
+      "end": 5054.45,
+      "text": "podobnie brzmiących."
+    },
+    {
+      "start": 5058.45,
+      "end": 5059.69,
+      "text": "Wspomniany już debiut"
+    },
+    {
+      "start": 5059.69,
+      "end": 5060.87,
+      "text": "płytowy Beherit,"
+    },
+    {
+      "start": 5060.87,
+      "end": 5062,
+      "text": "czyli The Oath of"
+    },
+    {
+      "start": 5062,
+      "end": 5063.22,
+      "text": "Black Blood był"
+    },
+    {
+      "start": 5063.22,
+      "end": 5064.95,
+      "text": "właściwie kompilacją"
+    },
+    {
+      "start": 5064.95,
+      "end": 5066.71,
+      "text": "nagrań domowej roboty"
+    },
+    {
+      "start": 5066.71,
+      "end": 5068.28,
+      "text": "poczynionych przez"
+    },
+    {
+      "start": 5068.28,
       "end": 5070.09,
-      "text": "Wspomniany już debiut płytowy Beherit, czyli The Oath of Black Blood. Był właściwie kompilacją nagrań domowej roboty, poczynionych przez zespół wcześniej."
+      "text": "zespół wcześniej."
     },
     {
-      "start": 5071.19,
-      "end": 5078.95,
-      "text": "Był to debiut bardzo oczekiwany, ale okazał się falstartem. Nie tak chyba miał brzmieć, inaczej miał wyglądać."
+      "start": 5071.21,
+      "end": 5071.9,
+      "text": "bardzo oczekiwany,"
     },
     {
-      "start": 5079.33,
-      "end": 5084.19,
-      "text": "Wytwórnia położyła też działania promocyjne, które zresztą torpedował sam zespół."
+      "start": 5071.9,
+      "end": 5073.05,
+      "text": "ale okazjonalny."
     },
     {
-      "start": 5084.19,
-      "end": 5099.71,
-      "text": "A zespół był zrozpaczony, bo nie dogadał się z wydawcą, czyli firmą Turbo Music, która zresztą długo nie przetrwała, bo płyta została wytłoczona na podstawie nagrań ze zwykłej kasety."
+      "start": 5073.05,
+      "end": 5074.95,
+      "text": "Okazał się falstartem."
     },
     {
-      "start": 5100.77,
-      "end": 5104.61,
-      "text": "Marko nie zdążył im nawet wysłać taśmy matki."
+      "start": 5074.95,
+      "end": 5076.23,
+      "text": "Nie tak chyba miał"
     },
     {
-      "start": 5105.23,
-      "end": 5122.21,
-      "text": "Szkoda zmarnowanej okazji, bo oczekiwania wobec tego albumu były wyśrubowane, ale z drugiej strony po latach ta nieporadność The Oath of Black Blood, ten prymitywizm, ta surowość ma bardzo wiele uroku."
+      "start": 5076.23,
+      "end": 5077.6,
+      "text": "brzmieć, inaczej"
     },
     {
-      "start": 5122.21,
-      "end": 5127.21,
-      "text": "Byliśmy młodzi i wykazaliśmy się oportunizmem."
+      "start": 5077.6,
+      "end": 5079.56,
+      "text": "miał wyglądać. Wytwórnia"
     },
     {
-      "start": 5129.21,
-      "end": 5137.21,
-      "text": "Byliśmy bardzo szczęśliwi, że mamy jakikolwiek kontrakt płytowy, choć prawdopodobnie nie rozumieliśmy nawet jego zapisów."
+      "start": 5079.56,
+      "end": 5080.91,
+      "text": "położyła też działania"
     },
     {
-      "start": 5141.21,
-      "end": 5145.39,
-      "text": "Ale cóż, takie były nasze początki w tamtej epoce."
+      "start": 5080.91,
+      "end": 5082.49,
+      "text": "promocyjne, które zresztą"
     },
     {
-      "start": 5147.17,
+      "start": 5082.49,
+      "end": 5084.2,
+      "text": "torpedował sam zespół."
+    },
+    {
+      "start": 5084.2,
+      "end": 5086.28,
+      "text": "A zespół był zrozpaczony,"
+    },
+    {
+      "start": 5086.28,
+      "end": 5087.63,
+      "text": "bo nie dogadał się"
+    },
+    {
+      "start": 5087.63,
+      "end": 5088.99,
+      "text": "z wydawcą, czyli"
+    },
+    {
+      "start": 5088.99,
+      "end": 5090.55,
+      "text": "firmą Turbo Music,"
+    },
+    {
+      "start": 5090.55,
+      "end": 5092.09,
+      "text": "która zresztą długo"
+    },
+    {
+      "start": 5092.09,
+      "end": 5093.83,
+      "text": "nie przetrwała, bo"
+    },
+    {
+      "start": 5093.83,
+      "end": 5096.11,
+      "text": "płyta została wytłoczona"
+    },
+    {
+      "start": 5096.11,
+      "end": 5097.81,
+      "text": "na podstawie nagrań"
+    },
+    {
+      "start": 5097.81,
+      "end": 5099.69,
+      "text": "ze zwykłej kasety."
+    },
+    {
+      "start": 5100.27,
+      "end": 5101.79,
+      "text": "Marko nie zdążył im"
+    },
+    {
+      "start": 5101.79,
+      "end": 5103.33,
+      "text": "nawet wysłać taśmy"
+    },
+    {
+      "start": 5103.33,
+      "end": 5105.73,
+      "text": "matki. Szkoda zmarnowanej"
+    },
+    {
+      "start": 5105.73,
+      "end": 5107.73,
+      "text": "okazji, bo oczekiwania"
+    },
+    {
+      "start": 5107.73,
+      "end": 5109.26,
+      "text": "wobec tego albumu"
+    },
+    {
+      "start": 5109.26,
+      "end": 5110.81,
+      "text": "były wyśrubowane,"
+    },
+    {
+      "start": 5110.81,
+      "end": 5112.01,
+      "text": "ale z drugiej"
+    },
+    {
+      "start": 5112.01,
+      "end": 5113.47,
+      "text": "strony po latach ta"
+    },
+    {
+      "start": 5113.47,
+      "end": 5115.25,
+      "text": "nieporadność The Oath"
+    },
+    {
+      "start": 5115.25,
+      "end": 5117.34,
+      "text": "of Black Blood, ten"
+    },
+    {
+      "start": 5117.34,
+      "end": 5119.87,
+      "text": "prymitywizm, ta surowość"
+    },
+    {
+      "start": 5119.87,
+      "end": 5122.23,
+      "text": "ma bardzo wiele uroku."
+    },
+    {
+      "start": 5123.49,
+      "end": 5124.98,
+      "text": "Byliśmy młodzi i"
+    },
+    {
+      "start": 5124.98,
+      "end": 5126.48,
+      "text": "wykazaliśmy się"
+    },
+    {
+      "start": 5126.48,
+      "end": 5128.77,
+      "text": "oportunizmem. Byliśmy"
+    },
+    {
+      "start": 5128.77,
+      "end": 5130.32,
+      "text": "bardzo szczęśliwi,"
+    },
+    {
+      "start": 5130.32,
+      "end": 5131.79,
+      "text": "że mamy jakikolwiek"
+    },
+    {
+      "start": 5131.79,
+      "end": 5133.17,
+      "text": "kontrakt płytowy,"
+    },
+    {
+      "start": 5133.17,
+      "end": 5134.81,
+      "text": "choć prawdopodobnie"
+    },
+    {
+      "start": 5134.81,
+      "end": 5136.11,
+      "text": "nie rozumieliśmy"
+    },
+    {
+      "start": 5136.11,
+      "end": 5137.91,
+      "text": "nawet jego zapisów."
+    },
+    {
+      "start": 5140.49,
+      "end": 5142.3,
+      "text": "Ale cóż, takie były"
+    },
+    {
+      "start": 5142.3,
+      "end": 5143.92,
+      "text": "nasze początki w"
+    },
+    {
+      "start": 5143.92,
+      "end": 5145.73,
+      "text": "tamtej epoce. Nie"
+    },
+    {
+      "start": 5145.73,
+      "end": 5147.27,
+      "text": "byliśmy przecież"
+    },
+    {
+      "start": 5147.27,
+      "end": 5148.99,
+      "text": "jedynym zespołem,"
+    },
+    {
+      "start": 5148.99,
+      "end": 5150.6,
+      "text": "który popełnił"
+    },
+    {
+      "start": 5150.6,
+      "end": 5151.54,
+      "text": "takie błędy na"
+    },
+    {
+      "start": 5151.54,
       "end": 5153.33,
-      "text": "Nie byliśmy przecież jedynym zespołem, który popełnił takie błędy na początku drogi."
+      "text": "początku drogi."
     },
     {
-      "start": 5155.69,
-      "end": 5161.39,
-      "text": "Kiedy jesteś nastolatkiem i ktoś proponuje ci kontrakt, jesteś zachwycony."
+      "start": 5155.71,
+      "end": 5156.01,
+      "text": "Kiedy jesteś nastolatkiem"
     },
     {
-      "start": 5163.39,
-      "end": 5166.15,
-      "text": "Ale cóż, wyciągnęliśmy wnioski."
+      "start": 5156.01,
+      "end": 5157.92,
+      "text": "i ktoś proponuje ci"
     },
     {
-      "start": 5170.15,
-      "end": 5177.21,
-      "text": "Beheritowi zaszkodziło też w połowie lat dziewięćdziesiątych powodzenie norweskiego black metalu."
+      "start": 5157.92,
+      "end": 5159.74,
+      "text": "kontrakt, jesteś"
     },
     {
-      "start": 5177.57,
-      "end": 5186.39,
-      "text": "Już pali licho, że niektórzy norwescy muzycy wprost wypowiadali się o Beherit, czy w ogóle fińskiej scenie z pogardą."
+      "start": 5159.74,
+      "end": 5161.37,
+      "text": "zachwycony."
     },
     {
-      "start": 5187.33,
-      "end": 5196.75,
-      "text": "Bardziej chodzi o to, że ten sukces norweskiej wizji black metalu na lata utrwalił ją jako wzorzec sevr."
+      "start": 5161.37,
+      "end": 5164.8,
+      "text": "Ale cóż, wyciągnęliśmy"
     },
     {
-      "start": 5197.53,
-      "end": 5202.91,
-      "text": "Inaczej tej muzyki się nie grało, a jeżeli ktoś próbował, to znaczy, że błądził."
+      "start": 5164.8,
+      "end": 5166.13,
+      "text": "wnioski."
     },
     {
-      "start": 5203.43,
+      "start": 5168.37,
+      "end": 5170.39,
+      "text": "Beheritowi zaszkodziło"
+    },
+    {
+      "start": 5170.39,
+      "end": 5171.8,
+      "text": "też w połowie lat"
+    },
+    {
+      "start": 5171.8,
+      "end": 5173.55,
+      "text": "dziewięćdziesiątych"
+    },
+    {
+      "start": 5173.55,
+      "end": 5175.61,
+      "text": "powodzenie norweskiego"
+    },
+    {
+      "start": 5175.61,
+      "end": 5177.23,
+      "text": "black metalu."
+    },
+    {
+      "start": 5177.95,
+      "end": 5178.8,
+      "text": "Już pali licho, że"
+    },
+    {
+      "start": 5178.8,
+      "end": 5180.05,
+      "text": "niektórzy norwescy"
+    },
+    {
+      "start": 5180.05,
+      "end": 5182.02,
+      "text": "muzycy wprost wypowiadali"
+    },
+    {
+      "start": 5182.02,
+      "end": 5183.58,
+      "text": "się o Beherit, czy"
+    },
+    {
+      "start": 5183.58,
+      "end": 5184.81,
+      "text": "w ogóle fińskiej"
+    },
+    {
+      "start": 5184.81,
+      "end": 5186.37,
+      "text": "scenie z pogardą."
+    },
+    {
+      "start": 5187.29,
+      "end": 5188.14,
+      "text": "Bardziej chodzi o"
+    },
+    {
+      "start": 5188.14,
+      "end": 5189.56,
+      "text": "to, że ten sukces"
+    },
+    {
+      "start": 5189.56,
+      "end": 5191.15,
+      "text": "norweskiej wizji"
+    },
+    {
+      "start": 5191.15,
+      "end": 5192.54,
+      "text": "black metalu na"
+    },
+    {
+      "start": 5192.54,
+      "end": 5193.05,
+      "text": "lata się"
+    },
+    {
+      "start": 5193.05,
+      "end": 5196.33,
+      "text": "Utrwalił ją jako wzorzec"
+    },
+    {
+      "start": 5196.33,
+      "end": 5197.95,
+      "text": "sevr. Inaczej tej"
+    },
+    {
+      "start": 5197.95,
+      "end": 5199.63,
+      "text": "muzyki się nie grało,"
+    },
+    {
+      "start": 5199.63,
+      "end": 5201.21,
+      "text": "a jeżeli ktoś próbował,"
+    },
+    {
+      "start": 5201.21,
+      "end": 5203,
+      "text": "to znaczy, że błądził."
+    },
+    {
+      "start": 5203,
+      "end": 5204.47,
+      "text": "Inna sprawa, że"
+    },
+    {
+      "start": 5204.47,
+      "end": 5206.01,
+      "text": "właśnie Beherit"
+    },
+    {
+      "start": 5206.01,
+      "end": 5207.67,
+      "text": "chciał błądzić,"
+    },
+    {
+      "start": 5207.67,
+      "end": 5209.12,
+      "text": "chciał być inny"
+    },
+    {
+      "start": 5209.12,
+      "end": 5210.54,
+      "text": "nawet za cenę"
+    },
+    {
+      "start": 5210.54,
       "end": 5211.97,
-      "text": "Inna sprawa, że właśnie Beherit chciał błądzić, chciał być inny nawet za cenę popularności."
+      "text": "popularności."
     },
     {
-      "start": 5213.41,
-      "end": 5217.45,
-      "text": "Nie uważaliśmy się za zespół death metalowy, czy black metalowy."
+      "start": 5211.97,
+      "end": 5213.74,
+      "text": "Nie uważaliśmy się"
     },
     {
-      "start": 5219.83,
-      "end": 5223.93,
-      "text": "Okej, na pewnym etapie zaczęliśmy się posługiwać szyldem black metal."
+      "start": 5213.74,
+      "end": 5215,
+      "text": "za zespół death"
     },
     {
-      "start": 5225.79,
+      "start": 5215,
+      "end": 5216.63,
+      "text": "metalowy czy black"
+    },
+    {
+      "start": 5216.63,
+      "end": 5218.52,
+      "text": "metalowy. Okej, na"
+    },
+    {
+      "start": 5218.52,
+      "end": 5220.76,
+      "text": "pewnym etapie zaczęliśmy"
+    },
+    {
+      "start": 5220.76,
+      "end": 5222.85,
+      "text": "się posługiwać szyldem"
+    },
+    {
+      "start": 5222.85,
+      "end": 5224.24,
+      "text": "black metal, a w"
+    },
+    {
+      "start": 5224.24,
+      "end": 5226.4,
+      "text": "ten sposób próbowaliśmy"
+    },
+    {
+      "start": 5226.4,
       "end": 5228.43,
-      "text": "W ten sposób próbowaliśmy naszą drugą płytę."
+      "text": "naszą drugą płytę."
     },
     {
-      "start": 5229.07,
-      "end": 5234.29,
-      "text": "Zawsze jednak za ciasno mi było w szufladkach, chciałem przekraczać granicę."
+      "start": 5228.89,
+      "end": 5230.12,
+      "text": "Zawsze jednak za ciasno"
     },
     {
-      "start": 5234.93,
-      "end": 5241.05,
-      "text": "Nie lubiłem mówić o swojej muzyce, posługując się określeniami konkretnych gatunków."
+      "start": 5230.12,
+      "end": 5231.81,
+      "text": "mi było w szufladkach,"
     },
     {
-      "start": 5243.91,
-      "end": 5254.27,
-      "text": "W połowie lat dziewięćdziesiątych rzeczywiście norweski black metal zyskał ogromną popularność."
+      "start": 5231.81,
+      "end": 5233.42,
+      "text": "chciałem przekraczać"
     },
     {
-      "start": 5256.33,
+      "start": 5233.42,
+      "end": 5235.09,
+      "text": "granice. Nie lubiłem"
+    },
+    {
+      "start": 5235.09,
+      "end": 5236.78,
+      "text": "mówić o swojej muzyce,"
+    },
+    {
+      "start": 5236.78,
+      "end": 5238.98,
+      "text": "posługując się określeniami"
+    },
+    {
+      "start": 5238.98,
+      "end": 5241.03,
+      "text": "konkretnych gatunków."
+    },
+    {
+      "start": 5241.97,
+      "end": 5246.2,
+      "text": "W połowie lat 90."
+    },
+    {
+      "start": 5246.2,
+      "end": 5248.8,
+      "text": "rzeczywiście norweski"
+    },
+    {
+      "start": 5248.8,
+      "end": 5251.12,
+      "text": "black metal zyskał"
+    },
+    {
+      "start": 5251.12,
+      "end": 5254.25,
+      "text": "ogromną popularność."
+    },
+    {
+      "start": 5254.25,
+      "end": 5255.88,
+      "text": "Brzmiał zupełnie"
+    },
+    {
+      "start": 5255.88,
+      "end": 5257.23,
+      "text": "inaczej od tych"
+    },
+    {
+      "start": 5257.23,
+      "end": 5260.11,
+      "text": "wszystkich płyt z kogumelo,"
+    },
+    {
+      "start": 5260.11,
+      "end": 5262.59,
+      "text": "czy od blasfem,"
+    },
+    {
+      "start": 5262.59,
+      "end": 5263.97,
+      "text": "którzy na nas wywali"
+    },
+    {
+      "start": 5263.97,
       "end": 5265.25,
-      "text": "Brzmiał zupełnie inaczej od tych wszystkich płyt z kogumelo, czy od blasfem, którzy na nas wywali ogromny wpływ."
+      "text": "ogromny wpływ."
     },
     {
-      "start": 5268.55,
+      "start": 5268.45,
+      "end": 5269.45,
+      "text": "Norweski black"
+    },
+    {
+      "start": 5269.45,
+      "end": 5270.45,
+      "text": "metal miał więcej"
+    },
+    {
+      "start": 5270.45,
       "end": 5271.89,
-      "text": "Norweski black metal miał więcej melodii i harmonii."
+      "text": "melodii i harmonii."
     },
     {
-      "start": 5272.95,
-      "end": 5274.61,
+      "start": 5271.89,
+      "end": 5274.59,
       "text": "Nawet mi się podobał."
     },
     {
-      "start": 5281.19,
-      "end": 5285.73,
-      "text": "Ale ze względu na te wydarzenia w Norwegii, podkwycone przez media,"
+      "start": 5281.17,
+      "end": 5282.45,
+      "text": "Ale ze względu na"
     },
     {
-      "start": 5287.53,
-      "end": 5289.29,
-      "text": "szybko stał się bardzo popularny"
+      "start": 5282.45,
+      "end": 5283.65,
+      "text": "te wydarzenia w"
     },
     {
-      "start": 5289.29,
-      "end": 5292.83,
-      "text": "i dla mnie zbyt komercyjny."
+      "start": 5283.65,
+      "end": 5285.48,
+      "text": "Norwegii, podkwycone"
     },
     {
-      "start": 5308.83,
-      "end": 5312.35,
-      "text": "Nie mam nic przeciwko melodijnemu black metalowi,"
+      "start": 5285.48,
+      "end": 5287.13,
+      "text": "przez media, szybko"
     },
     {
-      "start": 5312.35,
-      "end": 5323.75,
-      "text": "ale w połowie lat dziewięćdziesiątych już bardziej interesowała mnie muzyka elektroniczna i eksperymentalna."
+      "start": 5287.13,
+      "end": 5288.4,
+      "text": "stał się bardzo"
     },
     {
-      "start": 5327.75,
-      "end": 5331.05,
-      "text": "Zawsze szedłem za głosem serca, robiłem co chciałem."
+      "start": 5288.4,
+      "end": 5289.96,
+      "text": "popularny i dla"
     },
     {
-      "start": 5335.05,
-      "end": 5337.85,
-      "text": "Sądzę, że to wyraźnie słychać w dyskografii Beherit,"
+      "start": 5289.96,
+      "end": 5293.45,
+      "text": "mnie zbyt komercyjny."
     },
     {
-      "start": 5339.31,
-      "end": 5340.45,
-      "text": "w której jest trochę metalu,"
+      "start": 5293.45,
+      "end": 5301.25,
+      "text": "Nie mam nic przeciwko"
     },
     {
-      "start": 5342.09,
-      "end": 5343.81,
-      "text": "ale też ambient i eksperyment."
+      "start": 5301.25,
+      "end": 5308.19,
+      "text": "melodijnemu black"
+    },
+    {
+      "start": 5308.19,
+      "end": 5313.05,
+      "text": "metalowi."
+    },
+    {
+      "start": 5313.05,
+      "end": 5315.37,
+      "text": "Ale w połowie lat"
+    },
+    {
+      "start": 5315.37,
+      "end": 5318.61,
+      "text": "dziewięćdziesiątych"
+    },
+    {
+      "start": 5318.61,
+      "end": 5319.11,
+      "text": "już bardziej"
+    },
+    {
+      "start": 5319.11,
+      "end": 5320.13,
+      "text": "interesowała mnie"
+    },
+    {
+      "start": 5320.13,
+      "end": 5321.75,
+      "text": "muzyka elektroniczna"
+    },
+    {
+      "start": 5321.75,
+      "end": 5323.73,
+      "text": "i eksperymentalna."
+    },
+    {
+      "start": 5327.69,
+      "end": 5328.98,
+      "text": "głosem serca, robiłem"
+    },
+    {
+      "start": 5328.98,
+      "end": 5331.03,
+      "text": "co chciałem."
+    },
+    {
+      "start": 5334.95,
+      "end": 5336.43,
+      "text": "słychać w dyskografii"
+    },
+    {
+      "start": 5336.43,
+      "end": 5338.72,
+      "text": "Beherit, w której"
+    },
+    {
+      "start": 5338.72,
+      "end": 5341.01,
+      "text": "jest trochę metalu,"
+    },
+    {
+      "start": 5341.37,
+      "end": 5342.58,
+      "text": "ale też ambient i"
+    },
+    {
+      "start": 5342.58,
+      "end": 5343.83,
+      "text": "eksperyment."
     },
     {
       "start": 5346.71,
-      "end": 5347.91,
+      "end": 5347.93,
       "text": "Taki jest Beherit."
     },
     {
-      "start": 5353.19,
-      "end": 5353.79,
-      "text": "Beherit"
+      "start": 5565.02,
+      "end": 5566.38,
+      "text": "Beherit chciał się"
     },
     {
-      "start": 5562.72,
+      "start": 5566.38,
+      "end": 5568.78,
+      "text": "wyróżniać, że poszukiwał"
+    },
+    {
+      "start": 5568.78,
+      "end": 5570.59,
+      "text": "do tego stopnia, że"
+    },
+    {
+      "start": 5570.59,
+      "end": 5572.36,
+      "text": "pod tym samym szyldem"
+    },
+    {
+      "start": 5572.36,
+      "end": 5573.46,
+      "text": "ukazywały się"
+    },
+    {
+      "start": 5573.46,
+      "end": 5575.26,
+      "text": "materiały ze skrajnie"
+    },
+    {
+      "start": 5575.26,
+      "end": 5577.02,
+      "text": "odmiennymi propozycjami"
+    },
+    {
+      "start": 5577.02,
       "end": 5578.12,
-      "text": "Wspomniałem już o tym, że Beherit chciał się wyróżniać, że poszukiwał do tego stopnia, że pod tym samym szyldem ukazywały się materiały ze skrajnie odmiennymi propozycjami muzycznymi."
+      "text": "muzycznymi."
     },
     {
-      "start": 5578.94,
-      "end": 5594.72,
-      "text": "Od brutalnego metalu, black czy deaf, już niech Marco będzie jak zwał tak zwał, po elektronikę i ambient, a czasem było to połączenie tych wszystkich żywiołów w różnych proporcjach."
+      "start": 5578.78,
+      "end": 5580.41,
+      "text": "Od brutalnego metalu,"
     },
     {
-      "start": 5594.72,
+      "start": 5580.41,
+      "end": 5582.35,
+      "text": "black czy deaf, już"
+    },
+    {
+      "start": 5582.35,
+      "end": 5584.18,
+      "text": "niech Marco będzie"
+    },
+    {
+      "start": 5584.18,
+      "end": 5585.93,
+      "text": "jak zwał tak zwał,"
+    },
+    {
+      "start": 5585.93,
+      "end": 5587.58,
+      "text": "po elektronikę i"
+    },
+    {
+      "start": 5587.58,
+      "end": 5589.32,
+      "text": "ambient, a czasem"
+    },
+    {
+      "start": 5589.32,
+      "end": 5590.55,
+      "text": "było to połączenie"
+    },
+    {
+      "start": 5590.55,
+      "end": 5592.24,
+      "text": "tych wszystkich żywiołów"
+    },
+    {
+      "start": 5592.24,
+      "end": 5594.12,
+      "text": "w różnych proporcjach."
+    },
+    {
+      "start": 5595.02,
+      "end": 5597.02,
+      "text": "To chwalebnie bezkompromisowe"
+    },
+    {
+      "start": 5597.02,
+      "end": 5598.43,
+      "text": "podejście, ale znowu"
+    },
+    {
+      "start": 5598.43,
+      "end": 5599.99,
+      "text": "bardzo duże utrudnienie"
+    },
+    {
+      "start": 5599.99,
+      "end": 5601.77,
+      "text": "w budowaniu jednoznacznego"
+    },
+    {
+      "start": 5601.77,
+      "end": 5603.68,
+      "text": "wizerunku, to kłody"
+    },
+    {
+      "start": 5603.68,
+      "end": 5605.44,
+      "text": "rzucane pod nogi"
+    },
+    {
+      "start": 5605.44,
+      "end": 5608.16,
+      "text": "działom promocji wytwórni"
+    },
+    {
+      "start": 5608.16,
+      "end": 5610.9,
+      "text": "płytowych, to wreszcie"
+    },
+    {
+      "start": 5610.9,
+      "end": 5613.24,
+      "text": "wyzwanie dla odbiorców,"
+    },
+    {
+      "start": 5613.24,
+      "end": 5614.56,
+      "text": "bo nie wszyscy fani"
+    },
+    {
+      "start": 5614.56,
+      "end": 5615.88,
+      "text": "przecież lubią być"
+    },
+    {
+      "start": 5615.88,
       "end": 5617.84,
-      "text": "To chwalebnie bezkompromisowe podejście, ale znowu bardzo duże utrudnienie w budowaniu jednoznacznego wizerunku, to kłody rzucane pod nogi działom promocji wytwórni płytowych, to wreszcie wyzwanie dla odbiorców, bo nie wszyscy fani przecież lubią być tak bardzo zaskakiwani."
+      "text": "tak bardzo zaskakiwani."
     },
     {
       "start": 5617.84,
+      "end": 5619.24,
+      "text": "I najczęściej po"
+    },
+    {
+      "start": 5619.24,
+      "end": 5621.17,
+      "text": "prostu domagają się,"
+    },
+    {
+      "start": 5621.17,
+      "end": 5622.93,
+      "text": "czy oczekują więcej"
+    },
+    {
+      "start": 5622.93,
+      "end": 5624.73,
+      "text": "tego samego. No ale"
+    },
+    {
+      "start": 5624.73,
+      "end": 5626.17,
+      "text": "nie, z Beherit nie"
+    },
+    {
+      "start": 5626.17,
       "end": 5627.28,
-      "text": "I najczęściej po prostu domagają się, czy oczekują więcej tego samego. No ale nie, z Beherit nie tędy droga."
+      "text": "tędy droga."
     },
     {
-      "start": 5628.48,
+      "start": 5627.28,
+      "end": 5629.08,
+      "text": "Rozumiem, ale po"
+    },
+    {
+      "start": 5629.08,
+      "end": 5631.02,
+      "text": "tych 35 latach"
+    },
+    {
+      "start": 5631.02,
+      "end": 5632.83,
+      "text": "wydaje mi się, że"
+    },
+    {
+      "start": 5632.83,
+      "end": 5634.85,
+      "text": "nasza dyskografia"
+    },
+    {
+      "start": 5634.85,
+      "end": 5636.27,
+      "text": "jest bogatsza"
+    },
+    {
+      "start": 5636.27,
+      "end": 5638.52,
+      "text": "właśnie dzięki temu,"
+    },
+    {
+      "start": 5638.52,
       "end": 5641.62,
-      "text": "Rozumiem, ale po tych 35 latach wydaje mi się, że nasza dyskografia jest bogatsza właśnie dzięki temu, że jest tak zróżnicowana."
+      "text": "że jest tak zróżnicowana."
     },
     {
-      "start": 5643.74,
-      "end": 5647.38,
-      "text": "Dzisiaj nikomu nie przeszkadza, że porywamy się na różne eksperymenty."
+      "start": 5644.16,
+      "end": 5644.93,
+      "text": "Dzisiaj nikomu nie"
     },
     {
-      "start": 5649.76,
-      "end": 5660.34,
-      "text": "Gdybyśmy przez te wszystkie lata nagrywali ciągle tę samą piosenkę, dziś byłoby nam trudno zacząć eksperymentować i grać to, na co teraz mamy ochotę."
+      "start": 5644.93,
+      "end": 5646.01,
+      "text": "przeszkadza, że porywamy"
     },
     {
-      "start": 5660.34,
-      "end": 5664.28,
-      "text": "A my chcemy iść naprzód."
+      "start": 5646.01,
+      "end": 5647.36,
+      "text": "się na różne eksperymenty."
     },
     {
-      "start": 5666.44,
+      "start": 5649.74,
+      "end": 5650.94,
+      "text": "wszystkie lata nagrywali"
+    },
+    {
+      "start": 5650.94,
+      "end": 5653.2,
+      "text": "ciągle tę samą piosenkę,"
+    },
+    {
+      "start": 5653.44,
+      "end": 5654.64,
+      "text": "dziś byłoby nam"
+    },
+    {
+      "start": 5654.64,
+      "end": 5657.74,
+      "text": "trudno zacząć eksperymentować"
+    },
+    {
+      "start": 5657.74,
+      "end": 5658.75,
+      "text": "i grać to, na co"
+    },
+    {
+      "start": 5658.75,
+      "end": 5660.16,
+      "text": "teraz mamy ochotę."
+    },
+    {
+      "start": 5660.16,
+      "end": 5662.69,
+      "text": "A my chcemy iść na"
+    },
+    {
+      "start": 5662.69,
+      "end": 5664.22,
+      "text": "przód."
+    },
+    {
+      "start": 5666.42,
+      "end": 5667.56,
+      "text": "Mamy swoją historię,"
+    },
+    {
+      "start": 5667.92,
+      "end": 5669.82,
+      "text": "ale elementy tego"
+    },
+    {
+      "start": 5669.82,
+      "end": 5672.3,
+      "text": "wszystkiego, co robiliśmy"
+    },
+    {
+      "start": 5672.3,
+      "end": 5673,
+      "text": "przez te wszystkie"
+    },
+    {
+      "start": 5673,
+      "end": 5673.28,
+      "text": "lata,"
+    },
+    {
+      "start": 5673.6,
+      "end": 5675.11,
+      "text": "chcemy łączyć z"
+    },
+    {
+      "start": 5675.11,
       "end": 5676.98,
-      "text": "Mamy swoją historię, ale elementy tego wszystkiego, co robiliśmy przez te wszystkie lata, chcemy łączyć z czymś nowym."
+      "text": "czymś nowym."
     },
     {
-      "start": 5679.42,
+      "start": 5679.4,
+      "end": 5680.6,
+      "text": "bardzo dumny."
+    },
+    {
+      "start": 5683.72,
+      "end": 5685.02,
+      "text": "Przez wiele lat"
+    },
+    {
+      "start": 5685.02,
+      "end": 5687.33,
+      "text": "Beherit bywał wykpiwany,"
+    },
+    {
+      "start": 5687.33,
+      "end": 5689.12,
+      "text": "potem ignorowany,"
+    },
+    {
+      "start": 5689.12,
+      "end": 5690.52,
+      "text": "przez jakiś czas"
+    },
+    {
+      "start": 5690.52,
+      "end": 5692.32,
+      "text": "niemal zapomniany,"
+    },
+    {
+      "start": 5692.32,
+      "end": 5694.21,
+      "text": "ale w końcu został"
+    },
+    {
+      "start": 5694.21,
       "end": 5696.94,
-      "text": "Przez wiele lat Beherit bywał wykpiwany, potem ignorowany, przez jakiś czas niemal zapomniany, ale w końcu został należycie doceniony."
+      "text": "należycie doceniony."
     },
     {
-      "start": 5697.5,
+      "start": 5697.68,
+      "end": 5698.56,
+      "text": "Zapytałem więc Marko,"
+    },
+    {
+      "start": 5698.56,
+      "end": 5699.71,
+      "text": "kiedy zorientował"
+    },
+    {
+      "start": 5699.71,
+      "end": 5701.09,
+      "text": "się, że Beherit stał"
+    },
+    {
+      "start": 5701.09,
+      "end": 5702.93,
+      "text": "się zespołem kultowym,"
+    },
+    {
+      "start": 5702.93,
+      "end": 5704.32,
+      "text": "że stał się punktem"
+    },
+    {
+      "start": 5704.32,
+      "end": 5706.33,
+      "text": "odniesienia dla młodszych"
+    },
+    {
+      "start": 5706.33,
+      "end": 5707.3,
+      "text": "artystów,"
+    },
+    {
+      "start": 5708.3,
+      "end": 5710.03,
+      "text": "zespołem inspiracji"
+    },
+    {
+      "start": 5710.03,
+      "end": 5711.47,
+      "text": "dla nich i stał się"
+    },
+    {
+      "start": 5711.47,
+      "end": 5713.08,
+      "text": "też łakomym kąskiem"
+    },
+    {
+      "start": 5713.08,
+      "end": 5714.47,
+      "text": "dla festiwali,"
+    },
+    {
+      "start": 5714.47,
+      "end": 5716.14,
+      "text": "które bardzo chcą,"
+    },
+    {
+      "start": 5716.14,
+      "end": 5717.61,
+      "text": "żeby Beherit u nich"
+    },
+    {
+      "start": 5717.61,
       "end": 5718.72,
-      "text": "Zapytałem więc Marko, kiedy zorientował się, że Beherit stał się zespołem kultowym, że stał się punktem odniesienia dla młodszych artystów, źródłem inspiracji dla nich i stał się też łakomym kąskiem dla festiwali, które bardzo chcą, żeby Beherit u nich zagrał."
+      "text": "zagrał."
     },
     {
-      "start": 5720.72,
-      "end": 5723.42,
-      "text": "Szczerze mówiąc, to wszystko bardzo mnie zaskoczyło."
+      "start": 5720.58,
+      "end": 5720.59,
+      "text": "Szczerze mówiąc, to"
+    },
+    {
+      "start": 5720.59,
+      "end": 5721.77,
+      "text": "wszystko bardzo"
+    },
+    {
+      "start": 5721.77,
+      "end": 5723.44,
+      "text": "mnie zaskoczyło."
     },
     {
       "start": 5726.1,
-      "end": 5732.5,
-      "text": "Kiedy znowu zaczęliśmy grać koncerty, zorientowałem się, że jesteśmy słabni, że wypełniamy duże sale."
+      "end": 5727.93,
+      "text": "grać koncerty, zorientowałem"
     },
     {
-      "start": 5733.26,
+      "start": 5727.93,
+      "end": 5730.14,
+      "text": "się, że jesteśmy słabni,"
+    },
+    {
+      "start": 5730.14,
+      "end": 5731.66,
+      "text": "że wypełniamy duże"
+    },
+    {
+      "start": 5731.66,
+      "end": 5732.52,
+      "text": "sale."
+    },
+    {
+      "start": 5734.52,
+      "end": 5734.53,
+      "text": "Naprawdę się tego"
+    },
+    {
+      "start": 5734.53,
       "end": 5736.48,
-      "text": "Naprawdę się tego nie spodziewałem."
+      "text": "nie spodziewałem."
     },
     {
-      "start": 5739.94,
+      "start": 5738.3,
+      "end": 5740.93,
+      "text": "Oczywiście, wiedziałem,"
+    },
+    {
+      "start": 5740.93,
+      "end": 5742.3,
+      "text": "że mamy fanów,"
+    },
+    {
+      "start": 5742.3,
+      "end": 5745.45,
+      "text": "którzy są z zespołem"
+    },
+    {
+      "start": 5745.45,
       "end": 5747.76,
-      "text": "Oczywiście, wiedziałem, że mamy fanów, którzy są z zespołem od wielu lat,"
+      "text": "od wielu lat,"
     },
     {
-      "start": 5749.8,
-      "end": 5756.08,
-      "text": "ale sądziłem, że jest ich niewielu w porównaniu z fanami zespołów, które są stale obecne na scenie."
+      "start": 5750.02,
+      "end": 5750.66,
+      "text": "jest ich niewielu w"
     },
     {
-      "start": 5758.7,
+      "start": 5750.66,
+      "end": 5752.26,
+      "text": "porównaniu z fanami"
+    },
+    {
+      "start": 5752.26,
+      "end": 5753.87,
+      "text": "zespołów, które są"
+    },
+    {
+      "start": 5753.87,
+      "end": 5755.11,
+      "text": "stale obecne na"
+    },
+    {
+      "start": 5755.11,
+      "end": 5756.12,
+      "text": "scenie."
+    },
+    {
+      "start": 5758.62,
+      "end": 5760.22,
+      "text": "Jestem więc zaskoczony"
+    },
+    {
+      "start": 5760.22,
       "end": 5762.62,
-      "text": "Jestem więc zaskoczony i zarazem szczęśliwy,"
+      "text": "i zarazem szczęśliwy,"
     },
     {
-      "start": 5763.34,
+      "start": 5762.62,
+      "end": 5765.26,
+      "text": "że możemy teraz grać"
+    },
+    {
+      "start": 5765.26,
       "end": 5766.44,
-      "text": "że możemy teraz grać koncerty"
+      "text": "koncerty"
     },
     {
       "start": 5766.44,
-      "end": 5771.82,
-      "text": "i spotykać się z fanami."
+      "end": 5769.6,
+      "text": "i spotykać się z"
     },
     {
-      "start": 5776.82,
-      "end": 5777.02,
-      "text": "Dziękuję."
+      "start": 5769.6,
+      "end": 5771.86,
+      "text": "fanami."
     },
     {
-      "start": 6139.25,
-      "end": 6155.43,
-      "text": "Skoro już o koncertach mowa, to ciśnienie na Beherit, to, że jest to zespół tak bardzo pożądany obecnie, bierze się też z tego, że oni nie występowali przez długie dekady."
+      "start": 5771.86,
+      "end": 5773.16,
+      "text": "Jestem bardzo szczęśliwy,"
     },
     {
-      "start": 6155.43,
-      "end": 6172.79,
-      "text": "Przestali koncertować na początku lat dziewięćdziesiątych, właściwie u progu profesjonalnej czy półprofesjonalnej działalności i nie robili to aż do niedawna, raptem dwa lata temu wrócili na scenę."
+      "start": 5773.16,
+      "end": 5774.1,
+      "text": "że możemy teraz grać"
     },
     {
-      "start": 6172.79,
-      "end": 6182.75,
-      "text": "A więc, drogi Marko, dlaczego zeszliście ze sceny pokonani dawno temu i czemu wróciliście i czemu właśnie teraz?"
+      "start": 5774.1,
+      "end": 5775.01,
+      "text": "koncerty i spotykać"
     },
     {
-      "start": 6183.19,
-      "end": 6189.67,
-      "text": "Jak wszyscy wiemy, początek lat dziewięćdziesiątych to były zupełnie inne czasy."
+      "start": 5775.01,
+      "end": 5775.86,
+      "text": "się z fanami."
     },
     {
-      "start": 6191.79,
-      "end": 6203.77,
-      "text": "Scena metalowa była malenka. Na koncerty przychodziło pięćdziesiąt, maksymalnie sto osób, żeby zobaczyć speed metalowe, thrash metalowe czy death metalowe zespoły."
+      "start": 6140.28,
+      "end": 6142.32,
+      "text": "O koncertach mowa."
     },
     {
-      "start": 6207.27,
-      "end": 6210.95,
-      "text": "Teraz wszystko jest bardzo profesjonalne."
+      "start": 6142.32,
+      "end": 6145.63,
+      "text": "To ciśnienie na Beherit,"
     },
     {
-      "start": 6210.95,
-      "end": 6217.43,
-      "text": "W tamtym czasie przestaliśmy koncertować, bo przeprowadziłem się do innego miasta."
+      "start": 6145.63,
+      "end": 6148.46,
+      "text": "to, że jest to zespół"
     },
     {
-      "start": 6217.43,
-      "end": 6223.91,
-      "text": "A to oznaczało kompletowanie nowego składu."
+      "start": 6148.46,
+      "end": 6149.55,
+      "text": "tak bardzo pożądany"
     },
     {
-      "start": 6223.91,
-      "end": 6225.91,
-      "text": "Nie było wtedy łatwo znaleźć muzyków."
+      "start": 6149.55,
+      "end": 6150.7,
+      "text": "obecnie, bierze się"
     },
     {
-      "start": 6225.91,
-      "end": 6236.23,
-      "text": "Przez te wszystkie lata otrzymywałem propozycje koncertowe i oczywiście je rozważałem."
+      "start": 6150.7,
+      "end": 6152.04,
+      "text": "też z tego, że oni"
     },
     {
-      "start": 6238.23,
-      "end": 6242.19,
-      "text": "Nie chciałem jednak powtarzać tego, co robiliśmy na początku lat dziewięćdziesiątych."
+      "start": 6152.04,
+      "end": 6153.31,
+      "text": "nie występowali"
     },
     {
-      "start": 6242.19,
-      "end": 6248.67,
-      "text": "Nie byłem zainteresowany robieniem tego samego."
+      "start": 6153.31,
+      "end": 6155.42,
+      "text": "przez długie dekady."
     },
     {
-      "start": 6248.67,
+      "start": 6155.42,
+      "end": 6157.35,
+      "text": "Przestali koncertować"
+    },
+    {
+      "start": 6157.35,
+      "end": 6160.62,
+      "text": "na początku lat dziewięćdziesiątych,"
+    },
+    {
+      "start": 6160.62,
+      "end": 6162.09,
+      "text": "właściwie u progu"
+    },
+    {
+      "start": 6162.09,
+      "end": 6163.74,
+      "text": "profesjonalnej czy"
+    },
+    {
+      "start": 6163.74,
+      "end": 6165.48,
+      "text": "półprofesjonalnej"
+    },
+    {
+      "start": 6165.48,
+      "end": 6167.18,
+      "text": "działalności i nie"
+    },
+    {
+      "start": 6167.18,
+      "end": 6168.09,
+      "text": "robili to aż do"
+    },
+    {
+      "start": 6168.09,
+      "end": 6169.77,
+      "text": "niedawna, raptem"
+    },
+    {
+      "start": 6169.77,
+      "end": 6171.37,
+      "text": "dwa lata temu wrócili"
+    },
+    {
+      "start": 6171.37,
+      "end": 6172.8,
+      "text": "na scenę."
+    },
+    {
+      "start": 6172.8,
+      "end": 6174.7,
+      "text": "A więc, drogi Marko,"
+    },
+    {
+      "start": 6174.7,
+      "end": 6176.5,
+      "text": "dlaczego zeszliście"
+    },
+    {
+      "start": 6176.5,
+      "end": 6178,
+      "text": "ze sceny pokonani"
+    },
+    {
+      "start": 6178,
+      "end": 6179.5,
+      "text": "dawno temu i czemu"
+    },
+    {
+      "start": 6179.5,
+      "end": 6181.2,
+      "text": "wróciliście i czemu"
+    },
+    {
+      "start": 6181.2,
+      "end": 6182.76,
+      "text": "właśnie teraz?"
+    },
+    {
+      "start": 6183.22,
+      "end": 6184.59,
+      "text": "Jak wszyscy wiemy,"
+    },
+    {
+      "start": 6184.59,
+      "end": 6186.98,
+      "text": "początek lat dziewięćdziesiątych"
+    },
+    {
+      "start": 6186.98,
+      "end": 6188.35,
+      "text": "to był zupełnie inny"
+    },
+    {
+      "start": 6188.35,
+      "end": 6189,
+      "text": "czas."
+    },
+    {
+      "start": 6191.82,
+      "end": 6191.96,
+      "text": "Scena metalowa była"
+    },
+    {
+      "start": 6191.96,
+      "end": 6194.57,
+      "text": "malenka. Na koncerty"
+    },
+    {
+      "start": 6194.57,
+      "end": 6196.62,
+      "text": "przychodziło pięćdziesiąt,"
+    },
+    {
+      "start": 6196.62,
+      "end": 6197.74,
+      "text": "maksymalnie sto"
+    },
+    {
+      "start": 6197.74,
+      "end": 6199.19,
+      "text": "osób, żeby zobaczyć"
+    },
+    {
+      "start": 6199.19,
+      "end": 6200.87,
+      "text": "speed metalowe, thrash"
+    },
+    {
+      "start": 6200.87,
+      "end": 6202.15,
+      "text": "metalowe czy death"
+    },
+    {
+      "start": 6202.15,
+      "end": 6203.78,
+      "text": "metalowe zespoły."
+    },
+    {
+      "start": 6207.26,
+      "end": 6211,
+      "text": "bardzo profesjonalne."
+    },
+    {
+      "start": 6211.02,
+      "end": 6212.14,
+      "text": "W tamtym czasie"
+    },
+    {
+      "start": 6212.14,
+      "end": 6214.3,
+      "text": "przestaliśmy koncertować,"
+    },
+    {
+      "start": 6214.3,
+      "end": 6215.76,
+      "text": "bo przeprowadziłem"
+    },
+    {
+      "start": 6215.76,
+      "end": 6217.52,
+      "text": "się do innego miasta,"
+    },
+    {
+      "start": 6217.52,
+      "end": 6220.53,
+      "text": "a to oznaczało kompletowanie"
+    },
+    {
+      "start": 6220.53,
+      "end": 6222.4,
+      "text": "nowego składu."
+    },
+    {
+      "start": 6222.92,
+      "end": 6224.22,
+      "text": "Nie było wtedy łatwo"
+    },
+    {
+      "start": 6224.22,
+      "end": 6226.08,
+      "text": "znaleźć muzyków."
+    },
+    {
+      "start": 6229.08,
+      "end": 6230.49,
+      "text": "Przez te wszystkie"
+    },
+    {
+      "start": 6230.49,
+      "end": 6231.89,
+      "text": "lata otrzymywałem"
+    },
+    {
+      "start": 6231.89,
+      "end": 6233.73,
+      "text": "propozycje koncertowe"
+    },
+    {
+      "start": 6233.73,
+      "end": 6236.1,
+      "text": "i oczywiście je rozważałem."
+    },
+    {
+      "start": 6238.3,
+      "end": 6238.85,
+      "text": "powtarzać tego, co"
+    },
+    {
+      "start": 6238.85,
+      "end": 6239.54,
+      "text": "robiliśmy na"
+    },
+    {
+      "start": 6239.54,
+      "end": 6242.18,
+      "text": "początku lat dziewięćdziesiątych."
+    },
+    {
+      "start": 6242.32,
+      "end": 6245.48,
+      "text": "Nie byłem zainteresowany"
+    },
+    {
+      "start": 6245.48,
+      "end": 6248.8,
+      "text": "robieniem tego samego."
+    },
+    {
+      "start": 6248.8,
+      "end": 6254.8,
+      "text": "Przez wiele lat opracowywałem"
+    },
+    {
+      "start": 6254.8,
+      "end": 6258.35,
+      "text": "więc koncepcję,"
+    },
+    {
+      "start": 6258.35,
+      "end": 6260.28,
+      "text": "która odnosiła..."
+    },
+    {
+      "start": 6260.28,
+      "end": 6261.42,
+      "text": "Byłaby się z szacunkiem"
+    },
+    {
+      "start": 6261.42,
+      "end": 6262.72,
+      "text": "do klasycznego"
+    },
+    {
+      "start": 6262.72,
       "end": 6264.65,
-      "text": "Przez wiele lat opracowywałem więc koncepcję, która odnosiłaby się z szacunkiem do klasycznego repertuaru Beherit,"
+      "text": "repertuaru Beherit,"
     },
     {
-      "start": 6265.15,
-      "end": 6269.31,
-      "text": "ale zarazem dodała trochę nowych przypraw, nowych elementów."
+      "start": 6264.65,
+      "end": 6265.94,
+      "text": "ale zarazem dodała"
     },
     {
-      "start": 6271.63,
-      "end": 6278.11,
-      "text": "Chciałem, żeby to odpowiadało nowym czasom, żeby było inne, bo Beherit zawsze był trochę inny."
+      "start": 6265.94,
+      "end": 6267.72,
+      "text": "trochę nowych przypraw,"
     },
     {
-      "start": 6278.11,
-      "end": 6280.11,
+      "start": 6267.72,
+      "end": 6269.28,
+      "text": "nowych elementów."
+    },
+    {
+      "start": 6271.96,
+      "end": 6272.54,
+      "text": "odpowiadało nowym"
+    },
+    {
+      "start": 6272.54,
+      "end": 6274.17,
+      "text": "czasom, żeby było"
+    },
+    {
+      "start": 6274.17,
+      "end": 6274.98,
+      "text": "inne."
+    },
+    {
+      "start": 6275.54,
+      "end": 6276.78,
+      "text": "Bo Beherit zawsze"
+    },
+    {
+      "start": 6276.78,
+      "end": 6278.78,
+      "text": "był trochę inny."
+    },
+    {
+      "start": 6278.78,
+      "end": 6280.28,
       "text": "Taką miałem wizję."
     },
     {
-      "start": 6282.11,
-      "end": 6287.95,
-      "text": "Zaczęliśmy więc próby, mieliśmy różne tajemnicze projekty z różnymi nazwami"
+      "start": 6282.4,
+      "end": 6284.1,
+      "text": "Zaczęliśmy więc próby,"
     },
     {
-      "start": 6287.95,
-      "end": 6294.53,
-      "text": "i w końcu udało nam się znaleźć te elementy, o których wspomniałem."
+      "start": 6284.1,
+      "end": 6285.96,
+      "text": "mieliśmy różne tajemnicze"
     },
     {
-      "start": 6295.81,
-      "end": 6298.47,
-      "text": "Poczułem, że mamy coś, co można pokazać ludziom."
+      "start": 6285.96,
+      "end": 6287.25,
+      "text": "projekty z różnymi"
     },
     {
-      "start": 6302.55,
-      "end": 6304.15,
-      "text": "Właśnie o takie brzmienie chodziło."
+      "start": 6287.25,
+      "end": 6288.73,
+      "text": "nazwami i w końcu"
     },
     {
-      "start": 6308.35,
-      "end": 6311.03,
-      "text": "Oczywiście wszyscy się starzejemy."
+      "start": 6288.73,
+      "end": 6290.71,
+      "text": "udało nam się znaleźć"
     },
     {
-      "start": 6312.11,
-      "end": 6315.41,
-      "text": "Więc powiedziałem zespołowi, że to ostatni moment."
+      "start": 6290.71,
+      "end": 6292.15,
+      "text": "te elementy, o"
     },
     {
-      "start": 6315.95,
-      "end": 6321.33,
-      "text": "Jeśli nie wrócimy na scenę teraz, to już prawdopodobnie nigdy tego nie zrobimy"
+      "start": 6292.15,
+      "end": 6294.54,
+      "text": "których wspomniałem."
     },
     {
-      "start": 6321.33,
-      "end": 6325.83,
-      "text": "i być może będziemy żałować."
+      "start": 6295.7,
+      "end": 6295.9,
+      "text": "Poczułem, że mamy"
     },
     {
-      "start": 6326.59,
-      "end": 6327.43,
+      "start": 6295.9,
+      "end": 6297.53,
+      "text": "coś, co można pokazać"
+    },
+    {
+      "start": 6297.53,
+      "end": 6298.46,
+      "text": "ludziom."
+    },
+    {
+      "start": 6302.54,
+      "end": 6304.14,
+      "text": "chodziło."
+    },
+    {
+      "start": 6308.14,
+      "end": 6310.26,
+      "text": "się starzejemy."
+    },
+    {
+      "start": 6312.4,
+      "end": 6314.06,
+      "text": "Więc powiedziałem zespołowi,"
+    },
+    {
+      "start": 6314.06,
+      "end": 6314.73,
+      "text": "że to ostatni"
+    },
+    {
+      "start": 6314.73,
+      "end": 6315.36,
+      "text": "moment."
+    },
+    {
+      "start": 6315.98,
+      "end": 6316.66,
+      "text": "Jeśli nie wrócimy"
+    },
+    {
+      "start": 6316.66,
+      "end": 6318.04,
+      "text": "na scenę teraz, to"
+    },
+    {
+      "start": 6318.04,
+      "end": 6319.52,
+      "text": "już prawdopodobnie"
+    },
+    {
+      "start": 6319.52,
+      "end": 6321.34,
+      "text": "nigdy tego nie zrobimy."
+    },
+    {
+      "start": 6323.96,
+      "end": 6324.07,
+      "text": "I być może będziemy"
+    },
+    {
+      "start": 6324.07,
+      "end": 6325.82,
+      "text": "żałować."
+    },
+    {
+      "start": 6326.6,
+      "end": 6327.44,
       "text": "To jest ten czas."
     },
     {
-      "start": 6330.67,
-      "end": 6332.41,
-      "text": "Tych propozycji jest coraz więcej."
+      "start": 6330.68,
+      "end": 6332.4,
+      "text": "jest coraz więcej."
     },
     {
-      "start": 6332.71,
-      "end": 6336.57,
-      "text": "Sceny, na których Beherit się pokazuje, są coraz większe,"
+      "start": 6332.4,
+      "end": 6333.64,
+      "text": "Sceny, na których"
     },
     {
-      "start": 6336.57,
-      "end": 6341.85,
-      "text": "mimo naprawdę ekstremalnej muzycznie propozycji."
+      "start": 6333.64,
+      "end": 6335.21,
+      "text": "Beherit się pokazuje,"
     },
     {
-      "start": 6342.11,
-      "end": 6350.43,
-      "text": "Czy można na tym zbudować teraz, po latach, wielką karierę, popularność, zarobić pieniądze?"
+      "start": 6335.21,
+      "end": 6337.01,
+      "text": "są coraz większe, mimo"
     },
     {
-      "start": 6350.97,
-      "end": 6355.31,
-      "text": "Marko śmieje się, kiedy pytam o strategie i plany."
+      "start": 6337.01,
+      "end": 6339.3,
+      "text": "naprawdę ekstremalnej"
     },
     {
-      "start": 6355.57,
-      "end": 6357.83,
-      "text": "Nie mamy żadnej strategii."
+      "start": 6339.3,
+      "end": 6341.86,
+      "text": "muzycznie propozycji."
     },
     {
-      "start": 6359.67,
-      "end": 6362.95,
-      "text": "Przed nami trasa po Ameryce Północnej, we wrześniu."
+      "start": 6342.4,
+      "end": 6344.35,
+      "text": "Czy można na tym zbudować"
     },
     {
-      "start": 6365.37,
-      "end": 6366.97,
-      "text": "Poza tym nie mamy planów."
+      "start": 6344.35,
+      "end": 6345.92,
+      "text": "teraz, po latach,"
     },
     {
-      "start": 6370.71,
-      "end": 6374.67,
-      "text": "Nie wiem nawet, czy w ogóle będziemy grali jakiekolwiek koncerty,"
+      "start": 6345.92,
+      "end": 6347.3,
+      "text": "wielką karierę,"
     },
     {
-      "start": 6374.91,
-      "end": 6378.39,
-      "text": "czy będziemy grali w przyszłym roku, albo kiedykolwiek."
+      "start": 6347.3,
+      "end": 6349.15,
+      "text": "popularność, zarobić"
     },
     {
-      "start": 6379.39,
-      "end": 6382.27,
-      "text": "Chcę się skupić na tych koncertach, które gramy teraz."
+      "start": 6349.15,
+      "end": 6350.42,
+      "text": "pieniądze?"
     },
     {
-      "start": 6387.91,
-      "end": 6391.57,
-      "text": "Poza tym nie chciałbym co roku grać tego samego klasycznego programu."
+      "start": 6350.96,
+      "end": 6352.11,
+      "text": "Marko śmieje się,"
     },
     {
-      "start": 6395.57,
-      "end": 6401.43,
-      "text": "Są zespoły, które tak robią, ale do mnie to nie pasuje."
+      "start": 6352.11,
+      "end": 6353.28,
+      "text": "kiedy pytam o"
     },
     {
-      "start": 6404.63,
-      "end": 6406.77,
-      "text": "Muszę znaleźć sobie coś wyjątkowego,"
+      "start": 6353.28,
+      "end": 6355.3,
+      "text": "strategie i plany."
     },
     {
-      "start": 6407.99,
-      "end": 6411.17,
-      "text": "coś, co sprawia, że mam ochotę wejść na scenę"
+      "start": 6355.6,
+      "end": 6356.6,
+      "text": "Nie mamy żadnej"
     },
     {
-      "start": 6411.17,
-      "end": 6416.25,
-      "text": "i zaprezentować to nowe brzmienie naszym starym i nowym fanom."
+      "start": 6356.6,
+      "end": 6357.82,
+      "text": "strategii."
     },
     {
-      "start": 6422.43,
-      "end": 6424.29,
-      "text": "Jeśli w ogóle mamy grać,"
+      "start": 6360.12,
+      "end": 6361.4,
+      "text": "Ameryce Północnej"
     },
     {
-      "start": 6425.63,
-      "end": 6431.01,
-      "text": "rozglądam się za festiwalami,"
+      "start": 6361.4,
+      "end": 6362.94,
+      "text": "we wrześniu."
     },
     {
-      "start": 6432.49,
-      "end": 6434.95,
-      "text": "które nie są typowymi festiwalami metalowymi."
+      "start": 6365.28,
+      "end": 6366.29,
+      "text": "Poza tym nie mamy"
     },
     {
-      "start": 6436.41,
-      "end": 6439.33,
-      "text": "Bardziej chodzi mi o festiwale z muzyką alternatywną,"
+      "start": 6366.29,
+      "end": 6367,
+      "text": "planów."
     },
     {
-      "start": 6440.11,
-      "end": 6442.19,
-      "text": "eksperymentalną, czy ambientem."
+      "start": 6370.68,
+      "end": 6371.72,
+      "text": "w ogóle będziemy grali"
     },
     {
-      "start": 6443.65,
-      "end": 6446.21,
-      "text": "Prawdopodobnie gra się tam inną muzykę niż nasza,"
+      "start": 6371.72,
+      "end": 6374.68,
+      "text": "jakiekolwiek koncerty,"
     },
     {
-      "start": 6447.93,
-      "end": 6451.37,
-      "text": "ale coś mamy z nią wspólnego."
+      "start": 6374.68,
+      "end": 6375.82,
+      "text": "czy będziemy grali"
     },
     {
-      "start": 6455.29,
-      "end": 6456.45,
-      "text": "Coś, co sprawia,"
+      "start": 6375.82,
+      "end": 6376.96,
+      "text": "w przyszłym roku,"
     },
     {
-      "start": 6457.67,
-      "end": 6459.81,
-      "text": "że taki wietr mógłby być wyjątkowy."
+      "start": 6376.96,
+      "end": 6378.4,
+      "text": "albo kiedykolwiek."
     },
     {
-      "start": 6460.95,
-      "end": 6461.81,
+      "start": 6379.32,
+      "end": 6380.28,
+      "text": "Chcę się skupiać."
+    },
+    {
+      "start": 6380.28,
+      "end": 6381.34,
+      "text": "Kupić na tych koncertach,"
+    },
+    {
+      "start": 6381.34,
+      "end": 6382.28,
+      "text": "które gramy teraz."
+    },
+    {
+      "start": 6387.82,
+      "end": 6389.97,
+      "text": "co roku grać tego"
+    },
+    {
+      "start": 6389.97,
+      "end": 6390.93,
+      "text": "samego klasycznego"
+    },
+    {
+      "start": 6390.93,
+      "end": 6391.6,
+      "text": "programu."
+    },
+    {
+      "start": 6396.04,
+      "end": 6398.32,
+      "text": "tak robią, ale do"
+    },
+    {
+      "start": 6398.32,
+      "end": 6401.42,
+      "text": "mnie to nie pasuje."
+    },
+    {
+      "start": 6404.12,
+      "end": 6405.48,
+      "text": "Muszę znaleźć sobie"
+    },
+    {
+      "start": 6405.48,
+      "end": 6406.78,
+      "text": "coś wyjątkowego,"
+    },
+    {
+      "start": 6406.78,
+      "end": 6408.64,
+      "text": "coś co sprawia, że"
+    },
+    {
+      "start": 6408.64,
+      "end": 6410.49,
+      "text": "mam ochotę wejść na"
+    },
+    {
+      "start": 6410.49,
+      "end": 6412.44,
+      "text": "scenę i zaprezentować"
+    },
+    {
+      "start": 6412.44,
+      "end": 6413.8,
+      "text": "to nowe brzmienie"
+    },
+    {
+      "start": 6413.8,
+      "end": 6415.43,
+      "text": "naszym starym i nowym"
+    },
+    {
+      "start": 6415.43,
+      "end": 6416.26,
+      "text": "fanom."
+    },
+    {
+      "start": 6422.04,
+      "end": 6424.08,
+      "text": "Jeśli w ogóle mam"
+    },
+    {
+      "start": 6424.08,
+      "end": 6426.7,
+      "text": "grać, rozglądam się"
+    },
+    {
+      "start": 6426.7,
+      "end": 6428.89,
+      "text": "za festiwalami,"
+    },
+    {
+      "start": 6428.89,
+      "end": 6431.53,
+      "text": "które nie są typowymi"
+    },
+    {
+      "start": 6431.53,
+      "end": 6435.18,
+      "text": "festiwalami metalowymi."
+    },
+    {
+      "start": 6436.78,
+      "end": 6438.15,
+      "text": "o festiwale z muzyką"
+    },
+    {
+      "start": 6438.15,
+      "end": 6440.76,
+      "text": "alternatywną, eksperymentalną"
+    },
+    {
+      "start": 6440.76,
+      "end": 6442.18,
+      "text": "czy ambientem."
+    },
+    {
+      "start": 6443.64,
+      "end": 6445.34,
+      "text": "Prawdopodobnie gra"
+    },
+    {
+      "start": 6445.34,
+      "end": 6446.94,
+      "text": "się tam inną muzykę"
+    },
+    {
+      "start": 6446.94,
+      "end": 6448.02,
+      "text": "niż nasza,"
+    },
+    {
+      "start": 6448.02,
+      "end": 6449.78,
+      "text": "ale coś mamy z nią"
+    },
+    {
+      "start": 6449.78,
+      "end": 6451.36,
+      "text": "wspólnego."
+    },
+    {
+      "start": 6455.34,
+      "end": 6456.65,
+      "text": "Coś, co sprawia, że"
+    },
+    {
+      "start": 6456.65,
+      "end": 6458.28,
+      "text": "taki wieczór mógłby"
+    },
+    {
+      "start": 6458.28,
+      "end": 6459.82,
+      "text": "być wyjątkowy."
+    },
+    {
+      "start": 6460.96,
+      "end": 6461.09,
       "text": "Chodzi o atmosferę,"
     },
     {
-      "start": 6461.93,
-      "end": 6463.43,
-      "text": "nie o to, czy festiwal jest wielki."
+      "start": 6461.09,
+      "end": 6462.42,
+      "text": "nie o to, czy festiwal"
     },
     {
-      "start": 6466.41,
-      "end": 6469.27,
-      "text": "Dziękuje za oglądanie!"
+      "start": 6462.42,
+      "end": 6463.44,
+      "text": "jest wielki."
     },
     {
-      "start": 6641.73,
-      "end": 6657.57,
-      "text": "Skoro już ustaliliśmy, że Beherit ma różne oblicza, pytam lidera grupy, czy jest taki jeden utwór, który on sam uważa za esencję stylu Beherit, za najlepszą jego wizytówkę."
+      "start": 6466.18,
+      "end": 6466.92,
+      "text": "Muzyka"
     },
     {
-      "start": 6657.57,
-      "end": 6669.57,
-      "text": "Zanim odpowie, ja już się z Państwem pożegnam. Do usłyszenia za tydzień i niech Wam Beherit posłuży za ścieżkę dźwiękową do dzisiejszych koszmarów."
+      "start": 6642.62,
+      "end": 6644.63,
+      "text": "Ustaliliśmy, że Beherit"
     },
     {
-      "start": 6671.73,
-      "end": 6679.81,
-      "text": "Łatwe pytanie. Myślę, że w tym utworze są elementy starego i nowego Beherita."
+      "start": 6644.63,
+      "end": 6646.71,
+      "text": "ma różne oblicza. Pytam"
     },
     {
-      "start": 6684.05,
-      "end": 6691.61,
-      "text": "Obecnie na koncertach wykonujemy te utwory zupełnie inaczej, ale niech będzie Nocturnal Evil."
+      "start": 6646.71,
+      "end": 6648.58,
+      "text": "lidera grupy, czy"
     },
     {
-      "start": 6693.39,
-      "end": 6695.23,
+      "start": 6648.58,
+      "end": 6650.32,
+      "text": "jest taki jeden utwór,"
+    },
+    {
+      "start": 6650.32,
+      "end": 6651.97,
+      "text": "który on sam uważa"
+    },
+    {
+      "start": 6651.97,
+      "end": 6654.52,
+      "text": "za esencję stylu Beherit,"
+    },
+    {
+      "start": 6654.52,
+      "end": 6656.15,
+      "text": "za najlepszą jego"
+    },
+    {
+      "start": 6656.15,
+      "end": 6657.58,
+      "text": "wizytówkę."
+    },
+    {
+      "start": 6657.58,
+      "end": 6659.02,
+      "text": "Zanim odpowie, ja"
+    },
+    {
+      "start": 6659.02,
+      "end": 6660.38,
+      "text": "już się z Państwem"
+    },
+    {
+      "start": 6660.38,
+      "end": 6662.46,
+      "text": "pożegnam. Do usłyszenia"
+    },
+    {
+      "start": 6662.46,
+      "end": 6663.81,
+      "text": "za tydzień i niech"
+    },
+    {
+      "start": 6663.81,
+      "end": 6665.35,
+      "text": "Wam Beherit posłuży"
+    },
+    {
+      "start": 6665.35,
+      "end": 6666.96,
+      "text": "za ścieżkę dźwiękową"
+    },
+    {
+      "start": 6666.96,
+      "end": 6669.58,
+      "text": "do dzisiejszych koszmarów."
+    },
+    {
+      "start": 6671.2,
+      "end": 6673.75,
+      "text": "Łatwe pytanie. Myślę,"
+    },
+    {
+      "start": 6673.75,
+      "end": 6675.5,
+      "text": "że w tym utworze są"
+    },
+    {
+      "start": 6675.5,
+      "end": 6677.58,
+      "text": "elementy starego i"
+    },
+    {
+      "start": 6677.58,
+      "end": 6679.82,
+      "text": "nowego Beherita."
+    },
+    {
+      "start": 6684.02,
+      "end": 6685,
+      "text": "wykonujemy te utwory"
+    },
+    {
+      "start": 6685,
+      "end": 6687.38,
+      "text": "zupełnie inaczej,"
+    },
+    {
+      "start": 6687.38,
+      "end": 6690.61,
+      "text": "ale niech będzie Nocturnal"
+    },
+    {
+      "start": 6690.61,
+      "end": 6691.62,
+      "text": "Evil."
+    },
+    {
+      "start": 6693.44,
+      "end": 6695.84,
       "text": "Tak, właśnie ten."
     }
   ],
   "stats": {
-    "windowCount": 15,
-    "transcribedAudioSec": 1995.85,
-    "segmentCount": 234,
-    "characterCount": 20436
-  },
-  "sourceId": "2025-07-09-back-to-the-beginning-czyli-birmingham-pod-znakiem-black-sab"
+    "windowCount": 37,
+    "transcribedAudioSec": 1845.62,
+    "segmentCount": 1063,
+    "characterCount": 19205
+  }
 }

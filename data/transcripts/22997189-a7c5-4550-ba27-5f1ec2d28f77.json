@@ -4,1092 +4,5827 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109844780,
-  "fileMtimeMs": 1789150994761.8901,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 1.96,
-      "end": 7.36
+      "start": 3.96,
+      "end": 5.92
     },
     {
       "index": 1,
-      "start": 232.39,
-      "end": 311.36
+      "start": 235.2,
+      "end": 309.64
     },
     {
       "index": 2,
-      "start": 381.35,
-      "end": 518.62
+      "start": 383.2,
+      "end": 516.36
     },
     {
       "index": 3,
-      "start": 809.92,
-      "end": 886.52
+      "start": 811.64,
+      "end": 884.16
     },
     {
       "index": 4,
-      "start": 1041.99,
-      "end": 1256.6
+      "start": 1043.13,
+      "end": 1163.13
     },
     {
       "index": 5,
-      "start": 1413.54,
-      "end": 1530.94
+      "start": 1163.13,
+      "end": 1254.63
     },
     {
       "index": 6,
-      "start": 1812.52,
-      "end": 1886.88
+      "start": 1414.72,
+      "end": 1530.02
     },
     {
       "index": 7,
-      "start": 1925.03,
-      "end": 1928.57
+      "start": 1815.2,
+      "end": 1884.8
     },
     {
       "index": 8,
-      "start": 2024.1,
-      "end": 2129.24
+      "start": 2027.58,
+      "end": 2127.24
     },
     {
       "index": 9,
-      "start": 2257.19,
-      "end": 2323.1
+      "start": 2258.84,
+      "end": 2321.5
     },
     {
       "index": 10,
-      "start": 2583.2,
-      "end": 2625.79
+      "start": 2584.12,
+      "end": 2624.06
     },
     {
       "index": 11,
-      "start": 2688.36,
-      "end": 2800.6
+      "start": 2690.52,
+      "end": 2798.76
     },
     {
       "index": 12,
-      "start": 3306.37,
-      "end": 3393.21
+      "start": 3307.77,
+      "end": 3391.75
     },
     {
       "index": 13,
-      "start": 3581.73,
-      "end": 3621.44
+      "start": 3582.78,
+      "end": 3619.38
     },
     {
       "index": 14,
-      "start": 3795.91,
-      "end": 3836.35
+      "start": 3798.08,
+      "end": 3834.74
     },
     {
       "index": 15,
-      "start": 3914.53,
-      "end": 4051.39
+      "start": 3915.64,
+      "end": 4028.42
     },
     {
       "index": 16,
-      "start": 4264.29,
-      "end": 4390.88
+      "start": 4265.31,
+      "end": 4385.31
     },
     {
       "index": 17,
-      "start": 4597.22,
-      "end": 4685.95
+      "start": 4385.31,
+      "end": 4388.79
     },
     {
       "index": 18,
-      "start": 4983.94,
-      "end": 5020.54
+      "start": 4598.24,
+      "end": 4679.36
     },
     {
       "index": 19,
-      "start": 5187.97,
-      "end": 5239.84
+      "start": 4985.02,
+      "end": 5018.6
     },
     {
       "index": 20,
-      "start": 5322.24,
-      "end": 5405.79
+      "start": 5189.02,
+      "end": 5238.56
     },
     {
       "index": 21,
-      "start": 5535.84,
-      "end": 5539.96
+      "start": 5323.16,
+      "end": 5403.26
     },
     {
       "index": 22,
-      "start": 5683.62,
-      "end": 5758.91
+      "start": 5684.67,
+      "end": 5757.03
     },
     {
       "index": 23,
-      "start": 6050.47,
-      "end": 6222.59
+      "start": 6051.26,
+      "end": 6220.94
     }
   ],
   "segments": [
     {
-      "start": 1.96,
-      "end": 5.16,
-      "text": "Ciężko na sercu"
+      "start": 3.96,
+      "end": 5.92,
+      "text": "No, na sercu."
     },
     {
-      "start": 5.16,
-      "end": 7.36,
-      "text": "Ciężko na sercu"
+      "start": 235.2,
+      "end": 236.58,
+      "text": "Zespół nazywa się"
     },
     {
-      "start": 232.39,
-      "end": 234.69,
-      "text": "Ładne, prawda?"
+      "start": 236.58,
+      "end": 238.43,
+      "text": "Butcher ABC, pochodzi"
     },
     {
-      "start": 235.61,
-      "end": 252.25,
-      "text": "Zespół nazywa się Butcher ABC, pochodzi z Japonii, a piosenka nosi tytuł Maximum Rotting Corpse i pochodzi z piekła, a dokładnie z miejsca trochę na północ od piekła, bo płyta nazywa się North of Hell."
+      "start": 238.43,
+      "end": 240.27,
+      "text": "z Japonii, a piosenka"
     },
     {
-      "start": 253.25,
-      "end": 259.99,
-      "text": "I jeśli to nie jest nawiązanie z przymrużeniem oka do South of Heaven, to ja nie wiem co to jest."
+      "start": 240.27,
+      "end": 241.96,
+      "text": "nosi tytuł Maximum"
     },
     {
-      "start": 260.61,
-      "end": 267.23,
-      "text": "Tym bardziej, że na okładce płyty widnieje czacha, bo co innego miałoby na niej widnieć."
+      "start": 241.96,
+      "end": 244.16,
+      "text": "Rotting Corpse i pochodzi"
     },
     {
-      "start": 267.67,
-      "end": 274.49,
-      "text": "Te słodkie dźwięki zwiastują odcinek poświęcony czeskiemu festiwalowi Obscene Extreme."
+      "start": 244.16,
+      "end": 245.62,
+      "text": "z piekła, a dokładnie"
     },
     {
-      "start": 274.95,
-      "end": 280.65,
-      "text": "To jeden z najgorszych odcinków w roku, o czym donoszę nie bez dumy."
+      "start": 245.62,
+      "end": 246.68,
+      "text": "z miejsca trochę na"
     },
     {
-      "start": 281.27,
-      "end": 290.53,
-      "text": "To prawdziwy test dla bogu ducha winnych słuchaczy trójki, porządnych obywateli, ludzi o dobrym guście i zdrowych zmysłach."
+      "start": 246.68,
+      "end": 247.82,
+      "text": "północ od piekła,"
     },
     {
-      "start": 290.61,
-      "end": 299.67,
-      "text": "Dzisiaj wciężko na sercu będą się działy rzeczy, o których nie śniło się nie tylko filozofom, ale nawet fizjologom."
+      "start": 247.82,
+      "end": 250.75,
+      "text": "bo płyta nazywa się"
     },
     {
-      "start": 300.29,
-      "end": 309.27,
-      "text": "Mówi do was Jarek Szubrych, audycję wydaje Mariusz Owczarek, a zagrają teraz dla was Australijczycy z Meth Lepard."
+      "start": 250.75,
+      "end": 252.4,
+      "text": "North of Hell i"
     },
     {
-      "start": 381.35,
-      "end": 397.51,
-      "text": "A zatem Obscene Extreme, który sam siebie nazywa festiwalem przyjaznym dziwakom, to impreza odbywająca się od ponad ćwierćwiecza w Trutnowie na północy Czech."
+      "start": 252.4,
+      "end": 253.91,
+      "text": "jeśli to nie jest"
     },
     {
-      "start": 397.51,
-      "end": 422.07,
-      "text": "Na obrzeżach miasta, w naturalnym, otoczonym drzewami amfiteatrze dzieją się rzeczy straszne i cudowne. Od dziesiątej rano do drugiej w nocy na scenie rządzi grindcore, death metal, punk, crust, hardcore, power violence, old schoolowy trash i rzeczy pomiędzy."
+      "start": 253.91,
+      "end": 256.56,
+      "text": "nawiązanie z przymrużeniem"
     },
     {
-      "start": 422.63,
-      "end": 441.15,
-      "text": "Generalnie musi być ostro, brutalnie, bezkompromisowo. Black metal jest na Obscene Extreme niemile widziany. Wynalazek zwany syntezatorem w Trutnowie się nie przyjął. Słowa melodia w ogóle nie ma."
+      "start": 256.56,
+      "end": 257.89,
+      "text": "oka do South of"
     },
     {
-      "start": 441.15,
-      "end": 446.73,
-      "text": "W tamtejszym słowniku jest tylko hałas, horror na choroba."
+      "start": 257.89,
+      "end": 259.2,
+      "text": "Heaven, to ja nie"
     },
     {
-      "start": 447.85,
-      "end": 455.59,
-      "text": "Obscene Extreme to jedna scena, na której nie tylko można skakać, ale wręcz trzeba."
+      "start": 259.2,
+      "end": 259.96,
+      "text": "wiem co to jest."
     },
     {
-      "start": 457.03,
-      "end": 472.19,
-      "text": "Czynią to fani poprzebierani w różne dziwne stwory, a także fani bez ubrań, co jest praktyką stosowaną zarówno przez panie jak i panów."
+      "start": 259.96,
+      "end": 261.51,
+      "text": "Tym bardziej, że na"
     },
     {
-      "start": 472.99,
-      "end": 476.83,
-      "text": "Dość powiedzieć, że w tym roku na Obscene powitał mnie taki widok."
+      "start": 261.51,
+      "end": 263.32,
+      "text": "okładce płyty widnieje"
     },
     {
-      "start": 477.45,
-      "end": 483.65,
-      "text": "Na scenie postawny Meksykanin z doczepionym, obfitym biustem."
+      "start": 263.32,
+      "end": 264.96,
+      "text": "czacha, bo co innego"
     },
     {
-      "start": 484.37,
-      "end": 493.63,
-      "text": "Przytula się z pewnym golasem, który jest już niemal traktowany jak maskotka festiwalu przez jego bywalców."
+      "start": 264.96,
+      "end": 267.24,
+      "text": "miałoby na niej widnieć."
     },
     {
-      "start": 493.63,
-      "end": 503.51,
-      "text": "A na pewno chciałby za taką uchodzić, co wnioskuje po tym, że na jednym z pośladków ma wytatuowane logo Obscene Extreme."
+      "start": 267.24,
+      "end": 268.68,
+      "text": "Te słodkie dźwięki"
     },
     {
-      "start": 504.51,
-      "end": 516.35,
-      "text": "Obrazek ten przydarzył się na koncercie zespołu Urticaria Anal, meksykańskiej grupy death grindowej, która brzmi mniej więcej tak."
+      "start": 268.68,
+      "end": 270.12,
+      "text": "zwiastują odcinek"
     },
     {
-      "start": 809.92,
-      "end": 830.8,
-      "text": "Nie będę wam wmawiał, że wszystko co można zobaczyć i usłyszeć na Obscene Extreme jest dobre, czy przynajmniej zabawne, ale niemal wszystko zobaczyć warto, choćby dlatego, że występują tam zespoły, które bardzo rzadko goszczą w naszej części świata."
+      "start": 270.12,
+      "end": 271.97,
+      "text": "poświęcony czeskiemu"
     },
     {
-      "start": 830.8,
+      "start": 271.97,
+      "end": 273.56,
+      "text": "festiwalowi Obscene"
+    },
+    {
+      "start": 273.56,
+      "end": 274.52,
+      "text": "Extreme."
+    },
+    {
+      "start": 275.46,
+      "end": 276.45,
+      "text": "To jeden z najgorszych"
+    },
+    {
+      "start": 276.45,
+      "end": 278.07,
+      "text": "odcinków w roku, o"
+    },
+    {
+      "start": 278.07,
+      "end": 279.5,
+      "text": "czym donoszę nie"
+    },
+    {
+      "start": 279.5,
+      "end": 280.62,
+      "text": "bez dumy."
+    },
+    {
+      "start": 281.26,
+      "end": 282.02,
+      "text": "To prawdziwy test"
+    },
+    {
+      "start": 282.02,
+      "end": 283.63,
+      "text": "dla bogu ducha winnych"
+    },
+    {
+      "start": 283.63,
+      "end": 285.11,
+      "text": "słuchaczy trójki,"
+    },
+    {
+      "start": 285.11,
+      "end": 286.94,
+      "text": "porządnych obywateli,"
+    },
+    {
+      "start": 286.94,
+      "end": 288.54,
+      "text": "ludzi o dobrym guście"
+    },
+    {
+      "start": 288.54,
+      "end": 290.52,
+      "text": "i zdrowych zmysłach."
+    },
+    {
+      "start": 290.52,
+      "end": 291.96,
+      "text": "Dzisiaj wciężko na"
+    },
+    {
+      "start": 291.96,
+      "end": 293.58,
+      "text": "sercu będą się działy"
+    },
+    {
+      "start": 293.58,
+      "end": 295.02,
+      "text": "rzeczy, o których"
+    },
+    {
+      "start": 295.02,
+      "end": 296.31,
+      "text": "nie śniło się nie"
+    },
+    {
+      "start": 296.31,
+      "end": 297.72,
+      "text": "tylko filozofom,"
+    },
+    {
+      "start": 297.72,
+      "end": 299.68,
+      "text": "ale nawet fizjologom."
+    },
+    {
+      "start": 300.3,
+      "end": 301.06,
+      "text": "Mówi do was Jarek"
+    },
+    {
+      "start": 301.06,
+      "end": 302.62,
+      "text": "Szubrych, audycję"
+    },
+    {
+      "start": 302.62,
+      "end": 304.82,
+      "text": "wydaje Mariusz Owczarek,"
+    },
+    {
+      "start": 304.82,
+      "end": 306.62,
+      "text": "a zagrają teraz dla"
+    },
+    {
+      "start": 306.62,
+      "end": 307.99,
+      "text": "was Australijczycy"
+    },
+    {
+      "start": 307.99,
+      "end": 309.64,
+      "text": "z Meth Lepardt."
+    },
+    {
+      "start": 383.2,
+      "end": 384.61,
+      "text": "Obscene Extreme,"
+    },
+    {
+      "start": 384.61,
+      "end": 386.21,
+      "text": "który sam siebie"
+    },
+    {
+      "start": 386.21,
+      "end": 388.16,
+      "text": "nazywa festiwalem"
+    },
+    {
+      "start": 388.16,
+      "end": 390.6,
+      "text": "przyjaznym dziwakom."
+    },
+    {
+      "start": 391.14,
+      "end": 392.44,
+      "text": "To impreza odbywająca"
+    },
+    {
+      "start": 392.44,
+      "end": 394.7,
+      "text": "się od ponad ćwierćwiecza"
+    },
+    {
+      "start": 394.7,
+      "end": 396.59,
+      "text": "w Trutnowie na północy"
+    },
+    {
+      "start": 396.59,
+      "end": 397.5,
+      "text": "Czech."
+    },
+    {
+      "start": 398.26,
+      "end": 399.27,
+      "text": "Na obrzeżach miasta"
+    },
+    {
+      "start": 399.27,
+      "end": 401.57,
+      "text": "w naturalnym, otoczonym"
+    },
+    {
+      "start": 401.57,
+      "end": 403.64,
+      "text": "drzewami amfiteatrze"
+    },
+    {
+      "start": 403.64,
+      "end": 405.03,
+      "text": "dzieją się rzeczy"
+    },
+    {
+      "start": 405.03,
+      "end": 406.84,
+      "text": "straszne i cudowne."
+    },
+    {
+      "start": 406.84,
+      "end": 408.42,
+      "text": "Od dziesiątej rano"
+    },
+    {
+      "start": 408.42,
+      "end": 409.99,
+      "text": "do drugiej w nocy"
+    },
+    {
+      "start": 409.99,
+      "end": 411.46,
+      "text": "na scenie rządzi"
+    },
+    {
+      "start": 411.46,
+      "end": 413.22,
+      "text": "grindcore, death"
+    },
+    {
+      "start": 413.22,
+      "end": 413.92,
+      "text": "metal,"
+    },
+    {
+      "start": 414.24,
+      "end": 415.34,
+      "text": "punk, crust,"
+    },
+    {
+      "start": 415.34,
+      "end": 416.92,
+      "text": "hardcore, power"
+    },
+    {
+      "start": 416.92,
+      "end": 418.45,
+      "text": "violence, old"
+    },
+    {
+      "start": 418.45,
+      "end": 420.13,
+      "text": "schoolowy thrash i"
+    },
+    {
+      "start": 420.13,
+      "end": 422.08,
+      "text": "rzeczy pomiędzy."
+    },
+    {
+      "start": 423.14,
+      "end": 423.62,
+      "text": "Generalnie musi być"
+    },
+    {
+      "start": 423.62,
+      "end": 425.25,
+      "text": "ostro, brutalnie,"
+    },
+    {
+      "start": 425.25,
+      "end": 426.94,
+      "text": "bezkompromisowo."
+    },
+    {
+      "start": 427.74,
+      "end": 428.57,
+      "text": "Black metal jest na"
+    },
+    {
+      "start": 428.57,
+      "end": 430.47,
+      "text": "Obscene Extreme niemile"
+    },
+    {
+      "start": 430.47,
+      "end": 431.58,
+      "text": "widziany."
+    },
+    {
+      "start": 432.12,
+      "end": 433.74,
+      "text": "Wynalazek zwany"
+    },
+    {
+      "start": 433.74,
+      "end": 436.32,
+      "text": "syntezatorem w Trutnowie"
+    },
+    {
+      "start": 436.32,
+      "end": 438.2,
+      "text": "się nie przyjął."
+    },
+    {
+      "start": 438.32,
+      "end": 439.66,
+      "text": "Słowa melodia w"
+    },
+    {
+      "start": 439.66,
+      "end": 441.18,
+      "text": "ogóle nie ma."
+    },
+    {
+      "start": 441.66,
+      "end": 443.08,
+      "text": "W tamtejszym słowniku"
+    },
+    {
+      "start": 443.08,
+      "end": 444.75,
+      "text": "jest tylko hałas,"
+    },
+    {
+      "start": 444.75,
+      "end": 446.72,
+      "text": "horror na choroba."
+    },
+    {
+      "start": 447.84,
+      "end": 448.8,
+      "text": "Obscene Extreme to"
+    },
+    {
+      "start": 448.8,
+      "end": 450.63,
+      "text": "jedna scena, na"
+    },
+    {
+      "start": 450.63,
+      "end": 452.32,
+      "text": "której nie tylko"
+    },
+    {
+      "start": 452.32,
+      "end": 453.82,
+      "text": "można skakać,"
+    },
+    {
+      "start": 453.82,
+      "end": 455.62,
+      "text": "ale wręcz trzeba."
+    },
+    {
+      "start": 457.02,
+      "end": 458.26,
+      "text": "Czynią to fani poprzebierani"
+    },
+    {
+      "start": 458.26,
+      "end": 460.44,
+      "text": "w różne dziwne stwory,"
+    },
+    {
+      "start": 461.22,
+      "end": 465.2,
+      "text": "a także fani bez ubrań,"
+    },
+    {
+      "start": 466.3,
+      "end": 466.88,
+      "text": "co jest praktyką"
+    },
+    {
+      "start": 466.88,
+      "end": 468.8,
+      "text": "stosowaną zarówno"
+    },
+    {
+      "start": 468.8,
+      "end": 470.92,
+      "text": "przez panie, jak i"
+    },
+    {
+      "start": 470.92,
+      "end": 472.18,
+      "text": "panów."
+    },
+    {
+      "start": 473.14,
+      "end": 473.82,
+      "text": "Dość powiedzieć, że"
+    },
+    {
+      "start": 473.82,
+      "end": 475.18,
+      "text": "w tym roku na Obscene"
+    },
+    {
+      "start": 475.18,
+      "end": 476.23,
+      "text": "powitał mnie taki"
+    },
+    {
+      "start": 476.23,
+      "end": 476.82,
+      "text": "widok."
+    },
+    {
+      "start": 476.82,
+      "end": 478.82,
+      "text": "Na scenie postawny"
+    },
+    {
+      "start": 478.82,
+      "end": 482.17,
+      "text": "Meksykanin z doczepionym,"
+    },
+    {
+      "start": 482.17,
+      "end": 483.66,
+      "text": "obfitym biustem"
+    },
+    {
+      "start": 483.66,
+      "end": 485.88,
+      "text": "przytula się z pewnym"
+    },
+    {
+      "start": 485.88,
+      "end": 487.86,
+      "text": "golasem, który jest"
+    },
+    {
+      "start": 487.86,
+      "end": 489.48,
+      "text": "już niemal traktowany"
+    },
+    {
+      "start": 489.48,
+      "end": 491.57,
+      "text": "jak maskotka festiwalu"
+    },
+    {
+      "start": 491.57,
+      "end": 493.64,
+      "text": "przez jego bywalców,"
+    },
+    {
+      "start": 493.68,
+      "end": 494.57,
+      "text": "a na pewno chciałby"
+    },
+    {
+      "start": 494.57,
+      "end": 495.68,
+      "text": "za taką uchodzić,"
+    },
+    {
+      "start": 495.68,
+      "end": 497.42,
+      "text": "co wnioskuje po tym,"
+    },
+    {
+      "start": 497.42,
+      "end": 499.78,
+      "text": "że na jednym z pośladków"
+    },
+    {
+      "start": 499.78,
+      "end": 501.7,
+      "text": "ma wytatuowane logo"
+    },
+    {
+      "start": 501.7,
+      "end": 503.2,
+      "text": "Obscene It."
+    },
+    {
+      "start": 503.2,
+      "end": 506.4,
+      "text": "Obrazek ten przydarzył"
+    },
+    {
+      "start": 506.4,
+      "end": 508.11,
+      "text": "się na koncercie zespołu"
+    },
+    {
+      "start": 508.11,
+      "end": 512.24,
+      "text": "Urticaria Anal, meksykańskiej"
+    },
+    {
+      "start": 512.24,
+      "end": 513.54,
+      "text": "grupy death grindowej,"
+    },
+    {
+      "start": 513.54,
+      "end": 515.27,
+      "text": "która brzmi mniej"
+    },
+    {
+      "start": 515.27,
+      "end": 516.36,
+      "text": "więcej tak."
+    },
+    {
+      "start": 811.64,
+      "end": 812.41,
+      "text": "wam wmawiał, że"
+    },
+    {
+      "start": 812.41,
+      "end": 813.48,
+      "text": "wszystko, co można"
+    },
+    {
+      "start": 813.48,
+      "end": 815.32,
+      "text": "zobaczyć i usłyszeć"
+    },
+    {
+      "start": 815.32,
+      "end": 815.48,
+      "text": "na"
+    },
+    {
+      "start": 815.48,
+      "end": 816.79,
+      "text": "Obscene Extreme"
+    },
+    {
+      "start": 816.79,
+      "end": 817.78,
+      "text": "jest dobre"
+    },
+    {
+      "start": 817.78,
+      "end": 818.96,
+      "text": "czy przynajmniej"
+    },
+    {
+      "start": 818.96,
+      "end": 819.54,
+      "text": "zabawne."
+    },
+    {
+      "start": 820.18,
+      "end": 821.44,
+      "text": "Ale niemal wszystko"
+    },
+    {
+      "start": 821.44,
+      "end": 822.82,
+      "text": "zobaczyć warto."
+    },
+    {
+      "start": 823.44,
+      "end": 824.96,
+      "text": "Choćby dlatego, że"
+    },
+    {
+      "start": 824.96,
+      "end": 826.44,
+      "text": "występują tam zespoły,"
+    },
+    {
+      "start": 826.44,
+      "end": 826.84,
+      "text": "które"
+    },
+    {
+      "start": 826.84,
+      "end": 829.08,
+      "text": "bardzo rzadko goszczą"
+    },
+    {
+      "start": 829.08,
+      "end": 830.82,
+      "text": "w naszej części świata."
+    },
+    {
+      "start": 831.4,
+      "end": 833.16,
+      "text": "A nawet jak już goszczą,"
+    },
+    {
+      "start": 833.16,
+      "end": 833.74,
+      "text": "to łatwo"
+    },
+    {
+      "start": 833.74,
+      "end": 835.54,
+      "text": "to przegapić,"
+    },
+    {
+      "start": 835.64,
+      "end": 837.38,
+      "text": "bo grają po jakichś"
+    },
+    {
+      "start": 837.38,
+      "end": 838.94,
+      "text": "mikroklubach, po skłotach."
+    },
+    {
+      "start": 839.42,
+      "end": 839.98,
+      "text": "Więc trzeba być"
+    },
+    {
+      "start": 839.98,
+      "end": 841.12,
+      "text": "naprawdę dobrze"
+    },
+    {
+      "start": 841.12,
+      "end": 842.6,
+      "text": "poinformowanym,"
+    },
+    {
+      "start": 842.6,
+      "end": 843.3,
+      "text": "żeby się"
+    },
+    {
+      "start": 843.3,
       "end": 844.24,
-      "text": "A nawet jak już goszczą, to łatwo to przegapić, bo grają po jakichś mikroklubach, po skłotach, więc trzeba być naprawdę dobrze poinformowanym, żeby się załapać."
+      "text": "załapać."
     },
     {
-      "start": 844.24,
+      "start": 845,
+      "end": 846.9,
+      "text": "W tym roku można"
+    },
+    {
+      "start": 846.9,
+      "end": 847.28,
+      "text": "więc"
+    },
+    {
+      "start": 847.28,
+      "end": 848.22,
+      "text": "było zobaczyć na"
+    },
+    {
+      "start": 848.22,
+      "end": 848.7,
+      "text": "Obscene"
+    },
+    {
+      "start": 848.7,
+      "end": 850.4,
+      "text": "chociażby weteranów"
+    },
+    {
+      "start": 850.4,
+      "end": 851.76,
+      "text": "panka z Brazylii,"
+    },
+    {
+      "start": 852.06,
+      "end": 853.62,
+      "text": "takich jak Agro Toxico,"
+    },
+    {
+      "start": 853.82,
+      "end": 855.28,
+      "text": "którzy dali znakomity"
+    },
+    {
+      "start": 855.28,
+      "end": 857.18,
+      "text": "koncert, albo"
+    },
+    {
+      "start": 857.18,
+      "end": 858.42,
+      "text": "przedstawicieli"
+    },
+    {
+      "start": 858.42,
+      "end": 859.38,
+      "text": "malezyjskiej"
+    },
+    {
+      "start": 859.38,
+      "end": 860.88,
+      "text": "szkoły grindu, grupy"
+    },
+    {
+      "start": 860.88,
+      "end": 862.79,
+      "text": "Perpetual i Tools"
+    },
+    {
+      "start": 862.79,
       "end": 863.72,
-      "text": "W tym roku można więc było zobaczyć na Obscene chociażby weteranów panka z Brazylii, takich jak Agrotoxico, którzy dali znakomity koncert, albo przedstawicieli malezyjskiej szkoły grindu, grupy Perpetual i Tools of the Trade."
+      "text": "of the Trade."
     },
     {
       "start": 864.46,
-      "end": 870.32,
-      "text": "Co było fajne, choć mnie nie zmieliło w maszynce do mięsa."
+      "end": 865.7,
+      "text": "Co było"
     },
     {
-      "start": 871.04,
-      "end": 883.64,
-      "text": "Najbardziej jednak zależało mi na tym, żeby w tym roku zobaczyć koncert zespołu o nazwie Overthrust, który przedstawi nam się utworem Overthrust Death Mental."
+      "start": 865.7,
+      "end": 866.94,
+      "text": "fajne, choć mnie"
     },
     {
-      "start": 885.78,
-      "end": 886.52,
-      "text": "Muzyka"
+      "start": 866.94,
+      "end": 867.76,
+      "text": "nie zmieliło"
     },
     {
-      "start": 1041.99,
+      "start": 867.76,
+      "end": 869.28,
+      "text": "w maszynce do"
+    },
+    {
+      "start": 869.28,
+      "end": 870.34,
+      "text": "mięsa."
+    },
+    {
+      "start": 871.4,
+      "end": 872.28,
+      "text": "Najbardziej jednak"
+    },
+    {
+      "start": 872.28,
+      "end": 873.22,
+      "text": "zależało mi na tym,"
+    },
+    {
+      "start": 873.22,
+      "end": 873.9,
+      "text": "żeby w tym roku"
+    },
+    {
+      "start": 873.9,
+      "end": 874.88,
+      "text": "zobaczyć koncert"
+    },
+    {
+      "start": 874.88,
+      "end": 876.8,
+      "text": "zespołu o nazwie"
+    },
+    {
+      "start": 876.8,
+      "end": 878.1,
+      "text": "Overthrust,"
+    },
+    {
+      "start": 878.8,
+      "end": 879.76,
+      "text": "który przedstawi"
+    },
+    {
+      "start": 879.76,
+      "end": 880.44,
+      "text": "nam się"
+    },
+    {
+      "start": 880.44,
+      "end": 880.98,
+      "text": "utworem"
+    },
+    {
+      "start": 880.98,
+      "end": 882.32,
+      "text": "Overthrust"
+    },
+    {
+      "start": 882.32,
+      "end": 883.56,
+      "text": "Death Mental."
+    },
+    {
+      "start": 883.56,
+      "end": 884.16,
+      "text": "Zobacz."
+    },
+    {
+      "start": 1043.13,
+      "end": 1044.35,
+      "text": "Overtrust pochodzą"
+    },
+    {
+      "start": 1044.35,
+      "end": 1046.25,
+      "text": "z Botswany, z położonego"
+    },
+    {
+      "start": 1046.25,
+      "end": 1048.09,
+      "text": "na pustyni Kalahari,"
+    },
+    {
+      "start": 1048.09,
+      "end": 1049.59,
+      "text": "miasta Gansi."
+    },
+    {
+      "start": 1050.29,
+      "end": 1051.46,
+      "text": "To zespół o niemałym"
+    },
+    {
+      "start": 1051.46,
+      "end": 1053,
+      "text": "stażu powstali w"
+    },
+    {
+      "start": 1053,
+      "end": 1055.92,
+      "text": "2008 roku i od tamtej"
+    },
+    {
+      "start": 1055.92,
+      "end": 1057.13,
+      "text": "pory nagrali kilka"
+    },
+    {
+      "start": 1057.13,
       "end": 1057.63,
-      "text": "Overtrust pochodzą z Botswany, z położonego na pustyni Kalahari miasta Gansi. To zespół o niemałym stażu powstali w 2008 roku i od tamtej pory nagrali kilka płyt."
+      "text": "płyt."
     },
     {
-      "start": 1058.07,
+      "start": 1058.53,
+      "end": 1059.23,
+      "text": "Zostali też okrzyknięci"
+    },
+    {
+      "start": 1059.23,
+      "end": 1060.83,
+      "text": "najlepszym afrykańskim"
+    },
+    {
+      "start": 1060.83,
+      "end": 1062.59,
+      "text": "zespołem defmetalowym"
+    },
+    {
+      "start": 1062.59,
+      "end": 1064.08,
+      "text": "przez Afrykański"
+    },
+    {
+      "start": 1064.08,
+      "end": 1065.95,
+      "text": "Komitet Metalowy."
+    },
+    {
+      "start": 1065.95,
+      "end": 1067.27,
+      "text": "Nie wiem co prawda"
+    },
+    {
+      "start": 1067.27,
+      "end": 1068.76,
+      "text": "co to jest za ciało,"
+    },
+    {
+      "start": 1068.76,
+      "end": 1070.58,
+      "text": "ale od razu powoływałbym"
+    },
+    {
+      "start": 1070.58,
+      "end": 1072.33,
+      "text": "do życia Polski Komitet"
+    },
+    {
+      "start": 1072.33,
       "end": 1073.49,
-      "text": "Zostali też okrzyknięci najlepszym afrykańskim zespołem defmetalowym przez Afrykański Komitet Metalowy. Nie wiem co prawda co to jest za ciało, ale od razu powoływałbym do życia Polski Komitet Metalowy."
+      "text": "Metalowy."
     },
     {
       "start": 1074.37,
-      "end": 1093.99,
-      "text": "Nazwa Overtrust mogła wam się obić o uszy, bo muzycy są bohaterami wielu materiałów dziennikarskich z całego świata, nie tylko zresztą z świadka muzycznego czy metalowego, ale też mainstreamowe media gdzieś tam na chwilę ich zauważyły."
+      "end": 1075.27,
+      "text": "Nazwa Overtrust mogła"
     },
     {
-      "start": 1093.99,
-      "end": 1111.17,
-      "text": "Są bohaterami co najmniej dwóch książek i jednego filmu, bo to rzeczywiście bardzo wdzięczny temat. Czarni afrykańscy kowboje, Boganzi i okolice słyną z hodowli bydła, grają brutalny defmetal."
+      "start": 1075.27,
+      "end": 1076.91,
+      "text": "wam się obić o uszy,"
     },
     {
-      "start": 1111.51,
-      "end": 1125.99,
-      "text": "Robią to w dodatku skupiając wokół siebie niemałą społeczność, organizując festiwal, z którego dochód przeznaczony jest na cele charytatywne i robiąc wiele innych fajnych rzeczy."
+      "start": 1076.91,
+      "end": 1078.72,
+      "text": "bo muzycy są bohaterami"
     },
     {
-      "start": 1126.65,
+      "start": 1078.72,
+      "end": 1081.41,
+      "text": "wielu materiałów dziennikarskich"
+    },
+    {
+      "start": 1081.41,
+      "end": 1083.07,
+      "text": "z całego świata."
+    },
+    {
+      "start": 1083.07,
+      "end": 1084.72,
+      "text": "Nie tylko zresztą z"
+    },
+    {
+      "start": 1084.72,
+      "end": 1086.5,
+      "text": "świadka muzycznego"
+    },
+    {
+      "start": 1086.5,
+      "end": 1088.37,
+      "text": "czy metalowego, ale"
+    },
+    {
+      "start": 1088.37,
+      "end": 1090.13,
+      "text": "też mainstreamowe"
+    },
+    {
+      "start": 1090.13,
+      "end": 1091.71,
+      "text": "media gdzieś tam na"
+    },
+    {
+      "start": 1091.71,
+      "end": 1094.01,
+      "text": "chwilę ich zauważyły."
+    },
+    {
+      "start": 1094.59,
+      "end": 1095.76,
+      "text": "Są bohaterami co"
+    },
+    {
+      "start": 1095.76,
+      "end": 1096.91,
+      "text": "najmniej dwóch"
+    },
+    {
+      "start": 1096.91,
+      "end": 1098.13,
+      "text": "książek i jednego"
+    },
+    {
+      "start": 1098.13,
+      "end": 1099.06,
+      "text": "filmu, bo to"
+    },
+    {
+      "start": 1099.06,
+      "end": 1100.6,
+      "text": "rzeczywiście bardzo"
+    },
+    {
+      "start": 1100.6,
+      "end": 1102.19,
+      "text": "wdzięczny temat."
+    },
+    {
+      "start": 1102.95,
+      "end": 1104.57,
+      "text": "Czarni afrykańscy kowboje,"
+    },
+    {
+      "start": 1104.57,
+      "end": 1106.02,
+      "text": "Boganzi i okolice"
+    },
+    {
+      "start": 1106.02,
+      "end": 1107.97,
+      "text": "słyną z hodowli bydła,"
+    },
+    {
+      "start": 1107.97,
+      "end": 1111.13,
+      "text": "grają brutalny defmetal."
+    },
+    {
+      "start": 1111.55,
+      "end": 1112.83,
+      "text": "Robią to w dodatku"
+    },
+    {
+      "start": 1112.83,
+      "end": 1114.1,
+      "text": "skupiając wokół"
+    },
+    {
+      "start": 1114.1,
+      "end": 1115.14,
+      "text": "siebie niemałą"
+    },
+    {
+      "start": 1115.14,
+      "end": 1116.25,
+      "text": "społeczność,"
+    },
+    {
+      "start": 1116.25,
+      "end": 1118.14,
+      "text": "organizując festiwal,"
+    },
+    {
+      "start": 1118.14,
+      "end": 1119.27,
+      "text": "z którego dochód"
+    },
+    {
+      "start": 1119.27,
+      "end": 1120.65,
+      "text": "przeznaczony jest"
+    },
+    {
+      "start": 1120.65,
+      "end": 1122.41,
+      "text": "na cele charytatywne"
+    },
+    {
+      "start": 1122.41,
+      "end": 1123.89,
+      "text": "i robiąc wiele"
+    },
+    {
+      "start": 1123.89,
+      "end": 1124.98,
+      "text": "innych fajnych"
+    },
+    {
+      "start": 1124.98,
+      "end": 1125.97,
+      "text": "rzeczy."
+    },
+    {
+      "start": 1127.25,
+      "end": 1128.15,
+      "text": "A zatem miałem"
+    },
+    {
+      "start": 1128.15,
+      "end": 1129.59,
+      "text": "wcześniej świadomość"
+    },
+    {
+      "start": 1129.59,
+      "end": 1131.09,
+      "text": "istnienia Overtrust,"
+    },
+    {
+      "start": 1131.09,
+      "end": 1132.45,
+      "text": "słyszałem ich muzykę"
+    },
+    {
+      "start": 1132.45,
+      "end": 1133.5,
+      "text": "tylko na żywo nie"
+    },
+    {
+      "start": 1133.5,
+      "end": 1135.01,
+      "text": "widziałem do tej pory"
+    },
+    {
+      "start": 1135.01,
+      "end": 1136.57,
+      "text": "i przyznaję wiele"
+    },
+    {
+      "start": 1136.57,
+      "end": 1138.54,
+      "text": "sobie po tym koncercie"
+    },
+    {
+      "start": 1138.54,
+      "end": 1140.07,
+      "text": "obiecywałem."
+    },
+    {
+      "start": 1140.59,
+      "end": 1141.74,
+      "text": "Niestety nie było"
+    },
+    {
+      "start": 1141.74,
       "end": 1142.49,
-      "text": "A zatem miałem wcześniej świadomość istnienia Overtrust, słyszałem ich muzykę, tylko na żywo nie widziałem do tej pory i przyznaję, wiele sobie po tym koncercie obiecywałem, niestety nie było dobrze."
+      "text": "dobrze."
     },
     {
       "start": 1143.15,
+      "end": 1144.22,
+      "text": "Kwartet był pięknie"
+    },
+    {
+      "start": 1144.22,
+      "end": 1145.93,
+      "text": "wystrojony w czarne"
+    },
+    {
+      "start": 1145.93,
+      "end": 1147.5,
+      "text": "skóry, od stóp do"
+    },
+    {
+      "start": 1147.5,
       "end": 1148.27,
-      "text": "Kwartet był pięknie wystrojony w czarne skóry, od stóp do głów."
+      "text": "głów."
     },
     {
       "start": 1149.63,
-      "end": 1156.11,
-      "text": "No może do głów to nie, bo perkucista miał na głowie białą żeglarską czapeczkę."
+      "end": 1149.82,
+      "text": "No może do głów to"
     },
     {
-      "start": 1156.91,
+      "start": 1149.82,
+      "end": 1151.72,
+      "text": "nie, bo perkucista"
+    },
+    {
+      "start": 1151.72,
+      "end": 1153.69,
+      "text": "miał na głowie białą"
+    },
+    {
+      "start": 1153.69,
+      "end": 1156.11,
+      "text": "żeglarską czapeczkę."
+    },
+    {
+      "start": 1156.87,
+      "end": 1158.15,
+      "text": "Gitarzyści fantazyjne"
+    },
+    {
+      "start": 1158.15,
+      "end": 1159.78,
+      "text": "opaski, stroiki z"
+    },
+    {
+      "start": 1159.78,
+      "end": 1161.51,
+      "text": "piórkami, nie wiem"
+    },
+    {
+      "start": 1161.51,
+      "end": 1163.13,
+      "text": "jak to..."
+    },
+    {
+      "start": 1163.13,
+      "end": 1164.18,
+      "text": "Właściwie nazwać, a"
+    },
+    {
+      "start": 1164.18,
+      "end": 1165.13,
+      "text": "śpiewający basista"
+    },
+    {
+      "start": 1165.13,
       "end": 1167.41,
-      "text": "Gitarzyści, fantazyjne opaski, stroiki z piórkami, nie wiem jak to właściwie nazwać, a śpiewający basista świecił łysiną."
+      "text": "świecił łysiną."
     },
     {
       "start": 1167.41,
+      "end": 1169.22,
+      "text": "Tak czy owak wyglądali"
+    },
+    {
+      "start": 1169.22,
+      "end": 1170.89,
+      "text": "zawodowo, robili"
+    },
+    {
+      "start": 1170.89,
+      "end": 1172.4,
+      "text": "odpowiednio groźne"
+    },
+    {
+      "start": 1172.4,
       "end": 1173.11,
-      "text": "Tak czy owak wyglądali zawodowo, robili odpowiednio groźne miny."
+      "text": "miny."
     },
     {
       "start": 1174.67,
-      "end": 1180.93,
-      "text": "Mieli nawet opracowaną choreografię obejmującą synchroniczne podskoki."
+      "end": 1175.44,
+      "text": "Mieli nawet opracowaną"
     },
     {
-      "start": 1182.11,
+      "start": 1175.44,
+      "end": 1178.15,
+      "text": "choreografię obejmującą"
+    },
+    {
+      "start": 1178.15,
+      "end": 1180.93,
+      "text": "synchroniczne podskoki."
+    },
+    {
+      "start": 1182.09,
+      "end": 1183.36,
+      "text": "Niestety zabrzmieli"
+    },
+    {
+      "start": 1183.36,
       "end": 1185.33,
-      "text": "Niestety zabrzmieli nieporadnie."
+      "text": "nieporadnie."
     },
     {
       "start": 1185.89,
-      "end": 1194.55,
-      "text": "Afryka czy nie, zespół z takim stażem o międzynarodowym zasięgu powinien trochę więcej czasu spędzać na sali prób,"
+      "end": 1187.6,
+      "text": "Afryka czy nie, zespół"
     },
     {
-      "start": 1194.55,
-      "end": 1198.15,
-      "text": "no a trochę mniej może przed lustrem."
+      "start": 1187.6,
+      "end": 1188.72,
+      "text": "z takim stażem o"
+    },
+    {
+      "start": 1188.72,
+      "end": 1190.67,
+      "text": "międzynarodowym zasięgu"
+    },
+    {
+      "start": 1190.67,
+      "end": 1191.86,
+      "text": "powinien trochę"
+    },
+    {
+      "start": 1191.86,
+      "end": 1193.4,
+      "text": "więcej czasu spędzać"
+    },
+    {
+      "start": 1193.4,
+      "end": 1194.57,
+      "text": "na sali prób."
+    },
+    {
+      "start": 1195.19,
+      "end": 1196.06,
+      "text": "No a trochę mniej"
+    },
+    {
+      "start": 1196.06,
+      "end": 1198.13,
+      "text": "może przed lustrem."
     },
     {
       "start": 1199.53,
-      "end": 1205.97,
-      "text": "Choć ich koncert mimo wszystko był interesującym przeżyciem, w jakiś sposób wręcz rozczulającym,"
+      "end": 1199.81,
+      "text": "Choć ich koncert mimo"
     },
     {
-      "start": 1206.49,
+      "start": 1199.81,
+      "end": 1200.83,
+      "text": "wszystko był"
+    },
+    {
+      "start": 1200.83,
+      "end": 1203,
+      "text": "interesującym przeżyciem"
+    },
+    {
+      "start": 1203,
+      "end": 1204.53,
+      "text": "w jakiś sposób wręcz"
+    },
+    {
+      "start": 1204.53,
+      "end": 1206.43,
+      "text": "rozczulającym, był"
+    },
+    {
+      "start": 1206.43,
       "end": 1208.97,
-      "text": "był też rozczarowaniem."
+      "text": "też rozczarowaniem."
     },
     {
-      "start": 1210.19,
-      "end": 1216.97,
-      "text": "Zapewne nie dla samych muzyków, bo oni akurat wyglądali na bardzo z siebie zadowolonych."
+      "start": 1210.27,
+      "end": 1211.7,
+      "text": "Zapewne nie dla samych"
     },
     {
-      "start": 1217.49,
-      "end": 1223.73,
-      "text": "Ja natomiast, mniej zadowolony z brzmienia piosenek z poziomu wykonawczego,"
+      "start": 1211.7,
+      "end": 1213.22,
+      "text": "muzyków, bo oni akurat"
     },
     {
-      "start": 1224.27,
-      "end": 1229.91,
-      "text": "bardzo się cieszyłem z przemów wygłaszanych przez Tomarello Mossake,"
+      "start": 1213.22,
+      "end": 1214.51,
+      "text": "wyglądali na bardzo"
     },
     {
-      "start": 1230.63,
-      "end": 1236.91,
-      "text": "to ten łysy drybla z basem i przy mikrofonie,"
+      "start": 1214.51,
+      "end": 1216.27,
+      "text": "z siebie zadowolonych."
     },
     {
-      "start": 1237.31,
-      "end": 1238.89,
-      "text": "pomiędzy utworami."
+      "start": 1217.69,
+      "end": 1218.21,
+      "text": "Ja natomiast, mniej"
+    },
+    {
+      "start": 1218.21,
+      "end": 1220.38,
+      "text": "zadowolony z brzmienia"
+    },
+    {
+      "start": 1220.38,
+      "end": 1222.1,
+      "text": "piosenek z poziomu"
+    },
+    {
+      "start": 1222.1,
+      "end": 1223.71,
+      "text": "wykonawczego,"
+    },
+    {
+      "start": 1224.29,
+      "end": 1225.34,
+      "text": "bardzo się cieszyłem"
+    },
+    {
+      "start": 1225.34,
+      "end": 1227,
+      "text": "z przemów wygłaszanych"
+    },
+    {
+      "start": 1227,
+      "end": 1229.27,
+      "text": "przez Tomarello Mosacke."
+    },
+    {
+      "start": 1230.61,
+      "end": 1231.91,
+      "text": "To ten łysy drybla"
+    },
+    {
+      "start": 1231.91,
+      "end": 1236.27,
+      "text": "z basem i przy mikrofonie."
+    },
+    {
+      "start": 1237.27,
+      "end": 1238.91,
+      "text": "Pomiędzy utworami."
     },
     {
       "start": 1239.61,
-      "end": 1240.97,
-      "text": "Na przykład takiej przemowy."
+      "end": 1240.29,
+      "text": "Na przykład takiej"
     },
     {
-      "start": 1242.03,
-      "end": 1244.39,
-      "text": "Nie macie pojęcia, jak was wszystkich kocham."
+      "start": 1240.29,
+      "end": 1240.99,
+      "text": "przemowy."
+    },
+    {
+      "start": 1242.11,
+      "end": 1242.25,
+      "text": "Nie macie pojęcia"
+    },
+    {
+      "start": 1242.25,
+      "end": 1243.6,
+      "text": "jak was wszystkich"
+    },
+    {
+      "start": 1243.6,
+      "end": 1244.41,
+      "text": "kocham."
     },
     {
       "start": 1244.89,
+      "end": 1245.94,
+      "text": "Jesteśmy metalowymi"
+    },
+    {
+      "start": 1245.94,
+      "end": 1247.36,
+      "text": "ludźmi w plastikowym"
+    },
+    {
+      "start": 1247.36,
       "end": 1248.59,
-      "text": "Jesteśmy metalowymi ludźmi w plastikowym społeczeństwie"
+      "text": "społeczeństwie"
     },
     {
       "start": 1248.59,
+      "end": 1250.5,
+      "text": "i jesteśmy tu po to,"
+    },
+    {
+      "start": 1250.5,
+      "end": 1252.82,
+      "text": "by zniszczyć plastikowe"
+    },
+    {
+      "start": 1252.82,
       "end": 1254.63,
-      "text": "i jesteśmy tu po to, by zniszczyć plastikowe społeczeństwo."
+      "text": "społeczeństwo."
     },
     {
-      "start": 1413.54,
-      "end": 1442.54,
-      "text": "Z kronikarskiego obowiązku dodam, że obie zaprezentowane dziś piosenki Overtrust pochodzą z ich najnowszej póki co płyty Infected by Myth, którą nabyłem w Trutnowie po koncercie i przyznaję, że w wersji studyjnej ich muzyka niezmiennie robi na mnie dobre wrażenie, na pewno lepsze niż ten koncert na Obscene Extreme, a więc jest jeszcze nadzieja."
+      "start": 1414.72,
+      "end": 1416.3,
+      "text": "Z kronikarskiego obowiązku"
     },
     {
-      "start": 1443.54,
+      "start": 1416.3,
+      "end": 1418.86,
+      "text": "dodam, że obie zaprezentowane"
+    },
+    {
+      "start": 1418.86,
+      "end": 1420.27,
+      "text": "dziś piosenki Overtrust"
+    },
+    {
+      "start": 1420.27,
+      "end": 1422.17,
+      "text": "pochodzą z ich najnowszej"
+    },
+    {
+      "start": 1422.17,
+      "end": 1424.06,
+      "text": "póki co płyty Infected"
+    },
+    {
+      "start": 1424.06,
+      "end": 1426.19,
+      "text": "by Myth, którą nabyłem"
+    },
+    {
+      "start": 1426.19,
+      "end": 1428.48,
+      "text": "w Trutnowie po koncercie"
+    },
+    {
+      "start": 1428.48,
+      "end": 1430.33,
+      "text": "i przyznaję, że w wersji"
+    },
+    {
+      "start": 1430.33,
+      "end": 1431.76,
+      "text": "studyjnej ich muzyka"
+    },
+    {
+      "start": 1431.76,
+      "end": 1433.19,
+      "text": "niezmiennie robi na"
+    },
+    {
+      "start": 1433.19,
+      "end": 1434.81,
+      "text": "mnie dobre wrażenie,"
+    },
+    {
+      "start": 1434.81,
+      "end": 1436.17,
+      "text": "na pewno lepsze niż"
+    },
+    {
+      "start": 1436.17,
+      "end": 1438.15,
+      "text": "ten koncert na Obscene"
+    },
+    {
+      "start": 1438.15,
+      "end": 1438.84,
+      "text": "Extreme."
+    },
+    {
+      "start": 1438.84,
+      "end": 1441.39,
+      "text": "A więc jest jeszcze"
+    },
+    {
+      "start": 1441.39,
+      "end": 1443.68,
+      "text": "nadzieja. Po Overtrust"
+    },
+    {
+      "start": 1443.68,
+      "end": 1445.2,
+      "text": "scenę w posiadaniu"
+    },
+    {
+      "start": 1445.2,
+      "end": 1447.24,
+      "text": "wzięli m.in. Niemcy"
+    },
+    {
+      "start": 1447.24,
+      "end": 1448.73,
+      "text": "z Defeated Sanity i"
+    },
+    {
+      "start": 1448.73,
+      "end": 1449.89,
+      "text": "to było bardzo"
+    },
+    {
+      "start": 1449.89,
+      "end": 1451.52,
+      "text": "brutalne na wysokim"
+    },
+    {
+      "start": 1451.52,
       "end": 1453.66,
-      "text": "Po Overtrust scenę w posiadaniu wzięli m.in. Niemcy z Defeated Sanity i to było bardzo brutalne na wysokim poziomie, dziękuję."
+      "text": "poziomie. Dziękuję."
     },
     {
-      "start": 1454.56,
-      "end": 1466.92,
-      "text": "Chwilę wcześniej świetny koncert dali Japończycy z Butcher IBC, ich akurat lada moment będziecie mogli zobaczyć w Polsce na festiwalu Injure Grind Attack w Morsku."
+      "start": 1454.24,
+      "end": 1455.79,
+      "text": "Chwilę wcześniej świetny"
     },
     {
-      "start": 1466.92,
+      "start": 1455.79,
+      "end": 1457.29,
+      "text": "koncert dali Japończycy"
+    },
+    {
+      "start": 1457.29,
+      "end": 1458.59,
+      "text": "z Butcher IBC. Ich"
+    },
+    {
+      "start": 1458.59,
+      "end": 1460.37,
+      "text": "akurat lada moment"
+    },
+    {
+      "start": 1460.37,
+      "end": 1461.54,
+      "text": "będziecie mogli"
+    },
+    {
+      "start": 1461.54,
+      "end": 1463.17,
+      "text": "zobaczyć w Polsce"
+    },
+    {
+      "start": 1463.17,
+      "end": 1465,
+      "text": "na festiwalu Injure"
+    },
+    {
+      "start": 1465,
+      "end": 1466.9,
+      "text": "Grind Attack w Morsku."
+    },
+    {
+      "start": 1467.74,
+      "end": 1469.75,
+      "text": "To festiwal odbywający"
+    },
+    {
+      "start": 1469.75,
+      "end": 1471.28,
+      "text": "się we wspaniałym"
+    },
+    {
+      "start": 1471.28,
+      "end": 1473.42,
+      "text": "miejscu, zapewniający"
+    },
+    {
+      "start": 1473.42,
+      "end": 1475.8,
+      "text": "doborowe towarzystwo."
+    },
+    {
+      "start": 1475.8,
+      "end": 1477.44,
+      "text": "Muzyka też piękna,"
+    },
+    {
+      "start": 1477.44,
       "end": 1479.16,
-      "text": "To festiwal odbywający się we wspaniałym miejscu, zapewniający doborowe towarzystwo, muzyka też piękna, nic tylko jechać."
+      "text": "nic tylko jechać."
     },
     {
-      "start": 1479.94,
-      "end": 1491.18,
-      "text": "Profesorską lekcję grindu przedstawił również brazylijski zespół ROT, pędzący na najwyższych obrotach, ale z muzycznym sensem."
+      "start": 1480.24,
+      "end": 1480.8,
+      "text": "Profesorską lekcję"
     },
     {
-      "start": 1491.96,
+      "start": 1480.8,
+      "end": 1482.78,
+      "text": "grindu przedstawił"
+    },
+    {
+      "start": 1482.78,
+      "end": 1484.18,
+      "text": "również brazylijski"
+    },
+    {
+      "start": 1484.18,
+      "end": 1485.92,
+      "text": "zespół ROT, pędzący"
+    },
+    {
+      "start": 1485.92,
+      "end": 1488.38,
+      "text": "na najwyższych obrotach."
+    },
+    {
+      "start": 1489.14,
+      "end": 1490.31,
+      "text": "Ale z muzycznym"
+    },
+    {
+      "start": 1490.31,
+      "end": 1492.07,
+      "text": "sensem. Publiczność"
+    },
+    {
+      "start": 1492.07,
+      "end": 1493.33,
+      "text": "zagrzewało tam do"
+    },
+    {
+      "start": 1493.33,
+      "end": 1495.32,
+      "text": "walki dwóch wokalistów."
+    },
+    {
+      "start": 1495.32,
+      "end": 1496.83,
+      "text": "Biały, długowłosy,"
+    },
+    {
+      "start": 1496.83,
+      "end": 1498.07,
+      "text": "bulgotał niżej i"
+    },
+    {
+      "start": 1498.07,
+      "end": 1498.94,
+      "text": "groźniej."
+    },
+    {
+      "start": 1499.64,
+      "end": 1500.64,
+      "text": "Natomiast czarny,"
+    },
+    {
+      "start": 1500.64,
+      "end": 1502.34,
+      "text": "wielki, łysy chłop"
+    },
+    {
+      "start": 1502.34,
+      "end": 1504.09,
+      "text": "wykonywał bardziej"
+    },
+    {
+      "start": 1504.09,
+      "end": 1505.76,
+      "text": "agresywne partie i"
+    },
+    {
+      "start": 1505.76,
+      "end": 1507.94,
+      "text": "wspaniale się uzupełniali"
+    },
+    {
+      "start": 1507.94,
       "end": 1510.3,
-      "text": "Publiczność zagrzewało tam do walki dwóch wokalistów, biały długowłosy bulgotał niżej i groźniej, natomiast czarny wielki łysy chłop wykonywał bardziej agresywne partie i wspaniale się uzupełniali i wizualnie i dźwiękowo."
+      "text": "i wizualnie i dźwiękowo."
     },
     {
-      "start": 1510.96,
+      "start": 1511.1,
+      "end": 1512.15,
+      "text": "Słuchamy najpierw"
+    },
+    {
+      "start": 1512.15,
+      "end": 1513.45,
+      "text": "Butcher IBC, piosenki"
+    },
+    {
+      "start": 1513.45,
+      "end": 1514.61,
+      "text": "o najbardziej death"
+    },
+    {
+      "start": 1514.61,
+      "end": 1515.74,
+      "text": "metalowym tytule,"
+    },
+    {
+      "start": 1515.74,
+      "end": 1517.66,
+      "text": "jaki można sobie wyobrazić,"
+    },
+    {
+      "start": 1517.66,
+      "end": 1520.03,
+      "text": "czyli Morbid Angel"
+    },
+    {
+      "start": 1520.03,
+      "end": 1521.26,
+      "text": "of Death."
+    },
+    {
+      "start": 1522,
+      "end": 1522.89,
+      "text": "A później skok z"
+    },
+    {
+      "start": 1522.89,
+      "end": 1525.05,
+      "text": "Japonii do Brazylii"
+    },
+    {
+      "start": 1525.05,
+      "end": 1526.63,
+      "text": "i ROT z piosenką"
+    },
+    {
+      "start": 1526.63,
       "end": 1529.16,
-      "text": "Słuchamy najpierw Butcher IBC, piosenki o najbardziej death metalowym tytule, jaki można sobie wyobrazić, czyli Morbid Angel of Death, a później skok z Japonii do Brazylii i ROT z piosenką Pathetic White Man."
+      "text": "Pathetic White Man."
     },
     {
       "start": 1529.16,
-      "end": 1530.94,
+      "end": 1530.02,
       "text": "Muzyka"
     },
     {
-      "start": 1812.52,
-      "end": 1827.36,
-      "text": "Na Obstynic Stream sporo jest panka i hardcora. To nie jest festiwal metalowy, ale hardcora takiego korzennego, prawdziwego, właśnie niezmetalizowanego muskl chora z Nowego Jorku."
+      "start": 1815.2,
+      "end": 1816.31,
+      "text": "Sporo jest panka i"
     },
     {
-      "start": 1827.36,
+      "start": 1816.31,
+      "end": 1817.53,
+      "text": "hardcora. To nie"
+    },
+    {
+      "start": 1817.53,
+      "end": 1819.22,
+      "text": "jest festiwal metalowy,"
+    },
+    {
+      "start": 1819.22,
+      "end": 1820.24,
+      "text": "ale hardcora"
+    },
+    {
+      "start": 1820.24,
+      "end": 1822,
+      "text": "takiego korzennego,"
+    },
+    {
+      "start": 1822,
+      "end": 1823.69,
+      "text": "prawdziwego,"
+    },
+    {
+      "start": 1823.69,
+      "end": 1825.27,
+      "text": "właśnie niezmetalizowanego"
+    },
+    {
+      "start": 1825.27,
+      "end": 1826.63,
+      "text": "muskl chora z Nowego"
+    },
+    {
+      "start": 1826.63,
+      "end": 1827.34,
+      "text": "Jorku."
+    },
+    {
+      "start": 1828.26,
+      "end": 1829.32,
+      "text": "I w tej punkowej kategorii"
+    },
+    {
+      "start": 1829.32,
+      "end": 1830.77,
+      "text": "w tym roku dzielnie"
+    },
+    {
+      "start": 1830.77,
+      "end": 1831.94,
+      "text": "stawali przede"
+    },
+    {
+      "start": 1831.94,
+      "end": 1833.66,
+      "text": "wszystkim weterani,"
+    },
+    {
+      "start": 1833.66,
+      "end": 1835.55,
+      "text": "m.in. The Varrokers"
+    },
+    {
+      "start": 1835.55,
+      "end": 1837.1,
+      "text": "i Verbal Abuse."
+    },
+    {
+      "start": 1837.34,
+      "end": 1838.72,
+      "text": "Ale za numer jeden"
+    },
+    {
+      "start": 1838.72,
+      "end": 1840.72,
+      "text": "muszę uznać Brytyjczyków"
+    },
+    {
+      "start": 1840.72,
+      "end": 1842,
+      "text": "z This Church,"
+    },
+    {
+      "start": 1842,
+      "end": 1843.2,
+      "text": "którzy nie tylko"
+    },
+    {
+      "start": 1843.2,
+      "end": 1844.94,
+      "text": "zagrali fantastyczny"
+    },
+    {
+      "start": 1844.94,
+      "end": 1846.62,
+      "text": "koncert, ale też"
+    },
+    {
+      "start": 1846.62,
+      "end": 1848.73,
+      "text": "często przypominali"
+    },
+    {
+      "start": 1848.73,
+      "end": 1850.49,
+      "text": "po co właściwie to"
+    },
+    {
+      "start": 1850.49,
       "end": 1851.54,
-      "text": "I w tej punkowej kategorii w tym roku dzielnie stawali przede wszystkim weterani, m.in. The Varrokers i Verbal Abuse, ale za numer jeden muszę uznać Brytyjczyków z Discharge, którzy nie tylko zagrali fantastyczny koncert, ale też często przypominali po co właściwie to robią."
+      "text": "robią."
     },
     {
-      "start": 1851.96,
-      "end": 1875.68,
-      "text": "Dostało się zatem i Ameryce Trumpa i politykom z Wielkiej Brytanii. Były utwory dedykowane Palestyńczykom z gazy, m.in. Never Again, czyli Nigdy Więcej, co w kontekście katastrofy humanitarnej w gazie właśnie brzmiało przerażająco i ironicznie zarazem."
+      "start": 1852.5,
+      "end": 1853.14,
+      "text": "Dostało się zatem i"
     },
     {
-      "start": 1876.18,
+      "start": 1853.14,
+      "end": 1854.56,
+      "text": "Ameryce Trumpa i"
+    },
+    {
+      "start": 1854.56,
+      "end": 1856.36,
+      "text": "politykom z Wielkiej"
+    },
+    {
+      "start": 1856.36,
+      "end": 1858.46,
+      "text": "Brytanii. Były utwory"
+    },
+    {
+      "start": 1858.46,
+      "end": 1860.65,
+      "text": "dedykowane Palestyńczykom"
+    },
+    {
+      "start": 1860.65,
+      "end": 1862.57,
+      "text": "z gazy, m.in. Never"
+    },
+    {
+      "start": 1862.57,
+      "end": 1864.4,
+      "text": "Again, czyli Nigdy"
+    },
+    {
+      "start": 1864.4,
+      "end": 1865.36,
+      "text": "Więcej."
+    },
+    {
+      "start": 1865.36,
+      "end": 1868.08,
+      "text": "Co w kontekście katastrofy"
+    },
+    {
+      "start": 1868.08,
+      "end": 1870.05,
+      "text": "humanitarnej w gazie"
+    },
+    {
+      "start": 1870.05,
+      "end": 1871.77,
+      "text": "właśnie brzmiało"
+    },
+    {
+      "start": 1871.77,
+      "end": 1874.38,
+      "text": "przerażająco i ironicznie"
+    },
+    {
+      "start": 1874.38,
+      "end": 1875.7,
+      "text": "zarazem."
+    },
+    {
+      "start": 1876.7,
+      "end": 1877.27,
+      "text": "Krzyki o pomoc, na"
+    },
+    {
+      "start": 1877.27,
+      "end": 1878.46,
+      "text": "które nikt nie"
+    },
+    {
+      "start": 1878.46,
+      "end": 1880.15,
+      "text": "odpowiada. Krzyki"
+    },
+    {
+      "start": 1880.15,
+      "end": 1881.78,
+      "text": "strachu i desperacji."
+    },
+    {
+      "start": 1881.78,
+      "end": 1883.79,
+      "text": "Nigdy, nigdy, nigdy"
+    },
+    {
+      "start": 1883.79,
       "end": 1884.8,
-      "text": "Krzyki o pomoc, na które nikt nie odpowiada. Krzyki strachu i desperacji. Nigdy, nigdy, nigdy więcej."
+      "text": "więcej."
     },
     {
-      "start": 1925.03,
-      "end": 1928.57,
-      "text": "Wszystkie prawa zastrzeżone."
+      "start": 2027.58,
+      "end": 2029.64,
+      "text": "W pełni oddaje to,"
     },
     {
-      "start": 2024.1,
+      "start": 2029.64,
+      "end": 2031.04,
+      "text": "jak ten utwór wybrzmiał"
+    },
+    {
+      "start": 2031.04,
+      "end": 2032.26,
+      "text": "kilka dni temu, bo"
+    },
+    {
+      "start": 2032.26,
+      "end": 2034.32,
+      "text": "punkowa hłosto Dischurch"
+    },
+    {
+      "start": 2034.32,
+      "end": 2035.3,
+      "text": "obecnie jest"
+    },
+    {
+      "start": 2035.3,
       "end": 2037.5,
-      "text": "To stare nagranie nie w pełni oddaje to, jak ten utwór wybrzmiał kilka dni temu, bo punkowa hłosta Dischurch obecnie jest właściwie punk-trashowa."
+      "text": "właściwie punk-trashowa."
     },
     {
       "start": 2037.5,
-      "end": 2050.86,
-      "text": "To ich brzmienie jest pancerne, niemal metalowe i niektóre riffy do złudzenia przypominają Slayera, choć oczywiście można się spierać bez końca."
+      "end": 2039.06,
+      "text": "To ich brzmienie"
     },
     {
-      "start": 2051.4,
+      "start": 2039.06,
+      "end": 2041.25,
+      "text": "jest pancerne, niemal"
+    },
+    {
+      "start": 2041.25,
+      "end": 2043.13,
+      "text": "metalowe i niektóre"
+    },
+    {
+      "start": 2043.13,
+      "end": 2044.9,
+      "text": "riffy do złudzenia"
+    },
+    {
+      "start": 2044.9,
+      "end": 2047.5,
+      "text": "przypominają Slayera."
+    },
+    {
+      "start": 2048.12,
+      "end": 2049.66,
+      "text": "Choć oczywiście"
+    },
+    {
+      "start": 2049.66,
+      "end": 2050.76,
+      "text": "można się spierać"
+    },
+    {
+      "start": 2050.76,
+      "end": 2052.2,
+      "text": "bez końca o to, ile"
+    },
+    {
+      "start": 2052.2,
+      "end": 2054,
+      "text": "taki Slayer zapożyczył"
+    },
+    {
+      "start": 2054,
+      "end": 2055.17,
+      "text": "od Dischurch"
+    },
+    {
+      "start": 2055.17,
+      "end": 2056.16,
+      "text": "właśnie, czy"
+    },
+    {
+      "start": 2056.16,
+      "end": 2057.24,
+      "text": "chociażby Violent"
+    },
+    {
+      "start": 2057.24,
+      "end": 2057.82,
+      "text": "Abuse."
+    },
+    {
+      "start": 2058.4,
+      "end": 2060.38,
+      "text": "A ile ten późniejszy,"
+    },
+    {
+      "start": 2060.38,
+      "end": 2063.53,
+      "text": "czy współczesny Dischurch"
+    },
+    {
+      "start": 2063.53,
       "end": 2065.16,
-      "text": "O to, ile taki Slayer zapożyczył od Dischurch właśnie, czy chociażby Violent Abuse, a ile ten późniejszy, czy współczesny Dischurch od Slayera."
+      "text": "od Slayera."
     },
     {
-      "start": 2065.58,
-      "end": 2080.38,
-      "text": "Podzieliłem się tą refleksją z siedzącym obok kolegą Łukaszem, pozdrawiam serdecznie, a on pokazał gest, pokazał, bo głośno było, który mógł oznaczać mieszanie wielką warząchwią"
+      "start": 2065.86,
+      "end": 2066.38,
+      "text": "Podzieliłem się tą"
     },
     {
-      "start": 2080.38,
+      "start": 2066.38,
+      "end": 2067.84,
+      "text": "refleksją z siedzącym"
+    },
+    {
+      "start": 2067.84,
+      "end": 2069.31,
+      "text": "obok kolegą Łukaszem,"
+    },
+    {
+      "start": 2069.31,
+      "end": 2071.28,
+      "text": "pozdrawiam serdecznie."
+    },
+    {
+      "start": 2072.08,
+      "end": 2073.74,
+      "text": "A on pokazał gest,"
+    },
+    {
+      "start": 2073.74,
+      "end": 2075.5,
+      "text": "pokazał, bo głośno"
+    },
+    {
+      "start": 2075.5,
+      "end": 2077.92,
+      "text": "było, który mógł oznaczać"
+    },
+    {
+      "start": 2077.92,
+      "end": 2079.46,
+      "text": "mieszanie wielką"
+    },
+    {
+      "start": 2079.46,
+      "end": 2081.54,
+      "text": "warząchwią w olbrzymim"
+    },
+    {
+      "start": 2081.54,
+      "end": 2082.56,
+      "text": "kotle."
+    },
+    {
+      "start": 2082.98,
+      "end": 2083.88,
+      "text": "I w sumie prawda. I"
+    },
+    {
+      "start": 2083.88,
+      "end": 2085.03,
+      "text": "tak to pewnie się"
+    },
+    {
+      "start": 2085.03,
+      "end": 2085.8,
+      "text": "odbywa."
+    },
+    {
+      "start": 2085.86,
+      "end": 2087.7,
+      "text": "Te przepływy są obustronne."
+    },
+    {
+      "start": 2087.7,
+      "end": 2088.48,
+      "text": "Wszystko z"
+    },
+    {
+      "start": 2088.48,
+      "end": 2089.9,
+      "text": "wszystkim się miesza"
+    },
+    {
+      "start": 2089.9,
+      "end": 2091.12,
+      "text": "i dobrze, bardzo"
+    },
+    {
+      "start": 2091.12,
+      "end": 2092.41,
+      "text": "dobrze, że tak się"
+    },
+    {
+      "start": 2092.41,
       "end": 2093.26,
-      "text": "w olbrzymim kotle i w sumie prawda i tak to pewnie się odbywa. Te przepływy są obustronne. Wszystko z wszystkim się miesza i dobrze, bardzo dobrze, że tak się dzieje."
+      "text": "dzieje."
     },
     {
-      "start": 2093.92,
+      "start": 2093.26,
+      "end": 2094.32,
+      "text": "A zatem siedzimy"
+    },
+    {
+      "start": 2094.32,
+      "end": 2095.56,
+      "text": "sobie, oglądamy z"
+    },
+    {
+      "start": 2095.56,
+      "end": 2097.11,
+      "text": "przyjemnością koncert"
+    },
+    {
+      "start": 2097.11,
+      "end": 2098.75,
+      "text": "Dischurch, z przejęciem"
+    },
+    {
+      "start": 2098.75,
+      "end": 2100.11,
+      "text": "wyłapując informacje"
+    },
+    {
+      "start": 2100.11,
+      "end": 2101.88,
+      "text": "dotyczące spraw niestety"
+    },
+    {
+      "start": 2101.88,
+      "end": 2103.11,
+      "text": "bardzo poważnych i"
+    },
+    {
+      "start": 2103.11,
+      "end": 2104.28,
+      "text": "aktualnych."
+    },
+    {
+      "start": 2105.06,
+      "end": 2105.7,
+      "text": "I nagle wokalista"
+    },
+    {
+      "start": 2105.7,
+      "end": 2106.76,
+      "text": "zwraca się do"
+    },
+    {
+      "start": 2106.76,
+      "end": 2108,
+      "text": "publiczności z"
+    },
+    {
+      "start": 2108,
       "end": 2110.22,
-      "text": "A zatem siedzimy sobie, oglądamy z przyjemnością koncert Dischurch, z przejęciem wyłapując informacje dotyczące spraw niestety bardzo poważnych i aktualnych i nagle wokalista zwraca się do publiczności z takim oto przesłaniem."
+      "text": "takim oto przesłaniem."
     },
     {
-      "start": 2110.8,
-      "end": 2118.98,
-      "text": "Kochamy was wszystkich. Cieszcie się życiem dopóki możecie. Niedługo to wszystko może już nie być możliwe."
+      "start": 2111.18,
+      "end": 2111.32,
+      "text": "Kochamy Was"
     },
     {
-      "start": 2121.24,
+      "start": 2111.32,
+      "end": 2113.19,
+      "text": "wszystkich. Cieszcie"
+    },
+    {
+      "start": 2113.19,
+      "end": 2114.47,
+      "text": "się życiem dopóki"
+    },
+    {
+      "start": 2114.47,
+      "end": 2115.4,
+      "text": "możecie."
+    },
+    {
+      "start": 2116.14,
+      "end": 2116.28,
+      "text": "Niedługo to"
+    },
+    {
+      "start": 2116.28,
+      "end": 2117.64,
+      "text": "wszystko może już"
+    },
+    {
+      "start": 2117.64,
+      "end": 2118.96,
+      "text": "nie być możliwe."
+    },
+    {
+      "start": 2121.08,
+      "end": 2122.97,
+      "text": "Chciałbym mieć poczucie,"
+    },
+    {
+      "start": 2122.97,
+      "end": 2124.68,
+      "text": "że opowiadał bzdury,"
+    },
+    {
+      "start": 2124.68,
+      "end": 2126.34,
+      "text": "ale niestety jakoś"
+    },
+    {
+      "start": 2126.34,
       "end": 2127.24,
-      "text": "Chciałbym mieć poczucie, że opowiadał bzdury, ale niestety jakoś nie ma."
+      "text": "nie ma."
     },
     {
-      "start": 2127.24,
-      "end": 2129.24,
-      "text": "Muzyka"
+      "start": 2258.84,
+      "end": 2259.97,
+      "text": "czego mogło się zdarzyć"
     },
     {
-      "start": 2257.63,
-      "end": 2262.67,
-      "text": "Co lepszego mogło się zdarzyć tego wieczoru na Obscinek Stream?"
+      "start": 2259.97,
+      "end": 2260.91,
+      "text": "tego wieczoru na"
     },
     {
-      "start": 2263.57,
-      "end": 2272.05,
-      "text": "Dischurch zawiesili poprzeczkę bardzo wysoko, ale Godflesz nawet nie próbował jej przeskoczyć, po prostu ją zdmuchnął."
+      "start": 2260.91,
+      "end": 2262.66,
+      "text": "Obscene Extreme."
     },
     {
-      "start": 2272.75,
-      "end": 2284.31,
-      "text": "Muzycy grupy stali w cieniu, nieoświetleni, nie zachęcali publiczności do dzikich tańców, w ogóle nie nawiązywali z nią jakiegokolwiek kontaktu."
+      "start": 2263.8,
+      "end": 2264.33,
+      "text": "Dischurch zawiesili"
     },
     {
-      "start": 2284.31,
-      "end": 2296.57,
-      "text": "I to był totalny kontrast w stosunku do Dischurch, gdzie wokalista schodził do publiczności, gdzie pocił się razem z nimi, bratał się z wszystkimi."
+      "start": 2264.33,
+      "end": 2265.78,
+      "text": "poprzeczkę bardzo"
     },
     {
-      "start": 2297.57,
-      "end": 2306.41,
-      "text": "Godflesz zaproponowali totalny dystans, bezduszną izolację i czystą dźwiękową przemoc."
+      "start": 2265.78,
+      "end": 2266.64,
+      "text": "wysoko,"
     },
     {
-      "start": 2306.41,
-      "end": 2321.49,
-      "text": "Z piosenką o tym, że krwawimy jak szczury na wielki finał oczywiście włącznie, więc puszczę tę piosenkę, bo dawno jej nie było."
+      "start": 2267.26,
+      "end": 2267.8,
+      "text": "ale Godflesz nawet"
     },
     {
-      "start": 2584,
-      "end": 2591.06,
-      "text": "Dzień drugi zacząłem od Perpetual, bo rzadko mam okazję zobaczyć grind z Malezji."
+      "start": 2267.8,
+      "end": 2268.82,
+      "text": "nie próbował jej"
     },
     {
-      "start": 2591.16,
-      "end": 2598.22,
-      "text": "W ogóle zespoły z Malezji nieczęsto się widuje pod tą szerokością geograficzną."
+      "start": 2268.82,
+      "end": 2269.8,
+      "text": "przeskoczyć,"
     },
     {
-      "start": 2598.94,
+      "start": 2269.92,
+      "end": 2272.04,
+      "text": "po prostu ją zdmuchnął."
+    },
+    {
+      "start": 2272.76,
+      "end": 2273.41,
+      "text": "Muzycy grupy stali"
+    },
+    {
+      "start": 2273.41,
+      "end": 2275.56,
+      "text": "w cieniu, nieoświetleni,"
+    },
+    {
+      "start": 2275.56,
+      "end": 2276.69,
+      "text": "nie zachęcali"
+    },
+    {
+      "start": 2276.69,
+      "end": 2278.68,
+      "text": "publiczności do dzikich"
+    },
+    {
+      "start": 2278.68,
+      "end": 2279.52,
+      "text": "tańców,"
+    },
+    {
+      "start": 2279.98,
+      "end": 2281.58,
+      "text": "w ogóle nie nawiązywali"
+    },
+    {
+      "start": 2281.58,
+      "end": 2283.41,
+      "text": "z nią jakiegokolwiek"
+    },
+    {
+      "start": 2283.41,
+      "end": 2284.32,
+      "text": "kontaktu."
+    },
+    {
+      "start": 2285.26,
+      "end": 2286.37,
+      "text": "I to był totalny"
+    },
+    {
+      "start": 2286.37,
+      "end": 2287.81,
+      "text": "kontrast w stosunku"
+    },
+    {
+      "start": 2287.81,
+      "end": 2289,
+      "text": "do Dischurch,"
+    },
+    {
+      "start": 2289.12,
+      "end": 2290.54,
+      "text": "gdzie wokalista schodził"
+    },
+    {
+      "start": 2290.54,
+      "end": 2291.68,
+      "text": "do publiczności,"
+    },
+    {
+      "start": 2291.82,
+      "end": 2293.01,
+      "text": "gdzie pocił się"
+    },
+    {
+      "start": 2293.01,
+      "end": 2294.84,
+      "text": "razem z nimi, bratał"
+    },
+    {
+      "start": 2294.84,
+      "end": 2296.56,
+      "text": "się z wszystkimi."
+    },
+    {
+      "start": 2297.56,
+      "end": 2299.13,
+      "text": "Godflesz zaproponowali"
+    },
+    {
+      "start": 2299.13,
+      "end": 2301.18,
+      "text": "totalny dystans,"
+    },
+    {
+      "start": 2301.18,
+      "end": 2303.16,
+      "text": "bezduszną izolację"
+    },
+    {
+      "start": 2303.16,
+      "end": 2305.2,
+      "text": "i czystą dźwiękową"
+    },
+    {
+      "start": 2305.2,
+      "end": 2306.42,
+      "text": "przemoc."
+    },
+    {
+      "start": 2307.28,
+      "end": 2308.09,
+      "text": "Z piosenką o tym,"
+    },
+    {
+      "start": 2308.09,
+      "end": 2309.67,
+      "text": "że krwawimy jak"
+    },
+    {
+      "start": 2309.67,
+      "end": 2310.44,
+      "text": "szczury,"
+    },
+    {
+      "start": 2311.06,
+      "end": 2313.53,
+      "text": "na wielki finał"
+    },
+    {
+      "start": 2313.53,
+      "end": 2317.36,
+      "text": "oczywiście włącznie,"
+    },
+    {
+      "start": 2317.54,
+      "end": 2320.12,
+      "text": "więc puszczę tę piosenkę,"
+    },
+    {
+      "start": 2320.12,
+      "end": 2320.98,
+      "text": "bo dawno jej nie"
+    },
+    {
+      "start": 2320.98,
+      "end": 2321.5,
+      "text": "było."
+    },
+    {
+      "start": 2584.12,
+      "end": 2585.74,
+      "text": "Dzień drugi zacząłem"
+    },
+    {
+      "start": 2585.74,
+      "end": 2587.8,
+      "text": "od Perpetual, bo rzadko"
+    },
+    {
+      "start": 2587.8,
+      "end": 2589.6,
+      "text": "mam okazję zobaczyć"
+    },
+    {
+      "start": 2589.6,
+      "end": 2591.15,
+      "text": "grind z Malezji. W"
+    },
+    {
+      "start": 2591.15,
+      "end": 2592.33,
+      "text": "ogóle zespoły z"
+    },
+    {
+      "start": 2592.33,
+      "end": 2594.36,
+      "text": "Malezji nieczęsto"
+    },
+    {
+      "start": 2594.36,
+      "end": 2595.76,
+      "text": "się widuje"
+    },
+    {
+      "start": 2595.76,
+      "end": 2596.99,
+      "text": "pod tą szerokością"
+    },
+    {
+      "start": 2596.99,
+      "end": 2598.78,
+      "text": "geograficzną. Panowie"
+    },
+    {
+      "start": 2598.78,
+      "end": 2600.52,
+      "text": "twierdzili ze sceny,"
+    },
+    {
+      "start": 2600.6,
+      "end": 2601.73,
+      "text": "że spełniło się ich"
+    },
+    {
+      "start": 2601.73,
+      "end": 2602.81,
+      "text": "marzenie i to nie"
+    },
+    {
+      "start": 2602.81,
       "end": 2604.74,
-      "text": "Panowie twierdzili ze sceny, że spełniło się ich marzenie i to nie brzmiało jak kurtuazja."
+      "text": "brzmiało jak kurtuazja."
     },
     {
       "start": 2604.74,
-      "end": 2619.22,
-      "text": "Dla takich zespołów Trutnow musi być mekką, a wystąpienie na Obscene Extreme, na tym czeskim festiwalu pewnie największym, najważniejszym szczytowym punktem kariery."
+      "end": 2606.52,
+      "text": "Dla takich zespołów"
     },
     {
-      "start": 2619.82,
+      "start": 2606.52,
+      "end": 2608.7,
+      "text": "Trutnow musi być mekką,"
+    },
+    {
+      "start": 2608.7,
+      "end": 2611.22,
+      "text": "a wystąpienie na Obstynik"
+    },
+    {
+      "start": 2611.22,
+      "end": 2611.88,
+      "text": "Stream,"
+    },
+    {
+      "start": 2611.98,
+      "end": 2613.52,
+      "text": "na tym czeskim festiwalu"
+    },
+    {
+      "start": 2613.52,
+      "end": 2615.08,
+      "text": "pewnie największym,"
+    },
+    {
+      "start": 2615.08,
+      "end": 2616.7,
+      "text": "najważniejszym"
+    },
+    {
+      "start": 2616.7,
+      "end": 2618.24,
+      "text": "szczytowym punktem"
+    },
+    {
+      "start": 2618.24,
+      "end": 2620.47,
+      "text": "kariery. No i fajnie,"
+    },
+    {
+      "start": 2620.47,
+      "end": 2622.36,
+      "text": "miło być świadkiem"
+    },
+    {
+      "start": 2622.36,
       "end": 2624.06,
-      "text": "No i fajnie, miło być świadkiem takiego szczęścia."
+      "text": "takiego szczęścia."
     },
     {
-      "start": 2688.36,
-      "end": 2707.68,
-      "text": "Brutal Sfinkter robili sobie jaja, zwołali tłumy tancerzy na scenę, backdrop, czyli taką szmatę z logiem powieśli nad sobą do góry nogami, a dwa prosiaki na wokalach podtrzymywały swojską atmosferę."
+      "start": 2690.52,
+      "end": 2692.78,
+      "text": "robili sobie jaja,"
     },
     {
-      "start": 2707.68,
-      "end": 2735.56,
-      "text": "Prosiaki to oczywiście charakterystyka brzmienia ich głosów, absolutnie nic innego. Choć były też chwile powagi na tym koncercie, choćby takie słowa padły ze sceny, robimy polityczny goregrind, a to oznacza, że jeżeli ktoś czuje się lepszy od innych ze względu na kraj pochodzenia, kolor skóry czy preferencje seksualne, może udać się do wyjścia."
+      "start": 2692.78,
+      "end": 2694.82,
+      "text": "zwołali tłumy tancerzy"
     },
     {
-      "start": 2735.56,
-      "end": 2762.94,
-      "text": "Trochę mniej parlamentarnie to brzmiało w oryginale i nie widziałem, żeby ktoś wychodził. Brutal Sfinkster próbowali też regulować ten żywioł, który kłębił się pod sceną i na niej, na przykład zarządzając, żeby na jeden numer faceci się wycofali, zupełnie zniknęli spod sceny i żeby zostały tam tylko tańczące kobiety."
+      "start": 2694.82,
+      "end": 2696.36,
+      "text": "na scenę, backdrop,"
     },
     {
-      "start": 2762.94,
+      "start": 2696.36,
+      "end": 2698.36,
+      "text": "czyli tę taką szmatę"
+    },
+    {
+      "start": 2698.36,
+      "end": 2700.01,
+      "text": "z logiem powieśli"
+    },
+    {
+      "start": 2700.01,
+      "end": 2701.44,
+      "text": "nad sobą do góry"
+    },
+    {
+      "start": 2701.44,
+      "end": 2703.64,
+      "text": "nogami, a dwa prosiaki"
+    },
+    {
+      "start": 2703.64,
+      "end": 2704.78,
+      "text": "na wokalach"
+    },
+    {
+      "start": 2704.78,
+      "end": 2706.58,
+      "text": "podtrzymywały swojską"
+    },
+    {
+      "start": 2706.58,
+      "end": 2708.05,
+      "text": "atmosferę. Prosiaki"
+    },
+    {
+      "start": 2708.05,
+      "end": 2710.24,
+      "text": "to oczywiście charakterystyka"
+    },
+    {
+      "start": 2710.24,
+      "end": 2711.76,
+      "text": "brzmienia ich głosów,"
+    },
+    {
+      "start": 2711.76,
+      "end": 2713.54,
+      "text": "absolutnie nic innego."
+    },
+    {
+      "start": 2713.54,
+      "end": 2715.24,
+      "text": "Choć były też chwile"
+    },
+    {
+      "start": 2715.24,
+      "end": 2715.86,
+      "text": "powagi"
+    },
+    {
+      "start": 2715.86,
+      "end": 2717.5,
+      "text": "na tym koncercie,"
+    },
+    {
+      "start": 2717.5,
+      "end": 2719.13,
+      "text": "choćby takie słowa"
+    },
+    {
+      "start": 2719.13,
+      "end": 2721.24,
+      "text": "padły ze sceny, robimy"
+    },
+    {
+      "start": 2721.24,
+      "end": 2723.02,
+      "text": "polityczny goregrind,"
+    },
+    {
+      "start": 2723.02,
+      "end": 2724.2,
+      "text": "a to oznacza, że"
+    },
+    {
+      "start": 2724.2,
+      "end": 2725.71,
+      "text": "jeżeli ktoś czuje"
+    },
+    {
+      "start": 2725.71,
+      "end": 2726.4,
+      "text": "się lepszy od"
+    },
+    {
+      "start": 2726.4,
+      "end": 2727.72,
+      "text": "innych ze względu"
+    },
+    {
+      "start": 2727.72,
+      "end": 2728.82,
+      "text": "na kraj pochodzenia,"
+    },
+    {
+      "start": 2728.94,
+      "end": 2730.19,
+      "text": "kolor skóry czy"
+    },
+    {
+      "start": 2730.19,
+      "end": 2732.54,
+      "text": "preferencje seksualne,"
+    },
+    {
+      "start": 2732.54,
+      "end": 2735.02,
+      "text": "może udać się do wyjścia."
+    },
+    {
+      "start": 2735.74,
+      "end": 2736.31,
+      "text": "Trochę mniej"
+    },
+    {
+      "start": 2736.31,
+      "end": 2737.62,
+      "text": "parlamentarnie to"
+    },
+    {
+      "start": 2737.62,
+      "end": 2739.34,
+      "text": "brzmiało w oryginale"
+    },
+    {
+      "start": 2739.34,
+      "end": 2740.95,
+      "text": "i nie widziałem,"
+    },
+    {
+      "start": 2740.95,
+      "end": 2742.88,
+      "text": "żeby ktoś wychodził."
+    },
+    {
+      "start": 2743.72,
+      "end": 2745.07,
+      "text": "Brutal Sphinxster"
+    },
+    {
+      "start": 2745.07,
+      "end": 2746.83,
+      "text": "próbowali też regulować"
+    },
+    {
+      "start": 2746.83,
+      "end": 2748.67,
+      "text": "ten żywioł, który kłębił"
+    },
+    {
+      "start": 2748.67,
+      "end": 2750.18,
+      "text": "się pod sceną"
+    },
+    {
+      "start": 2750.18,
+      "end": 2751.17,
+      "text": "i na niej, na"
+    },
+    {
+      "start": 2751.17,
+      "end": 2753.09,
+      "text": "przykład zarządzając,"
+    },
+    {
+      "start": 2753.09,
+      "end": 2754.56,
+      "text": "żeby na jeden numer"
+    },
+    {
+      "start": 2754.56,
+      "end": 2756.4,
+      "text": "faceci się wycofali,"
+    },
+    {
+      "start": 2756.5,
+      "end": 2758.02,
+      "text": "zupełnie zniknęli"
+    },
+    {
+      "start": 2758.02,
+      "end": 2759.44,
+      "text": "spod sceny i żeby"
+    },
+    {
+      "start": 2759.44,
+      "end": 2760.96,
+      "text": "zostały tam tylko"
+    },
+    {
+      "start": 2760.96,
+      "end": 2762.92,
+      "text": "tańczące kobiety."
+    },
+    {
+      "start": 2762.92,
+      "end": 2764.65,
+      "text": "Średnio to się udało,"
+    },
+    {
+      "start": 2764.65,
+      "end": 2765.92,
+      "text": "bo bawić chcieli"
+    },
+    {
+      "start": 2765.92,
+      "end": 2767.76,
+      "text": "się wszyscy, w tym"
+    },
+    {
+      "start": 2767.76,
+      "end": 2769.16,
+      "text": "panie Topless,"
+    },
+    {
+      "start": 2769.46,
+      "end": 2771.08,
+      "text": "panowie bez majtek,"
+    },
+    {
+      "start": 2771.08,
+      "end": 2772.86,
+      "text": "Smoky, Ufoludek,"
+    },
+    {
+      "start": 2772.86,
+      "end": 2774.25,
+      "text": "Pikachu i kilka"
+    },
+    {
+      "start": 2774.25,
+      "end": 2776.75,
+      "text": "innych stworów, głównie"
+    },
+    {
+      "start": 2776.75,
       "end": 2777.98,
-      "text": "Średnio to się udało, bo bawić chcieli się wszyscy, w tym panie topless, panowie bez majtek, smoki, ufoludek, pikachu i kilka innych stworów, głównie morskich."
+      "text": "morskich."
     },
     {
-      "start": 2778.52,
-      "end": 2794.9,
-      "text": "Gwiazdami tego wieczoru były grupy Masakreta amerykańska, Miser Index też amerykańska, ta, która swojego czasu wypączkowała z Dainfitus, a także Brazylijczycy Scrision i australijski Bloodduster."
+      "start": 2778.76,
+      "end": 2780.35,
+      "text": "Gwiazdami tego wieczoru"
+    },
+    {
+      "start": 2780.35,
+      "end": 2781.72,
+      "text": "były grupy Masakreta"
+    },
+    {
+      "start": 2781.72,
+      "end": 2782.8,
+      "text": "amerykańska,"
+    },
+    {
+      "start": 2783.48,
+      "end": 2785.41,
+      "text": "Miser Index też amerykańska,"
+    },
+    {
+      "start": 2785.41,
+      "end": 2786.72,
+      "text": "ta, która swojego"
+    },
+    {
+      "start": 2786.72,
+      "end": 2788.16,
+      "text": "czasu wypączkowała"
+    },
+    {
+      "start": 2788.16,
+      "end": 2789.54,
+      "text": "z Dainfitus,"
+    },
+    {
+      "start": 2790.24,
+      "end": 2791.37,
+      "text": "a także Brazylijczycy"
+    },
+    {
+      "start": 2791.37,
+      "end": 2793.4,
+      "text": "Scrision i australijski"
+    },
+    {
+      "start": 2793.4,
+      "end": 2794.92,
+      "text": "Bloodduster."
     },
     {
       "start": 2795.72,
-      "end": 2800.6,
-      "text": "I super, i zasłużenie, ale..."
+      "end": 2797.33,
+      "text": "I super, i zasłużenie,"
     },
     {
-      "start": 3306.37,
-      "end": 3326.85,
-      "text": "Przed prezentacją piosenek Misery Index, Christian i Bloodduster, które przed chwilą wybrzmiały, zawiesiłem głos, że niby zasłużenie robili w czwartkowy wieczór za gwiazdy, ale no ale właśnie dla mnie najważniejszy i tak był koncert This Harmonic Orchestra."
+      "start": 2797.33,
+      "end": 2798.76,
+      "text": "ale..."
     },
     {
-      "start": 3327.61,
+      "start": 3307.77,
+      "end": 3309.12,
+      "text": "Przed prezentacją piosenek"
+    },
+    {
+      "start": 3309.12,
+      "end": 3310.47,
+      "text": "Misery Index,"
+    },
+    {
+      "start": 3310.47,
+      "end": 3311.85,
+      "text": "Christian i Blood Duster,"
+    },
+    {
+      "start": 3311.85,
+      "end": 3313.03,
+      "text": "które przed chwilą"
+    },
+    {
+      "start": 3313.03,
+      "end": 3314.01,
+      "text": "wybrzmiały."
+    },
+    {
+      "start": 3314.67,
+      "end": 3315.41,
+      "text": "Zawiesiłem głos, że"
+    },
+    {
+      "start": 3315.41,
+      "end": 3316.89,
+      "text": "niby zasłużenie robili"
+    },
+    {
+      "start": 3316.89,
+      "end": 3318.27,
+      "text": "w czwartkowy wieczór"
+    },
+    {
+      "start": 3318.27,
+      "end": 3319.9,
+      "text": "za gwiazdy, ale no"
+    },
+    {
+      "start": 3319.9,
+      "end": 3321.55,
+      "text": "ale właśnie dla"
+    },
+    {
+      "start": 3321.55,
+      "end": 3323.75,
+      "text": "mnie najważniejszy"
+    },
+    {
+      "start": 3323.75,
+      "end": 3325.75,
+      "text": "i tak był koncert Disharmonic"
+    },
+    {
+      "start": 3325.75,
+      "end": 3326.79,
+      "text": "Orchestra."
+    },
+    {
+      "start": 3327.63,
+      "end": 3328.68,
+      "text": "Parę razy już próbowałem"
+    },
+    {
+      "start": 3328.68,
+      "end": 3330.32,
+      "text": "zobaczyć Austriaków"
+    },
+    {
+      "start": 3330.32,
+      "end": 3331.66,
+      "text": "w akcji, nigdy do"
+    },
+    {
+      "start": 3331.66,
+      "end": 3333.01,
+      "text": "tej pory mi się nie"
+    },
+    {
+      "start": 3333.01,
+      "end": 3334.07,
+      "text": "udawało."
+    },
+    {
+      "start": 3334.89,
+      "end": 3335.85,
+      "text": "A na początku lat"
+    },
+    {
+      "start": 3335.85,
+      "end": 3337.11,
+      "text": "90. lubiłem ich"
+    },
+    {
+      "start": 3337.11,
+      "end": 3338.27,
+      "text": "bardzo, może nawet"
+    },
+    {
+      "start": 3338.27,
+      "end": 3339.16,
+      "text": "jeszcze trochę"
+    },
+    {
+      "start": 3339.16,
+      "end": 3340.5,
+      "text": "bardziej, bo byli"
+    },
+    {
+      "start": 3340.5,
+      "end": 3342.37,
+      "text": "jednym z tych zespołów,"
+    },
+    {
+      "start": 3342.37,
+      "end": 3343.45,
+      "text": "które udowadniały,"
+    },
+    {
+      "start": 3343.45,
+      "end": 3345,
+      "text": "że można grać muzykę"
+    },
+    {
+      "start": 3345,
+      "end": 3346.93,
+      "text": "ekstremalną, w tym"
+    },
+    {
+      "start": 3346.93,
+      "end": 3348.38,
+      "text": "przypadku stop"
+    },
+    {
+      "start": 3348.38,
+      "end": 3350.72,
+      "text": "death metalu, hardcore,"
+    },
+    {
+      "start": 3350.72,
+      "end": 3352.2,
+      "text": "grindu i zarazem"
+    },
+    {
+      "start": 3352.2,
       "end": 3353.45,
-      "text": "Parę razy już próbowałem zobaczyć Austriaków w akcji, nigdy do tej pory mi się nie udawało, a na początku lat 90. lubiłem ich bardzo, może nawet jeszcze trochę bardziej, bo byli jednym z tych zespołów, które udowadniały, że można grać muzykę ekstremalną, w tym przypadku stop death metalu, hardcore, grindu i zarazem poszukiwać."
+      "text": "poszukiwać."
     },
     {
       "start": 3353.45,
-      "end": 3379.37,
-      "text": "I jednocześnie robić rzeczy zupełnie po swojemu. Mimo to, a pewnie właściwie przede wszystkim dlatego, nigdy nie byli szalenie popularni i na opcji chociażby zagrali jeszcze przed zmrokiem, w dodatku w czasie największego tego dnia deszczu, ale i tak było to wspaniałe."
+      "end": 3354.8,
+      "text": "I jednocześnie"
     },
     {
-      "start": 3379.37,
-      "end": 3391.19,
-      "text": "I to, co mi w pewnym momencie spływało po policzku, to niekoniecznie była kropla deszczu. Właśnie to była łza wzruszenia."
+      "start": 3354.8,
+      "end": 3356.15,
+      "text": "robić rzeczy"
     },
     {
-      "start": 3391.19,
-      "end": 3393.21,
-      "text": "KONIEC"
+      "start": 3356.15,
+      "end": 3357.9,
+      "text": "zupełnie po swojemu,"
     },
     {
-      "start": 3582.61,
-      "end": 3600.39,
-      "text": "Trzeci dzień Obscene Extreme to m.in. krastowe war plug z Ameryki, które było dobre, hardkorowe agrotoxico z Brazylii, które było bardzo dobre, żałuję, że nie kupiłem płyty, ale zbyt szybko się ze swoim towarem zwinęli."
+      "start": 3357.9,
+      "end": 3359.44,
+      "text": "mimo to, a pewnie"
     },
     {
-      "start": 3600.81,
-      "end": 3619.37,
-      "text": "Było też Sublime Cadaveric Decomposition, a więc grindowi weterani z Francji, którym na żywo trochę zabrakło intensywności, zabrakło pełni brzmienia, no i trochę szkoda, bo wiele sobie obiecywałem po twórcach takich oto piosenek."
+      "start": 3359.44,
+      "end": 3361.01,
+      "text": "właściwie przede"
     },
     {
-      "start": 3795.91,
-      "end": 3808.45,
-      "text": "Musgraff nawiązali do pożegnania Black Sabbath w nieparlamentarny sposób twierdząc, że Black Sabbath bynajmniej nie jest takie dobre, jak mówią na mieście."
+      "start": 3361.01,
+      "end": 3363.01,
+      "text": "wszystkim dlatego,"
     },
     {
-      "start": 3808.45,
-      "end": 3817.93,
-      "text": "My tu jesteśmy, żeby celebrować jedyny prawdziwy rock'n'rollowy zespół z Wielkiej Brytanii, czyli Status Quo, twierdzili."
+      "start": 3363.01,
+      "end": 3364.56,
+      "text": "nigdy nie byli szalenie"
     },
     {
-      "start": 3818.67,
-      "end": 3834.75,
-      "text": "Ich muzyka jednak nie ma wiele wspólnego ze Status Quo, bo to punk grind, szybki, chaotyczny, nieokrzesany, świetny koncert dla miłośników garażowego hałasu ze Szwecji."
+      "start": 3364.56,
+      "end": 3365.45,
+      "text": "popularni."
     },
     {
-      "start": 3915.19,
-      "end": 3938.39,
-      "text": "Niemal wszyscy uczestnicy Obstynic Stream mogą budzić niepokój w oczach przedstawicieli tak zwanego normalnego społeczeństwa, ale na tym festiwalu nie ma przemocy, panuje super przyjazna atmosfera, wszyscy są dla siebie uprzejmi, przepuszczają się w przejściu, kłaniają w pas, uśmiechają pełen wersal."
+      "start": 3366.83,
+      "end": 3368.73,
+      "text": "I na Obstyn chociażby"
     },
     {
-      "start": 3938.93,
-      "end": 3961.71,
-      "text": "Dlaczego więc ktoś mógłby zapytać, mieliby budzić niepokój poza terenem festiwalu, no choćby ze względu na te wszystkie okropne koszulki, a właściwie koszulki nieokropne, ale z okropnymi wzorami lub treściami, o czym piosenkę ma zespół Raised by Owls."
+      "start": 3368.73,
+      "end": 3370.22,
+      "text": "zagrali jeszcze"
     },
     {
-      "start": 3961.71,
-      "end": 3984.05,
-      "text": "To był jeden z tych koncertów, podczas których panowała na festiwalu najbardziej sielankowa atmosfera, zabawa była jak na Dzień Dziecka, pod sceną fruwały różne dmuchańce, fruwali też fani, a na scenie było trochę grindu i bardzo dużo głupich i zabawnych pomysłów."
+      "start": 3370.22,
+      "end": 3371.92,
+      "text": "przed zmrokiem, w"
     },
     {
-      "start": 3984.05,
-      "end": 3997.31,
-      "text": "Od coveru, tak to zapowiedzieli, najlepszego, ekstremalnego zespołu w historii metalu, czyli Limp Bizkit, po konkurs na taniec a la Barney z Napalm Death."
+      "start": 3371.92,
+      "end": 3373.67,
+      "text": "dodatku w czasie"
     },
     {
-      "start": 3998.17,
-      "end": 4010.41,
-      "text": "Według muzyków Raised by Owls, wokalista Napalm Death na scenie zachowuje się jakby goniła go osa i kto widział Napalm Death, ten wie, że coś jest na rzeczy."
+      "start": 3373.67,
+      "end": 3375.53,
+      "text": "największego tego dnia"
     },
     {
-      "start": 4011.19,
-      "end": 4021.35,
-      "text": "Konkurs wygrał wspominany już dzisiaj w tej audycji golas i w nagrodę od typa przebranego za muzyka Slipknot dostał flagę z pitbulem, tym muzykiem."
+      "start": 3375.53,
+      "end": 3377.22,
+      "text": "deszczu, ale i tak"
     },
     {
-      "start": 4022.23,
-      "end": 4027.53,
-      "text": "Wiem, skomplikowane to, ale takie rzeczy tylko na Obscene Extreme."
+      "start": 3377.22,
+      "end": 3379.39,
+      "text": "było to wspaniałe."
     },
     {
-      "start": 4028.17,
-      "end": 4030.01,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3380.61,
+      "end": 3381.13,
+      "text": "I to, co mi w pewnym"
     },
     {
-      "start": 4030.01,
-      "end": 4031.35,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3381.13,
+      "end": 3382.86,
+      "text": "momencie spływało"
     },
     {
-      "start": 4031.35,
-      "end": 4032.43,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3382.86,
+      "end": 3385.77,
+      "text": "po policzku, to niekoniecznie"
     },
     {
-      "start": 4032.43,
-      "end": 4033.35,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3385.77,
+      "end": 3387.82,
+      "text": "była kropla deszczu,"
     },
     {
-      "start": 4033.35,
-      "end": 4034.35,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3387.82,
+      "end": 3389.57,
+      "text": "właśnie to była łza"
     },
     {
-      "start": 4034.35,
-      "end": 4036.35,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3389.57,
+      "end": 3391.17,
+      "text": "wzruszenia."
     },
     {
-      "start": 4036.35,
-      "end": 4037.35,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3391.17,
+      "end": 3391.75,
+      "text": "Dzień dobry."
     },
     {
-      "start": 4037.35,
-      "end": 4039.35,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3582.78,
+      "end": 3584.04,
+      "text": "Trzeci dzień Obscene"
     },
     {
-      "start": 4039.35,
-      "end": 4041.35,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3584.04,
+      "end": 3587.2,
+      "text": "Extreme to m.in. Krastowe"
     },
     {
-      "start": 4041.35,
-      "end": 4043.43,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3587.2,
+      "end": 3589.66,
+      "text": "War Plug z Ameryki,"
     },
     {
-      "start": 4043.43,
-      "end": 4047.43,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3589.66,
+      "end": 3590.48,
+      "text": "które było dobre."
     },
     {
-      "start": 4047.43,
-      "end": 4051.39,
-      "text": "Wiem, skomplikowane to, co się stało."
+      "start": 3590.48,
+      "end": 3592.28,
+      "text": "Hardkorowe Agrotoxico"
     },
     {
-      "start": 4265.17,
+      "start": 3592.28,
+      "end": 3593.72,
+      "text": "z Brazylii, które"
+    },
+    {
+      "start": 3593.72,
+      "end": 3595.38,
+      "text": "było bardzo dobre."
+    },
+    {
+      "start": 3595.38,
+      "end": 3596.82,
+      "text": "Żałuję, że nie kupiłem"
+    },
+    {
+      "start": 3596.82,
+      "end": 3597.81,
+      "text": "płyty, ale zbyt"
+    },
+    {
+      "start": 3597.81,
+      "end": 3598.96,
+      "text": "szybko się ze swoim"
+    },
+    {
+      "start": 3598.96,
+      "end": 3600.38,
+      "text": "towarem zwinęli."
+    },
+    {
+      "start": 3600.76,
+      "end": 3601.96,
+      "text": "Było też Sublime"
+    },
+    {
+      "start": 3601.96,
+      "end": 3604,
+      "text": "Cadaveric Decomposition,"
+    },
+    {
+      "start": 3604,
+      "end": 3605.8,
+      "text": "a więc grindowi weterani"
+    },
+    {
+      "start": 3605.8,
+      "end": 3607.22,
+      "text": "z Francji, w którym"
+    },
+    {
+      "start": 3607.22,
+      "end": 3609.1,
+      "text": "na żywo trochę zabrakło"
+    },
+    {
+      "start": 3609.1,
+      "end": 3610.88,
+      "text": "intensywności, zabrakło"
+    },
+    {
+      "start": 3610.88,
+      "end": 3612.65,
+      "text": "pełni brzmienia, no"
+    },
+    {
+      "start": 3612.65,
+      "end": 3614.28,
+      "text": "i trochę szkoda, bo"
+    },
+    {
+      "start": 3614.28,
+      "end": 3616.31,
+      "text": "wiele sobie obiecywałem"
+    },
+    {
+      "start": 3616.31,
+      "end": 3617.85,
+      "text": "po twórcach takich"
+    },
+    {
+      "start": 3617.85,
+      "end": 3619.38,
+      "text": "oto piosenek."
+    },
+    {
+      "start": 3798.08,
+      "end": 3800.02,
+      "text": "Nawiązali do pożegnania"
+    },
+    {
+      "start": 3800.02,
+      "end": 3802.59,
+      "text": "Black Sabbath w nieparlamentarny"
+    },
+    {
+      "start": 3802.59,
+      "end": 3803.9,
+      "text": "sposób twierdząc,"
+    },
+    {
+      "start": 3803.9,
+      "end": 3805.49,
+      "text": "że Black Sabbath bynajmniej"
+    },
+    {
+      "start": 3805.49,
+      "end": 3806.42,
+      "text": "nie jest takie"
+    },
+    {
+      "start": 3806.42,
+      "end": 3807.58,
+      "text": "dobre jak mówią na"
+    },
+    {
+      "start": 3807.58,
+      "end": 3808.44,
+      "text": "mieście."
+    },
+    {
+      "start": 3808.44,
+      "end": 3809.64,
+      "text": "My tu jesteśmy,"
+    },
+    {
+      "start": 3809.64,
+      "end": 3811.36,
+      "text": "żeby celebrować jedyny"
+    },
+    {
+      "start": 3811.36,
+      "end": 3813.3,
+      "text": "prawdziwy rock'n'rollowy"
+    },
+    {
+      "start": 3813.3,
+      "end": 3814.57,
+      "text": "zespół z Wielkiej"
+    },
+    {
+      "start": 3814.57,
+      "end": 3815.85,
+      "text": "Brytanii, czyli"
+    },
+    {
+      "start": 3815.85,
+      "end": 3817.94,
+      "text": "Status Quo twierdzili."
+    },
+    {
+      "start": 3818.66,
+      "end": 3820.16,
+      "text": "Ich muzyka jednak"
+    },
+    {
+      "start": 3820.16,
+      "end": 3822.07,
+      "text": "nie ma wiele wspólnego"
+    },
+    {
+      "start": 3822.07,
+      "end": 3823.55,
+      "text": "ze Status Quo, bo"
+    },
+    {
+      "start": 3823.55,
+      "end": 3825.66,
+      "text": "to punk grind, szybki,"
+    },
+    {
+      "start": 3825.66,
+      "end": 3828.36,
+      "text": "chaotyczny, nieokrzesany,"
+    },
+    {
+      "start": 3828.36,
+      "end": 3830.29,
+      "text": "świetny koncert dla"
+    },
+    {
+      "start": 3830.29,
+      "end": 3832.62,
+      "text": "miłośników garażowego"
+    },
+    {
+      "start": 3832.62,
+      "end": 3834.74,
+      "text": "hałasu ze Szwecji."
+    },
+    {
+      "start": 3915.64,
+      "end": 3917.64,
+      "text": "Niemal wszyscy uczestnicy"
+    },
+    {
+      "start": 3917.64,
+      "end": 3918.6,
+      "text": "Obstynik Stream"
+    },
+    {
+      "start": 3918.6,
+      "end": 3920.06,
+      "text": "mogą budzić niepokój"
+    },
+    {
+      "start": 3920.06,
+      "end": 3921.94,
+      "text": "w oczach przedstawicieli"
+    },
+    {
+      "start": 3921.94,
+      "end": 3923.8,
+      "text": "tak zwanego normalnego"
+    },
+    {
+      "start": 3923.8,
+      "end": 3925.01,
+      "text": "społeczeństwa, ale"
+    },
+    {
+      "start": 3925.01,
+      "end": 3926.51,
+      "text": "na tym festiwalu"
+    },
+    {
+      "start": 3926.51,
+      "end": 3927.96,
+      "text": "nie ma przemocy,"
+    },
+    {
+      "start": 3927.96,
+      "end": 3929.85,
+      "text": "panuje super przyjazna"
+    },
+    {
+      "start": 3929.85,
+      "end": 3931.22,
+      "text": "atmosfera, wszyscy"
+    },
+    {
+      "start": 3931.22,
+      "end": 3932.3,
+      "text": "są dla siebie uprzejmi,"
+    },
+    {
+      "start": 3932.3,
+      "end": 3933.9,
+      "text": "przepuszczają się w"
+    },
+    {
+      "start": 3933.9,
+      "end": 3935.56,
+      "text": "przejściu, kłaniają"
+    },
+    {
+      "start": 3935.56,
+      "end": 3937,
+      "text": "w pas, uśmiechają"
+    },
+    {
+      "start": 3937,
+      "end": 3938.4,
+      "text": "pełen wersal."
+    },
+    {
+      "start": 3938.86,
+      "end": 3940.3,
+      "text": "Dlaczego więc ktoś"
+    },
+    {
+      "start": 3940.3,
+      "end": 3941.7,
+      "text": "mógłby zapytać,"
+    },
+    {
+      "start": 3941.7,
+      "end": 3943.53,
+      "text": "mieliby budzić niepokój"
+    },
+    {
+      "start": 3943.53,
+      "end": 3945.62,
+      "text": "poza terenem festiwalu?"
+    },
+    {
+      "start": 3945.62,
+      "end": 3947.34,
+      "text": "No choćby ze względu"
+    },
+    {
+      "start": 3947.34,
+      "end": 3949.38,
+      "text": "na te wszystkie okropne"
+    },
+    {
+      "start": 3949.38,
+      "end": 3950.57,
+      "text": "koszulki, a"
+    },
+    {
+      "start": 3950.57,
+      "end": 3952.26,
+      "text": "właściwie koszulki"
+    },
+    {
+      "start": 3952.26,
+      "end": 3953.93,
+      "text": "nieokropne, ale z"
+    },
+    {
+      "start": 3953.93,
+      "end": 3955.49,
+      "text": "okropnymi wzorami"
+    },
+    {
+      "start": 3955.49,
+      "end": 3957.38,
+      "text": "lub treściami, o"
+    },
+    {
+      "start": 3957.38,
+      "end": 3959.8,
+      "text": "czym piosenkę ma zespół"
+    },
+    {
+      "start": 3959.8,
+      "end": 3961.72,
+      "text": "Raised by Owls."
+    },
+    {
+      "start": 3961.72,
+      "end": 3963.06,
+      "text": "To był jeden z tych"
+    },
+    {
+      "start": 3963.06,
+      "end": 3964.69,
+      "text": "koncertów, podczas"
+    },
+    {
+      "start": 3964.69,
+      "end": 3966.25,
+      "text": "których panowała na"
+    },
+    {
+      "start": 3966.25,
+      "end": 3967.03,
+      "text": "festiwalu"
+    },
+    {
+      "start": 3967.03,
+      "end": 3968.92,
+      "text": "najbardziej sielankowa"
+    },
+    {
+      "start": 3968.92,
+      "end": 3970.49,
+      "text": "atmosfera, zabawa"
+    },
+    {
+      "start": 3970.49,
+      "end": 3972.57,
+      "text": "była jak na Dzień Dziecka,"
+    },
+    {
+      "start": 3972.57,
+      "end": 3973.89,
+      "text": "pod sceną fruwały"
+    },
+    {
+      "start": 3973.89,
+      "end": 3975.95,
+      "text": "różne dmuchańce, fruwali"
+    },
+    {
+      "start": 3975.95,
+      "end": 3977.83,
+      "text": "też fani, a na scenie"
+    },
+    {
+      "start": 3977.83,
+      "end": 3979.56,
+      "text": "było trochę grindu"
+    },
+    {
+      "start": 3979.56,
+      "end": 3981.28,
+      "text": "i bardzo dużo głupich"
+    },
+    {
+      "start": 3981.28,
+      "end": 3983.5,
+      "text": "i zabawnych pomysłów."
+    },
+    {
+      "start": 3983.72,
+      "end": 3985.2,
+      "text": "Od coveru, tak to"
+    },
+    {
+      "start": 3985.2,
+      "end": 3986.66,
+      "text": "zapowiedzieli,"
+    },
+    {
+      "start": 3986.66,
+      "end": 3989.19,
+      "text": "najlepszego, ekstremalnego"
+    },
+    {
+      "start": 3989.19,
+      "end": 3990.75,
+      "text": "zespołu w historii"
+    },
+    {
+      "start": 3990.75,
+      "end": 3992.42,
+      "text": "metalu, czyli Limp"
+    },
+    {
+      "start": 3992.42,
+      "end": 3994.13,
+      "text": "Bizkit, po konkurs"
+    },
+    {
+      "start": 3994.13,
+      "end": 3995.66,
+      "text": "na taniec Alabani z"
+    },
+    {
+      "start": 3995.66,
+      "end": 3997.32,
+      "text": "Napalm Death."
+    },
+    {
+      "start": 3998.16,
+      "end": 3999.78,
+      "text": "Według muzyków Raised"
+    },
+    {
+      "start": 3999.78,
+      "end": 4001.4,
+      "text": "by Owls, wokalista"
+    },
+    {
+      "start": 4001.4,
+      "end": 4002.57,
+      "text": "Napalm Death na"
+    },
+    {
+      "start": 4002.57,
+      "end": 4003.92,
+      "text": "scenie zachowuje"
+    },
+    {
+      "start": 4003.92,
+      "end": 4005.36,
+      "text": "się jakby goniła go"
+    },
+    {
+      "start": 4005.36,
+      "end": 4006.64,
+      "text": "osa i kto widział"
+    },
+    {
+      "start": 4006.64,
+      "end": 4008.07,
+      "text": "Napalm Death, ten"
+    },
+    {
+      "start": 4008.07,
+      "end": 4009.5,
+      "text": "wie, że coś jest na"
+    },
+    {
+      "start": 4009.5,
+      "end": 4010.42,
+      "text": "rzeczy."
+    },
+    {
+      "start": 4011.2,
+      "end": 4012.37,
+      "text": "Konkurs wygrał wspominany"
+    },
+    {
+      "start": 4012.37,
+      "end": 4013.51,
+      "text": "już dzisiaj w tej"
+    },
+    {
+      "start": 4013.51,
+      "end": 4014.67,
+      "text": "audycji golas i w"
+    },
+    {
+      "start": 4014.67,
+      "end": 4015.75,
+      "text": "nagrodę od typa"
+    },
+    {
+      "start": 4015.75,
+      "end": 4017.36,
+      "text": "przebranego za muzyka"
+    },
+    {
+      "start": 4017.36,
+      "end": 4018.53,
+      "text": "Slipknot dostał"
+    },
+    {
+      "start": 4018.53,
+      "end": 4019.97,
+      "text": "flagę z Pitboolem,"
+    },
+    {
+      "start": 4019.97,
+      "end": 4021.34,
+      "text": "tym muzykiem."
+    },
+    {
+      "start": 4022.72,
+      "end": 4023.22,
+      "text": "Wiem, skomplikowane"
+    },
+    {
+      "start": 4023.22,
+      "end": 4024.74,
+      "text": "to, ale takie"
+    },
+    {
+      "start": 4024.74,
+      "end": 4026.45,
+      "text": "rzeczy tylko na Obscene"
+    },
+    {
+      "start": 4026.45,
+      "end": 4027.5,
+      "text": "Extreme."
+    },
+    {
+      "start": 4027.5,
+      "end": 4028.42,
+      "text": "Muzyka"
+    },
+    {
+      "start": 4265.31,
+      "end": 4266.62,
+      "text": "Brytyjscy weterani"
+    },
+    {
+      "start": 4266.62,
+      "end": 4268.42,
+      "text": "z Cancer dali solidny"
+    },
+    {
+      "start": 4268.42,
+      "end": 4270.09,
+      "text": "koncert, ale zarazem"
+    },
+    {
+      "start": 4270.09,
+      "end": 4271.67,
+      "text": "potwierdzili, dlaczego"
+    },
+    {
+      "start": 4271.67,
+      "end": 4273.37,
+      "text": "w świecie death metalu"
+    },
+    {
+      "start": 4273.37,
+      "end": 4274.7,
+      "text": "nigdy nie walczyli"
+    },
+    {
+      "start": 4274.7,
       "end": 4276.59,
-      "text": "Brytyjscy weterani z Cancer dali solidny koncert, ale zarazem potwierdzili, dlaczego w świecie death metalu nigdy nie walczyli w pierwszym szeregu."
+      "text": "w pierwszym szeregu."
     },
     {
       "start": 4277.09,
-      "end": 4281.87,
-      "text": "Raczej stanowili szerokie zaplecze tych najważniejszych."
+      "end": 4278.04,
+      "text": "Raczej stanowili"
+    },
+    {
+      "start": 4278.04,
+      "end": 4279.68,
+      "text": "szerokie zaplecze"
+    },
+    {
+      "start": 4279.68,
+      "end": 4281.85,
+      "text": "tych najważniejszych."
     },
     {
       "start": 4282.83,
+      "end": 4283.35,
+      "text": "Urozmaicaniem ich"
+    },
+    {
+      "start": 4283.35,
+      "end": 4284.87,
+      "text": "koncertu był popis"
+    },
+    {
+      "start": 4284.87,
+      "end": 4287.2,
+      "text": "stage divingu festiwalowego"
+    },
+    {
+      "start": 4287.2,
       "end": 4288.65,
-      "text": "Urozmaicaniem ich koncertu był popis stage divingu festiwalowego przedszkola."
+      "text": "przedszkola."
     },
     {
       "start": 4288.65,
+      "end": 4289.71,
+      "text": "To stały punkt"
+    },
+    {
+      "start": 4289.71,
+      "end": 4291.24,
+      "text": "programu Obscene"
+    },
+    {
+      "start": 4291.24,
+      "end": 4292.69,
+      "text": "Extreme. To taka"
+    },
+    {
+      "start": 4292.69,
+      "end": 4294.9,
+      "text": "świecka tradycja"
+    },
+    {
+      "start": 4294.9,
       "end": 4296.75,
-      "text": "To stały punkt programu Obscene Extreme. To taka świecka tradycja tej imprezy."
+      "text": "tej imprezy."
     },
     {
       "start": 4297.47,
+      "end": 4297.79,
+      "text": "Otóż rodzice,"
+    },
+    {
+      "start": 4297.79,
+      "end": 4299.08,
+      "text": "którzy przychodzą"
+    },
+    {
+      "start": 4299.08,
+      "end": 4300.06,
+      "text": "na festiwal z"
+    },
+    {
+      "start": 4300.06,
+      "end": 4301.17,
+      "text": "dzieciakami mogą"
+    },
+    {
+      "start": 4301.17,
+      "end": 4302.36,
+      "text": "liczyć na fachową"
+    },
+    {
+      "start": 4302.36,
+      "end": 4303.89,
+      "text": "opiekę w wyznaczonych"
+    },
+    {
+      "start": 4303.89,
       "end": 4304.79,
-      "text": "Otóż rodzice, którzy przychodzą na festiwal z dzieciakami mogą liczyć na fachową opiekę w wyznaczonych godzinach."
+      "text": "godzinach."
     },
     {
       "start": 4305.67,
+      "end": 4306.44,
+      "text": "I smarkacze tam robią"
+    },
+    {
+      "start": 4306.44,
+      "end": 4307.66,
+      "text": "to, co zwykle na"
+    },
+    {
+      "start": 4307.66,
+      "end": 4309.3,
+      "text": "festiwalach robią,"
+    },
+    {
+      "start": 4309.3,
+      "end": 4311,
+      "text": "bo tego rodzaju usługi"
+    },
+    {
+      "start": 4311,
+      "end": 4312.4,
+      "text": "są powszechne, a"
+    },
+    {
+      "start": 4312.4,
+      "end": 4313.41,
+      "text": "więc coś tam malują,"
+    },
+    {
+      "start": 4313.41,
       "end": 4314.07,
-      "text": "I smarkacze tam robią to, co zwykle na festiwalach robią, bo tego rodzaju usługi są powszechne, a więc coś tam malują, bawią się."
+      "text": "bawią się."
     },
     {
       "start": 4314.07,
-      "end": 4324.51,
-      "text": "Na Obscene dodatkowo uczą się skakać ze sceny i robią to również podczas regularnego koncertu."
+      "end": 4316.6,
+      "text": "Na Obscene dodatkowo"
+    },
+    {
+      "start": 4316.6,
+      "end": 4318.24,
+      "text": "uczą się skakać ze"
+    },
+    {
+      "start": 4318.24,
+      "end": 4320.29,
+      "text": "sceny i robią to"
+    },
+    {
+      "start": 4320.29,
+      "end": 4321.62,
+      "text": "również podczas"
+    },
+    {
+      "start": 4321.62,
+      "end": 4324.53,
+      "text": "regularnego koncertu."
     },
     {
       "start": 4325.57,
-      "end": 4338.29,
-      "text": "Mowa o dzieciakach nawet dwu czy trzyletnich, które rozpędzają się, biegną na skraj sceny i na szczupaka, na główkę lecą prosto w ręce ustawionych odpowiednio ochroniarzy,"
+      "end": 4325.73,
+      "text": "Mowa o dzieciakach"
     },
     {
-      "start": 4338.29,
-      "end": 4347.19,
-      "text": "którzy w dodatku niosą te maluchy na rękach przez jakiś czas, więc nic dziwnego, że smarkacze wracają, by skoczyć po raz drugi i trzeci."
+      "start": 4325.73,
+      "end": 4327.48,
+      "text": "nawet dwu czy trzyletnich,"
     },
     {
-      "start": 4347.81,
-      "end": 4352.41,
-      "text": "I to naprawdę wygląda jak doskonała zabawa."
+      "start": 4327.48,
+      "end": 4328.59,
+      "text": "które rozpędzają"
+    },
+    {
+      "start": 4328.59,
+      "end": 4329.92,
+      "text": "się, biegną na skraj"
+    },
+    {
+      "start": 4329.92,
+      "end": 4332.27,
+      "text": "sceny i na szczupaka,"
+    },
+    {
+      "start": 4332.27,
+      "end": 4333.83,
+      "text": "na główkę lecą"
+    },
+    {
+      "start": 4333.83,
+      "end": 4336.02,
+      "text": "prosto w ręce ustawionych"
+    },
+    {
+      "start": 4336.02,
+      "end": 4338.31,
+      "text": "odpowiednio ochroniarzy,"
+    },
+    {
+      "start": 4338.31,
+      "end": 4339.75,
+      "text": "którzy w dodatku niosą"
+    },
+    {
+      "start": 4339.75,
+      "end": 4341.04,
+      "text": "te maluchy na rękach"
+    },
+    {
+      "start": 4341.04,
+      "end": 4342.28,
+      "text": "przez jakiś czas,"
+    },
+    {
+      "start": 4342.28,
+      "end": 4343.58,
+      "text": "więc nic dziwnego,"
+    },
+    {
+      "start": 4343.58,
+      "end": 4344.94,
+      "text": "że smarkacze wracają"
+    },
+    {
+      "start": 4344.94,
+      "end": 4346,
+      "text": "by skoczyć po raz"
+    },
+    {
+      "start": 4346,
+      "end": 4347.73,
+      "text": "drugi i trzeci i to"
+    },
+    {
+      "start": 4347.73,
+      "end": 4349.17,
+      "text": "naprawdę wygląda"
+    },
+    {
+      "start": 4349.17,
+      "end": 4352.43,
+      "text": "jak doskonała zabawa."
     },
     {
       "start": 4353.59,
-      "end": 4356.29,
-      "text": "Kiedyś bardzo lubiłem holenderski God the Throne."
+      "end": 4354.8,
+      "text": "Kiedyś bardzo lubiłem"
     },
     {
-      "start": 4356.29,
+      "start": 4354.8,
+      "end": 4355.89,
+      "text": "holenderski God the"
+    },
+    {
+      "start": 4355.89,
+      "end": 4357.31,
+      "text": "Throne, później lubiłem"
+    },
+    {
+      "start": 4357.31,
+      "end": 4358.48,
+      "text": "ich nieco mniej, a"
+    },
+    {
+      "start": 4358.48,
+      "end": 4360.09,
+      "text": "koncert na Obscene"
+    },
+    {
+      "start": 4360.09,
+      "end": 4361.65,
+      "text": "Extreme w tym roku"
+    },
+    {
+      "start": 4361.65,
+      "end": 4363.33,
+      "text": "zaczęli mizernie,"
+    },
+    {
+      "start": 4363.33,
+      "end": 4365.29,
+      "text": "rozpaczliwie szukając"
+    },
+    {
+      "start": 4365.29,
       "end": 4366.41,
-      "text": "Później lubiłem ich nieco mniej, a koncert na Obscene Extreme w tym roku zaczęli mizernie, rozpaczliwie szukając brzmienia."
+      "text": "brzmienia."
     },
     {
-      "start": 4367.29,
+      "start": 4367.23,
+      "end": 4368.35,
+      "text": "Zakończyli jednak"
+    },
+    {
+      "start": 4368.35,
+      "end": 4369.4,
+      "text": "już triumfalnie z"
+    },
+    {
+      "start": 4369.4,
+      "end": 4370.87,
+      "text": "tarczą, więc zasłużyli"
+    },
+    {
+      "start": 4370.87,
+      "end": 4371.85,
+      "text": "na trochę więcej"
+    },
+    {
+      "start": 4371.85,
       "end": 4373.49,
-      "text": "Zakończyli jednak już triumfalnie z tarczą, więc zasłużyli na trochę więcej niż tylko wspomnienie."
+      "text": "niż tylko wspomnienie."
     },
     {
       "start": 4373.49,
+      "end": 4375.53,
+      "text": "Tym bardziej, że obchodzą"
+    },
+    {
+      "start": 4375.53,
+      "end": 4377.15,
+      "text": "okrągłe urodziny,"
+    },
+    {
+      "start": 4377.15,
+      "end": 4378.72,
+      "text": "więc w naszym nocnym"
+    },
+    {
+      "start": 4378.72,
+      "end": 4380.3,
+      "text": "koncercie życzeń do"
+    },
+    {
+      "start": 4380.3,
+      "end": 4382.02,
+      "text": "serdeczności kwiatów"
+    },
+    {
+      "start": 4382.02,
+      "end": 4383.49,
+      "text": "nadesłanych przez"
+    },
+    {
+      "start": 4383.49,
+      "end": 4385.31,
+      "text": "szwagra Stanisława,"
+    },
+    {
+      "start": 4385.31,
+      "end": 4387.01,
+      "text": "i kuzynkę Izabelę,"
+    },
+    {
+      "start": 4387.01,
       "end": 4388.79,
-      "text": "Tym bardziej, że obchodzą okrągłe urodziny, więc w naszym nocnym koncercie życzeń do serdeczności kwiatów nadesłanych przez szwagra Stanisława i kuzynkę Izabelę dołączamy piosenkę."
+      "text": "dołączamy piosenkę."
     },
     {
-      "start": 4597.22,
+      "start": 4598.24,
+      "end": 4599.12,
+      "text": "Najjaśniejszym"
+    },
+    {
+      "start": 4599.12,
+      "end": 4600.42,
+      "text": "punktem trzeciego dnia"
+    },
+    {
+      "start": 4600.42,
+      "end": 4602.39,
+      "text": "był dla mnie koncert"
+    },
+    {
+      "start": 4602.39,
+      "end": 4604.13,
+      "text": "zdeprawowanych chirurgów"
+    },
+    {
+      "start": 4604.13,
       "end": 4605.96,
-      "text": "Najjaśniejszym punktem trzeciego dnia był dla mnie koncert zdeprawowanych chirurgów z General Surgery."
+      "text": "z General Surgery."
     },
     {
-      "start": 4606.56,
+      "start": 4606.52,
+      "end": 4607.16,
+      "text": "Szwedzi weszli na"
+    },
+    {
+      "start": 4607.16,
+      "end": 4609.24,
+      "text": "scenę w białych lekarskich,"
+    },
+    {
+      "start": 4609.24,
+      "end": 4609.96,
+      "text": "w dziankach"
+    },
+    {
+      "start": 4609.96,
+      "end": 4611.5,
+      "text": "oczywiście uwalonych"
+    },
+    {
+      "start": 4611.5,
+      "end": 4613.02,
+      "text": "krwią, a wokalista"
+    },
+    {
+      "start": 4613.02,
+      "end": 4614.38,
+      "text": "miał tej posoki spory"
+    },
+    {
+      "start": 4614.38,
+      "end": 4615.92,
+      "text": "zapas, więc polewał"
+    },
+    {
+      "start": 4615.92,
+      "end": 4617.12,
+      "text": "nią publiczność z"
+    },
+    {
+      "start": 4617.12,
       "end": 4618.46,
-      "text": "Szwedzi weszli na scenę w białych lekarskich, w dziankach oczywiście uwalonych krwią, a wokalista miał tej posoki spory zapas, więc polewał nią publiczność z pierwszych rzędów."
+      "text": "pierwszych rzędów."
     },
     {
       "start": 4619.46,
+      "end": 4620.86,
+      "text": "I od tej pory nie"
+    },
+    {
+      "start": 4620.86,
+      "end": 4622.27,
+      "text": "można już było na"
+    },
+    {
+      "start": 4622.27,
+      "end": 4623.71,
+      "text": "Obscene Extreme"
+    },
+    {
+      "start": 4623.71,
+      "end": 4626.11,
+      "text": "2025 odróżnić kto"
+    },
+    {
+      "start": 4626.11,
+      "end": 4628.19,
+      "text": "odniósł prawdziwe rany"
+    },
+    {
+      "start": 4628.19,
+      "end": 4629.96,
+      "text": "w boju pod sceną, a"
+    },
+    {
+      "start": 4629.96,
+      "end": 4631.48,
+      "text": "kto po prostu świetnie"
+    },
+    {
+      "start": 4631.48,
+      "end": 4633,
+      "text": "się bawił na koncercie"
+    },
+    {
+      "start": 4633,
       "end": 4634.38,
-      "text": "I od tej pory nie można już było na Obscene Extreme 2025 odróżnić kto odniósł prawdziwe rany w boju pod sceną, a kto po prostu świetnie się bawił na koncercie General Surgery."
+      "text": "General Surgery."
     },
     {
       "start": 4634.38,
-      "end": 4647.42,
-      "text": "Ten zespół to hołd dla wczesnego Karkas i robi to nie gorzej niż Karkas robił, kiedy jeszcze grał chirurgiczny goregrind."
+      "end": 4636.2,
+      "text": "Ten zespół to hołd"
     },
     {
-      "start": 4647.42,
+      "start": 4636.2,
+      "end": 4638.39,
+      "text": "dla wczesnego Karkas"
+    },
+    {
+      "start": 4638.39,
+      "end": 4640.64,
+      "text": "i robi to nie gorzej"
+    },
+    {
+      "start": 4640.64,
+      "end": 4642.3,
+      "text": "niż Karkas robił,"
+    },
+    {
+      "start": 4642.3,
+      "end": 4644.27,
+      "text": "kiedy jeszcze grał"
+    },
+    {
+      "start": 4644.27,
+      "end": 4647.4,
+      "text": "chirurgiczny goregrind."
+    },
+    {
+      "start": 4647.4,
+      "end": 4649.09,
+      "text": "I szkoda tylko, że"
+    },
+    {
+      "start": 4649.09,
+      "end": 4650.76,
+      "text": "Szwedzi tak rzadko"
+    },
+    {
+      "start": 4650.76,
+      "end": 4652.73,
+      "text": "wydają nowe rzeczy,"
+    },
+    {
+      "start": 4652.73,
+      "end": 4654.89,
+      "text": "bo chciałoby się słyszeć"
+    },
+    {
+      "start": 4654.89,
+      "end": 4656.69,
+      "text": "tej muzyki więcej,"
+    },
+    {
+      "start": 4656.69,
+      "end": 4658.06,
+      "text": "a co za tym idzie"
+    },
+    {
+      "start": 4658.06,
+      "end": 4659.76,
+      "text": "więcej, częściej"
+    },
+    {
+      "start": 4659.76,
       "end": 4662.44,
-      "text": "I szkoda tylko, że Szwedzi tak rzadko wydają nowe rzeczy, bo chciałoby się słyszeć tej muzyki więcej, a co za tym idzie więcej, częściej ich na scenach oglądać."
+      "text": "ich na scenach oglądać."
     },
     {
-      "start": 4663.14,
+      "start": 4663.12,
+      "end": 4663.8,
+      "text": "Posłuchamy General"
+    },
+    {
+      "start": 4663.8,
+      "end": 4665.85,
+      "text": "Surgery w dwóch utworach."
+    },
+    {
+      "start": 4665.85,
+      "end": 4667.33,
+      "text": "Jeden to hołd dla"
+    },
+    {
+      "start": 4667.33,
+      "end": 4669.84,
+      "text": "naszego nieodżałowanego"
+    },
+    {
+      "start": 4669.84,
+      "end": 4671.67,
+      "text": "Dead Infection, a"
+    },
+    {
+      "start": 4671.67,
+      "end": 4674.29,
+      "text": "drugi to autorska piosenka"
+    },
+    {
+      "start": 4674.29,
       "end": 4676.34,
-      "text": "Posłuchamy General Surgery w dwóch utworach. Jeden to hołd dla naszego nieodżałowanego Dead Infection, a drugi to autorska piosenka General Surgery."
+      "text": "General Surgery."
     },
     {
-      "start": 4676.34,
-      "end": 4679.88,
-      "text": "A więc hołd, jak wspomniałem, dla Karkas."
+      "start": 4676.9,
+      "end": 4677.74,
+      "text": "a więc hołd, jak"
     },
     {
-      "start": 4983.94,
+      "start": 4677.74,
+      "end": 4679.36,
+      "text": "wspomniałem, dla"
+    },
+    {
+      "start": 4985.02,
+      "end": 4986.28,
+      "text": "Niestety nie wiem,"
+    },
+    {
+      "start": 4986.28,
+      "end": 4987.61,
+      "text": "jak tego dnia wypadły"
+    },
+    {
+      "start": 4987.61,
+      "end": 4989.2,
+      "text": "grupy Fulchi i Antichrist"
+    },
+    {
+      "start": 4989.2,
+      "end": 4990.36,
+      "text": "Siege Machine, bo"
+    },
+    {
+      "start": 4990.36,
+      "end": 4992.58,
+      "text": "grali bardzo późno,"
+    },
+    {
+      "start": 4992.58,
+      "end": 4994.14,
+      "text": "a ja już byłem przemoczony,"
+    },
+    {
+      "start": 4994.14,
+      "end": 4995.58,
+      "text": "zziębnięty i zmęczony,"
+    },
+    {
+      "start": 4995.58,
+      "end": 4996.93,
+      "text": "więc udałem się w"
+    },
+    {
+      "start": 4996.93,
+      "end": 4999.23,
+      "text": "miejsce suche i wyposażone"
+    },
+    {
+      "start": 4999.23,
       "end": 5000.1,
-      "text": "Niestety nie wiem, jak tego dnia wypadły grupy Fulci i Antichrist Siege Machine, bo grali bardzo późno, a ja już byłem przemoczony, zziębnięty i zmęczony, więc udałem się w miejsce suche i wyposażone w łóżko."
+      "text": "w łóżko."
     },
     {
       "start": 5000.48,
+      "end": 5002.08,
+      "text": "No cóż, letnie festiwale"
+    },
+    {
+      "start": 5002.08,
+      "end": 5003.34,
+      "text": "są fajniejsze,"
+    },
+    {
+      "start": 5003.34,
+      "end": 5004.6,
+      "text": "kiedy pogoda nie"
+    },
+    {
+      "start": 5004.6,
+      "end": 5006.42,
+      "text": "jest listopadowa."
+    },
+    {
+      "start": 5006.42,
+      "end": 5007.68,
+      "text": "Na pocieszenie"
+    },
+    {
+      "start": 5007.68,
+      "end": 5009.39,
+      "text": "sobie i wam puszczę"
+    },
+    {
+      "start": 5009.39,
+      "end": 5011.51,
+      "text": "piosenkę Fulchi, bo"
+    },
+    {
+      "start": 5011.51,
       "end": 5013.28,
-      "text": "No cóż, letnie festiwale są fajniejsze, kiedy pogoda nie jest listopadowa. Na pocieszenie sobie i wam puszczę piosenkę Fulci, bo jest ładna i mądra."
+      "text": "jest ładna i mądra."
     },
     {
       "start": 5013.28,
+      "end": 5015.09,
+      "text": "Jest to utwór tytułowy"
+    },
+    {
+      "start": 5015.09,
+      "end": 5016.9,
+      "text": "z ich najnowszej płyty"
+    },
+    {
+      "start": 5016.9,
       "end": 5018.6,
-      "text": "Jest to utwór tytułowy z ich najnowszej płyty Duckface Killings."
+      "text": "Duckface Killings."
     },
     {
-      "start": 5187.97,
-      "end": 5201.91,
-      "text": "Nie oczekiwanymi zwycięzcami ostatniego dnia i chyba całego festiwalu okazali się Francuzi z Inhumade, którzy odwiedzili Obscene Extreme w ramach swojej pożegnalnej trasy."
+      "start": 5189.02,
+      "end": 5190.97,
+      "text": "Nieoczekiwanymi zwycięzcami"
     },
     {
-      "start": 5202.41,
-      "end": 5215.63,
-      "text": "Grają razem od 1990 roku. Najpierw był to death metal, potem bardziej grind. I choć Inhumade są w życiowej formie, w listopadzie schodzą ze sceny."
+      "start": 5190.97,
+      "end": 5192.11,
+      "text": "ostatniego dnia i"
     },
     {
-      "start": 5215.63,
-      "end": 5226.17,
-      "text": "W Trutnowie przyrzekali, że na pewno nie powrócą jak jakiś slayer, że ich śmierć będzie nieodwołalna i definitywna."
+      "start": 5192.11,
+      "end": 5193.84,
+      "text": "chyba całego festiwalu"
     },
     {
-      "start": 5226.87,
-      "end": 5238.11,
-      "text": "I muszę powiedzieć, że nie wyglądali na takich, co rzucają słowa na wiatr, więc jeśli do listopada możecie jeszcze gdzieś ich zobaczyć, zróbcie to koniecznie."
+      "start": 5193.84,
+      "end": 5195.56,
+      "text": "okazali się Francuzi"
     },
     {
-      "start": 5322.8,
+      "start": 5195.56,
+      "end": 5197.06,
+      "text": "z Inhumade, którzy"
+    },
+    {
+      "start": 5197.06,
+      "end": 5198.47,
+      "text": "odwiedzili Obscene"
+    },
+    {
+      "start": 5198.47,
+      "end": 5199.66,
+      "text": "Extreme w ramach"
+    },
+    {
+      "start": 5199.66,
+      "end": 5201.09,
+      "text": "swojej pożegnalnej"
+    },
+    {
+      "start": 5201.09,
+      "end": 5201.9,
+      "text": "trasy."
+    },
+    {
+      "start": 5202.94,
+      "end": 5204.86,
+      "text": "Grają razem od 1990"
+    },
+    {
+      "start": 5204.86,
+      "end": 5206.75,
+      "text": "roku. Najpierw był"
+    },
+    {
+      "start": 5206.75,
+      "end": 5207.67,
+      "text": "to death metal,"
+    },
+    {
+      "start": 5207.67,
+      "end": 5208.69,
+      "text": "potem bardziej"
+    },
+    {
+      "start": 5208.69,
+      "end": 5210.56,
+      "text": "grind. I choć Inhumade"
+    },
+    {
+      "start": 5210.56,
+      "end": 5212.57,
+      "text": "są w życiowej formie,"
+    },
+    {
+      "start": 5212.57,
+      "end": 5214.5,
+      "text": "w listopadzie schodzą"
+    },
+    {
+      "start": 5214.5,
+      "end": 5215.62,
+      "text": "ze sceny."
+    },
+    {
+      "start": 5215.62,
+      "end": 5217.93,
+      "text": "W Trutnowie przyrzekali,"
+    },
+    {
+      "start": 5217.93,
+      "end": 5219.92,
+      "text": "że na pewno nie powrócą"
+    },
+    {
+      "start": 5219.92,
+      "end": 5221.51,
+      "text": "jak jakiś slejer,"
+    },
+    {
+      "start": 5221.51,
+      "end": 5222.6,
+      "text": "że ich śmierć"
+    },
+    {
+      "start": 5222.6,
+      "end": 5224.44,
+      "text": "będzie nieodwołalna"
+    },
+    {
+      "start": 5224.44,
+      "end": 5226.16,
+      "text": "i definitywna."
+    },
+    {
+      "start": 5226.86,
+      "end": 5227.68,
+      "text": "I muszę powiedzieć,"
+    },
+    {
+      "start": 5227.68,
+      "end": 5229.03,
+      "text": "że nie wyglądali na"
+    },
+    {
+      "start": 5229.03,
+      "end": 5230.47,
+      "text": "takich, co rzucają"
+    },
+    {
+      "start": 5230.47,
+      "end": 5231.64,
+      "text": "słowa na wiatr,"
+    },
+    {
+      "start": 5231.64,
+      "end": 5233.45,
+      "text": "więc jeśli do listopada"
+    },
+    {
+      "start": 5233.45,
+      "end": 5234.9,
+      "text": "możecie jeszcze"
+    },
+    {
+      "start": 5234.9,
+      "end": 5236.11,
+      "text": "gdzieś ich zobaczyć,"
+    },
+    {
+      "start": 5236.11,
+      "end": 5238.1,
+      "text": "zróbcie to koniecznie."
+    },
+    {
+      "start": 5238.1,
+      "end": 5238.56,
+      "text": "Muzyka"
+    },
+    {
+      "start": 5323.16,
+      "end": 5324.6,
+      "text": "Co konkretnie zachwyciło"
+    },
+    {
+      "start": 5324.6,
       "end": 5326.26,
-      "text": "Co konkretnie zachwyciło mnie w koncercie Inhumade?"
+      "text": "mnie w koncercie Inhumade?"
     },
     {
-      "start": 5326.92,
+      "start": 5326.9,
+      "end": 5327.35,
+      "text": "Po pierwsze,"
+    },
+    {
+      "start": 5327.35,
+      "end": 5328.83,
+      "text": "absolutna dziczna"
+    },
+    {
+      "start": 5328.83,
       "end": 5329.64,
-      "text": "Po pierwsze, absolutna dzicz na scenie."
+      "text": "scenie."
     },
     {
       "start": 5330.16,
+      "end": 5331.44,
+      "text": "Muzycy wpadli na nią"
+    },
+    {
+      "start": 5331.44,
+      "end": 5332.96,
+      "text": "jak wystrzeleni z"
+    },
+    {
+      "start": 5332.96,
       "end": 5333.88,
-      "text": "Muzycy wpadli na nią jak wystrzeleni z procy."
+      "text": "procy."
     },
     {
-      "start": 5334.4,
+      "start": 5334.6,
+      "end": 5335,
+      "text": "Wokalista, zanim"
+    },
+    {
+      "start": 5335,
+      "end": 5335.88,
+      "text": "wydobył z siebie"
+    },
+    {
+      "start": 5335.88,
+      "end": 5337.02,
+      "text": "pierwszy dźwięk,"
+    },
+    {
+      "start": 5337.02,
       "end": 5339.86,
-      "text": "Wokalista, zanim wydobył z siebie pierwszy dźwięk, sprzedał kopa gitarzyście,"
+      "text": "sprzedał kopa gitarzyście,"
     },
     {
-      "start": 5340.26,
-      "end": 5345.02,
-      "text": "a siebie walił po łbie mikrofonem z taką siłą, że natychmiast zalał się krwią."
+      "start": 5339.86,
+      "end": 5341.26,
+      "text": "a siebie walił po łbie"
     },
     {
-      "start": 5345.82,
-      "end": 5352.02,
-      "text": "Mimo to walił się nim dalej i po kilku piosenkach mikrofon się zepsuł."
+      "start": 5341.26,
+      "end": 5342.43,
+      "text": "mikrofonem z taką"
     },
     {
-      "start": 5352.24,
+      "start": 5342.43,
+      "end": 5343.89,
+      "text": "siłą, że natychmiast"
+    },
+    {
+      "start": 5343.89,
+      "end": 5345.04,
+      "text": "zalał się krwią."
+    },
+    {
+      "start": 5345.86,
+      "end": 5346.67,
+      "text": "Mimo to walił się"
+    },
+    {
+      "start": 5346.67,
+      "end": 5348.59,
+      "text": "nim dalej i po kilku"
+    },
+    {
+      "start": 5348.59,
+      "end": 5350.64,
+      "text": "piosenkach mikrofon"
+    },
+    {
+      "start": 5350.64,
+      "end": 5352.08,
+      "text": "się zepsuł,"
+    },
+    {
+      "start": 5352.74,
+      "end": 5354.11,
+      "text": "bo na pewno nie był"
+    },
+    {
+      "start": 5354.11,
+      "end": 5355.47,
+      "text": "używany zgodnie z"
+    },
+    {
+      "start": 5355.47,
       "end": 5357.3,
-      "text": "Bo na pewno nie był używany zgodnie z instrukcją obsługi."
+      "text": "instrukcją obsługi."
     },
     {
       "start": 5357.9,
-      "end": 5363.4,
-      "text": "A śpiewak ów, czyli Kristoff, oprócz tego, że sam ryczał i kwiczał najlepiej jak potrafił,"
+      "end": 5358.57,
+      "text": "A śpiewak ów, czyli"
     },
     {
-      "start": 5364.22,
+      "start": 5358.57,
+      "end": 5359.87,
+      "text": "Christoph, oprócz"
+    },
+    {
+      "start": 5359.87,
+      "end": 5361.16,
+      "text": "tego, że sam ryczał"
+    },
+    {
+      "start": 5361.16,
+      "end": 5362.61,
+      "text": "i kwiczał najlepiej"
+    },
+    {
+      "start": 5362.61,
+      "end": 5363.4,
+      "text": "jak potrafił,"
+    },
+    {
+      "start": 5363.68,
+      "end": 5364.8,
+      "text": "dzielił się też chętnie"
+    },
+    {
+      "start": 5364.8,
+      "end": 5366.13,
+      "text": "rzeczonym mikrofonem"
+    },
+    {
+      "start": 5366.13,
+      "end": 5367.42,
+      "text": "z przedstawicielami"
+    },
+    {
+      "start": 5367.42,
       "end": 5368.32,
-      "text": "dzielił się też chętnie rzeczonym mikrofonem z przedstawicielami publiczności"
+      "text": "publiczności"
     },
     {
       "start": 5368.32,
-      "end": 5372.3,
-      "text": "masowo wdzierającymi się na scenę."
+      "end": 5370.68,
+      "text": "masowo wdzierającymi"
     },
     {
-      "start": 5372.86,
-      "end": 5376.14,
-      "text": "Sam do nich też zresztą chętnie schodził."
+      "start": 5370.68,
+      "end": 5372.32,
+      "text": "się na scenę."
+    },
+    {
+      "start": 5373.14,
+      "end": 5374.26,
+      "text": "Sam do nich też zresztą"
+    },
+    {
+      "start": 5374.26,
+      "end": 5376.16,
+      "text": "chętnie schodził."
     },
     {
       "start": 5376.96,
-      "end": 5380.28,
-      "text": "Róbmy ścianę śmierci, zachęcał."
+      "end": 5378.38,
+      "text": "Róbmy ścianę śmierci,"
     },
     {
-      "start": 5380.28,
+      "start": 5378.38,
+      "end": 5380.42,
+      "text": "zachęcał, ale to ja"
+    },
+    {
+      "start": 5380.42,
       "end": 5382,
-      "text": "Ale to ja jestem celem."
+      "text": "jestem celem."
     },
     {
-      "start": 5382.38,
-      "end": 5384.32,
-      "text": "Na mnie wpadajcie, nie boję się was."
+      "start": 5382.32,
+      "end": 5383.31,
+      "text": "Na mnie wpadajcie,"
     },
     {
-      "start": 5385.22,
+      "start": 5383.31,
+      "end": 5384.3,
+      "text": "nie boję się was."
+    },
+    {
+      "start": 5385.56,
+      "end": 5385.95,
+      "text": "No i nie bali się"
+    },
+    {
+      "start": 5385.95,
       "end": 5387.52,
-      "text": "No i nie bali się oni jego również."
+      "text": "oni jego również."
     },
     {
-      "start": 5387.78,
-      "end": 5391.32,
-      "text": "Działy się tam rzeczy straszne, sceny dantejskie."
+      "start": 5387.84,
+      "end": 5388.48,
+      "text": "Działy się tam"
+    },
+    {
+      "start": 5388.48,
+      "end": 5389.77,
+      "text": "rzeczy straszne,"
+    },
+    {
+      "start": 5389.77,
+      "end": 5391.3,
+      "text": "sceny dantejskie."
     },
     {
       "start": 5392.04,
+      "end": 5392.99,
+      "text": "Inhumade dali na"
+    },
+    {
+      "start": 5392.99,
+      "end": 5395.78,
+      "text": "obstin chory, wspaniały"
+    },
+    {
+      "start": 5395.78,
       "end": 5396.56,
-      "text": "Inhumade dali na obstin chory, wspaniały show."
+      "text": "show."
     },
     {
       "start": 5396.74,
-      "end": 5403.28,
-      "text": "Tak dobry, że nawet ochroniarze i jeden sanitariusz skakali ze sceny."
+      "end": 5398.39,
+      "text": "Tak dobry, że nawet"
     },
     {
-      "start": 5403.28,
-      "end": 5405.78,
-      "text": "Wszystkie prawa zastrzeżone."
+      "start": 5398.39,
+      "end": 5400.48,
+      "text": "ochroniarze i jeden"
     },
     {
-      "start": 5535.84,
-      "end": 5539.96,
-      "text": "Wielkie prawa zastrzeżone."
+      "start": 5400.48,
+      "end": 5402.21,
+      "text": "sanitariusz skakali"
     },
     {
-      "start": 5683.62,
-      "end": 5697.82,
-      "text": "Nad użyciem byłoby powiedzieć, że lack of interest nie wzbudzili żadnego zainteresowania, no ale po Inhumane trudno było utrzymać podobny poziom zaangażowania publiczności."
+      "start": 5402.21,
+      "end": 5403.26,
+      "text": "ze sceny."
     },
     {
-      "start": 5698.06,
-      "end": 5708.26,
-      "text": "Tak czy owak otrzymaliśmy cenną lekcję amerykańskiego power violence, a że numery były krótkie, lack of interest skończyli długo przed czasem."
+      "start": 5684.67,
+      "end": 5685.95,
+      "text": "Nadużyciem byłoby"
     },
     {
-      "start": 5709.58,
-      "end": 5721.3,
-      "text": "Undergang miał więc sposobność, by bez pośpiechu wykręcić sobie brzmienie potwora, dokładnie takie, jakiego Duńczycy potrzebowali."
+      "start": 5685.95,
+      "end": 5687.41,
+      "text": "powiedzieć, że lack"
     },
     {
-      "start": 5721.54,
-      "end": 5731.72,
-      "text": "Nie wszyscy o tym wiedzą, ale death metal to miłość, mówił wokalista ze sceny podczas koncertu."
+      "start": 5687.41,
+      "end": 5689.69,
+      "text": "of interest nie wzbudzili"
     },
     {
-      "start": 5732.3,
-      "end": 5749.08,
-      "text": "Ich wersja miłości jest lepka, cuchnąca, uderza tak, żeby pozostawić ślady, oblepia każdą komórkę bezbronnego ciała, dusi i żre, sypie sól w świeże rany i otwiera stare."
+      "start": 5689.69,
+      "end": 5691.07,
+      "text": "żadnego zainteresowania,"
     },
     {
-      "start": 5749.68,
-      "end": 5753.96,
-      "text": "Odwapnia kości i łamie je jak zapałki."
+      "start": 5691.07,
+      "end": 5692.42,
+      "text": "no ale po Inhumade"
     },
     {
-      "start": 5754.74,
-      "end": 5757.04,
+      "start": 5692.42,
+      "end": 5694.04,
+      "text": "trudno było utrzymać"
+    },
+    {
+      "start": 5694.04,
+      "end": 5696.38,
+      "text": "podobny poziom zaangażowania"
+    },
+    {
+      "start": 5696.38,
+      "end": 5697.83,
+      "text": "publiczności."
+    },
+    {
+      "start": 5697.95,
+      "end": 5699.6,
+      "text": "Tak czy owak otrzymaliśmy"
+    },
+    {
+      "start": 5699.6,
+      "end": 5701.61,
+      "text": "cenną lekcję amerykańskiego"
+    },
+    {
+      "start": 5701.61,
+      "end": 5702.92,
+      "text": "power violence, a"
+    },
+    {
+      "start": 5702.92,
+      "end": 5704.93,
+      "text": "że numery były krótkie,"
+    },
+    {
+      "start": 5704.93,
+      "end": 5706.48,
+      "text": "lack of interest skończyli"
+    },
+    {
+      "start": 5706.48,
+      "end": 5708.25,
+      "text": "długo przed czasem."
+    },
+    {
+      "start": 5709.57,
+      "end": 5711.22,
+      "text": "Undergang miał więc"
+    },
+    {
+      "start": 5711.22,
+      "end": 5712.86,
+      "text": "sposobność, by bez"
+    },
+    {
+      "start": 5712.86,
+      "end": 5714.48,
+      "text": "pośpiechu wykręcić"
+    },
+    {
+      "start": 5714.48,
+      "end": 5716.67,
+      "text": "sobie brzmienie potwora,"
+    },
+    {
+      "start": 5716.67,
+      "end": 5718.21,
+      "text": "dokładnie takie,"
+    },
+    {
+      "start": 5718.21,
+      "end": 5719.65,
+      "text": "jakiego Duńczycy"
+    },
+    {
+      "start": 5719.65,
+      "end": 5721.29,
+      "text": "potrzebowali."
+    },
+    {
+      "start": 5721.59,
+      "end": 5723.01,
+      "text": "Nie wszyscy o tym"
+    },
+    {
+      "start": 5723.01,
+      "end": 5724.97,
+      "text": "wiedzą, ale death"
+    },
+    {
+      "start": 5724.97,
+      "end": 5726.8,
+      "text": "metal to miłość,"
+    },
+    {
+      "start": 5726.8,
+      "end": 5728.75,
+      "text": "mówił wokalista ze"
+    },
+    {
+      "start": 5728.75,
+      "end": 5731.71,
+      "text": "sceny podczas koncertu."
+    },
+    {
+      "start": 5732.27,
+      "end": 5734.11,
+      "text": "Ich wersja miłości"
+    },
+    {
+      "start": 5734.11,
+      "end": 5736.51,
+      "text": "jest lepka, cuchnąca,"
+    },
+    {
+      "start": 5736.51,
+      "end": 5738.23,
+      "text": "uderza tak, żeby"
+    },
+    {
+      "start": 5738.23,
+      "end": 5740.98,
+      "text": "pozostawić ślady, oblepia"
+    },
+    {
+      "start": 5740.98,
+      "end": 5743.14,
+      "text": "każdą komórkę bezbronnego"
+    },
+    {
+      "start": 5743.14,
+      "end": 5745.65,
+      "text": "ciała, dusi i żre,"
+    },
+    {
+      "start": 5745.65,
+      "end": 5747.08,
+      "text": "sypie sól w świeże"
+    },
+    {
+      "start": 5747.08,
+      "end": 5748.29,
+      "text": "rany i otwiera"
+    },
+    {
+      "start": 5748.29,
+      "end": 5750.91,
+      "text": "stare, odwapnia kości"
+    },
+    {
+      "start": 5750.91,
+      "end": 5753.97,
+      "text": "i łamie je jak zapałki."
+    },
+    {
+      "start": 5754.73,
+      "end": 5757.03,
       "text": "Sama radość taka miłość."
     },
     {
-      "start": 6050.47,
-      "end": 6065.97,
-      "text": "Leonard, wokalista Sepharic Carnage, wmaszerował na scenę dziarskim krokiem, siwą czuprynę przykrywając kaszkietem przypominającym nakrycie głowy Briana Johnsona z ACDC."
+      "start": 6051.26,
+      "end": 6052.89,
+      "text": "Leonard, wokalista"
     },
     {
-      "start": 6066.61,
-      "end": 6085.13,
-      "text": "Muzyka to była jednak zupełnie inna, bo Sepharic specjalizują się w pokręconym death grindzie, zderzonym z mathcorem, w muzyce technicznej i brutalnej zarazem, a więc wizytówce najlepszych lat, Relapse Records."
+      "start": 6052.89,
+      "end": 6055.55,
+      "text": "Sepharic Carnage, wmaszerował"
     },
     {
-      "start": 6085.13,
-      "end": 6095.41,
-      "text": "Mieli nowego, czy właściwie tymczasowego perkusistę, mieli w Trutnowie kontuzjowanego basistę, ale i tak zabrzmieli fantastycznie."
+      "start": 6055.55,
+      "end": 6057.09,
+      "text": "na scenę dziarskim"
     },
     {
-      "start": 6096.19,
-      "end": 6114.13,
-      "text": "Wszystko w ich muzyce było, również stoner, była psychodelia, szczypta jazzu, a nawet black metal, czy właściwie jego parodia do odegrania, której muzycy widziali maski kozłów, jeden z nich konia, a wokalista maskę z makijażem."
+      "start": 6057.09,
+      "end": 6059.13,
+      "text": "krokiem, siwą czuprynę"
     },
     {
-      "start": 6114.13,
-      "end": 6128.35,
-      "text": "Do tego zaprosili na scenę typa z ukulele, który wcześniej wałęsał się po festiwalu, którego nie podpieli do żadnego wzmacniacza, więc nie było go w ogóle słychać, ale mimo to bardzo, bardzo się starał."
+      "start": 6059.13,
+      "end": 6061.16,
+      "text": "przykrywając kaszkietem"
     },
     {
-      "start": 6128.35,
-      "end": 6150.37,
-      "text": "A na koniec, kiedy Cefali Carnage już zwijali kable, odpalili dyskotekę przy piosence DJ Assaulta, której tytułu nie zacytuję, bo Krajowa Rada Radiofonii i Telewizji nie śpi, więc pozdrawiam ją serdecznie, a wy możecie się tylko domyślać, co to były za bezzeceństwa."
+      "start": 6061.16,
+      "end": 6063.29,
+      "text": "przypominającym nakrycie"
     },
     {
-      "start": 6151.21,
-      "end": 6163.21,
-      "text": "Rubaszny wokalista Cefali Carnage nie pozwalał się publiczności nudzić, to kazał im rozstrzygać, czy są bardziej obsceniczni, czy bardziej ekstremalni."
+      "start": 6063.29,
+      "end": 6064.31,
+      "text": "głowy Briana"
     },
     {
-      "start": 6163.21,
-      "end": 6176.57,
-      "text": "To znów domagał się, by skandowali słowo trawa i nie wiem skąd mu się ta trawa wzięła, bo po czterech deszczowych dniach wokół było głównie czerwone błoto."
+      "start": 6064.31,
+      "end": 6065.98,
+      "text": "Johnsona z ACDC."
     },
     {
-      "start": 6177.27,
-      "end": 6186.33,
-      "text": "To znów chwalił się znajomością innych czeskich słów, no ale do powtórzenia na antenie nadaje się wyłącznie medwied."
+      "start": 6066.64,
+      "end": 6067.83,
+      "text": "Muzyka to była"
     },
     {
-      "start": 6187.31,
-      "end": 6195.63,
-      "text": "Cefali Carnage zagrali też piosenkę dedykowaną wszystkim tym, co mówią, że kiedyś lubili metal."
+      "start": 6067.83,
+      "end": 6069.82,
+      "text": "jednak zupełnie inna,"
     },
     {
-      "start": 6196.71,
-      "end": 6200.99,
-      "text": "Kiedyś? To znaczy, że tak naprawdę nigdy go nie lubiłeś."
+      "start": 6069.82,
+      "end": 6072.11,
+      "text": "bo Sepharic specjalizują"
     },
     {
-      "start": 6201.55,
-      "end": 6204.17,
-      "text": "Metal jest na zawsze, na całe życie."
+      "start": 6072.11,
+      "end": 6073.44,
+      "text": "się w pokręconym"
     },
     {
-      "start": 6204.93,
-      "end": 6212.27,
-      "text": "Nauczał ze sceny Leonard i trudno z tymi słowami siwowłosego mędrca z Ameryki polemizować."
+      "start": 6073.44,
+      "end": 6075.84,
+      "text": "death grindzie, zderzonym"
     },
     {
-      "start": 6213.41,
-      "end": 6219.67,
-      "text": "Zostawię więc Państwa z tą złotą myślą i w doborowym towarzystwie Cefali Carnage."
+      "start": 6075.84,
+      "end": 6077.77,
+      "text": "z mathcorem w muzyce"
     },
     {
-      "start": 6220.35,
-      "end": 6220.95,
+      "start": 6077.77,
+      "end": 6078.74,
+      "text": "technicznej i"
+    },
+    {
+      "start": 6078.74,
+      "end": 6080.54,
+      "text": "brutalnej zarazem,"
+    },
+    {
+      "start": 6080.54,
+      "end": 6082.18,
+      "text": "a więc wizytówce"
+    },
+    {
+      "start": 6082.18,
+      "end": 6084.04,
+      "text": "najlepszych lat Relapse"
+    },
+    {
+      "start": 6084.04,
+      "end": 6085.12,
+      "text": "Records."
+    },
+    {
+      "start": 6085.12,
+      "end": 6086.46,
+      "text": "Mieli nowego, czy"
+    },
+    {
+      "start": 6086.46,
+      "end": 6088.27,
+      "text": "właściwie tymczasowego"
+    },
+    {
+      "start": 6088.27,
+      "end": 6089.74,
+      "text": "perkusistę, mieli w"
+    },
+    {
+      "start": 6089.74,
+      "end": 6091.68,
+      "text": "Trutnowie kontuzjowanego"
+    },
+    {
+      "start": 6091.68,
+      "end": 6093.01,
+      "text": "basistę, ale i tak"
+    },
+    {
+      "start": 6093.01,
+      "end": 6095.42,
+      "text": "zabrzmieli fantastycznie."
+    },
+    {
+      "start": 6096.18,
+      "end": 6096.78,
+      "text": "Wszystko w ich muzyce"
+    },
+    {
+      "start": 6096.78,
+      "end": 6098.39,
+      "text": "było, również stoner,"
+    },
+    {
+      "start": 6098.39,
+      "end": 6099.8,
+      "text": "była psychodelia,"
+    },
+    {
+      "start": 6099.8,
+      "end": 6100.91,
+      "text": "szczypta jazzu, a"
+    },
+    {
+      "start": 6100.91,
+      "end": 6102.23,
+      "text": "nawet black metal,"
+    },
+    {
+      "start": 6102.23,
+      "end": 6103.47,
+      "text": "czy właściwie jego"
+    },
+    {
+      "start": 6103.47,
+      "end": 6105.28,
+      "text": "parodia do odegrania,"
+    },
+    {
+      "start": 6105.28,
+      "end": 6107.55,
+      "text": "której muzycy widziali"
+    },
+    {
+      "start": 6107.55,
+      "end": 6109.5,
+      "text": "maski kozłów, jeden"
+    },
+    {
+      "start": 6109.5,
+      "end": 6111.92,
+      "text": "z nich konia, a wokalista"
+    },
+    {
+      "start": 6111.92,
+      "end": 6114.74,
+      "text": "maskę z makijażem."
+    },
+    {
+      "start": 6114.74,
+      "end": 6115.92,
+      "text": "Do tego zaprosili"
+    },
+    {
+      "start": 6115.92,
+      "end": 6117.45,
+      "text": "na scenę typa z ukulele,"
+    },
+    {
+      "start": 6117.45,
+      "end": 6119.04,
+      "text": "który wcześniej wałęsał"
+    },
+    {
+      "start": 6119.04,
+      "end": 6120.24,
+      "text": "się po festiwalu,"
+    },
+    {
+      "start": 6120.24,
+      "end": 6121.76,
+      "text": "którego nie podpieli"
+    },
+    {
+      "start": 6121.76,
+      "end": 6123.27,
+      "text": "do żadnego wzmacniacza,"
+    },
+    {
+      "start": 6123.27,
+      "end": 6124.32,
+      "text": "więc nie było go w"
+    },
+    {
+      "start": 6124.32,
+      "end": 6125.59,
+      "text": "ogóle słychać, ale"
+    },
+    {
+      "start": 6125.59,
+      "end": 6126.66,
+      "text": "mimo to bardzo,"
+    },
+    {
+      "start": 6126.66,
+      "end": 6128.34,
+      "text": "bardzo się starał."
+    },
+    {
+      "start": 6128.34,
+      "end": 6129.86,
+      "text": "A na koniec, kiedy"
+    },
+    {
+      "start": 6129.86,
+      "end": 6131.28,
+      "text": "Cefali Carnage już"
+    },
+    {
+      "start": 6131.28,
+      "end": 6133.32,
+      "text": "zwijali kable, odpalili"
+    },
+    {
+      "start": 6133.32,
+      "end": 6135.26,
+      "text": "dyskotekę przy piosence"
+    },
+    {
+      "start": 6135.26,
+      "end": 6136.91,
+      "text": "DJ Assaulta, której"
+    },
+    {
+      "start": 6136.91,
+      "end": 6138.65,
+      "text": "tytułu nie zacytuję,"
+    },
+    {
+      "start": 6138.65,
+      "end": 6139.85,
+      "text": "bo Krajowa Rada"
+    },
+    {
+      "start": 6139.85,
+      "end": 6141.69,
+      "text": "Radiofonii i Telewizji"
+    },
+    {
+      "start": 6141.69,
+      "end": 6143.88,
+      "text": "nie śpi, więc pozdrawiam"
+    },
+    {
+      "start": 6143.88,
+      "end": 6145.65,
+      "text": "ją serdecznie, a wy"
+    },
+    {
+      "start": 6145.65,
+      "end": 6146.81,
+      "text": "możecie się tylko"
+    },
+    {
+      "start": 6146.81,
+      "end": 6147.84,
+      "text": "domyślać, co to"
+    },
+    {
+      "start": 6147.84,
+      "end": 6150.38,
+      "text": "były za bezzeceństwa."
+    },
+    {
+      "start": 6151.34,
+      "end": 6152.87,
+      "text": "Rubaszny wokalista"
+    },
+    {
+      "start": 6152.87,
+      "end": 6154.32,
+      "text": "Cefali Carnage nie"
+    },
+    {
+      "start": 6154.32,
+      "end": 6156.39,
+      "text": "pozwalał się publiczności"
+    },
+    {
+      "start": 6156.39,
+      "end": 6157.97,
+      "text": "nudzić, to kazał im"
+    },
+    {
+      "start": 6157.97,
+      "end": 6159.54,
+      "text": "rozstrzygać, czy są"
+    },
+    {
+      "start": 6159.54,
+      "end": 6161.44,
+      "text": "bardziej obsceniczni,"
+    },
+    {
+      "start": 6161.44,
+      "end": 6163.96,
+      "text": "czy bardziej ekstremalni."
+    },
+    {
+      "start": 6164.44,
+      "end": 6165.68,
+      "text": "To znów domagał się,"
+    },
+    {
+      "start": 6165.68,
+      "end": 6167.31,
+      "text": "by skandowali słowo"
+    },
+    {
+      "start": 6167.31,
+      "end": 6168.73,
+      "text": "trawa i nie wiem,"
+    },
+    {
+      "start": 6168.73,
+      "end": 6170.27,
+      "text": "skąd mu się ta trawa"
+    },
+    {
+      "start": 6170.27,
+      "end": 6171.26,
+      "text": "wzięła."
+    },
+    {
+      "start": 6171.26,
+      "end": 6172.76,
+      "text": "wzięła, bo po czterech"
+    },
+    {
+      "start": 6172.76,
+      "end": 6174.05,
+      "text": "deszczowych dniach"
+    },
+    {
+      "start": 6174.05,
+      "end": 6174.98,
+      "text": "wokół było głównie"
+    },
+    {
+      "start": 6174.98,
+      "end": 6176.58,
+      "text": "czerwone błoto,"
+    },
+    {
+      "start": 6177.26,
+      "end": 6178.11,
+      "text": "to znów chwalił się"
+    },
+    {
+      "start": 6178.11,
+      "end": 6179.77,
+      "text": "znajomością innych"
+    },
+    {
+      "start": 6179.77,
+      "end": 6181.24,
+      "text": "czeskich słów,"
+    },
+    {
+      "start": 6181.96,
+      "end": 6182.87,
+      "text": "no ale do powtórzenia"
+    },
+    {
+      "start": 6182.87,
+      "end": 6184.24,
+      "text": "na antenie nadaje"
+    },
+    {
+      "start": 6184.24,
+      "end": 6186.34,
+      "text": "się wyłącznie medwied."
+    },
+    {
+      "start": 6187.32,
+      "end": 6188.81,
+      "text": "Cefalik Carnage zagrali"
+    },
+    {
+      "start": 6188.81,
+      "end": 6190.58,
+      "text": "też piosenkę dedykowaną"
+    },
+    {
+      "start": 6190.58,
+      "end": 6191.72,
+      "text": "wszystkim tym,"
+    },
+    {
+      "start": 6191.72,
+      "end": 6193.9,
+      "text": "co mówią, że kiedyś"
+    },
+    {
+      "start": 6193.9,
+      "end": 6195.64,
+      "text": "lubili metal."
+    },
+    {
+      "start": 6196.66,
+      "end": 6198.18,
+      "text": "Kiedyś? To znaczy,"
+    },
+    {
+      "start": 6198.18,
+      "end": 6199.69,
+      "text": "że tak naprawdę nigdy"
+    },
+    {
+      "start": 6199.69,
+      "end": 6201,
+      "text": "go nie lubiłeś."
+    },
+    {
+      "start": 6201.56,
+      "end": 6202.04,
+      "text": "Metal jest na"
+    },
+    {
+      "start": 6202.04,
+      "end": 6203.48,
+      "text": "zawsze, na całe"
+    },
+    {
+      "start": 6203.48,
+      "end": 6204.18,
+      "text": "życie."
+    },
+    {
+      "start": 6204.94,
+      "end": 6205.58,
+      "text": "Nauczał ze sceny"
+    },
+    {
+      "start": 6205.58,
+      "end": 6207.12,
+      "text": "Leonard i trudno z"
+    },
+    {
+      "start": 6207.12,
+      "end": 6209.29,
+      "text": "tymi słowami siwowłosego"
+    },
+    {
+      "start": 6209.29,
+      "end": 6212.26,
+      "text": "mędrca z Ameryki polemizować."
+    },
+    {
+      "start": 6213.4,
+      "end": 6214.26,
+      "text": "Zostawię więc Państwa"
+    },
+    {
+      "start": 6214.26,
+      "end": 6215.58,
+      "text": "z tą złotą myślą i"
+    },
+    {
+      "start": 6215.58,
+      "end": 6217.82,
+      "text": "w doborowym towarzystwie"
+    },
+    {
+      "start": 6217.82,
+      "end": 6219.66,
+      "text": "Cefalik Carnage."
+    },
+    {
+      "start": 6219.66,
+      "end": 6220.94,
       "text": "Dobranoc."
     }
   ],
   "stats": {
     "windowCount": 24,
-    "transcribedAudioSec": 1976.75,
-    "segmentCount": 191,
-    "characterCount": 22095
-  },
-  "sourceId": "2025-07-16-po-czeskim-festiwalu-obscene-extreme"
+    "transcribedAudioSec": 1868.86,
+    "segmentCount": 1137,
+    "characterCount": 20507
+  }
 }
