@@ -4,602 +4,2787 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109861043,
-  "fileMtimeMs": 1789151105044.3074,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 1.7599999999999998,
-      "end": 7.32
+      "start": 2.65,
+      "end": 5.15
     },
     {
       "index": 1,
-      "start": 293.76,
-      "end": 298.43
+      "start": 368.22,
+      "end": 488.84
     },
     {
       "index": 2,
-      "start": 367.3,
-      "end": 490.94
+      "start": 1129.21,
+      "end": 1198.07
     },
     {
       "index": 3,
-      "start": 1128.26,
-      "end": 1199.8
+      "start": 1913.85,
+      "end": 1958.05
     },
     {
       "index": 4,
-      "start": 1912.84,
-      "end": 1960.51
+      "start": 2425.21,
+      "end": 2491.19
     },
     {
       "index": 5,
-      "start": 2424.29,
-      "end": 2497.37
+      "start": 2956.22,
+      "end": 3092.16
     },
     {
       "index": 6,
-      "start": 2955.3,
-      "end": 3094.62
+      "start": 3829.76,
+      "end": 3963.14
     },
     {
       "index": 7,
-      "start": 3828.58,
-      "end": 3964.7
+      "start": 4531.1,
+      "end": 4561
     },
     {
       "index": 8,
-      "start": 4530.08,
-      "end": 4568.92
+      "start": 4987.16,
+      "end": 5107.16
     },
     {
       "index": 9,
-      "start": 4985.57,
-      "end": 5123.23
+      "start": 5107.16,
+      "end": 5120.06
     },
     {
       "index": 10,
-      "start": 5687.84,
-      "end": 5746.17
+      "start": 5688.86,
+      "end": 5744.58
     },
     {
       "index": 11,
-      "start": 6239.62,
-      "end": 6382.43
+      "start": 6240.57,
+      "end": 6380.31
     }
   ],
   "segments": [
     {
-      "start": 1.76,
-      "end": 5.16,
+      "start": 2.65,
+      "end": 5.15,
       "text": "Ciężko na sercu."
     },
     {
-      "start": 293.76,
-      "end": 298.44,
-      "text": "'Cause my real name is your RA"
+      "start": 368.22,
+      "end": 369.56,
+      "text": "Dobry wieczór Państwu."
     },
     {
-      "start": 367.3,
-      "end": 377.1,
-      "text": "Dobry wieczór Państwu. Kłania się Jarek Szubrycht, prowadzący audycję. Pozdrawia Was też Mariusz Owczarek, jej wydawca."
+      "start": 369.56,
+      "end": 370.88,
+      "text": "Kłania się Jarek Szubrycht,"
     },
     {
-      "start": 377.28,
-      "end": 387.4,
-      "text": "Słuchacie ciężko na sercu tych cotygodniowych dwóch godzin w trójce, które poświęcone są metalowi i okolicom."
+      "start": 370.88,
+      "end": 372.56,
+      "text": "prowadzący audycję."
     },
     {
-      "start": 387.96,
+      "start": 372.56,
+      "end": 374.14,
+      "text": "Pozdrawia Was też"
+    },
+    {
+      "start": 374.14,
+      "end": 375.76,
+      "text": "Mariusz Owczarek,"
+    },
+    {
+      "start": 375.76,
+      "end": 377.12,
+      "text": "jej wydawca."
+    },
+    {
+      "start": 377.88,
+      "end": 378.88,
+      "text": "Słuchacie ciężko na"
+    },
+    {
+      "start": 378.88,
+      "end": 381.27,
+      "text": "sercu tych cotygodniowych"
+    },
+    {
+      "start": 381.27,
+      "end": 383.35,
+      "text": "dwóch godzin w trójce,"
+    },
+    {
+      "start": 383.35,
+      "end": 385.11,
+      "text": "które poświęcone są"
+    },
+    {
+      "start": 385.11,
+      "end": 387.38,
+      "text": "metalowi i okolicom."
+    },
+    {
+      "start": 387.38,
+      "end": 388.94,
+      "text": "Dzisiaj miałem chwalić"
+    },
+    {
+      "start": 388.94,
+      "end": 390.66,
+      "text": "się łupami przywiezionymi"
+    },
+    {
+      "start": 390.66,
+      "end": 392.02,
+      "text": "z Mystic Festiwalu,"
+    },
+    {
+      "start": 392.02,
+      "end": 393.3,
+      "text": "a więc wywiadami ze"
+    },
+    {
+      "start": 393.3,
+      "end": 395.2,
+      "text": "znakomitymi artystami,"
+    },
+    {
+      "start": 395.2,
+      "end": 396.38,
+      "text": "ale nie zdążyłem"
+    },
+    {
+      "start": 396.38,
+      "end": 398.41,
+      "text": "ich jeszcze przetłumaczyć"
+    },
+    {
+      "start": 398.41,
       "end": 399.58,
-      "text": "Dzisiaj miałem chwalić się łupami przywiezionymi z Mystic Festiwalu, a więc wywiadami ze znakomitymi artystami, ale nie zdążyłem ich jeszcze przetłumaczyć i opracować."
+      "text": "i opracować."
     },
     {
-      "start": 400.32,
+      "start": 400.28,
+      "end": 402.78,
+      "text": "Proszę o wybaczenie."
+    },
+    {
+      "start": 402.78,
+      "end": 405.35,
+      "text": "Wywiad jednak nie zając,"
+    },
+    {
+      "start": 405.35,
+      "end": 407.41,
+      "text": "nie ucieknie, pójdą"
+    },
+    {
+      "start": 407.41,
       "end": 408.6,
-      "text": "Proszę o wybaczenie. Wywiad jednak nie zając, nie ucieknie, pójdą w lipcu."
+      "text": "w lipcu."
     },
     {
-      "start": 409.28,
+      "start": 409.3,
+      "end": 410.61,
+      "text": "Tymczasem dzisiaj"
+    },
+    {
+      "start": 410.61,
+      "end": 411.77,
+      "text": "zapraszam Was na"
+    },
+    {
+      "start": 411.77,
+      "end": 412.93,
+      "text": "odcinek, który"
+    },
+    {
+      "start": 412.93,
+      "end": 414.32,
+      "text": "chodził mi po głowie"
+    },
+    {
+      "start": 414.32,
+      "end": 415.63,
+      "text": "od dłuższego czasu"
+    },
+    {
+      "start": 415.63,
       "end": 418.32,
-      "text": "Tymczasem dzisiaj zapraszam Was na odcinek, który chodził mi po głowie od dłuższego czasu i wreszcie się zmaterializował."
+      "text": "i wreszcie się zmaterializował."
     },
     {
-      "start": 419.16,
+      "start": 419.18,
+      "end": 420.67,
+      "text": "Podpowiedź znaleźliście"
+    },
+    {
+      "start": 420.67,
+      "end": 423.14,
+      "text": "w utworze, który otworzył"
+    },
+    {
+      "start": 423.14,
+      "end": 425.41,
+      "text": "audycję Only the Names,"
+    },
+    {
+      "start": 425.41,
       "end": 427.68,
-      "text": "Podpowiedź znaleźliście w utworze, który otworzył audycję Only the Names, grupy Machine Head."
+      "text": "grupy Machine Head."
     },
     {
-      "start": 428.76,
+      "start": 428.36,
+      "end": 429.05,
+      "text": "Jak masz na imię,"
+    },
+    {
+      "start": 429.05,
+      "end": 430.74,
+      "text": "przyjacielu? Moje"
+    },
+    {
+      "start": 430.74,
+      "end": 432.11,
+      "text": "brzmi tak samo, co"
+    },
+    {
+      "start": 432.11,
+      "end": 434.43,
+      "text": "za dziwny zbieg okoliczności,"
+    },
+    {
+      "start": 434.43,
       "end": 436.1,
-      "text": "Jak masz na imię, przyjacielu? Moje brzmi tak samo, co za dziwny zbieg okoliczności, śpiewa Rob Flynn."
+      "text": "śpiewa Rob Flynn."
     },
     {
-      "start": 436.7,
+      "start": 436.66,
+      "end": 438.93,
+      "text": "Tak jest. Dzisiaj wciężko"
+    },
+    {
+      "start": 438.93,
+      "end": 440.34,
+      "text": "na sercu zajmować"
+    },
+    {
+      "start": 440.34,
+      "end": 442.17,
+      "text": "się będziemy imionami"
+    },
+    {
+      "start": 442.17,
       "end": 444.88,
-      "text": "Tak jest. Dzisiaj wciężko na sercu zajmować się będziemy imionami i zero zbiegów okoliczności."
+      "text": "i zero zbiegów okoliczności."
     },
     {
-      "start": 445.74,
+      "start": 445.7,
+      "end": 447.19,
+      "text": "Pojawią się zespoły,"
+    },
+    {
+      "start": 447.19,
+      "end": 449.08,
+      "text": "które wzięły sobie"
+    },
+    {
+      "start": 449.08,
+      "end": 451.62,
+      "text": "nazwę od tytułów utworów"
+    },
+    {
+      "start": 451.62,
+      "end": 453.16,
+      "text": "lub płyt innych"
+    },
+    {
+      "start": 453.16,
       "end": 454.04,
-      "text": "Pojawią się zespoły, które wzięły sobie nazwę od tytułów utworów lub płyt innych grup."
+      "text": "grup."
     },
     {
       "start": 455.22,
+      "end": 455.97,
+      "text": "Uznałem, że fajnie"
+    },
+    {
+      "start": 455.97,
+      "end": 458.44,
+      "text": "będzie to zestawić,"
+    },
+    {
+      "start": 458.44,
+      "end": 460.14,
+      "text": "żeby sprawdzić, czy"
+    },
+    {
+      "start": 460.14,
+      "end": 461.92,
+      "text": "daleko pada jabłko"
+    },
+    {
+      "start": 461.92,
       "end": 463.44,
-      "text": "Uznałem, że fajnie będzie to zestawić, żeby sprawdzić, czy daleko pada jabłko od jabłoni."
+      "text": "od jabłoni."
     },
     {
       "start": 464.38,
+      "end": 465.97,
+      "text": "Zresztą, żeby daleko"
+    },
+    {
+      "start": 465.97,
+      "end": 467.6,
+      "text": "nie szukać, właśnie"
+    },
+    {
+      "start": 467.6,
+      "end": 468.75,
+      "text": "Machine Head jest"
+    },
+    {
+      "start": 468.75,
+      "end": 470.11,
+      "text": "przykładem takiej"
+    },
+    {
+      "start": 470.11,
       "end": 470.94,
-      "text": "Zresztą, żeby daleko nie szukać, właśnie Machine Head jest przykładem takiej kapeli."
+      "text": "kapeli."
     },
     {
       "start": 471.76,
+      "end": 472.55,
+      "text": "Nazwa zespołu to"
+    },
+    {
+      "start": 472.55,
+      "end": 474.98,
+      "text": "przecież hołd dla płyty"
+    },
+    {
+      "start": 474.98,
+      "end": 477.51,
+      "text": "Deep Purple z 1971"
+    },
+    {
+      "start": 477.51,
       "end": 478.42,
-      "text": "Nazwa zespołu to przecież hołd dla płyty Deep Purple z 1971 roku."
+      "text": "roku."
     },
     {
       "start": 478.56,
+      "end": 479.5,
+      "text": "Tej samej, na"
+    },
+    {
+      "start": 479.5,
+      "end": 481.03,
+      "text": "której znajduje się"
+    },
+    {
+      "start": 481.03,
+      "end": 482.47,
+      "text": "chociażby Highway"
+    },
+    {
+      "start": 482.47,
+      "end": 483.91,
+      "text": "Star, Smoke on the"
+    },
+    {
+      "start": 483.91,
+      "end": 485.26,
+      "text": "Water, czy Space"
+    },
+    {
+      "start": 485.26,
       "end": 486.3,
-      "text": "Tej samej, na której znajduje się chociażby Highway Star, Smoke on the Water, czy Space Trucking."
+      "text": "Trucking."
     },
     {
-      "start": 487.14,
+      "start": 487.42,
+      "end": 488.22,
+      "text": "Posłuchajmy."
+    },
+    {
+      "start": 488.22,
       "end": 488.84,
-      "text": "Posłuchajmy, jak to brzmi."
+      "text": "jak to brzmi."
     },
     {
-      "start": 488.84,
-      "end": 490.94,
-      "text": "Muzyka"
+      "start": 1129.21,
+      "end": 1130.57,
+      "text": "Czy zasady dzisiejszej"
     },
     {
-      "start": 1128.26,
-      "end": 1132.82,
-      "text": "Czy zasady dzisiejszej zabawy są już jasne?"
+      "start": 1130.57,
+      "end": 1132.81,
+      "text": "zabawy są już jasne?"
     },
     {
-      "start": 1133.38,
-      "end": 1138.16,
-      "text": "Zatem cofnijmy się do źródła, do ojców założycieli z Black Sabbath."
+      "start": 1133.39,
+      "end": 1134.41,
+      "text": "Zatem cofnijmy się"
     },
     {
-      "start": 1138.84,
-      "end": 1144.8,
-      "text": "Ich muzyczne DNA krąży w żyłach i buduje szkielety tysięcy metalowych zespołów,"
+      "start": 1134.41,
+      "end": 1135.81,
+      "text": "do źródła, do ojców"
     },
     {
-      "start": 1145.26,
-      "end": 1151.98,
-      "text": "ale znalazłoby się też kilka takich, co przyznają się do tego w nazwach."
+      "start": 1135.81,
+      "end": 1137.34,
+      "text": "założycieli z Black"
     },
     {
-      "start": 1151.98,
-      "end": 1158.48,
-      "text": "Na przykład norweska grupa Spiral Architect, która wydała tylko jeden album,"
+      "start": 1137.34,
+      "end": 1138.15,
+      "text": "Sabbath."
     },
     {
-      "start": 1158.64,
-      "end": 1166.72,
-      "text": "Skeptics The Universe w 2000 roku i był to album za to bardzo dobry."
+      "start": 1138.85,
+      "end": 1140.24,
+      "text": "Ich muzyczne DNA krąży"
     },
     {
-      "start": 1166.84,
-      "end": 1174.62,
-      "text": "Podobno Spiral Architect się nie rozpadli i rozważają powrót do studia i na scenę,"
+      "start": 1140.24,
+      "end": 1141.63,
+      "text": "w żyłach i buduje"
     },
     {
-      "start": 1175.08,
-      "end": 1178.32,
-      "text": "ale że są rozchwytywanymi sesyjnymi miotaczami."
+      "start": 1141.63,
+      "end": 1143.07,
+      "text": "szkielety tysięcy"
     },
     {
-      "start": 1178.32,
-      "end": 1182.78,
-      "text": "Jeden z nich gra w Satyricon, inny w Borknagar i chyba z ich sanem."
+      "start": 1143.07,
+      "end": 1144.81,
+      "text": "metalowych zespołów,"
     },
     {
-      "start": 1182.92,
-      "end": 1186.42,
-      "text": "To pewnie ten powrót nieprędko się wydarzy."
+      "start": 1144.81,
+      "end": 1146.61,
+      "text": "ale znalazłoby się"
     },
     {
-      "start": 1187.52,
-      "end": 1190.92,
-      "text": "Nazwę Norwegowie oczywiście pobrali od Black Sabbath, od utworu,"
+      "start": 1146.61,
+      "end": 1148.42,
+      "text": "też kilka takich,"
     },
     {
-      "start": 1190.98,
-      "end": 1194.78,
-      "text": "który zamyka album Sabbath, Bloody Sabbath."
+      "start": 1148.42,
+      "end": 1150.21,
+      "text": "co przyznają się do"
     },
     {
-      "start": 1195.88,
-      "end": 1198.04,
+      "start": 1150.21,
+      "end": 1152.01,
+      "text": "tego w nazwach."
+    },
+    {
+      "start": 1152.11,
+      "end": 1153.57,
+      "text": "Na przykład norweska"
+    },
+    {
+      "start": 1153.57,
+      "end": 1154.65,
+      "text": "grupa Spiral"
+    },
+    {
+      "start": 1154.65,
+      "end": 1155.59,
+      "text": "Architect,"
+    },
+    {
+      "start": 1156.45,
+      "end": 1158.09,
+      "text": "która wydała tylko"
+    },
+    {
+      "start": 1158.09,
+      "end": 1160.4,
+      "text": "jeden album, Skeptics"
+    },
+    {
+      "start": 1160.4,
+      "end": 1162.33,
+      "text": "Universe w 2000"
+    },
+    {
+      "start": 1162.33,
+      "end": 1162.83,
+      "text": "roku"
+    },
+    {
+      "start": 1162.83,
+      "end": 1164.55,
+      "text": "i był to album za"
+    },
+    {
+      "start": 1164.55,
+      "end": 1166.73,
+      "text": "to bardzo dobry."
+    },
+    {
+      "start": 1166.73,
+      "end": 1168.29,
+      "text": "Podobno Spiral"
+    },
+    {
+      "start": 1168.29,
+      "end": 1170.1,
+      "text": "Architect się nie"
+    },
+    {
+      "start": 1170.1,
+      "end": 1172.26,
+      "text": "rozpadli i rozważają"
+    },
+    {
+      "start": 1172.26,
+      "end": 1173.98,
+      "text": "powrót do studia i"
+    },
+    {
+      "start": 1173.98,
+      "end": 1174.63,
+      "text": "na scenę,"
+    },
+    {
+      "start": 1175.07,
+      "end": 1176.17,
+      "text": "ale że są rozchwytywanymi"
+    },
+    {
+      "start": 1176.17,
+      "end": 1177.73,
+      "text": "sesyjnymi miotaczami,"
+    },
+    {
+      "start": 1178.47,
+      "end": 1179,
+      "text": "jeden z nich gra w"
+    },
+    {
+      "start": 1179,
+      "end": 1181.25,
+      "text": "Satyricon, inny w Borknagar"
+    },
+    {
+      "start": 1181.25,
+      "end": 1182.79,
+      "text": "i chyba z ich sanem,"
+    },
+    {
+      "start": 1182.91,
+      "end": 1184.05,
+      "text": "to pewnie ten powrót"
+    },
+    {
+      "start": 1184.05,
+      "end": 1185.73,
+      "text": "nieprędko się wydarzy."
+    },
+    {
+      "start": 1186.45,
+      "end": 1187.65,
+      "text": "Nazwę Norwegowie"
+    },
+    {
+      "start": 1187.65,
+      "end": 1189.01,
+      "text": "oczywiście pobrali"
+    },
+    {
+      "start": 1189.01,
+      "end": 1190.31,
+      "text": "od Black Sabbath,"
+    },
+    {
+      "start": 1190.41,
+      "end": 1191.78,
+      "text": "od utworu, który zamyka"
+    },
+    {
+      "start": 1191.78,
+      "end": 1193.19,
+      "text": "album Sabbath,"
+    },
+    {
+      "start": 1193.19,
+      "end": 1194.77,
+      "text": "Bloody Sabbath."
+    },
+    {
+      "start": 1194.77,
+      "end": 1198.07,
       "text": "Poszukajmy podobieństw."
     },
     {
-      "start": 1198.04,
-      "end": 1199.8,
-      "text": "Muzyka"
+      "start": 1913.85,
+      "end": 1915.62,
+      "text": "Nie zgadlibyście,"
     },
     {
-      "start": 1913.72,
-      "end": 1919.14,
-      "text": "Nie zgadlibyście, że taka muzyka wywodzi się bezpośrednio z Black Sabbath, prawda?"
+      "start": 1915.62,
+      "end": 1917.31,
+      "text": "że taka muzyka wywodzi"
     },
     {
-      "start": 1919.86,
-      "end": 1922.62,
-      "text": "No zresztą bezpośrednio się nie wywodzi."
+      "start": 1917.31,
+      "end": 1918.11,
+      "text": "się bezpośrednio z"
     },
     {
-      "start": 1923.1,
-      "end": 1931.66,
-      "text": "Ale żeby nie było, są i tacy, którzy pobierając od Black Sabbath imię wzięli je z całym dobrodziejstwem inwentarza."
+      "start": 1918.11,
+      "end": 1918.69,
+      "text": "Black Sabbath,"
     },
     {
-      "start": 1932.54,
-      "end": 1939.16,
-      "text": "Kalifornijski zespół Saint Vitus, pionierski dla nurtu zwanego Doom Metalem,"
+      "start": 1918.69,
+      "end": 1919.95,
+      "text": "prawda? No zresztą"
     },
     {
-      "start": 1939.16,
-      "end": 1947.44,
-      "text": "to przecież skóra zdarta z Black Sabbath, czego dowodem będzie piosenka o białej i czarnej magii."
+      "start": 1919.95,
+      "end": 1921.51,
+      "text": "bezpośrednio się"
     },
     {
-      "start": 1948.42,
-      "end": 1954.4,
-      "text": "Wcześniej jednak wysłuchamy utworu Saint Vitus Dance z sabatowskiej czwórki"
+      "start": 1921.51,
+      "end": 1922.61,
+      "text": "nie wywodzi."
     },
     {
-      "start": 1954.4,
-      "end": 1958.06,
-      "text": "i tu nie będzie żadnych wątpliwości."
+      "start": 1923.09,
+      "end": 1924,
+      "text": "Ale żeby nie było,"
     },
     {
-      "start": 2424.29,
+      "start": 1924,
+      "end": 1925.31,
+      "text": "są i tacy, którzy"
+    },
+    {
+      "start": 1925.31,
+      "end": 1926.78,
+      "text": "pobierając od Black"
+    },
+    {
+      "start": 1926.78,
+      "end": 1928.26,
+      "text": "Sabbath imię wzięli"
+    },
+    {
+      "start": 1928.26,
+      "end": 1930.23,
+      "text": "je z całym dobrodziejstwem"
+    },
+    {
+      "start": 1930.23,
+      "end": 1931.67,
+      "text": "inwentarza."
+    },
+    {
+      "start": 1932.41,
+      "end": 1934.05,
+      "text": "Kalifornijski zespół"
+    },
+    {
+      "start": 1934.05,
+      "end": 1935.95,
+      "text": "St. Vitus, pionierski"
+    },
+    {
+      "start": 1935.95,
+      "end": 1937.23,
+      "text": "dla nurtu zwanego"
+    },
+    {
+      "start": 1937.23,
+      "end": 1938.53,
+      "text": "doom metalem, to"
+    },
+    {
+      "start": 1938.53,
+      "end": 1940.17,
+      "text": "przecież skóra zdarta"
+    },
+    {
+      "start": 1940.17,
+      "end": 1941.69,
+      "text": "z Black Sabbath,"
+    },
+    {
+      "start": 1941.69,
+      "end": 1943.07,
+      "text": "czego dowodem"
+    },
+    {
+      "start": 1943.07,
+      "end": 1945.51,
+      "text": "będzie piosenka o białej"
+    },
+    {
+      "start": 1945.51,
+      "end": 1947.43,
+      "text": "i czarnej magii."
+    },
+    {
+      "start": 1948.43,
+      "end": 1949.02,
+      "text": "Wcześniej jednak"
+    },
+    {
+      "start": 1949.02,
+      "end": 1950.71,
+      "text": "wysłuchamy utworu"
+    },
+    {
+      "start": 1950.71,
+      "end": 1952.4,
+      "text": "St. Vitus Dance z"
+    },
+    {
+      "start": 1952.4,
+      "end": 1954.5,
+      "text": "sabatowskiej czwórki"
+    },
+    {
+      "start": 1954.5,
+      "end": 1956.41,
+      "text": "i tu nie będzie żadnych"
+    },
+    {
+      "start": 1956.41,
+      "end": 1958.05,
+      "text": "wątpliwości."
+    },
+    {
+      "start": 2425.21,
+      "end": 2426.82,
+      "text": "Wielki Judas Priest"
+    },
+    {
+      "start": 2426.82,
+      "end": 2428.18,
+      "text": "swoją nazwę wziął z"
+    },
+    {
+      "start": 2428.18,
+      "end": 2429.8,
+      "text": "tekstu piosenki Boba"
+    },
+    {
+      "start": 2429.8,
+      "end": 2431.54,
+      "text": "Dylana, więc żeby"
+    },
+    {
+      "start": 2431.54,
+      "end": 2434.18,
+      "text": "spłacić karmiczny dług"
+    },
+    {
+      "start": 2434.18,
+      "end": 2435.93,
+      "text": "podarował kilka nazw"
+    },
+    {
+      "start": 2435.93,
       "end": 2437.97,
-      "text": "Wielki Judas Priest swoją nazwę wziął z tekstu piosenki Boba Dylana, więc żeby spłacić karmiczny dług podarował kilka nazw innym zespołom."
+      "text": "innym zespołom."
     },
     {
       "start": 2438.45,
+      "end": 2439.83,
+      "text": "Dzisiaj przytoczę"
+    },
+    {
+      "start": 2439.83,
+      "end": 2440.71,
+      "text": "tylko jeden"
+    },
+    {
+      "start": 2440.71,
+      "end": 2442.27,
+      "text": "przykład. Sięgamy"
+    },
+    {
+      "start": 2442.27,
+      "end": 2443.47,
+      "text": "po płytę Killing"
+    },
+    {
+      "start": 2443.47,
+      "end": 2444.94,
+      "text": "Machine, znaną też"
+    },
+    {
+      "start": 2444.94,
+      "end": 2446.18,
+      "text": "pod tytułem Hell"
+    },
+    {
+      "start": 2446.18,
+      "end": 2447.54,
+      "text": "Band for Leather,"
+    },
+    {
+      "start": 2447.54,
+      "end": 2448.57,
+      "text": "wymyślonym na"
+    },
+    {
+      "start": 2448.57,
+      "end": 2450.47,
+      "text": "potrzeby amerykańskiego"
+    },
+    {
+      "start": 2450.47,
+      "end": 2452.56,
+      "text": "rynku w 1978 roku,"
+    },
+    {
+      "start": 2452.56,
+      "end": 2453.78,
+      "text": "kontrolowanego"
+    },
+    {
+      "start": 2453.78,
       "end": 2455.55,
-      "text": "Dzisiaj przytoczę tylko jeden przykład. Sięgamy po płytę Killing Machine, znaną też pod tytułem Hell Band for Leather, wymyślonym na potrzeby amerykańskiego rynku w 1978 roku, kontrolowanego przez bigotów."
+      "text": "przez bigotów."
     },
     {
       "start": 2455.55,
+      "end": 2456.83,
+      "text": "Na albumie tym"
+    },
+    {
+      "start": 2456.83,
+      "end": 2459.07,
+      "text": "znajduje się kompozycja"
+    },
+    {
+      "start": 2459.07,
+      "end": 2461.09,
+      "text": "Running Wild, która"
+    },
+    {
+      "start": 2461.09,
+      "end": 2462.8,
+      "text": "dostarczyła szyld"
+    },
+    {
+      "start": 2462.8,
+      "end": 2464.73,
+      "text": "pewnemu niemieckiemu"
+    },
+    {
+      "start": 2464.73,
+      "end": 2466.62,
+      "text": "zespołowi łączącemu"
+    },
+    {
+      "start": 2466.62,
+      "end": 2468.96,
+      "text": "heavy metal z piractwem,"
+    },
+    {
+      "start": 2468.96,
       "end": 2472.53,
-      "text": "Na albumie tym znajduje się kompozycja Running Wild, która dostarczyła szyld pewnemu niemieckiemu zespołowi łączącemu heavy metal z piractwem, bynajmniej nie fonograficznym."
+      "text": "bynajmniej nie fonograficznym."
     },
     {
       "start": 2473.05,
+      "end": 2474.3,
+      "text": "Pozwolę sobie"
+    },
+    {
+      "start": 2474.3,
+      "end": 2476.05,
+      "text": "jednak zaprezentować"
+    },
+    {
+      "start": 2476.05,
+      "end": 2477.61,
+      "text": "utwór Running Wild"
+    },
+    {
+      "start": 2477.61,
+      "end": 2479.01,
+      "text": "z czasów, kiedy"
+    },
+    {
+      "start": 2479.01,
+      "end": 2480.48,
+      "text": "jeszcze zajmowali"
+    },
+    {
+      "start": 2480.48,
+      "end": 2482.2,
+      "text": "się piekłem na płycie"
+    },
+    {
+      "start": 2482.2,
+      "end": 2484.12,
+      "text": "z czyśćcem w tytule,"
+    },
+    {
+      "start": 2484.12,
+      "end": 2485.84,
+      "text": "zamiast zawracać"
+    },
+    {
+      "start": 2485.84,
+      "end": 2488.15,
+      "text": "wam głowę na abordażem,"
+    },
+    {
+      "start": 2488.15,
       "end": 2491.19,
-      "text": "Pozwolę sobie jednak zaprezentować utwór Running Wild z czasów, kiedy jeszcze zajmowali się piekłem na płycie z czyśćcem w tytule, zamiast zawracać Wam głowę na abordażem, takielunkiem i bukszprytem."
+      "text": "takielunkiem i bukszprytem."
     },
     {
-      "start": 2496.59,
-      "end": 2497.37,
-      "text": "Muzyka"
+      "start": 2956.22,
+      "end": 2957.76,
+      "text": "Jak zapewne wiecie,"
     },
     {
-      "start": 2955.3,
+      "start": 2957.76,
+      "end": 2959.93,
+      "text": "nazwa zespołu Motorhead"
+    },
+    {
+      "start": 2959.93,
+      "end": 2961.11,
+      "text": "zaczerpnięta została"
+    },
+    {
+      "start": 2961.11,
+      "end": 2962.85,
+      "text": "z tytułu utworu"
+    },
+    {
+      "start": 2962.85,
+      "end": 2964.18,
+      "text": "space rockowej grupy"
+    },
+    {
+      "start": 2964.18,
+      "end": 2965.76,
+      "text": "Hawkwind, ale nie"
+    },
+    {
+      "start": 2965.76,
+      "end": 2967.56,
+      "text": "wiem, czy można tu"
+    },
+    {
+      "start": 2967.56,
+      "end": 2969.63,
+      "text": "zaliczyć punkt, czy"
+    },
+    {
+      "start": 2969.63,
       "end": 2971.32,
-      "text": "Jak zapewne wiecie, nazwa zespołu Motorhead zaczerpnięta została z tytułu utworu space rockowej grupy Hawkwind, ale nie wiem czy można tu zaliczyć punkt, czy sędziowie uznają,"
+      "text": "sędziowie uznają,"
     },
     {
       "start": 2971.32,
-      "end": 2988.5,
-      "text": "bo Lemmy Kilminster sam ten numer napisał, kiedy był członkiem Hawkwind, a jak już odszedł z grupy, czy tam został wykopany z wielkim hukiem, to zabrał piosenkę ze sobą i uczynił hymnem własnej kapeli."
+      "end": 2972.99,
+      "text": "bo Lemmy Kilminster"
     },
     {
-      "start": 2989.26,
+      "start": 2972.99,
+      "end": 2974.86,
+      "text": "sam ten numer napisał,"
+    },
+    {
+      "start": 2974.86,
+      "end": 2976.49,
+      "text": "kiedy był członkiem"
+    },
+    {
+      "start": 2976.49,
+      "end": 2978.11,
+      "text": "Hawkwind, a jak już"
+    },
+    {
+      "start": 2978.11,
+      "end": 2979.51,
+      "text": "odszedł z grupy,"
+    },
+    {
+      "start": 2979.51,
+      "end": 2981.44,
+      "text": "czy tam został wykopany"
+    },
+    {
+      "start": 2981.44,
+      "end": 2983.1,
+      "text": "z wielkim hukiem,"
+    },
+    {
+      "start": 2983.1,
+      "end": 2984.72,
+      "text": "to zabrał piosenkę"
+    },
+    {
+      "start": 2984.72,
+      "end": 2986.14,
+      "text": "ze sobą i uczynił"
+    },
+    {
+      "start": 2986.14,
+      "end": 2988.5,
+      "text": "hymnem własnej kapeli."
+    },
+    {
+      "start": 2989.3,
+      "end": 2990.23,
+      "text": "Skupmy się więc na"
+    },
+    {
+      "start": 2990.23,
+      "end": 2991.24,
+      "text": "przypadku bardziej"
+    },
+    {
+      "start": 2991.24,
+      "end": 2992.36,
+      "text": "oczywistym. Otóż"
+    },
+    {
+      "start": 2992.36,
+      "end": 2994.07,
+      "text": "wspomniany Motorhead"
+    },
+    {
+      "start": 2994.07,
+      "end": 2995.42,
+      "text": "ma w dorobku utwór"
+    },
+    {
+      "start": 2995.42,
+      "end": 2997.5,
+      "text": "zatytułowany Overkill,"
+    },
+    {
+      "start": 2997.5,
+      "end": 2998.83,
+      "text": "pochodzący z płyty"
+    },
+    {
+      "start": 2998.83,
+      "end": 2999.99,
+      "text": "opatrzonej takim"
+    },
+    {
+      "start": 2999.99,
+      "end": 3002.45,
+      "text": "samym tytułem, wydanej"
+    },
+    {
+      "start": 3002.45,
       "end": 3005.96,
-      "text": "Skupmy się więc na przypadku bardziej oczywistym. Otóż wspomniany Motorhead ma w dorobku utwór zatytułowany Overkill, pochodzący z płyty opatrzonej takim samym tytułem, wydanej w 1979 roku."
+      "text": "w 1979 roku."
     },
     {
       "start": 3005.96,
+      "end": 3007.36,
+      "text": "To drugi album,"
+    },
+    {
+      "start": 3007.36,
+      "end": 3009.06,
+      "text": "Motorhead, dodam z"
+    },
+    {
+      "start": 3009.06,
       "end": 3011.72,
-      "text": "To drugi album, Motorhead, dodam z kronikarskiego obowiązku."
+      "text": "kronikarskiego obowiązku."
     },
     {
       "start": 3013.04,
+      "end": 3013.55,
+      "text": "Już rok później, w"
+    },
+    {
+      "start": 3013.55,
+      "end": 3015.88,
+      "text": "1980 roku w New"
+    },
+    {
+      "start": 3015.88,
+      "end": 3017.9,
+      "text": "Jersey, mili młodzi"
+    },
+    {
+      "start": 3017.9,
+      "end": 3020.53,
+      "text": "ludzie zakładają zespół,"
+    },
+    {
+      "start": 3020.53,
+      "end": 3022.57,
+      "text": "w którym chcą grać"
+    },
+    {
+      "start": 3022.57,
+      "end": 3024.75,
+      "text": "ostrą, bezkompromisową"
+    },
+    {
+      "start": 3024.75,
+      "end": 3026.34,
+      "text": "muzykę, jakiej"
+    },
+    {
+      "start": 3026.34,
       "end": 3028.64,
-      "text": "Już rok później, w 1980 roku w New Jersey, mili młodzi ludzie zakładają zespół, w którym chcą grać ostrą, bezkompromisową muzykę, jakiej świat nie widział."
+      "text": "świat nie widział."
     },
     {
-      "start": 3028.7,
+      "start": 3028.96,
+      "end": 3030.33,
+      "text": "Nie zgadniecie,"
+    },
+    {
+      "start": 3030.33,
+      "end": 3031.57,
+      "text": "jaką sobie biorą"
+    },
+    {
+      "start": 3031.57,
+      "end": 3033.28,
+      "text": "nazwę. Tak jest,"
+    },
+    {
+      "start": 3033.28,
+      "end": 3035.42,
+      "text": "Overkill. Overkill"
+    },
+    {
+      "start": 3035.42,
+      "end": 3037.4,
+      "text": "to jeden z pionierów"
+    },
+    {
+      "start": 3037.4,
+      "end": 3040.26,
+      "text": "amerykańskiego thrashu,"
+    },
+    {
+      "start": 3040.26,
+      "end": 3041.89,
+      "text": "ale przez to, że ze"
+    },
+    {
+      "start": 3041.89,
+      "end": 3044.16,
+      "text": "wschodniego wybrzeża,"
+    },
+    {
+      "start": 3044.16,
+      "end": 3045.74,
+      "text": "które mniej było w"
+    },
+    {
+      "start": 3045.74,
+      "end": 3048.45,
+      "text": "czasie boomu na thrash"
+    },
+    {
+      "start": 3048.45,
       "end": 3050.08,
-      "text": "I nie zgadniecie, jaką sobie biorą nazwę. Tak jest, Overkill. Overkill to jeden z pionierów amerykańskiego trashu, ale przez to, że ze wschodniego wybrzeża, które mniej było w czasie boomu na trash hołubione,"
+      "text": "hołubione,"
     },
     {
-      "start": 3051.44,
+      "start": 3051.04,
+      "end": 3052.06,
+      "text": "nie zaliczony nigdy"
+    },
+    {
+      "start": 3052.06,
+      "end": 3053.2,
+      "text": "do Wielkiej Czwórki,"
+    },
+    {
+      "start": 3053.2,
+      "end": 3054.9,
+      "text": "a przynajmniej nieoficjalnie,"
+    },
+    {
+      "start": 3054.9,
+      "end": 3055.76,
+      "text": "bo to jest jeden z"
+    },
+    {
+      "start": 3055.76,
+      "end": 3056.72,
+      "text": "tych zespołów, o"
+    },
+    {
+      "start": 3056.72,
+      "end": 3058.22,
+      "text": "których się dyskutuje,"
+    },
+    {
+      "start": 3058.22,
+      "end": 3059.46,
+      "text": "kiedy dyskutuje się"
+    },
+    {
+      "start": 3059.46,
+      "end": 3060.68,
+      "text": "o tym, kto powinien"
+    },
+    {
+      "start": 3060.68,
+      "end": 3062.02,
+      "text": "być w Wielkiej Czwórce,"
+    },
+    {
+      "start": 3062.02,
       "end": 3063.32,
-      "text": "nie zaliczony nigdy do Wielkiej Czwórki, a przynajmniej nieoficjalnie, bo to jest jeden z tych zespołów, o których się dyskutuje, kiedy dyskutuje się o tym, kto powinien być w Wielkiej Czwórce, jeżeli nie Antraks."
+      "text": "jeżeli nie Antraks."
     },
     {
-      "start": 3064.38,
-      "end": 3075.96,
-      "text": "Swoją drogą mówi się czasem o Overkill, że to Motorhead trash metalu, ale nie jestem pewien, czy nie dlatego, że ludzie sugerują się nazwą."
+      "start": 3064.34,
+      "end": 3064.85,
+      "text": "Swoją drogą mówi"
     },
     {
-      "start": 3077.04,
+      "start": 3064.85,
+      "end": 3066.91,
+      "text": "się czasem o Overkill,"
+    },
+    {
+      "start": 3066.91,
+      "end": 3068.96,
+      "text": "że to Motorhead thrash"
+    },
+    {
+      "start": 3068.96,
+      "end": 3070.41,
+      "text": "metalu, ale nie"
+    },
+    {
+      "start": 3070.41,
+      "end": 3072.22,
+      "text": "jestem pewien, czy"
+    },
+    {
+      "start": 3072.22,
+      "end": 3073.88,
+      "text": "nie dlatego, że"
+    },
+    {
+      "start": 3073.88,
+      "end": 3075.52,
+      "text": "ludzie sugerują się"
+    },
+    {
+      "start": 3075.52,
+      "end": 3076.22,
+      "text": "nazwą."
+    },
+    {
+      "start": 3077.22,
+      "end": 3077.96,
+      "text": "Mógłbym wam tu"
+    },
+    {
+      "start": 3077.96,
+      "end": 3079.85,
+      "text": "nawet puścić overkill"
+    },
+    {
+      "start": 3079.85,
+      "end": 3081.26,
+      "text": "w wykonaniu overkill,"
+    },
+    {
+      "start": 3081.26,
+      "end": 3082.7,
+      "text": "ale tego nie zrobię,"
+    },
+    {
+      "start": 3082.7,
+      "end": 3084.14,
+      "text": "bo audycja z coverami"
+    },
+    {
+      "start": 3084.14,
       "end": 3085.74,
-      "text": "Mógłbym Wam tu nawet puścić Overkill w wykonaniu Overkill, ale tego nie zrobię, bo audycja z coverami będzie innym razem."
+      "text": "będzie innym razem."
     },
     {
-      "start": 3086.34,
+      "start": 3086.3,
+      "end": 3087.5,
+      "text": "Dzisiaj sprawdzamy,"
+    },
+    {
+      "start": 3087.5,
+      "end": 3089.46,
+      "text": "powtarzam, czy daleko"
+    },
+    {
+      "start": 3089.46,
       "end": 3091.68,
-      "text": "Dzisiaj sprawdzamy, powtarzam, czy daleko pada jabłko od jabłoni."
+      "text": "pada jabłko od jabłoni."
     },
     {
       "start": 3091.68,
-      "end": 3094.62,
+      "end": 3092.16,
       "text": "Muzyka"
     },
     {
-      "start": 3828.58,
+      "start": 3829.76,
+      "end": 3831.36,
+      "text": "Teraz trudne się wylosowało."
+    },
+    {
+      "start": 3832.34,
+      "end": 3832.94,
+      "text": "No więc zacznijmy"
+    },
+    {
+      "start": 3832.94,
+      "end": 3834.68,
+      "text": "od tego, że znany"
+    },
+    {
+      "start": 3834.68,
+      "end": 3836.68,
+      "text": "wam doskonale kreator"
+    },
+    {
+      "start": 3836.68,
+      "end": 3838.12,
+      "text": "nazywał się u zarania"
+    },
+    {
+      "start": 3838.12,
       "end": 3840.18,
-      "text": "O, teraz trudne się wylosowało. No więc zacznijmy od tego, że znany Wam doskonale kreator nazywał się u zarania swoich dziejów Tormentor."
+      "text": "swoich dziejów Tormentor."
     },
     {
-      "start": 3840.44,
-      "end": 3853.42,
-      "text": "Ale Mille doszedł do wniosku, że to zbyt popularne imię, coś jak dziś Maja albo Antoni, więc postanowił przechrzcić swoje ukochane dziecko."
+      "start": 3840.86,
+      "end": 3841.62,
+      "text": "Ale Mille doszedł"
     },
     {
-      "start": 3854.68,
+      "start": 3841.62,
+      "end": 3843.42,
+      "text": "do wniosku, że to zbyt"
+    },
+    {
+      "start": 3843.42,
+      "end": 3844.82,
+      "text": "popularne imię,"
+    },
+    {
+      "start": 3845.82,
+      "end": 3846.58,
+      "text": "coś jak dziś Maja"
+    },
+    {
+      "start": 3846.58,
+      "end": 3848.14,
+      "text": "albo Antoni,"
+    },
+    {
+      "start": 3848.64,
+      "end": 3849.63,
+      "text": "więc postanowił"
+    },
+    {
+      "start": 3849.63,
+      "end": 3852.19,
+      "text": "przechrzcić swoje ukochane"
+    },
+    {
+      "start": 3852.19,
+      "end": 3853.4,
+      "text": "dziecko."
+    },
+    {
+      "start": 3854.7,
+      "end": 3854.96,
+      "text": "Nagrał jednak na"
+    },
+    {
+      "start": 3854.96,
+      "end": 3857.2,
+      "text": "wiecznej rzeczy pamiątkę,"
+    },
+    {
+      "start": 3857.2,
+      "end": 3857.8,
+      "text": "piosenkę"
+    },
+    {
+      "start": 3857.8,
+      "end": 3859.74,
+      "text": "zatytułowaną Tormentor"
+    },
+    {
+      "start": 3859.74,
+      "end": 3861.74,
+      "text": "i umieścił ją na"
+    },
+    {
+      "start": 3861.74,
+      "end": 3862.76,
+      "text": "debiutanckiej płycie"
+    },
+    {
+      "start": 3862.76,
+      "end": 3863.89,
+      "text": "kreatora, czyli Endless"
+    },
+    {
+      "start": 3863.89,
+      "end": 3865.76,
+      "text": "Pain, wydanej w"
+    },
+    {
+      "start": 3865.76,
       "end": 3869.4,
-      "text": "Nagrał jednak na wiecznej rzeczy pamiątkę, piosenkę zatytułowaną Tormentor i umieścił ją na debiutanckiej płycie kreatora, czyli Endless Pain, wydanej w 1985 roku."
+      "text": "1985 roku."
     },
     {
-      "start": 3870.38,
-      "end": 3879.12,
-      "text": "Traf jednak chciał, że kreator, zwany nie bez przyczyny europejskim slayerem, nie był pierwszy, bo ten oryginalny slayer, amerykański,"
+      "start": 3870.4,
+      "end": 3870.97,
+      "text": "Traf jednak chciał,"
     },
     {
-      "start": 3880.78,
+      "start": 3870.97,
+      "end": 3872.94,
+      "text": "że kreator, zwany"
+    },
+    {
+      "start": 3872.94,
+      "end": 3873.66,
+      "text": "nie bez przyczyny"
+    },
+    {
+      "start": 3873.66,
+      "end": 3875.34,
+      "text": "europejskim slayerem,"
+    },
+    {
+      "start": 3875.34,
+      "end": 3876.54,
+      "text": "nie był pierwszy,"
+    },
+    {
+      "start": 3876.54,
+      "end": 3877.7,
+      "text": "bo ten oryginalny"
+    },
+    {
+      "start": 3877.7,
+      "end": 3878.1,
+      "text": "slayer"
+    },
+    {
+      "start": 3878.1,
+      "end": 3880.52,
+      "text": "amerykański, piosenkę"
+    },
+    {
+      "start": 3880.52,
+      "end": 3883.06,
+      "text": "zatytułowaną Tormentor"
+    },
+    {
+      "start": 3883.06,
+      "end": 3884.84,
+      "text": "miał na swojej"
+    },
+    {
+      "start": 3884.84,
+      "end": 3887.09,
+      "text": "debiutanckiej płycie,"
+    },
+    {
+      "start": 3887.09,
+      "end": 3888.7,
+      "text": "czyli Show No Mercy,"
+    },
+    {
+      "start": 3888.7,
+      "end": 3890.78,
+      "text": "wydanej dwa lata"
+    },
+    {
+      "start": 3890.78,
       "end": 3891.26,
-      "text": "piosenkę zatytułowaną Tormentor miał na swojej debiutanckiej płycie, czyli Show No Mercy, wydanej dwa lata wcześniej."
+      "text": "wcześniej."
     },
     {
-      "start": 3892.62,
+      "start": 3892.88,
+      "end": 3893.76,
+      "text": "A to jest zupełnie"
+    },
+    {
+      "start": 3893.76,
+      "end": 3895.89,
+      "text": "inny utwór, ale to"
+    },
+    {
+      "start": 3895.89,
+      "end": 3897.58,
+      "text": "nic, nie ma na to"
+    },
+    {
+      "start": 3897.58,
       "end": 3899,
-      "text": "A to jest zupełnie inny utwór, ale to nic, nie ma na to paragrafu."
+      "text": "paragrafu."
     },
     {
       "start": 3899.54,
-      "end": 3915.7,
-      "text": "Problemy jednak pojawiają się, kiedy chce się ustalić ojcostwo węgierskiego Tormentora, prawdziwej legendy madziarskiej sceny metalowej, macierzystego zespołu Atilli Cihara,"
+      "end": 3900.42,
+      "text": "Problemy jednak"
     },
     {
-      "start": 3916.66,
+      "start": 3900.42,
+      "end": 3901.83,
+      "text": "pojawiają się,"
+    },
+    {
+      "start": 3901.83,
+      "end": 3903.8,
+      "text": "kiedy chce się ustalić"
+    },
+    {
+      "start": 3903.8,
+      "end": 3906.05,
+      "text": "ojcostwo węgierskiego"
+    },
+    {
+      "start": 3906.05,
+      "end": 3908.62,
+      "text": "Tormentora, prawdziwej"
+    },
+    {
+      "start": 3908.62,
+      "end": 3910.56,
+      "text": "legendy madziarskiej"
+    },
+    {
+      "start": 3910.56,
+      "end": 3911.02,
+      "text": "sceny"
+    },
+    {
+      "start": 3911.02,
+      "end": 3913.28,
+      "text": "metalowej, macierzystego"
+    },
+    {
+      "start": 3913.28,
+      "end": 3915.68,
+      "text": "zespołu Attilli Cihara,"
+    },
+    {
+      "start": 3916.68,
+      "end": 3918.93,
+      "text": "czyli wokalisty norweskiej"
+    },
+    {
+      "start": 3918.93,
+      "end": 3920.7,
+      "text": "grupy Mayhem."
+    },
+    {
+      "start": 3921.24,
+      "end": 3922.91,
+      "text": "co ta globalizacja"
+    },
+    {
+      "start": 3922.91,
       "end": 3924.46,
-      "text": "czyli wokalisty norweskiej grupy Mayhem, co ta globalizacja robi z metalem."
+      "text": "robi z metalem."
     },
     {
-      "start": 3925.48,
+      "start": 3925.5,
+      "end": 3926.57,
+      "text": "Tormentor, wracamy"
+    },
+    {
+      "start": 3926.57,
+      "end": 3928.55,
+      "text": "na Węgry, powstał w"
+    },
+    {
+      "start": 3928.55,
+      "end": 3930.82,
+      "text": "1988 roku,"
+    },
+    {
+      "start": 3931.44,
+      "end": 3931.83,
+      "text": "więc mógł się"
+    },
+    {
+      "start": 3931.83,
+      "end": 3933.41,
+      "text": "inspirować zarówno"
+    },
+    {
+      "start": 3933.41,
+      "end": 3936.1,
+      "text": "slayerem, jak i kreatorem,"
+    },
+    {
+      "start": 3936.72,
+      "end": 3938.23,
+      "text": "a być może jednym i"
+    },
+    {
+      "start": 3938.23,
       "end": 3939.56,
-      "text": "Tormentor, wracamy na Węgry, powstał w 1988 roku, więc mógł się inspirować zarówno slayerem, jak i kreatorem, a być może jednym i drugim."
+      "text": "drugim."
     },
     {
       "start": 3939.56,
-      "end": 3943.44,
-      "text": "Może muzyka przyniesie jakąś odpowiedź."
+      "end": 3941.81,
+      "text": "Może muzyka przyniesie"
+    },
+    {
+      "start": 3941.81,
+      "end": 3943.42,
+      "text": "jakąś odpowiedź."
     },
     {
       "start": 3944.04,
+      "end": 3945.32,
+      "text": "Żeby to rozstrzygnąć,"
+    },
+    {
+      "start": 3945.32,
+      "end": 3946.86,
+      "text": "posłuchajmy zatem"
+    },
+    {
+      "start": 3946.86,
+      "end": 3949.76,
+      "text": "utworu Tormentor, a"
+    },
+    {
+      "start": 3949.76,
+      "end": 3951.42,
+      "text": "następnie Tormentor"
+    },
+    {
+      "start": 3951.42,
       "end": 3953.76,
-      "text": "Żeby to rozstrzygnąć, posłuchajmy zatem utworu Tormentor, a następnie Tormentor i jeszcze Tormentor."
+      "text": "i jeszcze Tormentor,"
     },
     {
       "start": 3953.76,
+      "end": 3955.38,
+      "text": "a właściwie jednego"
+    },
+    {
+      "start": 3955.38,
+      "end": 3956.46,
+      "text": "z dwóch Tormentorów,"
+    },
+    {
+      "start": 3956.46,
+      "end": 3958.07,
+      "text": "które znalazły się"
+    },
+    {
+      "start": 3958.07,
+      "end": 3960.16,
+      "text": "na Anno Domini, owianym"
+    },
+    {
+      "start": 3960.16,
+      "end": 3961.68,
+      "text": "legendą debiucie"
+    },
+    {
+      "start": 3961.68,
       "end": 3963.14,
-      "text": "A właściwie jednego z dwóch Tormentorów, które znalazły się na Anno Domini, owianym legendą debiucie Tormentora."
+      "text": "Tormentora."
     },
     {
-      "start": 3964.14,
-      "end": 3964.7,
-      "text": "Muzyka"
+      "start": 4531.1,
+      "end": 4532.18,
+      "text": "Skoro już padła ta"
     },
     {
-      "start": 4530.82,
+      "start": 4532.18,
+      "end": 4533.68,
+      "text": "nazwa, pochylmy się"
+    },
+    {
+      "start": 4533.68,
+      "end": 4535.56,
+      "text": "na chwilę nad zespołem"
+    },
+    {
+      "start": 4535.56,
       "end": 4536.48,
-      "text": "Skoro już padła ta nazwa, pochylmy się na chwilę nad zespołem Mayhem."
+      "text": "Mayhem."
     },
     {
-      "start": 4537.1,
+      "start": 4536.48,
+      "end": 4537.72,
+      "text": "To, że pionierzy"
+    },
+    {
+      "start": 4537.72,
+      "end": 4539.05,
+      "text": "norweskiego black"
+    },
+    {
+      "start": 4539.05,
+      "end": 4540.3,
+      "text": "metalu pożyczyli"
+    },
+    {
+      "start": 4540.3,
+      "end": 4542.68,
+      "text": "sobie nazwę od utworu"
+    },
+    {
+      "start": 4542.68,
+      "end": 4543.64,
+      "text": "brytyjskiej grupy"
+    },
+    {
+      "start": 4543.64,
       "end": 4544.1,
-      "text": "To, że pionierzy norweskiego black metalu pożyczyli sobie nazwę od utworu brytyjskiej grupy Venom,"
+      "text": "Venom,"
     },
     {
       "start": 4544.64,
-      "end": 4549.78,
-      "text": "która termin black metal w ogóle wymyśliła, nie dziwi ani trochę."
+      "end": 4545.66,
+      "text": "która termin black"
     },
     {
-      "start": 4550.42,
+      "start": 4545.66,
+      "end": 4547.78,
+      "text": "metal w ogóle wymyśliła,"
+    },
+    {
+      "start": 4547.78,
+      "end": 4548.84,
+      "text": "nie dziwi ani"
+    },
+    {
+      "start": 4548.84,
+      "end": 4549.8,
+      "text": "trochę."
+    },
+    {
+      "start": 4550.44,
+      "end": 4551.96,
+      "text": "Ale że akurat zainspirowali"
+    },
+    {
+      "start": 4551.96,
+      "end": 4553.13,
+      "text": "się Mayhem with"
+    },
+    {
+      "start": 4553.13,
+      "end": 4554.74,
+      "text": "Mercy, króciutką,"
+    },
+    {
+      "start": 4554.74,
+      "end": 4556.41,
+      "text": "słodziutką akustyczną"
+    },
+    {
+      "start": 4556.41,
       "end": 4557.36,
-      "text": "Ale że akurat zainspirowali się Mayhem with Mercy, króciutką, słodziutką, akustyczną miniaturką,"
+      "text": "miniaturką,"
     },
     {
-      "start": 4557.36,
-      "end": 4560.44,
-      "text": "niezbadane są ścieżki pana."
+      "start": 4558.2,
+      "end": 4559.57,
+      "text": "niezbadane są ścieżki"
     },
     {
-      "start": 4560.44,
-      "end": 4568.92,
+      "start": 4559.57,
+      "end": 4560.42,
+      "text": "pana."
+    },
+    {
+      "start": 4560.42,
+      "end": 4561,
       "text": "Muzyka"
     },
     {
-      "start": 4985.57,
-      "end": 4997.07,
-      "text": "Venom ochrzcił w ogniu i krwi kilka zespołów, zresztą kilka znakomitych, ale najcenniejszy łup to bez wątpienia szwedzkie Bathory."
+      "start": 4987.16,
+      "end": 4988.66,
+      "text": "Ochrzcił w ogniu i"
     },
     {
-      "start": 4998.21,
-      "end": 5006.25,
-      "text": "Legendarne i samo inspirujące dla wielu kolejnych pokoleń metalowców, skąd się przecież musiało wziąć."
+      "start": 4988.66,
+      "end": 4990.6,
+      "text": "krwi kilka zespołów,"
     },
     {
-      "start": 5006.73,
-      "end": 5020.85,
-      "text": "Quarton Seth, twórca Bathory, przez długie lata jedyny członek tej hordy, twierdził co prawda, że wpadł na nazwę po zwiedzeniu londyńskiego Muzeum Strachów,"
+      "start": 4990.6,
+      "end": 4992.03,
+      "text": "zresztą kilka znakomitych,"
     },
     {
-      "start": 5021.51,
-      "end": 5032.43,
-      "text": "ale Jonas Ackerlund, który wtedy w Bathory grał na perkusji, pamięta to inaczej i uważa, że gdyby nie piosenka Countess Bathory, właśnie Venomu,"
+      "start": 4992.03,
+      "end": 4993.82,
+      "text": "ale najcenniejszy łup"
     },
     {
-      "start": 5032.43,
-      "end": 5036.35,
-      "text": "ich zespół pewnie nazywałby się inaczej."
+      "start": 4993.82,
+      "end": 4996.01,
+      "text": "to bez wątpienia szwedzkie"
     },
     {
-      "start": 5036.73,
-      "end": 5044.87,
-      "text": "Swoją drogą Ackerlund to jest ten sam człowiek, który kręcił później teledyski między innymi dla Madonny i Beyons,"
+      "start": 4996.01,
+      "end": 4997.08,
+      "text": "Bathory."
     },
     {
-      "start": 5045.43,
-      "end": 5054.19,
-      "text": "a także film fabularny Władcy Chaosu o wspomnianym już dzisiaj zespolem Mayhem z Norwegii."
+      "start": 4998.24,
+      "end": 4998.54,
+      "text": "Legendarne i samo"
     },
     {
-      "start": 5054.65,
-      "end": 5058.45,
-      "text": "Wróćmy jednak do Countess Bathory."
+      "start": 4998.54,
+      "end": 4999.9,
+      "text": "inspirujące dla"
     },
     {
-      "start": 5059.33,
-      "end": 5069.59,
-      "text": "Utwór pochodzi z albumu Black Metal, wydanego przez Venom w 1982 roku i jest opowieścią o Erzbet Bathory,"
+      "start": 4999.9,
+      "end": 5001.96,
+      "text": "wielu kolejnych pokoleń"
     },
     {
-      "start": 5070.51,
-      "end": 5078.73,
-      "text": "hrabinie, która ponoć kąpała się we krwi zabitych własnoręcznie dziewcząt w swoim zamku w Transylwanii."
+      "start": 5001.96,
+      "end": 5003.6,
+      "text": "metalowców, skąd"
     },
     {
-      "start": 5078.73,
-      "end": 5084.95,
-      "text": "Tak to ona właśnie zainspirowała Brama Stokera do napisania Draculi."
+      "start": 5003.6,
+      "end": 5005.23,
+      "text": "się przecież musiało"
     },
     {
-      "start": 5085.87,
-      "end": 5094.55,
-      "text": "Oczywiście, żeby było zabawnie, najnowsze badania sugerują, że pani Bathory bynajmniej nie była krwiopijczą wiedźmą,"
+      "start": 5005.23,
+      "end": 5006.26,
+      "text": "wziąć."
     },
     {
-      "start": 5095.03,
-      "end": 5098.05,
-      "text": "ale ofiarą politycznej nagonki."
+      "start": 5006.66,
+      "end": 5008.56,
+      "text": "Quarton Seth, twórca"
     },
     {
-      "start": 5098.51,
-      "end": 5102.81,
-      "text": "Oczerniano ją w ten sposób, by przejąć jej majątek."
+      "start": 5008.56,
+      "end": 5010.57,
+      "text": "Bathory, przez długie"
     },
     {
-      "start": 5103.23,
-      "end": 5104.93,
-      "text": "Pewne rzeczy się nie zmieniają."
+      "start": 5010.57,
+      "end": 5012.36,
+      "text": "lata jedyny członek"
     },
     {
-      "start": 5105.29,
-      "end": 5111.23,
-      "text": "Zupełnie na marginesie pani Erzbet Bathory była też krewną Stefana Bathorygo,"
+      "start": 5012.36,
+      "end": 5014.17,
+      "text": "tej hordy, twierdził"
     },
     {
-      "start": 5112.33,
-      "end": 5120.49,
-      "text": "więc jak Kronos o niej śpiewa, to trochę jakby ona z Polakach w dumnych Sarmatach śpiewał."
+      "start": 5014.17,
+      "end": 5015.89,
+      "text": "co prawda, że wpadł"
     },
     {
-      "start": 5122.23,
-      "end": 5123.23,
-      "text": "Muzyka"
+      "start": 5015.89,
+      "end": 5017.78,
+      "text": "na nazwę po zwiedzeniu"
     },
     {
-      "start": 5687.84,
+      "start": 5017.78,
+      "end": 5019.58,
+      "text": "londyńskiego Muzeum"
+    },
+    {
+      "start": 5019.58,
+      "end": 5020.86,
+      "text": "Strachów,"
+    },
+    {
+      "start": 5021.5,
+      "end": 5022.45,
+      "text": "ale Jonas Akerlund,"
+    },
+    {
+      "start": 5022.45,
+      "end": 5024.03,
+      "text": "który wtedy w Bathory"
+    },
+    {
+      "start": 5024.03,
+      "end": 5025.13,
+      "text": "grał na perkusji,"
+    },
+    {
+      "start": 5025.13,
+      "end": 5026.39,
+      "text": "pamięta to inaczej"
+    },
+    {
+      "start": 5026.39,
+      "end": 5027.66,
+      "text": "i uważa, że gdyby"
+    },
+    {
+      "start": 5027.66,
+      "end": 5029.22,
+      "text": "nie piosenka Countess"
+    },
+    {
+      "start": 5029.22,
+      "end": 5031.12,
+      "text": "Bathory, właśnie"
+    },
+    {
+      "start": 5031.12,
+      "end": 5032.42,
+      "text": "Venomu,"
+    },
+    {
+      "start": 5032.42,
+      "end": 5034.08,
+      "text": "ich zespół pewnie"
+    },
+    {
+      "start": 5034.08,
+      "end": 5036.36,
+      "text": "nazywałby się inaczej."
+    },
+    {
+      "start": 5036.66,
+      "end": 5038.15,
+      "text": "Swoją drogą Akerlund"
+    },
+    {
+      "start": 5038.15,
+      "end": 5039.22,
+      "text": "to jest ten sam"
+    },
+    {
+      "start": 5039.22,
+      "end": 5040.92,
+      "text": "człowiek, który kręcił"
+    },
+    {
+      "start": 5040.92,
+      "end": 5043.02,
+      "text": "później teledyski m.in."
+    },
+    {
+      "start": 5043.02,
+      "end": 5044.88,
+      "text": "dla Madonny i Beyoncé,"
+    },
+    {
+      "start": 5045.46,
+      "end": 5047.12,
+      "text": "a także film fabularny"
+    },
+    {
+      "start": 5047.12,
+      "end": 5049.88,
+      "text": "Władcy Chaosu o wspomnianym"
+    },
+    {
+      "start": 5049.88,
+      "end": 5051.97,
+      "text": "już dzisiaj zespolem"
+    },
+    {
+      "start": 5051.97,
+      "end": 5054.2,
+      "text": "Mayhem z Norwegii."
+    },
+    {
+      "start": 5055.16,
+      "end": 5056.11,
+      "text": "Wróćmy jednak do"
+    },
+    {
+      "start": 5056.11,
+      "end": 5058.46,
+      "text": "Countess Bathory."
+    },
+    {
+      "start": 5058.82,
+      "end": 5059.86,
+      "text": "Utwór pochodzi z"
+    },
+    {
+      "start": 5059.86,
+      "end": 5061.66,
+      "text": "albumu Black Metal,"
+    },
+    {
+      "start": 5061.66,
+      "end": 5063.47,
+      "text": "wydanego przez Venom"
+    },
+    {
+      "start": 5063.47,
+      "end": 5065.28,
+      "text": "w 1982 roku"
+    },
+    {
+      "start": 5065.28,
+      "end": 5067.46,
+      "text": "i jest opowieścią o"
+    },
+    {
+      "start": 5067.46,
+      "end": 5070.64,
+      "text": "Erzbet Bathory, hrabinie,"
+    },
+    {
+      "start": 5070.64,
+      "end": 5072.22,
+      "text": "która ponoć kąpała"
+    },
+    {
+      "start": 5072.22,
+      "end": 5073.91,
+      "text": "się we krwi zabitych"
+    },
+    {
+      "start": 5073.91,
+      "end": 5075.36,
+      "text": "własnoręcznie dziewcząt"
+    },
+    {
+      "start": 5075.36,
+      "end": 5076.62,
+      "text": "w swoim zamku w"
+    },
+    {
+      "start": 5076.62,
+      "end": 5078.28,
+      "text": "Transylwanii."
+    },
+    {
+      "start": 5079.7,
+      "end": 5079.73,
+      "text": "Tak to ona właśnie"
+    },
+    {
+      "start": 5079.73,
+      "end": 5081.46,
+      "text": "zainspirowała brama"
+    },
+    {
+      "start": 5081.46,
+      "end": 5083.18,
+      "text": "Stokera do napisania"
+    },
+    {
+      "start": 5083.18,
+      "end": 5084.28,
+      "text": "Draculi."
+    },
+    {
+      "start": 5086.5,
+      "end": 5087.45,
+      "text": "Oczywiście, żeby"
+    },
+    {
+      "start": 5087.45,
+      "end": 5089.06,
+      "text": "było zabawnie, najnowsze"
+    },
+    {
+      "start": 5089.06,
+      "end": 5090.22,
+      "text": "badania sugerują,"
+    },
+    {
+      "start": 5090.22,
+      "end": 5092.5,
+      "text": "że pani Bathory bynajmniej"
+    },
+    {
+      "start": 5092.5,
+      "end": 5093.83,
+      "text": "nie była krwiopijczą"
+    },
+    {
+      "start": 5093.83,
+      "end": 5094.54,
+      "text": "wiedźmą,"
+    },
+    {
+      "start": 5095.02,
+      "end": 5096.86,
+      "text": "ale ofiarą politycznej"
+    },
+    {
+      "start": 5096.86,
+      "end": 5098.06,
+      "text": "nagonki."
+    },
+    {
+      "start": 5098.5,
+      "end": 5099.66,
+      "text": "Oczerniano ją w ten"
+    },
+    {
+      "start": 5099.66,
+      "end": 5101.38,
+      "text": "sposób, by przejąć"
+    },
+    {
+      "start": 5101.38,
+      "end": 5102.78,
+      "text": "jej majątek."
+    },
+    {
+      "start": 5103.22,
+      "end": 5103.8,
+      "text": "Pewne rzeczy się"
+    },
+    {
+      "start": 5103.8,
+      "end": 5104.92,
+      "text": "nie zmieniają."
+    },
+    {
+      "start": 5105.3,
+      "end": 5107.16,
+      "text": "Zupełnie na marginesie."
+    },
+    {
+      "start": 5107.16,
+      "end": 5108.44,
+      "text": "Pani Erzbeth Bathory"
+    },
+    {
+      "start": 5108.44,
+      "end": 5110,
+      "text": "była też krewną"
+    },
+    {
+      "start": 5110,
+      "end": 5112.27,
+      "text": "Stefana Bathorego,"
+    },
+    {
+      "start": 5112.27,
+      "end": 5113.96,
+      "text": "więc jak Kronos o"
+    },
+    {
+      "start": 5113.96,
+      "end": 5115.68,
+      "text": "niej śpiewa, to"
+    },
+    {
+      "start": 5115.68,
+      "end": 5116.8,
+      "text": "trochę jakby ona z"
+    },
+    {
+      "start": 5116.8,
+      "end": 5118.19,
+      "text": "Polakach w dumnych"
+    },
+    {
+      "start": 5118.19,
+      "end": 5120.06,
+      "text": "Sarmatach śpiewała."
+    },
+    {
+      "start": 5688.86,
+      "end": 5689.74,
+      "text": "Szwajcar Tom"
+    },
+    {
+      "start": 5689.74,
+      "end": 5692.06,
+      "text": "Gabriel Fischer zainspirował"
+    },
+    {
+      "start": 5692.06,
+      "end": 5693.66,
+      "text": "legion metalowych"
+    },
+    {
+      "start": 5693.66,
+      "end": 5695.28,
+      "text": "muzyków, zarówno"
+    },
+    {
+      "start": 5695.28,
+      "end": 5697.4,
+      "text": "pod szyldem Hellhammer,"
+    },
+    {
+      "start": 5697.4,
       "end": 5699.2,
-      "text": "Szwajcar Tom Gabriel Fischer zainspirował legion metalowych muzyków, zarówno pod szyldem Hellhammer, jak i Celtic Frost."
+      "text": "jak i Celtic Frost."
     },
     {
-      "start": 5699.4,
-      "end": 5706.46,
-      "text": "Dziś czasu starczy na jeden tylko z tych przypadków, choć może nie do końca jeden."
+      "start": 5699.9,
+      "end": 5700.8,
+      "text": "Dziś czasu starczy"
     },
     {
-      "start": 5707.36,
+      "start": 5700.8,
+      "end": 5702.38,
+      "text": "na jeden tylko z"
+    },
+    {
+      "start": 5702.38,
+      "end": 5703.71,
+      "text": "tych przypadków,"
+    },
+    {
+      "start": 5703.71,
+      "end": 5705.01,
+      "text": "choć może nie do"
+    },
+    {
+      "start": 5705.01,
+      "end": 5706.44,
+      "text": "końca jeden."
+    },
+    {
+      "start": 5706.78,
+      "end": 5709.26,
+      "text": "Otóż na wybitnej płycie"
+    },
+    {
+      "start": 5709.26,
+      "end": 5710.69,
+      "text": "Toma Gatherion z"
+    },
+    {
+      "start": 5710.69,
+      "end": 5713.94,
+      "text": "1985 roku, najlepszej"
+    },
+    {
+      "start": 5713.94,
+      "end": 5716.59,
+      "text": "moim zdaniem w dyskografii"
+    },
+    {
+      "start": 5716.59,
+      "end": 5718.09,
+      "text": "Celtic Frost,"
+    },
+    {
+      "start": 5718.09,
+      "end": 5719.94,
+      "text": "znajduje się utwór"
+    },
+    {
+      "start": 5719.94,
       "end": 5722.98,
-      "text": "Otóż na wybitnej płycie Toma Gatherion z 1985 roku, najlepszej moim zdaniem w dyskografii Celtic Frost, znajduje się utwór The Azurper, Usurpator."
+      "text": "The Azurper, Usurpator."
     },
     {
       "start": 5722.98,
+      "end": 5724.25,
+      "text": "I nie trzeba być"
+    },
+    {
+      "start": 5724.25,
+      "end": 5726.19,
+      "text": "Sherlockiem Holmsem,"
+    },
+    {
+      "start": 5726.19,
+      "end": 5727.82,
+      "text": "by wydedukować, że"
+    },
+    {
+      "start": 5727.82,
+      "end": 5729.19,
+      "text": "właśnie z powodu"
+    },
+    {
+      "start": 5729.19,
+      "end": 5730.74,
+      "text": "Celtic Frost pewna"
+    },
+    {
+      "start": 5730.74,
+      "end": 5732.32,
+      "text": "grupa z Chicago gra"
+    },
+    {
+      "start": 5732.32,
       "end": 5734.8,
-      "text": "I nie trzeba być Sherlockiem Holmsem, by wydedukować, że właśnie z powodu Celtic Frost pewna grupa z Chicago gra taką, a nie inną muzykę."
+      "text": "taką, a nie inną muzykę."
     },
     {
       "start": 5735.08,
+      "end": 5736.14,
+      "text": "Chociaż Grecy z The"
+    },
+    {
+      "start": 5736.14,
+      "end": 5737.56,
+      "text": "Azurper też brzmią"
+    },
+    {
+      "start": 5737.56,
+      "end": 5738.83,
+      "text": "jakby wyskoczyli z"
+    },
+    {
+      "start": 5738.83,
       "end": 5740.5,
-      "text": "Chociaż Grecy z The Azurper też brzmią jakby wyskoczyli z głowy Fischerowi."
+      "text": "głowy Fischerowi."
     },
     {
-      "start": 5740.8,
-      "end": 5744.02,
-      "text": "Dzisiaj jednak Amerykanie Amerykanów wolę."
+      "start": 5740.5,
+      "end": 5742.98,
+      "text": "Dzisiaj jednak Amerykanie"
     },
     {
-      "start": 6239.62,
-      "end": 6255.62,
-      "text": "Żeby nie było, wolę tych konkretnych Amerykanów od tych konkretnych Greków, uzurpatorów jednych, a nie, że w ogóle amerykańską nację od wspaniałych mieszkańców Helady."
+      "start": 5742.98,
+      "end": 5744.58,
+      "text": "Amerykanów wolę."
     },
     {
-      "start": 6256.96,
-      "end": 6274.58,
-      "text": "Czas szybko mija przy dobrej muzyce, więc nie zmieszczę wszystkich przygotowanych na dziś par, czar par, prawda, czar par. Koniecznie jeszcze kiedyś muszę wrócić do tej zabawy. Mam nadzieję, że dla was równie ciekawe jak i dla mnie."
+      "start": 6240.57,
+      "end": 6242,
+      "text": "Żeby nie było, wolę"
     },
     {
-      "start": 6274.58,
-      "end": 6291.68,
-      "text": "A na koniec, na koniec brytyjski Amebix. Bardzo ciekawy zespół. Zaczynali jako, uwaga, The Band With No Name, czyli zespół bez nazwy, co nam pięknie koresponduje z tematyką dzisiejszej audycji."
+      "start": 6242,
+      "end": 6243.27,
+      "text": "tych konkretnych"
     },
     {
-      "start": 6292.3,
-      "end": 6311.26,
-      "text": "A w końcu jednak na nazwę się zdecydowali, a ich muzyka była teoretycznie punkiem, jednak innym niż wszystko, co wcześniej grano, bo bardzo ciężkim, surowym, wręcz brutalnym, więc tu akurat trudniej im było się na coś zdecydować."
+      "start": 6243.27,
+      "end": 6244.63,
+      "text": "Amerykanów od tych"
     },
     {
-      "start": 6311.42,
-      "end": 6329.82,
-      "text": "Czasem grali szybko, to znów wolno. Uważa się Amebix za pionierów Krastpunka, ale zrobili falę o znacznie szerszym zasięgu. Ich wpływy słychać i we współczesnym black metalu i w niezupełnie współczesnym doomie."
+      "start": 6244.63,
+      "end": 6246.21,
+      "text": "konkretnych Greków,"
     },
     {
-      "start": 6329.82,
-      "end": 6355.16,
-      "text": "Tak jest. Hałaśliwa i bezkompromisowa muzyka Amebix nie była bez wpływu na nowojorską grupę Winter, która grała doom bez całego tego europejskiego romantyzmu, bez ładnych melodii, skrzypiec śpiewającej operowym głosem dziewoi, bez religijnej pompy."
+      "start": 6246.21,
+      "end": 6248.49,
+      "text": "uzurpatorów jednych,"
     },
     {
-      "start": 6355.5,
-      "end": 6371.64,
-      "text": "Winter to po prostu ciemność, pustka i zima. A nazwę wzięli od Amebix, właśnie od tytułu debiutanckiego singla Anglików z 1983 roku."
+      "start": 6248.49,
+      "end": 6250.05,
+      "text": "a nie, że w ogóle"
     },
     {
-      "start": 6372.64,
-      "end": 6380.32,
-      "text": "Żegnam Państwa w ten letni wieczór, w tę letnią noc dwiema piosenkami o zimie."
+      "start": 6250.05,
+      "end": 6251.82,
+      "text": "amerykańską nację"
+    },
+    {
+      "start": 6251.82,
+      "end": 6253.28,
+      "text": "od wspaniałych"
+    },
+    {
+      "start": 6253.28,
+      "end": 6255.63,
+      "text": "mieszkańców Helady."
+    },
+    {
+      "start": 6256.91,
+      "end": 6258.54,
+      "text": "przy dobrej muzyce,"
+    },
+    {
+      "start": 6258.54,
+      "end": 6260,
+      "text": "więc nie zmieszczę"
+    },
+    {
+      "start": 6260,
+      "end": 6262.21,
+      "text": "wszystkich przygotowanych"
+    },
+    {
+      "start": 6262.21,
+      "end": 6263.56,
+      "text": "na dziś par, czar"
+    },
+    {
+      "start": 6263.56,
+      "end": 6265.1,
+      "text": "par, prawda, czar"
+    },
+    {
+      "start": 6265.1,
+      "end": 6265.85,
+      "text": "par."
+    },
+    {
+      "start": 6266.37,
+      "end": 6267.51,
+      "text": "Koniecznie jeszcze"
+    },
+    {
+      "start": 6267.51,
+      "end": 6268.63,
+      "text": "kiedyś muszę wrócić"
+    },
+    {
+      "start": 6268.63,
+      "end": 6269.94,
+      "text": "do tej zabawy. Mam"
+    },
+    {
+      "start": 6269.94,
+      "end": 6271.39,
+      "text": "nadzieję, że dla"
+    },
+    {
+      "start": 6271.39,
+      "end": 6273.19,
+      "text": "Was równie ciekawe,"
+    },
+    {
+      "start": 6273.19,
+      "end": 6274.59,
+      "text": "jak i dla mnie."
+    },
+    {
+      "start": 6274.81,
+      "end": 6276.6,
+      "text": "A na koniec, na koniec"
+    },
+    {
+      "start": 6276.6,
+      "end": 6278.59,
+      "text": "brytyjski amebiks."
+    },
+    {
+      "start": 6278.59,
+      "end": 6280.83,
+      "text": "Bardzo ciekawy zespół,"
+    },
+    {
+      "start": 6280.83,
+      "end": 6283.17,
+      "text": "zaczynali jako, uwaga,"
+    },
+    {
+      "start": 6283.17,
+      "end": 6284.56,
+      "text": "The Band With No"
+    },
+    {
+      "start": 6284.56,
+      "end": 6286.44,
+      "text": "Name, czyli zespół"
+    },
+    {
+      "start": 6286.44,
+      "end": 6287.79,
+      "text": "bez nazwy, co nam"
+    },
+    {
+      "start": 6287.79,
+      "end": 6289.24,
+      "text": "pięknie koresponduje"
+    },
+    {
+      "start": 6289.24,
+      "end": 6290.76,
+      "text": "z tematyką dzisiejszej"
+    },
+    {
+      "start": 6290.76,
+      "end": 6291.67,
+      "text": "audycji."
+    },
+    {
+      "start": 6291.67,
+      "end": 6293.08,
+      "text": "W końcu jednak na"
+    },
+    {
+      "start": 6293.08,
+      "end": 6295.02,
+      "text": "nazwę się zdecydowali,"
+    },
+    {
+      "start": 6295.02,
+      "end": 6296.54,
+      "text": "a ich muzyka była"
+    },
+    {
+      "start": 6296.54,
+      "end": 6298.67,
+      "text": "teoretycznie punkiem,"
+    },
+    {
+      "start": 6298.67,
+      "end": 6299.73,
+      "text": "jednak innym niż"
+    },
+    {
+      "start": 6299.73,
+      "end": 6301.15,
+      "text": "wszystko, co"
+    },
+    {
+      "start": 6301.15,
+      "end": 6302.79,
+      "text": "wcześniej grano, bo"
+    },
+    {
+      "start": 6302.79,
+      "end": 6305.14,
+      "text": "bardzo ciężkim, surowym,"
+    },
+    {
+      "start": 6305.14,
+      "end": 6306.77,
+      "text": "wręcz brutalnym,"
+    },
+    {
+      "start": 6306.77,
+      "end": 6308.65,
+      "text": "więc tu akurat trudniej"
+    },
+    {
+      "start": 6308.65,
+      "end": 6309.96,
+      "text": "im było się na coś"
+    },
+    {
+      "start": 6309.96,
+      "end": 6311.25,
+      "text": "zdecydować."
+    },
+    {
+      "start": 6311.25,
+      "end": 6313.15,
+      "text": "Czasem grali szybko,"
+    },
+    {
+      "start": 6313.15,
+      "end": 6315.12,
+      "text": "to znów wolno. Uważa"
+    },
+    {
+      "start": 6315.12,
+      "end": 6317.26,
+      "text": "się amebiks za pionierów"
+    },
+    {
+      "start": 6317.26,
+      "end": 6318.79,
+      "text": "crosspunka, ale"
+    },
+    {
+      "start": 6318.79,
+      "end": 6320.84,
+      "text": "zrobili falę o znacznie"
+    },
+    {
+      "start": 6320.84,
+      "end": 6322.87,
+      "text": "szerszym zasięgu."
+    },
+    {
+      "start": 6322.97,
+      "end": 6324.24,
+      "text": "Ich wpływy słychać"
+    },
+    {
+      "start": 6324.24,
+      "end": 6325.52,
+      "text": "i we współczesnym"
+    },
+    {
+      "start": 6325.52,
+      "end": 6326.81,
+      "text": "black metalu, i w"
+    },
+    {
+      "start": 6326.81,
+      "end": 6328.89,
+      "text": "niezupełnie współczesnym"
+    },
+    {
+      "start": 6328.89,
+      "end": 6329.83,
+      "text": "doomie."
+    },
+    {
+      "start": 6329.83,
+      "end": 6332.19,
+      "text": "Tak jest. Hałaśliwa"
+    },
+    {
+      "start": 6332.19,
+      "end": 6334.05,
+      "text": "i bezkompromisowa"
+    },
+    {
+      "start": 6334.05,
+      "end": 6335.91,
+      "text": "muzyka amebiks nie"
+    },
+    {
+      "start": 6335.91,
+      "end": 6337.65,
+      "text": "była bez wpływu na"
+    },
+    {
+      "start": 6337.65,
+      "end": 6339.39,
+      "text": "nowojorską grupę"
+    },
+    {
+      "start": 6339.39,
+      "end": 6340.49,
+      "text": "Winter,"
+    },
+    {
+      "start": 6341.25,
+      "end": 6341.99,
+      "text": "która grała doom"
+    },
+    {
+      "start": 6341.99,
+      "end": 6343.4,
+      "text": "bez całego tego"
+    },
+    {
+      "start": 6343.4,
+      "end": 6346.19,
+      "text": "europejskiego romantyzmu,"
+    },
+    {
+      "start": 6346.19,
+      "end": 6347.85,
+      "text": "bez ładnych melodii,"
+    },
+    {
+      "start": 6347.85,
+      "end": 6350.08,
+      "text": "skrzypiec śpiewającej"
+    },
+    {
+      "start": 6350.08,
+      "end": 6353.27,
+      "text": "operowym głosem dziewoi,"
+    },
+    {
+      "start": 6353.27,
+      "end": 6354.44,
+      "text": "i bez religijnej"
+    },
+    {
+      "start": 6354.44,
+      "end": 6356.47,
+      "text": "pompy. Winter to po"
+    },
+    {
+      "start": 6356.47,
+      "end": 6359.33,
+      "text": "prostu ciemność, pustka"
+    },
+    {
+      "start": 6359.33,
+      "end": 6360.43,
+      "text": "i zima."
+    },
+    {
+      "start": 6360.57,
+      "end": 6364.15,
+      "text": "A nazwę wzięli od Amebix,"
+    },
+    {
+      "start": 6364.15,
+      "end": 6365.53,
+      "text": "właśnie od tytułu"
+    },
+    {
+      "start": 6365.53,
+      "end": 6367.1,
+      "text": "debiutanckiego singla"
+    },
+    {
+      "start": 6367.1,
+      "end": 6370.55,
+      "text": "Anglików z 1983"
+    },
+    {
+      "start": 6370.55,
+      "end": 6371.65,
+      "text": "roku."
+    },
+    {
+      "start": 6372.63,
+      "end": 6373.4,
+      "text": "Żegnam Państwa w"
+    },
+    {
+      "start": 6373.4,
+      "end": 6375.54,
+      "text": "ten letni wieczór,"
+    },
+    {
+      "start": 6375.54,
+      "end": 6377.81,
+      "text": "w tę letnią noc dwiema"
+    },
+    {
+      "start": 6377.81,
+      "end": 6380.31,
+      "text": "piosenkami o zimie."
     }
   ],
   "stats": {
     "windowCount": 12,
-    "transcribedAudioSec": 979.24,
-    "segmentCount": 105,
-    "characterCount": 10270
-  },
-  "sourceId": "2025-06-18-imiona-w-muzyce-metalowej"
+    "transcribedAudioSec": 929.74,
+    "segmentCount": 541,
+    "characterCount": 9734
+  }
 }
