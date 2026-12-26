@@ -1,26 +1,20 @@
 name: wykrycie odcinka
 
-# Środa, 02:00–03:00 czasu polskiego: wpis odcinka i plik audio pojawiają się po
-# emisji, ostatnie odcinki miały `Last-Modified` mp3 o 02:24. Wcześniej nie ma
-# czego szukać, dlatego okno zaczyna się o 02:00.
-#
-# Okno w UTC obejmuje oba czasy: latem 02:00–03:00 CEST to 00:00–01:00 UTC, zimą
-# 02:00–03:00 CET to 01:00–02:00 UTC, więc crony chodzą 00:00–02:00 UTC w środę,
-# a strażnik w środku przebiegu sprawdza lokalną godzinę i kończy z adnotacją
-# „za wcześnie" albo „za późno". Przed 00:05 UTC jest jeszcze wtorek na zegarze,
-# ale w Warszawie to już środa — dlatego dzień też liczymy lokalnie.
+# Jedna stała godzina UTC zamiast sondowania co 10 minut: 03:00 UTC to zawsze
+# 04:00 CET (zima) i 05:00 CEST (lato), czyli 1,5–3 h po publikacji — wpis i mp3
+# pojawiają się około 02:24 czasu polskiego (zmierzone 25.11 i 2.12). Stała pora
+# jest mniej „snappy”, ale odporna na zmianę czasu i na wolny przebieg: zawieszony
+# krok nie zjada już całego okna, bo okna nie ma.
 #
 # Gdy odcinek jest już w katalogu, przebieg kończy się adnotacją „odcinek został
-# już wykryty" i nie sięga do sieci po audio. O 04:17 UTC w środę leci dosyłka,
-# która nie podlega oknu i łapie odcinek, jeśli publikacja się nie zmieściła.
-#
-# Gdy wpis jest, a pliku jeszcze nie ma, przebieg kończy się sukcesem: następne
-# sondowanie za 10 minut ponowi próbę.
+# już wykryty" i nie sięga do sieci po audio. O 04:17 UTC (05:17 CET / 06:17 CEST)
+# leci dosyłka na wypadek spóźnionej publikacji; to samo sprawdzenie czyni ją
+# bezpieczną, więc drugi przebieg nic nie psuje.
 
 on:
   schedule:
-    - cron: '*/10 0-1 * * 3' # 02:00–03:00 czasu polskiego w obu czasach
-    - cron: '17 4 * * 3' # dosyłka, gdy publikacja nie zmieściła się w oknie
+    - cron: '0 3 * * 3' # 04:00 CET / 05:00 CEST
+    - cron: '17 4 * * 3' # dosyłka, gdy publikacja się spóźniła
   workflow_dispatch:
     inputs:
       simulate:
@@ -35,8 +29,8 @@ permissions:
   actions: write
   issues: write
 
-# Sondowania i ręczne uruchomienie nie mogą iść równolegle: kolejne i tak nie
-# znajdzie nowego odcinka, ale miałyby po co sięgać do sieci.
+# Dosyłka i ręczne uruchomienie nie mogą iść równolegle: oba sięgają do sieci,
+# a drugi i tak nie znajdzie nic nowego.
 concurrency:
   group: detect-episode
   cancel-in-progress: false
@@ -44,60 +38,27 @@ concurrency:
 jobs:
   detect:
     runs-on: ubuntu-26.04
+    timeout-minutes: 10
     steps:
-      - name: Strażnik pory (Europe/Warsaw)
-        id: guard
-        env:
-          SIMULATE: ${{ inputs.simulate }}
-          SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          if [ "$SIMULATE" = "true" ]; then
-            echo "Symulacja: strażnik pominięty."
-            exit 0
-          fi
-          if [ "$SCHEDULE" = "17 4 * * 3" ]; then
-            echo "::notice::Dosyłka — sprawdzam poza oknem."
-            exit 0
-          fi
-          day=$(TZ=Europe/Warsaw date +%u)
-          time=$(TZ=Europe/Warsaw date +%H%M)
-          if [ "$day" != "3" ]; then
-            echo "::notice::Dziś nie środa (dzień ${day}) — kończę."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          if [[ "$time" < "0200" ]]; then
-            echo "::notice::Za wcześnie (${time}) — okno zaczyna się o 02:00."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          if [[ "$time" > "0300" ]]; then
-            echo "::notice::Za późno (${time}) — okno kończy się o 03:00."
-            echo "skip=true" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        if: steps.guard.outputs.skip != 'true'
 
       - uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5
-        if: steps.guard.outputs.skip != 'true'
         with:
           cache: true
 
-      # HEAD zwykle wystarcza, ale gdy serwer nie poda długości, check-audio.mjs
-      # pyta ffprobe. Obraz runnera ma ffmpeg, a gdyby nie miał — doinstalowujemy.
-      - name: Zapewnij ffprobe (fallback sprawdzania audio)
-        if: steps.guard.outputs.skip != 'true'
-        run: command -v ffprobe >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+      # ffprobe jest zapasem w check-audio.mjs na wypadek, gdy HEAD nie poda
+      # długości pliku — static.prsa.pl zawsze ją podaje. Instalacja ma limit
+      # i nie może wywrócić przebiegu: bez niego check-audio najwyżej uzna,
+      # że pliku jeszcze nie ma.
+      - name: Zapewnij ffprobe (zapas sprawdzania audio)
+        continue-on-error: true
+        run: timeout 120 bash -c 'command -v ffprobe >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }'
 
       - name: Pobierz listę odcinków ze strony audycji
-        if: steps.guard.outputs.skip != 'true'
         run: node scripts/fetch-episodes.mjs .cache/episodes.json
 
       - name: Porównaj z katalogiem
         id: check
-        if: steps.guard.outputs.skip != 'true'
         env:
           SIMULATE: ${{ inputs.simulate }}
         run: node scripts/detect-new-episode.mjs data/catalog.json .cache/episodes.json
@@ -123,14 +84,13 @@ jobs:
               echo "::error::Nie umiem sprawdzić audio odcinka ${id} — to błąd w danych, nie brak publikacji."
               exit 1
             fi
-            echo "Plik odcinka ${id} nie jest jeszcze udostępniony — następne sondowanie za 10 minut."
+            echo "Plik odcinka ${id} nie jest jeszcze udostępniony — czekam na dosyłkę (04:17 UTC) albo ręczne uruchomienie."
             echo "ready=false" >> "$GITHUB_OUTPUT"
             exit 0
           done
           echo "ready=true" >> "$GITHUB_OUTPUT"
 
       - name: Podsumowanie
-        if: steps.guard.outputs.skip != 'true'
         env:
           STATE: ${{ steps.check.outputs.state }}
           COUNT: ${{ steps.check.outputs.count }}
@@ -151,14 +111,14 @@ jobs:
                 if [ "$READY" = "true" ]; then
                   echo "Plik audio jest dostępny — odświeżam katalog."
                 else
-                  echo "Plik audio jeszcze nie jest udostępniony — czekam na kolejne sondowanie."
+                  echo "Plik audio jeszcze nie jest udostępniony — czekam na dosyłkę."
                 fi
                 ;;
               known)
                 echo "Odcinek jest już wykryty — nic do zrobienia."
                 ;;
               *)
-                echo "Nowego wpisu na stronie jeszcze nie ma — czekam na kolejne sondowanie."
+                echo "Nowego wpisu na stronie jeszcze nie ma — czekam na dosyłkę."
                 ;;
             esac
           } >> "$GITHUB_STEP_SUMMARY"
@@ -167,6 +127,25 @@ jobs:
             new) : ;;
             *) echo "::notice::Nowego wpisu na stronie jeszcze nie ma." ;;
           esac
+
+      # Dosyłka jest ostatnią szansą: brak wpisu albo brak pliku audio znaczy, że
+      # odcinek nie powstanie, a cichy zielony przebieg byłby tu najgorszy. Porażka
+      # trafia do joba `alert`, który zakłada issue.
+      - name: Strażnik publikacji
+        if: github.event.schedule == '17 4 * * 3' && (steps.check.outputs.state != 'new' || steps.audio.outputs.ready != 'true')
+        env:
+          READY: ${{ steps.audio.outputs.ready }}
+        run: |
+          today=$(TZ=Europe/Warsaw date +%F)
+          if ! node -e 'const list = JSON.parse(require("node:fs").readFileSync(".cache/episodes.json", "utf8")); process.exit((Array.isArray(list) ? list : list.episodes).some((e) => e.date === process.argv[1]) ? 0 : 1)' "$today"; then
+            echo "::error::Brak wpisu odcinka z ${today} na stronie audycji — radio nie opublikowało."
+            exit 1
+          fi
+          if [ "$READY" != "true" ]; then
+            echo "::error::Wpis z ${today} jest, ale plik audio nie jest jeszcze udostępniony."
+            exit 1
+          fi
+          echo "::notice::Wpis i plik audio z ${today} są gotowe."
 
       - name: Odśwież katalog, opublikuj wpis i zamów transkrypcję
         if: steps.check.outputs.state == 'new' && steps.audio.outputs.ready == 'true'
