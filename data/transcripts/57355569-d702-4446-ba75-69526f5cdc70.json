@@ -4,942 +4,4317 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109174244,
-  "fileMtimeMs": 1789151117757.0916,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 1.44,
-      "end": 7.32
+      "start": 2.36,
+      "end": 5.8
     },
     {
       "index": 1,
-      "start": 140.36,
-      "end": 267.68
+      "start": 141.34,
+      "end": 266.72
     },
     {
       "index": 2,
-      "start": 459.75,
-      "end": 515.84
+      "start": 460.86,
+      "end": 513.44
     },
     {
       "index": 3,
-      "start": 703.97,
-      "end": 817.63
+      "start": 704.8,
+      "end": 816.26
     },
     {
       "index": 4,
-      "start": 1144.9,
-      "end": 1199.23
+      "start": 1146.88,
+      "end": 1197.7
     },
     {
       "index": 5,
-      "start": 1344.58,
-      "end": 1361.95
+      "start": 1345.69,
+      "end": 1360.13
     },
     {
       "index": 6,
-      "start": 1436.77,
-      "end": 1482.94
+      "start": 1437.69,
+      "end": 1481.01
     },
     {
       "index": 7,
-      "start": 1643.52,
-      "end": 1709.28
+      "start": 1646.2,
+      "end": 1707.76
     },
     {
       "index": 8,
-      "start": 1909.38,
-      "end": 1994.88
+      "start": 1910.4,
+      "end": 1993.86
     },
     {
       "index": 9,
-      "start": 2426.12,
-      "end": 2494.81
+      "start": 2427.23,
+      "end": 2492.81
     },
     {
       "index": 10,
-      "start": 2729.76,
-      "end": 2820.41
+      "start": 2730.97,
+      "end": 2818.63
     },
     {
       "index": 11,
-      "start": 3105.06,
-      "end": 3231.93
+      "start": 3107,
+      "end": 3166.26
     },
     {
       "index": 12,
-      "start": 3509.25,
-      "end": 3566.88
+      "start": 3510.33,
+      "end": 3564.67
     },
     {
       "index": 13,
-      "start": 3765.64,
-      "end": 3832.16
+      "start": 3766.59,
+      "end": 3830.03
     },
     {
       "index": 14,
-      "start": 4083.56,
-      "end": 4214.2
+      "start": 4084.7,
+      "end": 4211.3
     },
     {
       "index": 15,
-      "start": 4412.48,
-      "end": 4484.48
+      "start": 4413.53,
+      "end": 4481.15
     },
     {
       "index": 16,
-      "start": 4866.31,
-      "end": 4922.43
+      "start": 4867.2,
+      "end": 4919.98
     },
     {
       "index": 17,
-      "start": 5210.66,
-      "end": 5241.66
+      "start": 5211.58,
+      "end": 5239.64
     },
     {
       "index": 18,
-      "start": 5576.84,
-      "end": 5660.57
+      "start": 5577.72,
+      "end": 5658.62
     },
     {
       "index": 19,
-      "start": 6011.65,
-      "end": 6079.58
+      "start": 6012.76,
+      "end": 6077.7
     },
     {
       "index": 20,
-      "start": 6372.04,
-      "end": 6440.28
+      "start": 6373.37,
+      "end": 6436.79
     }
   ],
   "segments": [
     {
-      "start": 1.44,
-      "end": 5.02,
-      "text": "Ciężko na sercu"
+      "start": 2.36,
+      "end": 5.8,
+      "text": "Ciężko na sercu."
     },
     {
-      "start": 141.3,
+      "start": 141.34,
+      "end": 142.97,
+      "text": "Powitał Państwa Slayer"
+    },
+    {
+      "start": 142.97,
       "end": 144.88,
-      "text": "Powitał Państwa Slayer serdecznymi pozdrowieniami."
+      "text": "serdecznymi pozdrowieniami."
     },
     {
-      "start": 145.62,
+      "start": 144.88,
+      "end": 146.62,
+      "text": "Witam i ja. Nazywam"
+    },
+    {
+      "start": 146.62,
+      "end": 147.79,
+      "text": "się Jarek Szubrycht."
+    },
+    {
+      "start": 147.79,
+      "end": 149.2,
+      "text": "Prowadzę dla Was od"
+    },
+    {
+      "start": 149.2,
+      "end": 150.79,
+      "text": "roku audycję Ciężko"
+    },
+    {
+      "start": 150.79,
+      "end": 152.15,
+      "text": "na sercu i dobrze"
+    },
+    {
+      "start": 152.15,
       "end": 153.04,
-      "text": "Witam i ja, nazywam się Jarek Szubrycht, prowadzę dla Was od roku audycję Ciężko na sercu i dobrze Wam tak."
+      "text": "Wam tak."
     },
     {
       "start": 153.88,
+      "end": 154.31,
+      "text": "Wydawcą audycji"
+    },
+    {
+      "start": 154.31,
+      "end": 156.05,
+      "text": "jest Mariusz Owczarek."
+    },
+    {
+      "start": 156.05,
+      "end": 157.52,
+      "text": "Słuchacie Trójki."
+    },
+    {
+      "start": 157.52,
+      "end": 158.97,
+      "text": "Od kilku minut mamy"
+    },
+    {
+      "start": 158.97,
       "end": 159.72,
-      "text": "Wydawcą audycji jest Mariusz Owczarek, słuchacie Trójki, od kilku minut mamy środę."
+      "text": "środę."
     },
     {
-      "start": 160.52,
-      "end": 169.16,
-      "text": "Powitał Państwa Slayer, ale piosenką nie swoją, tylko kowerem grupy Verbal Abuse, hardkorowej legendy z Teksasu."
+      "start": 160.5,
+      "end": 161.71,
+      "text": "Powitał Państwa Slayer,"
     },
     {
-      "start": 169.16,
-      "end": 183.24,
-      "text": "To nie przypadek. Kilka dni temu kolega Łukasz zaproponował na łamach Knockout Zin listę bodaj dwunastu najlepszych jego zdaniem metalowych wersji, zupełnie niemetalowych utworów."
+      "start": 161.71,
+      "end": 163,
+      "text": "ale piosenką nie"
     },
     {
-      "start": 183.96,
-      "end": 192.38,
-      "text": "Jego wybór znajduje kontrowersyjnym, tylko w kilku punktach się zgadzamy, ale to naturalne, każdy ma swój gust."
+      "start": 163,
+      "end": 164.72,
+      "text": "swoją, tylko kowerem"
     },
     {
-      "start": 192.74,
+      "start": 164.72,
+      "end": 166.32,
+      "text": "grupy Verbal Abuse,"
+    },
+    {
+      "start": 166.32,
+      "end": 167.95,
+      "text": "hardkorowej legendy"
+    },
+    {
+      "start": 167.95,
+      "end": 169.14,
+      "text": "z Teksasu."
+    },
+    {
+      "start": 169.14,
+      "end": 170.57,
+      "text": "To nie przypadek."
+    },
+    {
+      "start": 170.57,
+      "end": 172.11,
+      "text": "Kilka dni temu kolega"
+    },
+    {
+      "start": 172.11,
+      "end": 173.6,
+      "text": "Łukasz zaproponował"
+    },
+    {
+      "start": 173.6,
+      "end": 174.95,
+      "text": "na łamach Knockout"
+    },
+    {
+      "start": 174.95,
+      "end": 176.71,
+      "text": "Zin listę bodaj dwunastu"
+    },
+    {
+      "start": 176.71,
+      "end": 178.82,
+      "text": "najlepszych jego zdaniem"
+    },
+    {
+      "start": 178.82,
+      "end": 180.34,
+      "text": "metalowych wersji,"
+    },
+    {
+      "start": 180.34,
+      "end": 182.27,
+      "text": "zupełnie niemetalowych"
+    },
+    {
+      "start": 182.27,
+      "end": 183.22,
+      "text": "utworów."
+    },
+    {
+      "start": 183.94,
+      "end": 184.75,
+      "text": "Jego wybór znajduje"
+    },
+    {
+      "start": 184.75,
+      "end": 186.28,
+      "text": "kontrowersyjnym,"
+    },
+    {
+      "start": 186.28,
+      "end": 188.14,
+      "text": "tylko w kilku punktach"
+    },
+    {
+      "start": 188.14,
+      "end": 189.43,
+      "text": "się zgadzamy, ale"
+    },
+    {
+      "start": 189.43,
+      "end": 191.14,
+      "text": "to naturalne. Każdy"
+    },
+    {
+      "start": 191.14,
+      "end": 192.36,
+      "text": "ma swój gust."
+    },
+    {
+      "start": 192.72,
+      "end": 194.15,
+      "text": "Wdzięczny jednak"
+    },
+    {
+      "start": 194.15,
+      "end": 195.78,
+      "text": "jestem Łukaszowi za"
+    },
+    {
+      "start": 195.78,
+      "end": 197.88,
+      "text": "tę iskierkę inspiracji,"
+    },
+    {
+      "start": 197.88,
+      "end": 199.2,
+      "text": "bo zacząłem się"
+    },
+    {
+      "start": 199.2,
+      "end": 201.33,
+      "text": "oczywiście zastanawiać,"
+    },
+    {
+      "start": 201.33,
+      "end": 203.53,
+      "text": "jakie piosenki znalazłyby"
+    },
+    {
+      "start": 203.53,
+      "end": 205.06,
+      "text": "się na mojej liście"
+    },
+    {
+      "start": 205.06,
+      "end": 206.83,
+      "text": "i z tego dumania wzięła"
+    },
+    {
+      "start": 206.83,
       "end": 209.28,
-      "text": "Wdzięczny jednak jestem Łukaszowi za tę iskierkę inspiracji, bo zacząłem się oczywiście zastanawiać, jakie piosenki znalazłyby się na mojej liście i z tego dumania wzięła się dzisiejsza audycja."
+      "text": "się dzisiejsza audycja."
     },
     {
-      "start": 209.94,
+      "start": 209.92,
+      "end": 211.03,
+      "text": "Zastrzegam od razu,"
+    },
+    {
+      "start": 211.03,
+      "end": 212.12,
+      "text": "że odrzuciłem kowery"
+    },
+    {
+      "start": 212.12,
+      "end": 214.12,
+      "text": "śmieszkowe. Nienawidzę"
+    },
+    {
+      "start": 214.12,
+      "end": 215.18,
+      "text": "tych wygłupów bez"
+    },
+    {
+      "start": 215.18,
+      "end": 216.52,
+      "text": "próby zrozumienia"
+    },
+    {
+      "start": 216.52,
+      "end": 218.45,
+      "text": "oryginału, tej żenującej"
+    },
+    {
+      "start": 218.45,
       "end": 219.64,
-      "text": "Zastrzegam od razu, że odrzuciłem kowery śmieszkowe, nienawidzę tych wygłupów bez próby zrozumienia oryginału, tej żenującej kalkulacji."
+      "text": "kalkulacji."
     },
     {
-      "start": 220.14,
-      "end": 228.94,
-      "text": "Hej, dołóżmy ciężkie gitary do refrenu, który wszyscy znają z radia, więc będą śpiewać pod sceną i pląsać wściekle."
+      "start": 220.12,
+      "end": 221.35,
+      "text": "Hej, dołóżmy ciężkie"
     },
     {
-      "start": 228.94,
+      "start": 221.35,
+      "end": 222.89,
+      "text": "gitary do refrenu,"
+    },
+    {
+      "start": 222.89,
+      "end": 224.41,
+      "text": "który wszyscy znają"
+    },
+    {
+      "start": 224.41,
+      "end": 225.85,
+      "text": "z radia, więc będą"
+    },
+    {
+      "start": 225.85,
+      "end": 227.29,
+      "text": "śpiewać pod sceną i"
+    },
+    {
+      "start": 227.29,
+      "end": 228.96,
+      "text": "pląsać wściekle."
+    },
+    {
+      "start": 229.52,
+      "end": 230.78,
+      "text": "Kiedyś ukazywały"
+    },
+    {
+      "start": 230.78,
+      "end": 232.57,
+      "text": "się całe takie składanki"
+    },
+    {
+      "start": 232.57,
+      "end": 234.42,
+      "text": "power metalowcy z Niemiec"
+    },
+    {
+      "start": 234.42,
+      "end": 236.21,
+      "text": "i Skandynawii, grający"
+    },
+    {
+      "start": 236.21,
       "end": 237.84,
-      "text": "Kiedyś ukazywały się całe takie składanki power metalowcy z Niemiec i Skandynawii, grający na przykład ABBE."
+      "text": "na przykład ABBE."
     },
     {
       "start": 238.44,
+      "end": 239.55,
+      "text": "Jedna wersja gorsza"
+    },
+    {
+      "start": 239.55,
+      "end": 241.69,
+      "text": "była od drugiej, wolałbym"
+    },
+    {
+      "start": 241.69,
       "end": 243.56,
-      "text": "Jedna wersja gorsza była od drugiej, wolałbym o tym nie pamiętać."
+      "text": "o tym nie pamiętać."
     },
     {
       "start": 244.62,
-      "end": 250.4,
-      "text": "Acid Drinkers z Fish Dicków, rzetelna robota, ale też nie dla mnie."
+      "end": 245.05,
+      "text": "Acid Drinkers z"
     },
     {
-      "start": 251.4,
-      "end": 260.04,
-      "text": "Six Feet Under, grający robione na kolanie death metalowe kowery rockowej klasyki, tego dzisiaj też nie usłyszycie."
+      "start": 245.05,
+      "end": 247.25,
+      "text": "Fish Dicków, rzetelna"
+    },
+    {
+      "start": 247.25,
+      "end": 249.17,
+      "text": "robota, ale też nie"
+    },
+    {
+      "start": 249.17,
+      "end": 250.4,
+      "text": "dla mnie."
+    },
+    {
+      "start": 251.52,
+      "end": 253.56,
+      "text": "Six Feet Under, grający"
+    },
+    {
+      "start": 253.56,
+      "end": 254.5,
+      "text": "robione na kolanie"
+    },
+    {
+      "start": 254.5,
+      "end": 255.72,
+      "text": "death metalowe kowery"
+    },
+    {
+      "start": 255.72,
+      "end": 256.82,
+      "text": "rockowej klasyki."
+    },
+    {
+      "start": 257.32,
+      "end": 258.29,
+      "text": "Tego dzisiaj też"
+    },
+    {
+      "start": 258.29,
+      "end": 260.02,
+      "text": "nie usłyszycie."
     },
     {
       "start": 260.18,
-      "end": 265.92,
-      "text": "Usłyszycie za to Slayera po raz drugi i na gada Dawida, baby."
+      "end": 261.34,
+      "text": "Usłyszycie za to Slayer."
     },
     {
-      "start": 460.61,
-      "end": 466.93,
-      "text": "Grał Slayer, ale piosenkę napisał i jako pierwszy nagrał pod koniec lat 60. zespół Iron Butterfly."
+      "start": 261.34,
+      "end": 263.22,
+      "text": "po raz drugi"
     },
     {
-      "start": 467.49,
-      "end": 477.45,
-      "text": "Tytuł jest fonetycznym zniekształceniem słów In a Garden of Eden, czyli w rajskim ogrodzie, no jak to przy piosenkach Slayera."
+      "start": 263.22,
+      "end": 265.62,
+      "text": "i nagada Davida,"
     },
     {
-      "start": 478.45,
-      "end": 485.55,
-      "text": "I wierzę, że takie wybrałem dzisiaj dla Was utwory, że nie raz jeszcze poczujecie się jak w raju."
+      "start": 265.62,
+      "end": 265.94,
+      "text": "baby."
     },
     {
-      "start": 485.55,
-      "end": 490.39,
-      "text": "Żeby nie być gołosłownym, posłuchajmy Diamonds and Rust."
+      "start": 265.94,
+      "end": 266.72,
+      "text": "Pff!"
     },
     {
-      "start": 491.23,
-      "end": 500.93,
-      "text": "Judas Priest zrobili to tak dobrze, że kiedy już poznałem wersję oryginalną, a więc John Bass, nie mogłem się do niej przyzwyczaić."
+      "start": 460.86,
+      "end": 462.37,
+      "text": "Grał Slayer, ale piosenkę"
     },
     {
-      "start": 501.67,
-      "end": 512.85,
-      "text": "Utworem tym John rozliczyła się z Bobem Dylanem i ich romantyczną relacją, o czym przypomniał nam niedawno film kompletnie nieznany."
+      "start": 462.37,
+      "end": 463.18,
+      "text": "napisał i jako"
     },
     {
-      "start": 515.55,
-      "end": 515.81,
-      "text": "Dziękuje za oglądanie."
+      "start": 463.18,
+      "end": 464.14,
+      "text": "pierwszy nagrał pod"
     },
     {
-      "start": 703.97,
-      "end": 724.99,
-      "text": "Skoro już o Bobie mowa, najczęściej kowerowanym twórcą muzyki popularnej jest chyba właśnie Bob Dylan. W latach 60. i 70., kiedy tylko wypuszczał nowy numer, natychmiast rzucały się na niego sępy, czasem bardzo utalentowane sępy, by nagrać swoją wersję."
+      "start": 464.14,
+      "end": 465.63,
+      "text": "koniec lat sześćdziesiątych"
     },
     {
-      "start": 724.99,
-      "end": 743.75,
-      "text": "I bywało, że te przeróbki robione niemal w czasie rzeczywistym pieły się na listach przebojów wyżej jeszcze niż oryginały, więc wytwórnia płytowa wymyśliła slogan Nobody Sings Dylan Like Dylan, nikt nie śpiewa Dylana lepiej od Dylana."
+      "start": 465.63,
+      "end": 466.92,
+      "text": "zespół Iron Butterfly."
     },
     {
-      "start": 743.75,
-      "end": 752.53,
-      "text": "Oczywiście trudno się nie zgodzić. Wymyślono to hasło, żeby przypomnieć fanom, że lepiej pić ze źródełka."
+      "start": 467.74,
+      "end": 468.53,
+      "text": "Tytuł jest fonetycznym"
     },
     {
-      "start": 753.31,
-      "end": 769.69,
-      "text": "Metalowcy oczywiście też Boba nie oszczędzili. Na przykład Entompt przerobił Ballad of Hollis Brown, Candlemas All Along the Watchtower, chociaż nie jestem pewien, czy Candlemas przerabiali tutaj Dylana, czy też Hendricksa przerabiającego Dylana."
+      "start": 468.53,
+      "end": 470.13,
+      "text": "zniekształceniem słów"
     },
     {
-      "start": 769.69,
-      "end": 790.77,
-      "text": "I są to bardzo dobre wersje, szczególnie druga z nich. Ja jednak proponuję coś innego. Ministry w 1996 roku pięknie zmasakrowali Lady Lay, zupełnie pozbawiając ten utwór romantyzmu."
+      "start": 470.13,
+      "end": 471.62,
+      "text": "In a Garden of Eden,"
     },
     {
-      "start": 790.77,
-      "end": 805.35,
-      "text": "Znamy tę wersję z płyty Filth Pig, która ukazała się po superpopularnym psalmie i w związku z tym, że nie była do niego za bardzo podobna, wszyscy narzekali."
+      "start": 471.62,
+      "end": 474.63,
+      "text": "czyli w rajskim ogrodzie,"
     },
     {
-      "start": 806.25,
-      "end": 815.63,
-      "text": "Dzisiaj już wiemy, że niesłusznie historia przyznała ministry rację. To zupełnie inny zespół, ale niezmiennie świetny."
+      "start": 474.63,
+      "end": 476.5,
+      "text": "no jak to przy piosenkach"
     },
     {
-      "start": 815.63,
-      "end": 817.63,
+      "start": 476.5,
+      "end": 477.44,
+      "text": "Slayera."
+    },
+    {
+      "start": 478.44,
+      "end": 479.01,
+      "text": "I wierzę, że takie"
+    },
+    {
+      "start": 479.01,
+      "end": 480.37,
+      "text": "wybrałem dzisiaj"
+    },
+    {
+      "start": 480.37,
+      "end": 481.89,
+      "text": "dla Was utwory, że"
+    },
+    {
+      "start": 481.89,
+      "end": 484.04,
+      "text": "nieraz jeszcze poczujecie"
+    },
+    {
+      "start": 484.04,
+      "end": 485.54,
+      "text": "się jak w raju."
+    },
+    {
+      "start": 485.96,
+      "end": 487.86,
+      "text": "Żeby nie być gołosłownym,"
+    },
+    {
+      "start": 487.86,
+      "end": 489.5,
+      "text": "posłuchajmy Diamonds"
+    },
+    {
+      "start": 489.5,
+      "end": 490.38,
+      "text": "and Rust."
+    },
+    {
+      "start": 491.24,
+      "end": 491.87,
+      "text": "Judas Priest zrobili"
+    },
+    {
+      "start": 491.87,
+      "end": 493.1,
+      "text": "to tak dobrze, że"
+    },
+    {
+      "start": 493.1,
+      "end": 494.42,
+      "text": "kiedy już poznałem"
+    },
+    {
+      "start": 494.42,
+      "end": 495.92,
+      "text": "wersję oryginalną,"
+    },
+    {
+      "start": 495.92,
+      "end": 497.26,
+      "text": "a więc John Bass,"
+    },
+    {
+      "start": 497.26,
+      "end": 498.8,
+      "text": "nie mogłem się do"
+    },
+    {
+      "start": 498.8,
+      "end": 500.94,
+      "text": "niej przyzwyczaić."
+    },
+    {
+      "start": 501.68,
+      "end": 502.42,
+      "text": "Utworem tym John"
+    },
+    {
+      "start": 502.42,
+      "end": 503.9,
+      "text": "rozliczyła się z"
+    },
+    {
+      "start": 503.9,
+      "end": 505.66,
+      "text": "Bobem Dylanem i ich"
+    },
+    {
+      "start": 505.66,
+      "end": 507.84,
+      "text": "romantyczną relacją,"
+    },
+    {
+      "start": 507.84,
+      "end": 509.36,
+      "text": "o czym przypomniał"
+    },
+    {
+      "start": 509.36,
+      "end": 510.78,
+      "text": "nam niedawno film"
+    },
+    {
+      "start": 510.78,
+      "end": 512.86,
+      "text": "kompletnie nieznany."
+    },
+    {
+      "start": 512.86,
+      "end": 513.44,
       "text": "Muzyka"
     },
     {
-      "start": 1145.68,
-      "end": 1150.02,
-      "text": "Skoro był Bob Dylan, to zróbmy też miejsce Neilowi Youngowi."
+      "start": 704.8,
+      "end": 706.02,
+      "text": "sporo już o Bobie mowa."
     },
     {
-      "start": 1150.66,
+      "start": 706.68,
+      "end": 707.73,
+      "text": "Najczęściej coverowanym"
+    },
+    {
+      "start": 707.73,
+      "end": 708.68,
+      "text": "twórcą muzyki"
+    },
+    {
+      "start": 708.68,
+      "end": 709.48,
+      "text": "popularnej jest"
+    },
+    {
+      "start": 709.48,
+      "end": 710.5,
+      "text": "chyba właśnie Bob"
+    },
+    {
+      "start": 710.5,
+      "end": 711.32,
+      "text": "Dylan."
+    },
+    {
+      "start": 712.1,
+      "end": 713.86,
+      "text": "W latach 60. i 70.,"
+    },
+    {
+      "start": 713.86,
+      "end": 715.28,
+      "text": "kiedy tylko wypuszczał"
+    },
+    {
+      "start": 715.28,
+      "end": 716,
+      "text": "nowy numer,"
+    },
+    {
+      "start": 716.7,
+      "end": 717.87,
+      "text": "natychmiast rzucały"
+    },
+    {
+      "start": 717.87,
+      "end": 719.72,
+      "text": "się na niego sępy."
+    },
+    {
+      "start": 720.3,
+      "end": 721.64,
+      "text": "Czasem bardzo utalentowane"
+    },
+    {
+      "start": 721.64,
+      "end": 723.38,
+      "text": "sępy, by nagrać"
+    },
+    {
+      "start": 723.38,
+      "end": 724.98,
+      "text": "swoją wersję."
+    },
+    {
+      "start": 724.98,
+      "end": 726.74,
+      "text": "I bywało, że te przeróbki"
+    },
+    {
+      "start": 726.74,
+      "end": 727.55,
+      "text": "robione niemal w"
+    },
+    {
+      "start": 727.55,
+      "end": 728.98,
+      "text": "czasie rzeczywistym"
+    },
+    {
+      "start": 729.52,
+      "end": 730.79,
+      "text": "pieły się na listach"
+    },
+    {
+      "start": 730.79,
+      "end": 732.27,
+      "text": "przebojów wyżej"
+    },
+    {
+      "start": 732.27,
+      "end": 734.76,
+      "text": "jeszcze niż oryginały."
+    },
+    {
+      "start": 735.34,
+      "end": 736.47,
+      "text": "Więc wytwórnia płytowa"
+    },
+    {
+      "start": 736.47,
+      "end": 737.88,
+      "text": "wymyśliła slogan"
+    },
+    {
+      "start": 737.88,
+      "end": 739.23,
+      "text": "Nobody Sings Dylan"
+    },
+    {
+      "start": 739.23,
+      "end": 740.26,
+      "text": "Like Dylan."
+    },
+    {
+      "start": 740.78,
+      "end": 742.03,
+      "text": "Nikt nie śpiewa Dylana"
+    },
+    {
+      "start": 742.03,
+      "end": 743.74,
+      "text": "lepiej od Dylana."
+    },
+    {
+      "start": 743.88,
+      "end": 744.87,
+      "text": "Oczywiście trudno"
+    },
+    {
+      "start": 744.87,
+      "end": 746.04,
+      "text": "się nie zgodzić."
+    },
+    {
+      "start": 747.2,
+      "end": 747.74,
+      "text": "Wymyślono to hasło,"
+    },
+    {
+      "start": 747.74,
+      "end": 749.16,
+      "text": "żeby przypomnieć"
+    },
+    {
+      "start": 749.16,
+      "end": 749.88,
+      "text": "fanom,"
+    },
+    {
+      "start": 750,
+      "end": 752.52,
+      "text": "że lepiej pić ze źródełka."
+    },
+    {
+      "start": 753.4,
+      "end": 753.43,
+      "text": "Metalowcy"
+    },
+    {
+      "start": 753.43,
+      "end": 755.19,
+      "text": "oczywiście też Boba"
+    },
+    {
+      "start": 755.19,
+      "end": 756.96,
+      "text": "nie oszczędzili."
+    },
+    {
+      "start": 757.38,
+      "end": 758.22,
+      "text": "Na przykład Entombed"
+    },
+    {
+      "start": 758.22,
+      "end": 759.41,
+      "text": "przerobił Ballad of"
+    },
+    {
+      "start": 759.41,
+      "end": 760.4,
+      "text": "Hollies Brown,"
+    },
+    {
+      "start": 761.02,
+      "end": 761.83,
+      "text": "Candlemas All Along"
+    },
+    {
+      "start": 761.83,
+      "end": 763.14,
+      "text": "the Watchtower,"
+    },
+    {
+      "start": 763.26,
+      "end": 764.17,
+      "text": "chociaż nie jestem"
+    },
+    {
+      "start": 764.17,
+      "end": 765.22,
+      "text": "pewien, czy Candlemas"
+    },
+    {
+      "start": 765.22,
+      "end": 766.34,
+      "text": "przerabiali tutaj Dylana,"
+    },
+    {
+      "start": 766.34,
+      "end": 767.65,
+      "text": "czy też Hendricksa"
+    },
+    {
+      "start": 767.65,
+      "end": 769.7,
+      "text": "przerabiającego Dylana."
+    },
+    {
+      "start": 770.46,
+      "end": 771.04,
+      "text": "I są to bardzo"
+    },
+    {
+      "start": 771.04,
+      "end": 772.58,
+      "text": "dobre wersje,"
+    },
+    {
+      "start": 772.58,
+      "end": 774.47,
+      "text": "szczególnie druga z"
+    },
+    {
+      "start": 774.47,
+      "end": 775.28,
+      "text": "nich."
+    },
+    {
+      "start": 775.9,
+      "end": 777.66,
+      "text": "Ja jednak proponuję"
+    },
+    {
+      "start": 777.66,
+      "end": 778.56,
+      "text": "coś innego."
+    },
+    {
+      "start": 779.34,
+      "end": 782.1,
+      "text": "Ministry w 1996"
+    },
+    {
+      "start": 782.1,
+      "end": 785.26,
+      "text": "roku pięknie zmasakrowali"
+    },
+    {
+      "start": 785.26,
+      "end": 786.9,
+      "text": "Lay Lady Lay,"
+    },
+    {
+      "start": 787.46,
+      "end": 788.71,
+      "text": "zupełnie pozbawiając"
+    },
+    {
+      "start": 788.71,
+      "end": 790.78,
+      "text": "ten utwór romantyzmu."
+    },
+    {
+      "start": 791.38,
+      "end": 792.69,
+      "text": "Znamy tę wersję z płyty"
+    },
+    {
+      "start": 792.69,
+      "end": 793.62,
+      "text": "Filth Pig,"
+    },
+    {
+      "start": 794.42,
+      "end": 795.62,
+      "text": "która ukazała się"
+    },
+    {
+      "start": 795.62,
+      "end": 797.9,
+      "text": "po superpopularnym"
+    },
+    {
+      "start": 797.9,
+      "end": 798.88,
+      "text": "psalmie"
+    },
+    {
+      "start": 798.88,
+      "end": 800.64,
+      "text": "i w związku z tym,"
+    },
+    {
+      "start": 800.64,
+      "end": 801.34,
+      "text": "że nie była do"
+    },
+    {
+      "start": 801.34,
+      "end": 802.46,
+      "text": "niego za bardzo"
+    },
+    {
+      "start": 802.46,
+      "end": 803.34,
+      "text": "podobna,"
+    },
+    {
+      "start": 803.44,
+      "end": 805.34,
+      "text": "wszyscy narzekali."
+    },
+    {
+      "start": 806.24,
+      "end": 806.67,
+      "text": "Dzisiaj już wiemy,"
+    },
+    {
+      "start": 806.67,
+      "end": 808.03,
+      "text": "że niesłusznie"
+    },
+    {
+      "start": 808.03,
+      "end": 809.68,
+      "text": "historia przyznała"
+    },
+    {
+      "start": 809.68,
+      "end": 811.6,
+      "text": "ministry rację."
+    },
+    {
+      "start": 811.7,
+      "end": 813.68,
+      "text": "To zupełnie inny zespół,"
+    },
+    {
+      "start": 813.68,
+      "end": 815.66,
+      "text": "ale niezmiennie świetny."
+    },
+    {
+      "start": 815.66,
+      "end": 816.26,
+      "text": "Muzyka"
+    },
+    {
+      "start": 1146.88,
+      "end": 1148.08,
+      "text": "Bob Dylan to zróbmy"
+    },
+    {
+      "start": 1148.08,
+      "end": 1149.34,
+      "text": "też miejsce Neilowi"
+    },
+    {
+      "start": 1149.34,
+      "end": 1150.63,
+      "text": "Youngowi, nie aż"
+    },
+    {
+      "start": 1150.63,
+      "end": 1152,
+      "text": "tak popularny,"
+    },
+    {
+      "start": 1152,
+      "end": 1153.4,
+      "text": "szczególnie po tej"
+    },
+    {
+      "start": 1153.4,
       "end": 1155.02,
-      "text": "Nie aż tak popularny, szczególnie po tej stronie Atlantyku."
+      "text": "stronie Atlantyku,"
     },
     {
-      "start": 1155.98,
+      "start": 1155.02,
+      "end": 1156.4,
+      "text": "chyba nie aż tak"
+    },
+    {
+      "start": 1156.4,
+      "end": 1158.06,
+      "text": "genialny, bo piszący"
+    },
+    {
+      "start": 1158.06,
+      "end": 1159.12,
+      "text": "i prostsze teksty i"
+    },
+    {
+      "start": 1159.12,
       "end": 1160.32,
-      "text": "Chyba nie aż tak genialny, bo piszący i prostsze teksty, i łatwiejsze piosenki"
+      "text": "łatwiejsze piosenki"
     },
     {
       "start": 1160.32,
-      "end": 1164.98,
-      "text": "jest ponad wszelką wątpliwość artystą wybitnym."
+      "end": 1162.01,
+      "text": "jest ponad wszelką"
     },
     {
-      "start": 1165.96,
-      "end": 1171.8,
-      "text": "Weźmy chociażby pieśń o igle i poczynionych przez nią szkodach."
+      "start": 1162.01,
+      "end": 1163.78,
+      "text": "wątpliwość artystą"
     },
     {
-      "start": 1171.8,
-      "end": 1174.28,
-      "text": "The Needle and the Damage Done."
+      "start": 1163.78,
+      "end": 1165.02,
+      "text": "wybitnym."
     },
     {
-      "start": 1174.76,
-      "end": 1180.54,
-      "text": "To ponura opowieść o nałogu heroinowym, który zabił Youngowi kilku przyjaciół,"
+      "start": 1165.78,
+      "end": 1167.78,
+      "text": "Weźmy chociażby pieśń"
     },
     {
-      "start": 1180.64,
-      "end": 1185.5,
-      "text": "w tym Daniego Wittena, gitarzystę zespołu Crazy Horse,"
+      "start": 1167.78,
+      "end": 1169.67,
+      "text": "o igle i poczynionych"
     },
     {
-      "start": 1185.78,
+      "start": 1169.67,
+      "end": 1171.82,
+      "text": "przez nią szkodach."
+    },
+    {
+      "start": 1171.82,
+      "end": 1173.11,
+      "text": "The Needle and the"
+    },
+    {
+      "start": 1173.11,
+      "end": 1175.01,
+      "text": "Damage Done. To ponura"
+    },
+    {
+      "start": 1175.01,
+      "end": 1176.36,
+      "text": "opowieść o nałogu"
+    },
+    {
+      "start": 1176.36,
+      "end": 1178.4,
+      "text": "heroinowym, który zabił"
+    },
+    {
+      "start": 1178.4,
+      "end": 1180.71,
+      "text": "Youngowi kilku przyjaciół,"
+    },
+    {
+      "start": 1180.71,
+      "end": 1182.56,
+      "text": "w tym Daniego Wittena,"
+    },
+    {
+      "start": 1182.56,
+      "end": 1184.4,
+      "text": "gitarzystę zespołu"
+    },
+    {
+      "start": 1184.4,
+      "end": 1186.04,
+      "text": "Crazy Horse, zespołu,"
+    },
+    {
+      "start": 1186.04,
+      "end": 1187.3,
+      "text": "który towarzyszył"
+    },
+    {
+      "start": 1187.3,
+      "end": 1188.25,
+      "text": "Neilowi Youngowi w"
+    },
+    {
+      "start": 1188.25,
       "end": 1189.14,
-      "text": "zespołu, który towarzyszył Neilowi Youngowi w tamtym czasie."
+      "text": "tamtym czasie."
     },
     {
-      "start": 1190.48,
-      "end": 1197.72,
-      "text": "Utworu The Needle and the Damage Done posłuchamy w wersji autorstwa grindowej grupy Cloud Red."
+      "start": 1190.18,
+      "end": 1191.53,
+      "text": "Utworu The Needle"
     },
     {
-      "start": 1344.58,
-      "end": 1352.34,
-      "text": "Skoro o grindzie mowa, miejmy to już za sobą, bo oczywiście nie mogłem odmówić sobie i wam tej przyjemności."
+      "start": 1191.53,
+      "end": 1192.97,
+      "text": "and the Damage Done"
     },
     {
-      "start": 1352.94,
-      "end": 1359.5,
-      "text": "Naipon Death. Krótko i na temat mówią Nackom, gdzie ich miejsce, cytując Dead Kennedys."
+      "start": 1192.97,
+      "end": 1194.5,
+      "text": "posłuchamy w wersji"
     },
     {
-      "start": 1436.77,
+      "start": 1194.5,
+      "end": 1196.2,
+      "text": "autorstwa Grindowej"
+    },
+    {
+      "start": 1196.2,
+      "end": 1197.7,
+      "text": "grupy Cloud Red."
+    },
+    {
+      "start": 1345.69,
+      "end": 1347,
+      "text": "Skoro o grindzie mowa,"
+    },
+    {
+      "start": 1347,
+      "end": 1347.66,
+      "text": "miejmy to już za"
+    },
+    {
+      "start": 1347.66,
+      "end": 1348.82,
+      "text": "sobą, bo oczywiście"
+    },
+    {
+      "start": 1348.82,
+      "end": 1349.93,
+      "text": "nie mogłem odmówić"
+    },
+    {
+      "start": 1349.93,
+      "end": 1350.96,
+      "text": "sobie i wam tej"
+    },
+    {
+      "start": 1350.96,
+      "end": 1352.33,
+      "text": "przyjemności."
+    },
+    {
+      "start": 1352.93,
+      "end": 1354.16,
+      "text": "Naipom Death. Krótko"
+    },
+    {
+      "start": 1354.16,
+      "end": 1355.97,
+      "text": "i na temat mówią nackom,"
+    },
+    {
+      "start": 1355.97,
+      "end": 1357.45,
+      "text": "gdzie ich miejsce,"
+    },
+    {
+      "start": 1357.45,
+      "end": 1359.49,
+      "text": "cytując Dead Kennedys."
+    },
+    {
+      "start": 1359.49,
+      "end": 1360.13,
+      "text": "Mmm."
+    },
+    {
+      "start": 1437.69,
+      "end": 1438.91,
+      "text": "Punk i hardcore to"
+    },
+    {
+      "start": 1438.91,
+      "end": 1440.53,
+      "text": "w sumie bliscy krewni"
+    },
+    {
+      "start": 1440.53,
+      "end": 1442.33,
+      "text": "metalu, więc dość"
+    },
+    {
+      "start": 1442.33,
       "end": 1444.75,
-      "text": "Punk i hardcore to w sumie bliscy krewni metalu, więc dość tego to zbyt łatwe."
+      "text": "tego to zbyt łatwe."
     },
     {
       "start": 1445.31,
+      "end": 1445.88,
+      "text": "Poszukajmy coverów"
+    },
+    {
+      "start": 1445.88,
+      "end": 1447.06,
+      "text": "piosenek, których w"
+    },
+    {
+      "start": 1447.06,
+      "end": 1448.46,
+      "text": "wersji metalowej nikt"
+    },
+    {
+      "start": 1448.46,
+      "end": 1449.46,
+      "text": "nie byłby sobie w"
+    },
+    {
+      "start": 1449.46,
       "end": 1450.65,
-      "text": "Poszukajmy coverów piosenek, których w wersji metalowej nikt nie byłby sobie w stanie wyobrazić,"
+      "text": "stanie wyobrazić,"
     },
     {
       "start": 1451.09,
+      "end": 1452.67,
+      "text": "dopóki ich nie zrobiono,"
+    },
+    {
+      "start": 1452.67,
+      "end": 1454.82,
+      "text": "a dzisiaj trudno uwierzyć,"
+    },
+    {
+      "start": 1454.82,
+      "end": 1456.42,
+      "text": "że nie były wymyślone"
+    },
+    {
+      "start": 1456.42,
       "end": 1457.91,
-      "text": "dopóki ich nie zrobiono, a dzisiaj trudno uwierzyć, że nie były wymyślone jako metalowe."
+      "text": "jako metalowe."
     },
     {
-      "start": 1458.25,
+      "start": 1458.43,
+      "end": 1459.21,
+      "text": "Choćby takie got"
+    },
+    {
+      "start": 1459.21,
       "end": 1460.17,
-      "text": "Choćby takie got the time."
+      "text": "the time."
     },
     {
-      "start": 1460.93,
+      "start": 1460.81,
+      "end": 1462.38,
+      "text": "Antrax zrobił z"
+    },
+    {
+      "start": 1462.38,
+      "end": 1463.61,
+      "text": "tego swój numer,"
+    },
+    {
+      "start": 1463.61,
+      "end": 1465.41,
+      "text": "obecnie obowiązkowy"
+    },
+    {
+      "start": 1465.41,
+      "end": 1467.23,
+      "text": "na każdym koncercie"
+    },
+    {
+      "start": 1467.23,
+      "end": 1468.63,
+      "text": "i pod sceną dzieją"
+    },
+    {
+      "start": 1468.63,
       "end": 1471.25,
-      "text": "Antrax zrobił z tego swój numer, obecnie obowiązkowy na każdym koncercie i pod sceną dzieją się wtedy rzeczy epickie."
+      "text": "się wtedy rzeczy epickie."
     },
     {
-      "start": 1471.97,
+      "start": 1471.99,
+      "end": 1473.06,
+      "text": "Oryginał George Xona,"
+    },
+    {
+      "start": 1473.06,
+      "end": 1474.42,
+      "text": "o dziwo, jest też"
+    },
+    {
+      "start": 1474.42,
+      "end": 1476.08,
+      "text": "bardzo dziarski,"
+    },
+    {
+      "start": 1476.08,
+      "end": 1477.15,
+      "text": "choć oczywiście"
+    },
+    {
+      "start": 1477.15,
+      "end": 1479.25,
+      "text": "zupełnie nietraszowy,"
+    },
+    {
+      "start": 1479.25,
       "end": 1481.01,
-      "text": "Oryginał George Xona, o dziwo, jest też bardzo dziarski, choć oczywiście zupełnie nietraszowy, ale warto sprawdzić."
+      "text": "ale warto sprawdzić."
     },
     {
-      "start": 1644.22,
+      "start": 1646.2,
       "end": 1647.68,
-      "text": "Celtic Frost to był przedziwny zespół."
+      "text": "To był przedziwny zespół,"
     },
     {
-      "start": 1648.4,
+      "start": 1647.68,
+      "end": 1650.34,
+      "text": "z jednej strony szaleńczo"
+    },
+    {
+      "start": 1650.34,
       "end": 1653.42,
-      "text": "Z jednej strony szaleńczo wręcz odważny, rewolucyjny,"
+      "text": "wręcz odważny, rewolucyjny,"
     },
     {
-      "start": 1653.52,
+      "start": 1653.42,
+      "end": 1655.08,
+      "text": "wytyczający nowe szlaki"
+    },
+    {
+      "start": 1655.08,
       "end": 1657.06,
-      "text": "wytyczający nowe szlaki dla muzyki ekstremalnej."
+      "text": "dla muzyki ekstremalnej,"
     },
     {
-      "start": 1657.58,
+      "start": 1657.06,
+      "end": 1659.2,
+      "text": "samodzielnie wymyślił"
+    },
+    {
+      "start": 1659.2,
       "end": 1661.62,
-      "text": "Samodzielnie wymyślił z pięć jej podgatunków."
+      "text": "z pięć jej podgatunków,"
     },
     {
-      "start": 1662.28,
-      "end": 1665.14,
-      "text": "Z drugiej strony zespół popełniający błędy,"
+      "start": 1662.26,
+      "end": 1663.42,
+      "text": "z drugiej strony zespół"
     },
     {
-      "start": 1665.24,
+      "start": 1663.42,
+      "end": 1665.13,
+      "text": "popełniający błędy,"
+    },
+    {
+      "start": 1665.13,
+      "end": 1667.02,
+      "text": "czasem wręcz potykający"
+    },
+    {
+      "start": 1667.02,
       "end": 1668.56,
-      "text": "czasem wręcz potykający się o własne nogi,"
+      "text": "się o własne nogi,"
     },
     {
-      "start": 1668.56,
-      "end": 1673.16,
-      "text": "ale być może taki jest właśnie los wynalazców."
+      "start": 1668.64,
+      "end": 1669.95,
+      "text": "no ale być może"
     },
     {
-      "start": 1673.52,
+      "start": 1669.95,
+      "end": 1671.5,
+      "text": "taki jest właśnie"
+    },
+    {
+      "start": 1671.5,
+      "end": 1672.91,
+      "text": "los wynalazców i"
+    },
+    {
+      "start": 1672.91,
+      "end": 1675.19,
+      "text": "kiedy się eksperymentuje"
+    },
+    {
+      "start": 1675.19,
       "end": 1676.76,
-      "text": "I kiedy się eksperymentuje, to się błądzi."
+      "text": "to się błądzi."
     },
     {
-      "start": 1677.52,
-      "end": 1681.12,
-      "text": "Nie wiem w sumie do której z tych kategorii zaliczyć pomysł"
+      "start": 1676.76,
+      "end": 1678.85,
+      "text": "Nie wiem w sumie do"
     },
     {
-      "start": 1681.12,
+      "start": 1678.85,
+      "end": 1680.46,
+      "text": "której z tych kategorii"
+    },
+    {
+      "start": 1680.46,
+      "end": 1682.05,
+      "text": "zaliczyć pomysł z"
+    },
+    {
+      "start": 1682.05,
       "end": 1683.76,
-      "text": "z otwarciem albumu,"
+      "text": "otwarciem albumu,"
     },
     {
-      "start": 1684.08,
-      "end": 1687.18,
-      "text": "kowerem nowofalowej grupy Wall of Voodoo."
+      "start": 1684.1,
+      "end": 1685.47,
+      "text": "kowerem nowofalowej"
     },
     {
-      "start": 1688.46,
+      "start": 1685.47,
+      "end": 1687.26,
+      "text": "grupy Wall of Voodoo,"
+    },
+    {
+      "start": 1687.26,
+      "end": 1689.81,
+      "text": "utworem, który niespecjalnie"
+    },
+    {
+      "start": 1689.81,
+      "end": 1691.06,
+      "text": "pasował do reszty"
+    },
+    {
+      "start": 1691.06,
       "end": 1691.7,
-      "text": "Utworem, który niespecjalnie pasował do reszty materiału,"
+      "text": "materiału,"
     },
     {
       "start": 1691.76,
+      "end": 1693.14,
+      "text": "czyli do znakomitej"
+    },
+    {
+      "start": 1693.14,
+      "end": 1694.62,
+      "text": "skądinąd płyty Into"
+    },
+    {
+      "start": 1694.62,
       "end": 1696.04,
-      "text": "czyli do znakomitej skądinąd płyty Into the Pandemonium."
+      "text": "the Pandemonium,"
     },
     {
-      "start": 1696.04,
-      "end": 1702.78,
-      "text": "No ale zarazem teraz trudno sobie wyobrazić ten album bez niego."
+      "start": 1696.8,
+      "end": 1698.11,
+      "text": "no ale zarazem"
     },
     {
-      "start": 1703.46,
-      "end": 1707.84,
-      "text": "Słuchacie trójki, ale przez chwilę posłuchacie też meksykańskiego radia."
+      "start": 1698.11,
+      "end": 1699.74,
+      "text": "teraz trudno sobie"
     },
     {
-      "start": 1910.22,
+      "start": 1699.74,
+      "end": 1701.52,
+      "text": "wyobrazić ten album"
+    },
+    {
+      "start": 1701.52,
+      "end": 1702.76,
+      "text": "bez niego."
+    },
+    {
+      "start": 1703.38,
+      "end": 1703.97,
+      "text": "Słuchacie trójki,"
+    },
+    {
+      "start": 1703.97,
+      "end": 1705,
+      "text": "ale przez chwilę"
+    },
+    {
+      "start": 1705,
+      "end": 1707.02,
+      "text": "posłuchacie też meksykańskiego"
+    },
+    {
+      "start": 1707.02,
+      "end": 1707.76,
+      "text": "radio."
+    },
+    {
+      "start": 1910.4,
+      "end": 1912.6,
+      "text": "Pozostajemy w Szwajcarii"
+    },
+    {
+      "start": 1912.6,
+      "end": 1913.92,
+      "text": "w kręgu zbliżonym"
+    },
+    {
+      "start": 1913.92,
       "end": 1915.02,
-      "text": "Pozostajemy w Szwajcarii w kręgu zbliżonym do Celtic Frost."
+      "text": "do Celtic Frost."
     },
     {
-      "start": 1915.68,
+      "start": 1915.02,
+      "end": 1917.22,
+      "text": "Tak bardzo zbliżonym,"
+    },
+    {
+      "start": 1917.22,
+      "end": 1918.87,
+      "text": "że techniczni Celtic"
+    },
+    {
+      "start": 1918.87,
+      "end": 1920.9,
+      "text": "Frost postanowili"
+    },
+    {
+      "start": 1920.9,
+      "end": 1922.8,
+      "text": "pewnego dnia razem"
+    },
+    {
+      "start": 1922.8,
       "end": 1923.28,
-      "text": "Tak bardzo zbliżonym, że techniczni Celtic Frost postanowili pewnego dnia razem pograć"
+      "text": "pograć"
     },
     {
       "start": 1923.28,
-      "end": 1927.62,
-      "text": "i owocem tego pomysłu był zespół Koroner."
+      "end": 1925.05,
+      "text": "i owocem tego pomysłu"
     },
     {
-      "start": 1927.62,
-      "end": 1932.94,
-      "text": "Na pierwszych płytach ciekawy, na ostatnich wybitny."
+      "start": 1925.05,
+      "end": 1927.02,
+      "text": "był zespół Koroner."
     },
     {
-      "start": 1933.64,
-      "end": 1939.6,
-      "text": "Posłuchamy utworu, który zamyka przedostatni album grupy, czyli Mental Vortex."
+      "start": 1928.26,
+      "end": 1928.95,
+      "text": "Na pierwszych płytach"
     },
     {
-      "start": 1940.3,
-      "end": 1944.82,
-      "text": "A rzecz to z repertuaru Beatlesów, więc nie byle jaka."
+      "start": 1928.95,
+      "end": 1930.94,
+      "text": "ciekawy, na ostatnich"
     },
     {
-      "start": 1945.48,
-      "end": 1947.58,
-      "text": "I Want You, She's So Heavy."
+      "start": 1930.94,
+      "end": 1932.02,
+      "text": "wybitny."
     },
     {
-      "start": 1947.58,
-      "end": 1955.58,
-      "text": "To oczywiście nie jedyny utwór autorstwa czwórki z Liverpoolu, który nosi w sobie metalowy potencjał."
+      "start": 1933.92,
+      "end": 1934,
+      "text": "Posłuchamy utworu,"
+    },
+    {
+      "start": 1934,
+      "end": 1936.55,
+      "text": "który zamyka przedostatni"
+    },
+    {
+      "start": 1936.55,
+      "end": 1938.24,
+      "text": "album grupy, czyli"
+    },
+    {
+      "start": 1938.24,
+      "end": 1939.02,
+      "text": "Mental Vortex."
+    },
+    {
+      "start": 1940.34,
+      "end": 1942.54,
+      "text": "A rzecz to z repertuaru"
+    },
+    {
+      "start": 1942.54,
+      "end": 1943.74,
+      "text": "Beatlesów, więc nie"
+    },
+    {
+      "start": 1943.74,
+      "end": 1944.84,
+      "text": "byle jaka."
+    },
+    {
+      "start": 1945.5,
+      "end": 1946.5,
+      "text": "I want you, she's"
+    },
+    {
+      "start": 1946.5,
+      "end": 1947.6,
+      "text": "so heavy."
+    },
+    {
+      "start": 1948.16,
+      "end": 1948.93,
+      "text": "To oczywiście nie"
+    },
+    {
+      "start": 1948.93,
+      "end": 1950.67,
+      "text": "jedyny utwór autorstwa"
+    },
+    {
+      "start": 1950.67,
+      "end": 1952.54,
+      "text": "czwórki z Liverpoolu,"
+    },
+    {
+      "start": 1952.54,
+      "end": 1953.82,
+      "text": "który nosi w sobie"
+    },
+    {
+      "start": 1953.82,
+      "end": 1956.08,
+      "text": "metalowy potencjał."
     },
     {
       "start": 1957.1,
-      "end": 1962.5,
-      "text": "Są tacy, co twierdzą, że Beatlesi wymyślili wszystkie gatunki muzyki popularnej,"
+      "end": 1957.79,
+      "text": "Są tacy, co twierdzą,"
     },
     {
-      "start": 1962.58,
-      "end": 1963.54,
+      "start": 1957.79,
+      "end": 1959.4,
+      "text": "że Beatlesi wymyślili"
+    },
+    {
+      "start": 1959.4,
+      "end": 1960.79,
+      "text": "wszystkie gatunki"
+    },
+    {
+      "start": 1960.79,
+      "end": 1962.5,
+      "text": "muzyki popularnej,"
+    },
+    {
+      "start": 1962.5,
+      "end": 1963.52,
       "text": "a więc i metal też."
     },
     {
-      "start": 1964.2,
-      "end": 1969.3,
-      "text": "I tu wskazują przede wszystkim jako dowód utwór Helter Skelter."
+      "start": 1964.22,
+      "end": 1964.65,
+      "text": "I tu wskazują"
     },
     {
-      "start": 1970.08,
-      "end": 1975.98,
-      "text": "Niesławny, bo rzekomo inspirował Charlesa Mansona do tych jego zbrodni."
+      "start": 1964.65,
+      "end": 1966.42,
+      "text": "przede wszystkim"
     },
     {
-      "start": 1976.7,
+      "start": 1966.42,
+      "end": 1967.56,
+      "text": "jako dowód utwór"
+    },
+    {
+      "start": 1967.56,
+      "end": 1969.28,
+      "text": "Helter Skelter."
+    },
+    {
+      "start": 1970.28,
+      "end": 1971.81,
+      "text": "Sławny, bo rzekomo"
+    },
+    {
+      "start": 1971.81,
+      "end": 1973.45,
+      "text": "inspirował Charlesa"
+    },
+    {
+      "start": 1973.45,
+      "end": 1974.61,
+      "text": "Mansona do tych"
+    },
+    {
+      "start": 1974.61,
+      "end": 1976,
+      "text": "jego zbrodni."
+    },
+    {
+      "start": 1976.92,
+      "end": 1977.34,
+      "text": "A co za tym idzie,"
+    },
+    {
+      "start": 1977.34,
+      "end": 1978.52,
+      "text": "nie tylko chyba ze"
+    },
+    {
+      "start": 1978.52,
+      "end": 1980.05,
+      "text": "względów muzycznych"
+    },
+    {
+      "start": 1980.05,
+      "end": 1981.63,
+      "text": "doczekał się ciężkich"
+    },
+    {
+      "start": 1981.63,
       "end": 1982.68,
-      "text": "A co za tym idzie, nie tylko chyba ze względów muzycznych doczekał się ciężkich przeróbek,"
+      "text": "przeróbek,"
     },
     {
       "start": 1983.16,
-      "end": 1986.56,
-      "text": "więc jeszcze na pewno go w tej audycji usłyszycie."
+      "end": 1983.85,
+      "text": "więc jeszcze na"
     },
     {
-      "start": 1986.56,
+      "start": 1983.85,
+      "end": 1985.37,
+      "text": "pewno go w tej audycji"
+    },
+    {
+      "start": 1985.37,
+      "end": 1986.58,
+      "text": "usłyszycie."
+    },
+    {
+      "start": 1986.88,
+      "end": 1988.12,
+      "text": "Ale nie dziś, bo"
+    },
+    {
+      "start": 1988.12,
       "end": 1990.44,
-      "text": "Ale nie dziś, bo dziś koroner z przeróbką"
+      "text": "dziś Koroner z przeróbką"
     },
     {
       "start": 1990.44,
-      "end": 1992.88,
-      "text": "I Want You, She's So Heavy."
+      "end": 1991.88,
+      "text": "I want you, she's"
     },
     {
-      "start": 1992.88,
-      "end": 1994.88,
+      "start": 1991.88,
+      "end": 1992.9,
+      "text": "so heavy."
+    },
+    {
+      "start": 1992.9,
+      "end": 1993.86,
       "text": "Muzyka"
     },
     {
-      "start": 2426.12,
-      "end": 2436.66,
-      "text": "Sepultura zawsze dobrze radziła sobie z coverami, zarówno z ich doborem, bo to połowa sukcesu, jak i z opracowaniem."
+      "start": 2427.23,
+      "end": 2428.23,
+      "text": "Sepultura zawsze"
     },
     {
-      "start": 2437.16,
-      "end": 2447.88,
-      "text": "Długo wahałem się, przyznaję, czy puścić dzisiaj Państwu ich wersję Bullet the Blue Sky U2 czy The Hunt New Model Army."
+      "start": 2428.23,
+      "end": 2429.09,
+      "text": "dobrze radziła"
     },
     {
-      "start": 2448.8,
-      "end": 2459.92,
-      "text": "I prawdę mówiąc, chyba wolę wersję Bullet sepultury od oryginału, a w przypadku New Model Army nic oryginałów nie przebije, nikt nie zaśpiewa tego lepiej od Justina."
+      "start": 2429.09,
+      "end": 2430.85,
+      "text": "sobie z coverami,"
     },
     {
-      "start": 2459.92,
-      "end": 2475.18,
-      "text": "Ale mimo to puszczę The Hunt jako wspomnienie szoku, jakim dla wielu fanów metalu było odkrycie, że ten znakomity numer z Chaos AD nie jest autorską kompozycją Brazylijczyków."
+      "start": 2430.85,
+      "end": 2432.65,
+      "text": "zarówno z ich doborem,"
     },
     {
-      "start": 2476,
-      "end": 2492.8,
-      "text": "Sądzę, jestem przekonany wręcz, że New Model Army zyskali wtedy spory zastęp nowych fanów i kto wie, czy właśnie nie dlatego do dziś pojawiają się na metalowych festiwalach i witani są jak u siebie w domu."
+      "start": 2432.65,
+      "end": 2434.67,
+      "text": "bo to połowa sukcesu,"
     },
     {
-      "start": 2729.76,
-      "end": 2749.9,
-      "text": "Taipą negatyw byli mistrzami coverów, tym swoim ponurym, przydymionym brzmieniem i głosem Petera Steele'a oczywiście umieli zawłaszczyć każdy utwór, nawet taki, który wydawał się nierozerwalnie zrośnięty z oryginalnym albo z kanonicznym wykonaniem."
+      "start": 2434.67,
+      "end": 2436.67,
+      "text": "jak i z opracowaniem."
     },
     {
-      "start": 2750.56,
-      "end": 2769.06,
-      "text": "Weźmy takie Hey Pete, czyli wariacje na temat Hey Joe, która po Hendrixie nie miała prawa się udać, a jednak było więc z czego wybierać, ale nawet przez chwilę nie miałem wątpliwości, co dzisiaj w audycji puścić."
+      "start": 2437.53,
+      "end": 2438.45,
+      "text": "Długo wahałem się,"
     },
     {
-      "start": 2769.28,
-      "end": 2780.2,
-      "text": "Summer Breeze, piosenka autorstwa duetu Seals and Crofts, to wybór nieoczywisty, nie mój wybór, tylko typo negatyw."
+      "start": 2438.45,
+      "end": 2440.58,
+      "text": "przyznaję, czy puścić"
     },
     {
-      "start": 2780.56,
-      "end": 2793.54,
-      "text": "Kto nie zna hippisowskiego, folkrockowego oryginału, polecam sprawdzić, szczególnie jeśli lubią Państwo duet Simon and Garfunkel albo takich Doobie Brothers."
+      "start": 2440.58,
+      "end": 2442.39,
+      "text": "dzisiaj Państwu ich"
     },
     {
-      "start": 2793.54,
-      "end": 2804.48,
-      "text": "No i typo negatyw, ci ponuracy, rozpływający się nad zaletami spokojnego letniego popołudnia, czy to się może udać?"
+      "start": 2442.39,
+      "end": 2443.98,
+      "text": "wersję Bullet The"
     },
     {
-      "start": 2805.16,
-      "end": 2805.94,
+      "start": 2443.98,
+      "end": 2445.75,
+      "text": "Blue Sky U2, czy"
+    },
+    {
+      "start": 2445.75,
+      "end": 2447.1,
+      "text": "The Hunt New Model"
+    },
+    {
+      "start": 2447.1,
+      "end": 2447.89,
+      "text": "Army."
+    },
+    {
+      "start": 2447.89,
+      "end": 2449.11,
+      "text": "I prawdę mówiąc,"
+    },
+    {
+      "start": 2449.11,
+      "end": 2450.44,
+      "text": "chyba wolę wersję"
+    },
+    {
+      "start": 2450.44,
+      "end": 2451.6,
+      "text": "Bullet sepultury od"
+    },
+    {
+      "start": 2451.6,
+      "end": 2452.73,
+      "text": "oryginału, a w"
+    },
+    {
+      "start": 2452.73,
+      "end": 2454.14,
+      "text": "przypadku New Model"
+    },
+    {
+      "start": 2454.14,
+      "end": 2455.58,
+      "text": "Army nic z oryginałów"
+    },
+    {
+      "start": 2455.58,
+      "end": 2456.94,
+      "text": "nie przebije, nikt"
+    },
+    {
+      "start": 2456.94,
+      "end": 2458.2,
+      "text": "nie zaśpiewa tego"
+    },
+    {
+      "start": 2458.2,
+      "end": 2459.91,
+      "text": "lepiej od Justina."
+    },
+    {
+      "start": 2459.91,
+      "end": 2461.51,
+      "text": "Ale mimo to puszczę"
+    },
+    {
+      "start": 2461.51,
+      "end": 2463.63,
+      "text": "The Hunt jako wspomnienie"
+    },
+    {
+      "start": 2463.63,
+      "end": 2465.21,
+      "text": "szoku, jakim dla"
+    },
+    {
+      "start": 2465.21,
+      "end": 2466.84,
+      "text": "wielu fanów metalu"
+    },
+    {
+      "start": 2466.84,
+      "end": 2468.46,
+      "text": "było odkrycie, że"
+    },
+    {
+      "start": 2468.46,
+      "end": 2470.12,
+      "text": "ten znakomity numer"
+    },
+    {
+      "start": 2470.12,
+      "end": 2471.61,
+      "text": "z Chaos AD nie jest"
+    },
+    {
+      "start": 2471.61,
+      "end": 2473.41,
+      "text": "autorską kompozycją"
+    },
+    {
+      "start": 2473.41,
+      "end": 2475.19,
+      "text": "Brazylijczyków."
+    },
+    {
+      "start": 2476.03,
+      "end": 2477.89,
+      "text": "Sądzę, jestem przekonany"
+    },
+    {
+      "start": 2477.89,
+      "end": 2479.26,
+      "text": "wręcz, że New Model"
+    },
+    {
+      "start": 2479.26,
+      "end": 2480.55,
+      "text": "Army zyskali wtedy"
+    },
+    {
+      "start": 2480.55,
+      "end": 2481.97,
+      "text": "spory zastęp nowych"
+    },
+    {
+      "start": 2481.97,
+      "end": 2483.36,
+      "text": "fanów i kto wie,"
+    },
+    {
+      "start": 2483.36,
+      "end": 2484.71,
+      "text": "czy właśnie nie"
+    },
+    {
+      "start": 2484.71,
+      "end": 2486.32,
+      "text": "dlatego do dziś"
+    },
+    {
+      "start": 2486.32,
+      "end": 2487.52,
+      "text": "pojawiają się na"
+    },
+    {
+      "start": 2487.52,
+      "end": 2489.81,
+      "text": "metalowych festiwalach"
+    },
+    {
+      "start": 2489.81,
+      "end": 2491.55,
+      "text": "i witani są jak u"
+    },
+    {
+      "start": 2491.55,
+      "end": 2492.81,
+      "text": "siebie w domu."
+    },
+    {
+      "start": 2730.97,
+      "end": 2732.08,
+      "text": "Type O Negative byli"
+    },
+    {
+      "start": 2732.08,
+      "end": 2733.23,
+      "text": "mistrzami coverów,"
+    },
+    {
+      "start": 2733.23,
+      "end": 2735.21,
+      "text": "tym swoim ponurym,"
+    },
+    {
+      "start": 2735.21,
+      "end": 2736.84,
+      "text": "przydymionym brzmieniem"
+    },
+    {
+      "start": 2736.84,
+      "end": 2738.39,
+      "text": "i głosem Peter Steele'a"
+    },
+    {
+      "start": 2738.39,
+      "end": 2739.67,
+      "text": "oczywiście umieli"
+    },
+    {
+      "start": 2739.67,
+      "end": 2740.95,
+      "text": "zawłaszczyć każdy"
+    },
+    {
+      "start": 2740.95,
+      "end": 2742.54,
+      "text": "utwór, nawet taki,"
+    },
+    {
+      "start": 2742.54,
+      "end": 2745.21,
+      "text": "który wydawał się nierozerwalnie"
+    },
+    {
+      "start": 2745.21,
+      "end": 2747.1,
+      "text": "zrośnięty z oryginalnym"
+    },
+    {
+      "start": 2747.1,
+      "end": 2748.52,
+      "text": "albo z kanonicznym"
+    },
+    {
+      "start": 2748.52,
+      "end": 2749.91,
+      "text": "wykonaniem."
+    },
+    {
+      "start": 2750.43,
+      "end": 2751.73,
+      "text": "Weźmy takie Hey"
+    },
+    {
+      "start": 2751.73,
+      "end": 2753.63,
+      "text": "Pete, czyli wariacje"
+    },
+    {
+      "start": 2753.63,
+      "end": 2755.13,
+      "text": "na temat Hey Joe,"
+    },
+    {
+      "start": 2755.13,
+      "end": 2756.73,
+      "text": "która po Hendrixie"
+    },
+    {
+      "start": 2756.73,
+      "end": 2758.32,
+      "text": "nie miała prawa się"
+    },
+    {
+      "start": 2758.32,
+      "end": 2760.06,
+      "text": "udać, a jednak było"
+    },
+    {
+      "start": 2760.06,
+      "end": 2762.04,
+      "text": "więc z czego wybierać,"
+    },
+    {
+      "start": 2762.04,
+      "end": 2763.47,
+      "text": "ale nawet przez"
+    },
+    {
+      "start": 2763.47,
+      "end": 2766.14,
+      "text": "chwilę nie miałem wątpliwości,"
+    },
+    {
+      "start": 2766.14,
+      "end": 2767.85,
+      "text": "co dzisiaj w audycji"
+    },
+    {
+      "start": 2767.85,
+      "end": 2769.07,
+      "text": "puścić."
+    },
+    {
+      "start": 2769.27,
+      "end": 2771.29,
+      "text": "Summer Breeze, piosenka"
+    },
+    {
+      "start": 2771.29,
+      "end": 2773.2,
+      "text": "autorstwa duetu Seals"
+    },
+    {
+      "start": 2773.2,
+      "end": 2775,
+      "text": "and Crofts, to wybór"
+    },
+    {
+      "start": 2775,
+      "end": 2777.01,
+      "text": "nieoczywisty, nie mój"
+    },
+    {
+      "start": 2777.01,
+      "end": 2778.73,
+      "text": "wybór, tylko Type O"
+    },
+    {
+      "start": 2778.73,
+      "end": 2780.09,
+      "text": "Negative."
+    },
+    {
+      "start": 2780.43,
+      "end": 2782.68,
+      "text": "Kto nie zna hippisowskiego,"
+    },
+    {
+      "start": 2782.68,
+      "end": 2784.97,
+      "text": "folkrockowego oryginału,"
+    },
+    {
+      "start": 2784.97,
+      "end": 2786.64,
+      "text": "polecam sprawdzić,"
+    },
+    {
+      "start": 2786.64,
+      "end": 2787.92,
+      "text": "szczególnie jeśli"
+    },
+    {
+      "start": 2787.92,
+      "end": 2789.36,
+      "text": "lubią państwo duet"
+    },
+    {
+      "start": 2789.36,
+      "end": 2790.89,
+      "text": "Simon and Garfunkel"
+    },
+    {
+      "start": 2790.89,
+      "end": 2792.33,
+      "text": "albo takich Doobie"
+    },
+    {
+      "start": 2792.33,
+      "end": 2793.53,
+      "text": "Brothers."
+    },
+    {
+      "start": 2793.53,
+      "end": 2794.4,
+      "text": "No i Type O"
+    },
+    {
+      "start": 2794.4,
+      "end": 2796.6,
+      "text": "Negative, ci ponuracy"
+    },
+    {
+      "start": 2796.6,
+      "end": 2798.07,
+      "text": "rozpływający się"
+    },
+    {
+      "start": 2798.07,
+      "end": 2800.19,
+      "text": "nad zaletami spokojnego"
+    },
+    {
+      "start": 2800.19,
+      "end": 2802.26,
+      "text": "letniego popołudnia,"
+    },
+    {
+      "start": 2802.26,
+      "end": 2804.53,
+      "text": "czy to się może udać?"
+    },
+    {
+      "start": 2804.53,
+      "end": 2805.95,
       "text": "Jeszcze jak."
     },
     {
-      "start": 2806.6,
-      "end": 2818.78,
-      "text": "Moim zdaniem to tu kontrowersyjna opinia, najmocniejszy punkt Bloody Kisses, najbardziej popularnej, ale moim zdaniem najmniej udanej płyty typu negatyw."
+      "start": 2806.61,
+      "end": 2807.87,
+      "text": "Moim zdaniem to tu"
     },
     {
-      "start": 3105.06,
+      "start": 2807.87,
+      "end": 2809.72,
+      "text": "kontrowersyjna opinia,"
+    },
+    {
+      "start": 2809.72,
+      "end": 2811.23,
+      "text": "najmocniejszy punkt"
+    },
+    {
+      "start": 2811.23,
+      "end": 2812.42,
+      "text": "Bloody Kisses,"
+    },
+    {
+      "start": 2812.42,
+      "end": 2814.36,
+      "text": "najbardziej popularnej,"
+    },
+    {
+      "start": 2814.36,
+      "end": 2815.52,
+      "text": "ale moim zdaniem"
+    },
+    {
+      "start": 2815.52,
+      "end": 2817.12,
+      "text": "najmniej udanej płyty"
+    },
+    {
+      "start": 2817.12,
+      "end": 2818.63,
+      "text": "Type O Negative."
+    },
+    {
+      "start": 3107,
+      "end": 3109.68,
+      "text": "będę wyznawał miłość."
+    },
+    {
+      "start": 3109.68,
+      "end": 3110.96,
+      "text": "Otóż kocham dwa"
+    },
+    {
+      "start": 3110.96,
+      "end": 3112.88,
+      "text": "pierwsze albumy"
+    },
+    {
+      "start": 3112.88,
       "end": 3113.66,
-      "text": "Uwaga, teraz będę wyznawał miłość. Otóż kocham dwa pierwsze albumy Life of Agony."
+      "text": "Life of Agony."
     },
     {
       "start": 3114.8,
-      "end": 3123.7,
-      "text": "Również za to, jak znakomicie udało się na nich uchwycić rozwój dręczonego osobistymi demonami młodzieńca."
+      "end": 3115.1,
+      "text": "Również za to, jak"
     },
     {
-      "start": 3124.12,
-      "end": 3136.4,
-      "text": "Debiut, czyli River Runs Red, to późny wiek nastoletni, wciąż jeszcze spędzany w rodzinnym domu, choć z problemami, które już niekoniecznie się w nim mieszczą."
+      "start": 3115.1,
+      "end": 3116.45,
+      "text": "znakomicie udało"
     },
     {
-      "start": 3137.38,
+      "start": 3116.45,
+      "end": 3118.11,
+      "text": "się na nich uchwycić"
+    },
+    {
+      "start": 3118.11,
+      "end": 3120.7,
+      "text": "rozwój dręczonego"
+    },
+    {
+      "start": 3120.7,
+      "end": 3122.42,
+      "text": "osobistymi demonami"
+    },
+    {
+      "start": 3122.42,
+      "end": 3124.62,
+      "text": "młodzieńca. Debiut,"
+    },
+    {
+      "start": 3124.62,
+      "end": 3126.23,
+      "text": "czyli River Runs"
+    },
+    {
+      "start": 3126.23,
+      "end": 3127.86,
+      "text": "Red to późny"
+    },
+    {
+      "start": 3127.86,
+      "end": 3129.24,
+      "text": "wiek nastoletni, wciąż"
+    },
+    {
+      "start": 3129.24,
+      "end": 3130.36,
+      "text": "jeszcze spędzany w"
+    },
+    {
+      "start": 3130.36,
+      "end": 3132.49,
+      "text": "rodzinnym domu, choć"
+    },
+    {
+      "start": 3132.49,
+      "end": 3133.28,
+      "text": "z problemami,"
+    },
+    {
+      "start": 3133.28,
+      "end": 3135.31,
+      "text": "które już niekoniecznie"
+    },
+    {
+      "start": 3135.31,
+      "end": 3137.04,
+      "text": "się w nim mieszczą."
+    },
+    {
+      "start": 3137.04,
+      "end": 3138.6,
+      "text": "Młodsza o dwa lata"
+    },
+    {
+      "start": 3138.6,
+      "end": 3139.36,
+      "text": "płyta Ugly,"
+    },
+    {
+      "start": 3139.48,
+      "end": 3142.16,
+      "text": "wydana w 1995 roku,"
+    },
+    {
+      "start": 3142.16,
+      "end": 3143.4,
+      "text": "to już wejście w"
+    },
+    {
+      "start": 3143.4,
+      "end": 3145.52,
+      "text": "dorosłość i zagubienie"
+    },
+    {
+      "start": 3145.52,
       "end": 3146.8,
-      "text": "Młodsza o dwa lata płyta Ugly, wydana w 1995 roku, to już wejście w dorosłość i zagubienie się w niej."
+      "text": "się w niej."
     },
     {
-      "start": 3147.16,
-      "end": 3158.68,
-      "text": "Świetny album, który niestety nie został dobrze przyjęty, kiepsko się sprzedał i w ogóle był początkiem końca krótkiego pasma sukcesów Life of Agony,"
+      "start": 3147.38,
+      "end": 3147.99,
+      "text": "Świetny album,"
     },
     {
-      "start": 3159.56,
+      "start": 3147.99,
+      "end": 3149.37,
+      "text": "który niestety nie"
+    },
+    {
+      "start": 3149.37,
+      "end": 3151.32,
+      "text": "został dobrze przyjęty,"
+    },
+    {
+      "start": 3151.32,
+      "end": 3152.98,
+      "text": "kiepsko się sprzedał"
+    },
+    {
+      "start": 3152.98,
+      "end": 3153.91,
+      "text": "i w ogóle był"
+    },
+    {
+      "start": 3153.91,
+      "end": 3155.23,
+      "text": "początkiem końca"
+    },
+    {
+      "start": 3155.23,
+      "end": 3157.34,
+      "text": "krótkiego pasma sukcesów"
+    },
+    {
+      "start": 3157.34,
+      "end": 3158.66,
+      "text": "Life of Agony,"
+    },
+    {
+      "start": 3159.02,
+      "end": 3160.54,
+      "text": "ale ja i tak kocham"
+    },
+    {
+      "start": 3160.54,
+      "end": 3162.49,
+      "text": "również za zamykającą"
+    },
+    {
+      "start": 3162.49,
+      "end": 3164.16,
+      "text": "go przeróbkę utworu"
+    },
+    {
+      "start": 3164.16,
+      "end": 3165.19,
+      "text": "szkockiej grupy"
+    },
+    {
+      "start": 3165.19,
       "end": 3166.26,
-      "text": "ale ja i tak kocham również za zamykającą go przeróbkę utworu szkockiej grupy Simple Minds."
+      "text": "Simple Minds."
     },
     {
-      "start": 3177.16,
-      "end": 3207.14,
-      "text": "Dzięki za oglądanie!"
+      "start": 3510.33,
+      "end": 3511.35,
+      "text": "Deathmetalu dzisiaj"
     },
     {
-      "start": 3207.16,
-      "end": 3209.16,
-      "text": "Dzięki za oglądanie!"
+      "start": 3511.35,
+      "end": 3512.77,
+      "text": "niewiele, bo deathmetal"
     },
     {
-      "start": 3509.25,
+      "start": 3512.77,
+      "end": 3513.81,
+      "text": "żywi się przede"
+    },
+    {
+      "start": 3513.81,
+      "end": 3515.22,
+      "text": "wszystkim innymi"
+    },
+    {
+      "start": 3515.22,
+      "end": 3517.31,
+      "text": "gatunkami metalu, a"
+    },
+    {
+      "start": 3517.31,
+      "end": 3520,
+      "text": "więc nie spełnia wyjściowych"
+    },
+    {
+      "start": 3520,
+      "end": 3521.43,
+      "text": "kryteriów, które"
+    },
+    {
+      "start": 3521.43,
+      "end": 3523.28,
+      "text": "przyjąłem poszukując"
+    },
+    {
+      "start": 3523.28,
+      "end": 3525.27,
+      "text": "utworów do tej audycji,"
+    },
+    {
+      "start": 3525.27,
+      "end": 3526.96,
+      "text": "choć oczywiście od"
+    },
+    {
+      "start": 3526.96,
       "end": 3529.23,
-      "text": "Death metalu dzisiaj niewiele, bo death metal żywi się przede wszystkim innymi gatunkami metalu, a więc nie spełnia wyjściowych kryteriów, które przyjąłem poszukując utworów do tej audycji, choć oczywiście od tej reguły są wyjątki."
+      "text": "tej reguły są wyjątki."
     },
     {
       "start": 3529.23,
-      "end": 3545.97,
-      "text": "I takim wyjątkiem i przykładem, że można inaczej jest niderlandzki zespół Gorefest, który w 1993 roku zaskoczył wszystkich nierównym bojem z piosenką Autobahn, grupy Kraftwerk."
+      "end": 3530.85,
+      "text": "I takim wyjątkiem i"
     },
     {
-      "start": 3547.05,
+      "start": 3530.85,
+      "end": 3532.27,
+      "text": "przykładem, że"
+    },
+    {
+      "start": 3532.27,
+      "end": 3533.9,
+      "text": "można inaczej jest"
+    },
+    {
+      "start": 3533.9,
+      "end": 3535.82,
+      "text": "niderlandzki zespół"
+    },
+    {
+      "start": 3535.82,
+      "end": 3537.35,
+      "text": "Gorefest, który w"
+    },
+    {
+      "start": 3537.35,
+      "end": 3540.29,
+      "text": "1993 roku zaskoczył"
+    },
+    {
+      "start": 3540.29,
+      "end": 3541.81,
+      "text": "wszystkich nierównym"
+    },
+    {
+      "start": 3541.81,
+      "end": 3543.21,
+      "text": "bojem z piosenką"
+    },
+    {
+      "start": 3543.21,
+      "end": 3544.69,
+      "text": "Autobahn grupy"
+    },
+    {
+      "start": 3544.69,
+      "end": 3545.99,
+      "text": "Kraftwerk."
+    },
+    {
+      "start": 3546.49,
+      "end": 3547.92,
+      "text": "Nie jest to moim zdaniem"
+    },
+    {
+      "start": 3547.92,
+      "end": 3549.49,
+      "text": "wersja udana, ale"
+    },
+    {
+      "start": 3549.49,
+      "end": 3551.19,
+      "text": "trzeba przyznać, że"
+    },
+    {
+      "start": 3551.19,
+      "end": 3553.11,
+      "text": "Kraftwerk dla zespołów"
+    },
+    {
+      "start": 3553.11,
+      "end": 3554.9,
+      "text": "gitarowych to trudny"
+    },
+    {
+      "start": 3554.9,
       "end": 3557.13,
-      "text": "Nie jest to moim zdaniem wersja udana, ale trzeba przyznać, że Kraftwerk dla zespołów gitarowych to trudny orzech do zgryzienia."
+      "text": "orzech do zgryzienia."
     },
     {
       "start": 3557.13,
-      "end": 3564.69,
-      "text": "Tak czy owak zapraszam Państwa do przejażdżki tą autostradą, choć ostrzegam, że jest wyboista."
+      "end": 3558.77,
+      "text": "Tak czy owak zapraszam"
     },
     {
-      "start": 3765.64,
-      "end": 3776.42,
-      "text": "Kto pamięta przełom lat osiemdziesiątych i dziewięćdziesiątych, ten doskonale wie, że na ulicach trwała wtedy wojna wszystkich ze wszystkimi."
+      "start": 3558.77,
+      "end": 3560.49,
+      "text": "Państwa do przejażdżki"
     },
     {
-      "start": 3777.2,
-      "end": 3784.92,
-      "text": "Jednym z dawno już na szczęście zapomnianych jej frontów był konflikt depeszów z metalowcami."
+      "start": 3560.49,
+      "end": 3562.03,
+      "text": "tą autostradą, choć"
     },
     {
-      "start": 3785.32,
-      "end": 3793.7,
-      "text": "Dzisiaj może brzmi to groteskowo, ale w niektórych częściach kraju owocował naprawdę krwawymi potyczkami."
+      "start": 3562.03,
+      "end": 3563.49,
+      "text": "ostrzegam, że jest"
     },
     {
-      "start": 3794.52,
-      "end": 3806.92,
-      "text": "Symbolicznym końcem tej wojny i ogłoszeniem trwałego, jak się miało okazać, pokoju był singiel Vadera, który ukazał się w 1995 roku."
+      "start": 3563.49,
+      "end": 3564.67,
+      "text": "wyboista."
     },
     {
-      "start": 3807.82,
-      "end": 3821.54,
-      "text": "Oprócz zapowiedzi wybitnej płyty The Profundis w postaci utworu An Act of Darkness, singiel ów zawierał def metalową poniekąd wersję I Feel You, Depeche Mode."
+      "start": 3766.59,
+      "end": 3767.95,
+      "text": "Kto pamięta przełom"
     },
     {
-      "start": 3823.4,
-      "end": 3830.02,
-      "text": "Nieodżałowanego docenta to sprawka, on zawsze szukał wrażeń poza metalowym kanonem."
+      "start": 3767.95,
+      "end": 3769.98,
+      "text": "lat 80. i 90. ten"
     },
     {
-      "start": 3830.02,
-      "end": 3832.16,
-      "text": "Muzyka"
+      "start": 3769.98,
+      "end": 3771.4,
+      "text": "doskonale wie, że"
     },
     {
-      "start": 4083.56,
+      "start": 3771.4,
+      "end": 3772.91,
+      "text": "na ulicach trwała"
+    },
+    {
+      "start": 3772.91,
+      "end": 3774.29,
+      "text": "wtedy wojna"
+    },
+    {
+      "start": 3774.29,
+      "end": 3775.24,
+      "text": "wszystkich ze"
+    },
+    {
+      "start": 3775.24,
+      "end": 3776.43,
+      "text": "wszystkimi."
+    },
+    {
+      "start": 3777.19,
+      "end": 3777.97,
+      "text": "Jednym z dawno już"
+    },
+    {
+      "start": 3777.97,
+      "end": 3780.33,
+      "text": "na szczęście zapomnianych"
+    },
+    {
+      "start": 3780.33,
+      "end": 3782.52,
+      "text": "jej frontów był konflikt"
+    },
+    {
+      "start": 3782.52,
+      "end": 3784.93,
+      "text": "depeszów z metalowcami."
+    },
+    {
+      "start": 3785.93,
+      "end": 3786.38,
+      "text": "Dzisiaj może brzmi"
+    },
+    {
+      "start": 3786.38,
+      "end": 3787.91,
+      "text": "to groteskowo, ale"
+    },
+    {
+      "start": 3787.91,
+      "end": 3789.72,
+      "text": "w niektórych częściach"
+    },
+    {
+      "start": 3789.72,
+      "end": 3790.9,
+      "text": "kraju owocował"
+    },
+    {
+      "start": 3790.9,
+      "end": 3792.34,
+      "text": "naprawdę krwawymi"
+    },
+    {
+      "start": 3792.34,
+      "end": 3793.69,
+      "text": "potyczkami."
+    },
+    {
+      "start": 3794.39,
+      "end": 3795.77,
+      "text": "Symbolicznym końcem"
+    },
+    {
+      "start": 3795.77,
+      "end": 3797.29,
+      "text": "tej wojny i ogłoszeniem"
+    },
+    {
+      "start": 3797.29,
+      "end": 3798.51,
+      "text": "trwałego, jak się"
+    },
+    {
+      "start": 3798.51,
+      "end": 3800.39,
+      "text": "miało okazać, pokoju"
+    },
+    {
+      "start": 3800.39,
+      "end": 3803.04,
+      "text": "był singiel Vadera,"
+    },
+    {
+      "start": 3803.04,
+      "end": 3804.89,
+      "text": "który ukazał się w"
+    },
+    {
+      "start": 3804.89,
+      "end": 3806.93,
+      "text": "1995 roku."
+    },
+    {
+      "start": 3807.87,
+      "end": 3808.39,
+      "text": "Oprócz zapowiedzi"
+    },
+    {
+      "start": 3808.39,
+      "end": 3809.87,
+      "text": "wybitnej płyty The"
+    },
+    {
+      "start": 3809.87,
+      "end": 3811.47,
+      "text": "Profundis w postaci"
+    },
+    {
+      "start": 3811.47,
+      "end": 3812.69,
+      "text": "utworu An Act of"
+    },
+    {
+      "start": 3812.69,
+      "end": 3814.81,
+      "text": "Darkness, singiel ów"
+    },
+    {
+      "start": 3814.81,
+      "end": 3817.02,
+      "text": "zawierał def metalową"
+    },
+    {
+      "start": 3817.02,
+      "end": 3818.75,
+      "text": "poniekąd wersję I"
+    },
+    {
+      "start": 3818.75,
+      "end": 3820.61,
+      "text": "Feel You, Depeche"
+    },
+    {
+      "start": 3820.61,
+      "end": 3821.55,
+      "text": "Mode."
+    },
+    {
+      "start": 3822.19,
+      "end": 3824.17,
+      "text": "Podobno nieodżałowanego"
+    },
+    {
+      "start": 3824.17,
+      "end": 3825.98,
+      "text": "docenta, to sprawka,"
+    },
+    {
+      "start": 3825.98,
+      "end": 3827.25,
+      "text": "on zawsze szukał"
+    },
+    {
+      "start": 3827.25,
+      "end": 3828.97,
+      "text": "wrażeń poza metalowym"
+    },
+    {
+      "start": 3828.97,
+      "end": 3830.03,
+      "text": "kanonem."
+    },
+    {
+      "start": 4084.7,
+      "end": 4086.28,
+      "text": "To był Vader i jego"
+    },
+    {
+      "start": 4086.28,
+      "end": 4087.61,
+      "text": "spojrzenie na I"
+    },
+    {
+      "start": 4087.61,
+      "end": 4089.02,
+      "text": "Feel You, Depeche"
+    },
+    {
+      "start": 4089.02,
+      "end": 4089.68,
+      "text": "Mode."
+    },
+    {
+      "start": 4090.54,
+      "end": 4090.73,
+      "text": "Inna sprawa, że"
+    },
+    {
+      "start": 4090.73,
+      "end": 4091.66,
+      "text": "album Songs of"
+    },
+    {
+      "start": 4091.66,
+      "end": 4093.12,
+      "text": "Faith and Devotion,"
+    },
+    {
+      "start": 4093.12,
+      "end": 4095.02,
+      "text": "z którego oryginał"
+    },
+    {
+      "start": 4095.02,
+      "end": 4095.94,
+      "text": "pochodzi,"
+    },
+    {
+      "start": 4095.94,
+      "end": 4097.71,
+      "text": "ma w sobie tak niewyczerpane"
+    },
+    {
+      "start": 4097.71,
+      "end": 4098.98,
+      "text": "pokłady mroku, że"
+    },
+    {
+      "start": 4098.98,
+      "end": 4100.44,
+      "text": "niewielu metalowców"
+    },
+    {
+      "start": 4100.44,
+      "end": 4101.7,
+      "text": "jest w stanie podjąć"
+    },
+    {
+      "start": 4101.7,
       "end": 4104.86,
-      "text": "To był Vader i jego spojrzenie na I Feel You, Depeche Mode. Inna sprawa, że album Songs of Faith and Devotion, z którego oryginał pochodzi, ma w sobie tak niewyczerpane pokłady mroku, że niewielu metalowców jest w stanie podjąć rzuconą tam rękawicę."
+      "text": "rzuconą tam rękawicę."
     },
     {
-      "start": 4104.86,
-      "end": 4125.16,
-      "text": "W kategorii niemetalowy mrok, absolutny, równie wysoko, a może jeszcze wyżej, plasuje się płyta Outside Davida Bowie'ego, arcydzieło. Mam wrażenie, że wciąż niedoceniane, nie należycie doceniane chyba."
+      "start": 4105.58,
+      "end": 4107.94,
+      "text": "W kategorii niemetalowy"
     },
     {
-      "start": 4125.16,
+      "start": 4107.94,
+      "end": 4110.53,
+      "text": "mrok, absolutny, równie"
+    },
+    {
+      "start": 4110.53,
+      "end": 4111.99,
+      "text": "wysoko, a może"
+    },
+    {
+      "start": 4111.99,
+      "end": 4114.42,
+      "text": "jeszcze wyżej, plasuje"
+    },
+    {
+      "start": 4114.42,
+      "end": 4115.93,
+      "text": "się płyta Outside"
+    },
+    {
+      "start": 4115.93,
+      "end": 4117.74,
+      "text": "Davida Bowie'ego."
+    },
+    {
+      "start": 4117.74,
+      "end": 4120.15,
+      "text": "Arcydzieło, mam wrażenie,"
+    },
+    {
+      "start": 4120.15,
+      "end": 4122.17,
+      "text": "że wciąż niedoceniane,"
+    },
+    {
+      "start": 4122.17,
+      "end": 4124.21,
+      "text": "nie należycie doceniane"
+    },
+    {
+      "start": 4124.21,
+      "end": 4125.18,
+      "text": "chyba."
+    },
+    {
+      "start": 4125.9,
+      "end": 4127.11,
+      "text": "Płyta skupiająca w"
+    },
+    {
+      "start": 4127.11,
+      "end": 4129.6,
+      "text": "sobie wiele niepokojów,"
+    },
+    {
+      "start": 4129.6,
+      "end": 4131.87,
+      "text": "idei, ale też gatunków"
+    },
+    {
+      "start": 4131.87,
+      "end": 4133.83,
+      "text": "muzycznych końca XX"
+    },
+    {
+      "start": 4133.83,
+      "end": 4134.92,
+      "text": "wieku."
+    },
+    {
+      "start": 4135.58,
+      "end": 4137.55,
+      "text": "Mało jest przeróbek"
+    },
+    {
+      "start": 4137.55,
+      "end": 4139.52,
+      "text": "Bowie'ego w świecie"
+    },
+    {
+      "start": 4139.52,
+      "end": 4141.35,
+      "text": "metalu, jeszcze"
+    },
+    {
+      "start": 4141.35,
+      "end": 4143.04,
+      "text": "mniej udanych,"
+    },
+    {
+      "start": 4143.64,
+      "end": 4144.95,
+      "text": "ale naszemu rodzimemu"
+    },
+    {
+      "start": 4144.95,
+      "end": 4146.54,
+      "text": "behemotowi należy"
+    },
+    {
+      "start": 4146.54,
+      "end": 4148.04,
+      "text": "się przynajmniej"
+    },
+    {
+      "start": 4148.04,
+      "end": 4149.64,
+      "text": "medal za ofiarność"
+    },
+    {
+      "start": 4149.64,
       "end": 4150.76,
-      "text": "Płyta skupiająca w sobie wiele niepokojów, idei, ale też gatunków muzycznych końca XX wieku. Mało jest przeróbek Bowie'ego w świecie metalu, jeszcze mniej udanych, ale naszemu rodzimemu behemotowi należy się przynajmniej medal za ofiarność i odwagę."
+      "text": "i odwagę."
     },
     {
-      "start": 4151.16,
-      "end": 4168.4,
-      "text": "Lubię myśleć, że mam swój mały wkład w powstanie tej wersji utworu Hello Space Boy, że byłem tym motylkiem, który machnął skrzydłami, wywołując efekt, który wydarzył się w innym miejscu i czasie."
+      "start": 4151.68,
+      "end": 4152.47,
+      "text": "Lubię myśleć, że"
     },
     {
-      "start": 4169.24,
+      "start": 4152.47,
+      "end": 4154.3,
+      "text": "mam swój mały wkład"
+    },
+    {
+      "start": 4154.3,
+      "end": 4156.46,
+      "text": "w powstanie tej wersji"
+    },
+    {
+      "start": 4156.46,
+      "end": 4158.3,
+      "text": "utworu Hello Space"
+    },
+    {
+      "start": 4158.3,
+      "end": 4159.02,
+      "text": "Boy,"
+    },
+    {
+      "start": 4159.72,
+      "end": 4161.32,
+      "text": "że byłem tym motylkiem,"
+    },
+    {
+      "start": 4161.32,
+      "end": 4163.36,
+      "text": "który machnął skrzydłami,"
+    },
+    {
+      "start": 4163.36,
+      "end": 4164.24,
+      "text": "wywołując efekt,"
+    },
+    {
+      "start": 4164.24,
+      "end": 4165.46,
+      "text": "który wydarzył się"
+    },
+    {
+      "start": 4165.46,
+      "end": 4167.33,
+      "text": "w innym miejscu i"
+    },
+    {
+      "start": 4167.33,
+      "end": 4168.38,
+      "text": "czasie."
+    },
+    {
+      "start": 4169.18,
+      "end": 4170.42,
+      "text": "Pamiętam bowiem jak"
+    },
+    {
+      "start": 4170.42,
+      "end": 4171.58,
+      "text": "dziś, że kiedy już"
+    },
+    {
+      "start": 4171.58,
+      "end": 4172.85,
+      "text": "przestaliśmy sobie"
+    },
+    {
+      "start": 4172.85,
+      "end": 4175.13,
+      "text": "polecać nawzajem piwniczny"
+    },
+    {
+      "start": 4175.13,
+      "end": 4177.02,
+      "text": "black i cmentarny"
+    },
+    {
+      "start": 4177.02,
+      "end": 4179,
+      "text": "death metal i zeszło"
+    },
+    {
+      "start": 4179,
       "end": 4180.42,
-      "text": "Pamiętam bowiem jak dziś, że kiedy już przestaliśmy sobie polecać nawzajem piwniczny black i cmentarny death metal i zeszło na inne gatunki."
+      "text": "na inne gatunki,"
     },
     {
       "start": 4181.06,
-      "end": 4194.72,
-      "text": "Nergal przysłał mi kiedyś płytę CD-ROM z wypalonym albumem Johnego Casha, pierwszym z serii American Recordings, czyli pierwszym nagranym z Rickiem Rabinem w roli producenta."
+      "end": 4182.15,
+      "text": "Nergal przysłał mi"
     },
     {
-      "start": 4195.26,
-      "end": 4198.96,
-      "text": "Płytę z adnotacją, musisz tego posłuchać."
+      "start": 4182.15,
+      "end": 4183.72,
+      "text": "kiedyś płytę CD-ROM"
     },
     {
-      "start": 4199.62,
-      "end": 4205.34,
-      "text": "Trafił w dziesiątkę oczywiście i to był moment, który odczarował dla mnie muzykę country."
+      "start": 4183.72,
+      "end": 4185.46,
+      "text": "z wypalonym albumem"
     },
     {
-      "start": 4206.16,
-      "end": 4211.38,
-      "text": "Chciałem mu się jakoś zrewanżować, więc wypaliłem mu outlet."
+      "start": 4185.46,
+      "end": 4186.9,
+      "text": "Johnego Casha,"
     },
     {
-      "start": 4412.48,
-      "end": 4419.22,
-      "text": "Słuchacie audycji Ciężko na sercu, wydania pełnego cudzesów."
+      "start": 4186.9,
+      "end": 4188.04,
+      "text": "pierwszym z serii"
     },
     {
-      "start": 4420.06,
-      "end": 4426.52,
-      "text": "Jak doskonale państwo słyszycie, jedni tutaj mają łatwiej, inni stawiają przed sobą trudne wyzwania."
+      "start": 4188.04,
+      "end": 4189.64,
+      "text": "American Recordings,"
     },
     {
-      "start": 4427.66,
-      "end": 4433.96,
-      "text": "Ale w kategorii nieoczywistych metalowych coverów, jednym z najbardziej karkołomnych przedsięwzięć"
+      "start": 4189.64,
+      "end": 4191.69,
+      "text": "czyli pierwszym nagranym"
     },
     {
-      "start": 4433.96,
-      "end": 4437.5,
-      "text": "musi być branie się za repertuar Bjork."
+      "start": 4191.69,
+      "end": 4193.31,
+      "text": "z Rickiem Rabinem w"
     },
     {
-      "start": 4438.18,
-      "end": 4447.16,
-      "text": "Trójmiejski zespół Progma C, swoją drogą perkusista grupy Koeman gra dziś ze wspomnianym wcześniej Nergalem w Me and That Man."
+      "start": 4193.31,
+      "end": 4195.4,
+      "text": "roli producenta, płytę"
     },
     {
-      "start": 4448.38,
-      "end": 4456.54,
-      "text": "Wytrwale poszukiwał swojego miejsca na progresywnych obrzeżach metalu, bliżej chociażby Tula niż Dream Theater."
+      "start": 4195.4,
+      "end": 4196.68,
+      "text": "z adnotacją"
     },
     {
-      "start": 4457.66,
-      "end": 4465.54,
-      "text": "I ciekawe to było i szkoda, że się skończyło, ale publiczność na Progma C jakoś się nie poznała."
+      "start": 4196.68,
+      "end": 4198.94,
+      "text": "Musisz tego posłuchać."
     },
     {
-      "start": 4465.54,
-      "end": 4472.5,
-      "text": "Może zespołowi zabrakło cierpliwości, na pewno nie zabrakło jakości."
+      "start": 4199.64,
+      "end": 4200.31,
+      "text": "Trafił w dziesiątkę"
     },
     {
-      "start": 4473,
-      "end": 4481.14,
-      "text": "Posłuchajcie jak poradzili sobie z Bjork na płycie Bardo Travel sprzed ponad piętnastu lat."
+      "start": 4200.31,
+      "end": 4201.63,
+      "text": "oczywiście i to był"
     },
     {
-      "start": 4481.14,
-      "end": 4484.48,
-      "text": "Muzyka"
+      "start": 4201.63,
+      "end": 4203.58,
+      "text": "moment, który odczarował"
     },
     {
-      "start": 4867.31,
-      "end": 4876.37,
-      "text": "Marilyn Manson ma na koncie kilka bardzo udanych przeróbek, by wspomnieć Tainted Love, Soft Cell czy Sweet Dreams, Eurythmics."
+      "start": 4203.58,
+      "end": 4204.7,
+      "text": "dla mnie muzykę rapinową."
     },
     {
-      "start": 4877.55,
-      "end": 4886.61,
-      "text": "Nie dziwię się nawet tym, co twierdzą, że to wersje lepsze od oryginałów, choć może nie do końca się zgadzam, szczególnie w przypadku Eurythmics."
+      "start": 4205.7,
+      "end": 4206.48,
+      "text": "Chciałem mu się"
     },
     {
-      "start": 4887.95,
-      "end": 4899.95,
-      "text": "Niedawno Manson porwał się jednak z motyką na słońce i poległ, ale muszę przyznać, że czasem wolę takie ambitne porażki od zbyt łatwych zwycięstw."
+      "start": 4206.48,
+      "end": 4208.79,
+      "text": "jakoś zrewanżować,"
     },
     {
-      "start": 4901.15,
-      "end": 4915.69,
-      "text": "Bo wszystko tutaj brzmi naprawdę świetnie, Marilyn Manson dzielnie walczy z żywiołem, dobrze się tego słucha, no ale przecież oryginału In The Air Tonight nie da się przebić."
+      "start": 4208.79,
+      "end": 4210.42,
+      "text": "więc wypaliłem mu"
     },
     {
-      "start": 4915.69,
-      "end": 4919.99,
-      "text": "Phil Collins jest jeden, jedyny, niepodrabialny."
+      "start": 4210.42,
+      "end": 4211.3,
+      "text": "auto."
     },
     {
-      "start": 5210.66,
+      "start": 4413.53,
+      "end": 4415.12,
+      "text": "Słuchacie audycji Ciężko"
+    },
+    {
+      "start": 4415.12,
+      "end": 4416.73,
+      "text": "na sercu, wydania"
+    },
+    {
+      "start": 4416.73,
+      "end": 4419.21,
+      "text": "pełnego cudzesów."
+    },
+    {
+      "start": 4419.21,
+      "end": 4420.19,
+      "text": "Jak doskonale"
+    },
+    {
+      "start": 4420.19,
+      "end": 4421.63,
+      "text": "Państwo słyszycie,"
+    },
+    {
+      "start": 4421.63,
+      "end": 4422.75,
+      "text": "jedni tutaj mają"
+    },
+    {
+      "start": 4422.75,
+      "end": 4424.43,
+      "text": "łatwiej, inni stawiają"
+    },
+    {
+      "start": 4424.43,
+      "end": 4425.66,
+      "text": "przed sobą trudne"
+    },
+    {
+      "start": 4425.66,
+      "end": 4427.65,
+      "text": "wyzwania, ale w kategorii"
+    },
+    {
+      "start": 4427.65,
+      "end": 4428.87,
+      "text": "nieoczywistych"
+    },
+    {
+      "start": 4428.87,
+      "end": 4430.37,
+      "text": "metalowych coverów"
+    },
+    {
+      "start": 4430.37,
+      "end": 4431.16,
+      "text": "jednym z"
+    },
+    {
+      "start": 4431.16,
+      "end": 4433,
+      "text": "najbardziej karkołomnych"
+    },
+    {
+      "start": 4433,
+      "end": 4434.49,
+      "text": "przedsięwzięć musi"
+    },
+    {
+      "start": 4434.49,
+      "end": 4435.74,
+      "text": "być branie się za"
+    },
+    {
+      "start": 4435.74,
+      "end": 4437.49,
+      "text": "repertuar Bjork."
+    },
+    {
+      "start": 4438.09,
+      "end": 4439.51,
+      "text": "Trójmiejski zespół"
+    },
+    {
+      "start": 4439.51,
+      "end": 4441.09,
+      "text": "Progma C, swoją drogą"
+    },
+    {
+      "start": 4441.09,
+      "end": 4442.86,
+      "text": "perkusista grupy Koeman"
+    },
+    {
+      "start": 4442.86,
+      "end": 4444.6,
+      "text": "gra dziś ze wspomnianym"
+    },
+    {
+      "start": 4444.6,
+      "end": 4445.99,
+      "text": "wcześniej Nergalem"
+    },
+    {
+      "start": 4445.99,
+      "end": 4447.22,
+      "text": "w Me and That Man,"
+    },
+    {
+      "start": 4447.22,
+      "end": 4448.8,
+      "text": "wytrwale poszukiwał"
+    },
+    {
+      "start": 4448.8,
+      "end": 4450.06,
+      "text": "swojego miejsca na"
+    },
+    {
+      "start": 4450.06,
+      "end": 4451.98,
+      "text": "progresywnych obrzeżach"
+    },
+    {
+      "start": 4451.98,
+      "end": 4453.53,
+      "text": "metalu, bliżej"
+    },
+    {
+      "start": 4453.53,
+      "end": 4455.21,
+      "text": "chociażby Tula niż"
+    },
+    {
+      "start": 4455.21,
+      "end": 4456.55,
+      "text": "Dream Theater."
+    },
+    {
+      "start": 4456.55,
+      "end": 4458.22,
+      "text": "I ciekawe to było,"
+    },
+    {
+      "start": 4458.22,
+      "end": 4460.67,
+      "text": "i szkoda, że się skończyło,"
+    },
+    {
+      "start": 4460.67,
+      "end": 4462.48,
+      "text": "ale publiczność na"
+    },
+    {
+      "start": 4462.48,
+      "end": 4464.03,
+      "text": "Progma C jakoś się"
+    },
+    {
+      "start": 4464.03,
+      "end": 4466.95,
+      "text": "nie poznała. Może zespołowi"
+    },
+    {
+      "start": 4466.95,
+      "end": 4469.29,
+      "text": "zabrakło cierpliwości,"
+    },
+    {
+      "start": 4469.29,
+      "end": 4471.21,
+      "text": "na pewno nie zabrakło"
+    },
+    {
+      "start": 4471.21,
+      "end": 4472.47,
+      "text": "jakości."
+    },
+    {
+      "start": 4472.47,
+      "end": 4474.07,
+      "text": "Posłuchajcie jak"
+    },
+    {
+      "start": 4474.07,
+      "end": 4475.66,
+      "text": "poradzili sobie z"
+    },
+    {
+      "start": 4475.66,
+      "end": 4477.56,
+      "text": "Bjork na płycie Bardo"
+    },
+    {
+      "start": 4477.56,
+      "end": 4479.38,
+      "text": "Travel sprzed ponad"
+    },
+    {
+      "start": 4479.38,
+      "end": 4481.15,
+      "text": "piętnastu lat."
+    },
+    {
+      "start": 4867.2,
+      "end": 4868.33,
+      "text": "Marilyn Manson ma"
+    },
+    {
+      "start": 4868.33,
+      "end": 4869.3,
+      "text": "na koncie kilka"
+    },
+    {
+      "start": 4869.3,
+      "end": 4871.15,
+      "text": "bardzo udanych przeróbek,"
+    },
+    {
+      "start": 4871.15,
+      "end": 4872.7,
+      "text": "by wspomnieć Tainted"
+    },
+    {
+      "start": 4872.7,
+      "end": 4874.07,
+      "text": "Love, Soft Cell czy"
+    },
+    {
+      "start": 4874.07,
+      "end": 4876.36,
+      "text": "Sweet Dreams, Eurythmics."
+    },
+    {
+      "start": 4877.56,
+      "end": 4879.46,
+      "text": "nawet tym, co twierdzą,"
+    },
+    {
+      "start": 4879.46,
+      "end": 4880.9,
+      "text": "że to wersje lepsze"
+    },
+    {
+      "start": 4880.9,
+      "end": 4882.58,
+      "text": "od oryginałów, choć"
+    },
+    {
+      "start": 4882.58,
+      "end": 4883.49,
+      "text": "może nie do końca"
+    },
+    {
+      "start": 4883.49,
+      "end": 4884.29,
+      "text": "się zgadzam,"
+    },
+    {
+      "start": 4884.29,
+      "end": 4885.08,
+      "text": "szczególnie w"
+    },
+    {
+      "start": 4885.08,
+      "end": 4886.62,
+      "text": "przypadku Eurythmics."
+    },
+    {
+      "start": 4887.96,
+      "end": 4889.34,
+      "text": "Niezdawno Manson"
+    },
+    {
+      "start": 4889.34,
+      "end": 4890.83,
+      "text": "porwał się jednak z"
+    },
+    {
+      "start": 4890.83,
+      "end": 4892.19,
+      "text": "motyką na słońce i"
+    },
+    {
+      "start": 4892.19,
+      "end": 4893.66,
+      "text": "poległ, ale muszę"
+    },
+    {
+      "start": 4893.66,
+      "end": 4895.31,
+      "text": "przyznać, że czasem"
+    },
+    {
+      "start": 4895.31,
+      "end": 4896.75,
+      "text": "wolę takie ambitne"
+    },
+    {
+      "start": 4896.75,
+      "end": 4898.61,
+      "text": "porażki od zbyt łatwych"
+    },
+    {
+      "start": 4898.61,
+      "end": 4900.19,
+      "text": "zwycięstw, bo"
+    },
+    {
+      "start": 4900.19,
+      "end": 4902.32,
+      "text": "wszystko tutaj brzmi"
+    },
+    {
+      "start": 4902.32,
+      "end": 4904.58,
+      "text": "naprawdę świetnie."
+    },
+    {
+      "start": 4904.58,
+      "end": 4906.64,
+      "text": "Marilyn Manson dzielnie"
+    },
+    {
+      "start": 4906.64,
+      "end": 4908.23,
+      "text": "walczy z żywiołem,"
+    },
+    {
+      "start": 4908.23,
+      "end": 4910.25,
+      "text": "dobrze się tego słucha,"
+    },
+    {
+      "start": 4910.25,
+      "end": 4912.36,
+      "text": "no ale przecież oryginału"
+    },
+    {
+      "start": 4912.36,
+      "end": 4913.78,
+      "text": "In The Air Tonight"
+    },
+    {
+      "start": 4913.78,
+      "end": 4915.7,
+      "text": "nie da się przebić."
+    },
+    {
+      "start": 4916.18,
+      "end": 4917.14,
+      "text": "Phil Collins jest"
+    },
+    {
+      "start": 4917.14,
+      "end": 4919.98,
+      "text": "jeden, jedyny, niepodrabialny."
+    },
+    {
+      "start": 5211.58,
+      "end": 5212.8,
+      "text": "Czasem piosenki,"
+    },
+    {
+      "start": 5212.8,
+      "end": 5214.51,
+      "text": "które zostają coverami,"
+    },
+    {
+      "start": 5214.51,
+      "end": 5216.02,
+      "text": "są nisko zawieszonymi"
+    },
+    {
+      "start": 5216.02,
       "end": 5216.68,
-      "text": "Czasem piosenki, które zostają coverami, są nisko zawieszonymi owocami."
+      "text": "owocami."
     },
     {
-      "start": 5217.44,
-      "end": 5221.76,
-      "text": "Wyobraź sobie bowiem, że jesteś norweskim black metalowcem."
+      "start": 5217.48,
+      "end": 5218.49,
+      "text": "Wyobraź sobie bowiem,"
     },
     {
-      "start": 5222.36,
-      "end": 5228.68,
-      "text": "Masz zespół o nazwie Karpacki Las, więc jaką przeróbkę nagrywasz?"
+      "start": 5218.49,
+      "end": 5220.41,
+      "text": "że jesteś norweskim"
+    },
+    {
+      "start": 5220.41,
+      "end": 5221.74,
+      "text": "black metalowcem."
+    },
+    {
+      "start": 5222.38,
+      "end": 5223.87,
+      "text": "Masz zespół o nazwie"
+    },
+    {
+      "start": 5223.87,
+      "end": 5226.03,
+      "text": "Karpacki Las, więc"
+    },
+    {
+      "start": 5226.03,
+      "end": 5228.7,
+      "text": "jaką przeróbkę nagrywasz?"
     },
     {
       "start": 5229.4,
+      "end": 5230.75,
+      "text": "Oczywiście nie Płonie"
+    },
+    {
+      "start": 5230.75,
+      "end": 5232.42,
+      "text": "ognisko w lesie,"
+    },
+    {
+      "start": 5232.42,
+      "end": 5234.1,
+      "text": "ale A Forest z"
+    },
+    {
+      "start": 5234.1,
       "end": 5236.76,
-      "text": "Oczywiście nie Płonie ognisko w lesie, ale A Forest z repertuaru The Cure."
+      "text": "repertuaru The Cure."
     },
     {
-      "start": 5237.52,
+      "start": 5237.48,
+      "end": 5238.69,
+      "text": "I robisz to zaskakująco"
+    },
+    {
+      "start": 5238.69,
       "end": 5239.64,
-      "text": "I robisz to zaskakująco dobrze."
+      "text": "dobrze."
     },
     {
-      "start": 5240.66,
-      "end": 5241.66,
-      "text": "Muzyka"
+      "start": 5577.72,
+      "end": 5579.1,
+      "text": "Dobrze znany słuchaczom"
     },
     {
-      "start": 5576.84,
+      "start": 5579.1,
+      "end": 5580.3,
+      "text": "ciężko na sercu zespół"
+    },
+    {
+      "start": 5580.3,
       "end": 5581.42,
-      "text": "Dobrze znany słuchaczom ciężko na sercu zespół Imperial Triumphant."
+      "text": "Imperial Triumphant."
     },
     {
       "start": 5581.42,
+      "end": 5583.37,
+      "text": "To nowojorscy jazzmani"
+    },
+    {
+      "start": 5583.37,
+      "end": 5585.14,
+      "text": "przebrani za statuły"
+    },
+    {
+      "start": 5585.14,
+      "end": 5586.92,
+      "text": "wolności i udający"
+    },
+    {
+      "start": 5586.92,
       "end": 5589.92,
-      "text": "To nowojorscy jazzmeni przebrani za statuły wolności i udający ekstremalnych metalowców."
+      "text": "ekstremalnych metalowców."
     },
     {
       "start": 5590.62,
+      "end": 5591.02,
+      "text": "Ale ciągnie wilka"
+    },
+    {
+      "start": 5591.02,
+      "end": 5592.05,
+      "text": "do lasu, ma więc"
+    },
+    {
+      "start": 5592.05,
+      "end": 5593.46,
+      "text": "Imperial Triumphant"
+    },
+    {
+      "start": 5593.46,
+      "end": 5594.86,
+      "text": "w dorobku kilka"
+    },
+    {
+      "start": 5594.86,
+      "end": 5596.77,
+      "text": "fantastycznych wersji"
+    },
+    {
+      "start": 5596.77,
       "end": 5598.58,
-      "text": "Ale ciągnie wilka do lasu, ma więc Imperial Triumphant w dorobku kilka fantastycznych wersji jazzowych standardów."
+      "text": "jazzowych standardów."
     },
     {
-      "start": 5598.58,
+      "start": 5599.18,
+      "end": 5601.22,
+      "text": "Na przykład Nefertiti"
+    },
+    {
+      "start": 5601.22,
+      "end": 5603.02,
+      "text": "Wayne'a Shortera,"
+    },
+    {
+      "start": 5603.02,
+      "end": 5604.29,
+      "text": "który to utwór"
+    },
+    {
+      "start": 5604.29,
+      "end": 5605.91,
+      "text": "chyba już Państwu"
+    },
+    {
+      "start": 5605.91,
       "end": 5607.78,
-      "text": "Na przykład Nefertiti Wayne'a Shortera, który to utwór chyba już Państwu prezentowałem."
+      "text": "prezentowałem."
     },
     {
-      "start": 5608.8,
+      "start": 5608.82,
+      "end": 5609.16,
+      "text": "Wbrew pozorom"
+    },
+    {
+      "start": 5609.16,
+      "end": 5611.27,
+      "text": "jednak te ich jazzowe"
+    },
+    {
+      "start": 5611.27,
+      "end": 5613.01,
+      "text": "eskapady to łatwa"
+    },
+    {
+      "start": 5613.01,
+      "end": 5615.13,
+      "text": "sprawa, bo idą szlakiem,"
+    },
+    {
+      "start": 5615.13,
       "end": 5616.88,
-      "text": "Wbrew pozorom jednak te ich jazzowe eskapady to łatwa sprawa, bo idą szlakiem, który nie jest przetarty."
+      "text": "który nie jest przetarty."
     },
     {
       "start": 5617.38,
-      "end": 5619.04,
-      "text": "Z nikim nie da się tego porównać."
+      "end": 5617.89,
+      "text": "Z nikim nie da się"
     },
     {
-      "start": 5620.06,
+      "start": 5617.89,
+      "end": 5619.04,
+      "text": "tego porównać."
+    },
+    {
+      "start": 5620.04,
+      "end": 5620.64,
+      "text": "A tam ekstremalnie"
+    },
+    {
+      "start": 5620.64,
+      "end": 5622.56,
+      "text": "metalowa publiczność"
+    },
+    {
+      "start": 5622.56,
+      "end": 5624.67,
+      "text": "najczęściej nie kojarzy"
+    },
+    {
+      "start": 5624.67,
       "end": 5626.12,
-      "text": "A tam ekstremalnie metalowa publiczność najczęściej nie kojarzy oryginałów."
+      "text": "oryginałów."
     },
     {
       "start": 5626.12,
-      "end": 5629.88,
-      "text": "Jeżeli kogoś uraziłem, przepraszam najmocniej."
+      "end": 5627.83,
+      "text": "Jeżeli kogoś uraziłem,"
     },
     {
-      "start": 5630.6,
+      "start": 5627.83,
+      "end": 5629.88,
+      "text": "przepraszam najmocniej."
+    },
+    {
+      "start": 5630.54,
+      "end": 5631.9,
+      "text": "Za to Radiohead."
+    },
+    {
+      "start": 5632.32,
+      "end": 5633.15,
+      "text": "Radiohead kojarzą"
+    },
+    {
+      "start": 5633.15,
       "end": 5633.98,
-      "text": "Za to Radiohead. Radiohead kojarzą wszyscy."
+      "text": "wszyscy."
     },
     {
       "start": 5634.72,
+      "end": 5635.97,
+      "text": "W dodatku siła brytyjskiej"
+    },
+    {
+      "start": 5635.97,
+      "end": 5637,
+      "text": "grupy tkwi nie"
+    },
+    {
+      "start": 5637,
       "end": 5639.46,
-      "text": "W dodatku siła brytyjskiej grupy tkwi nie tylko w samych kompozycjach,"
+      "text": "tylko w samych kompozycjach,"
     },
     {
       "start": 5640,
+      "end": 5640.71,
+      "text": "ale również w ich"
+    },
+    {
+      "start": 5640.71,
+      "end": 5642.27,
+      "text": "charakterystycznym"
+    },
+    {
+      "start": 5642.27,
+      "end": 5644.52,
+      "text": "brzmieniu i w niepowtarzalnym"
+    },
+    {
+      "start": 5644.52,
       "end": 5646.38,
-      "text": "ale również w ich charakterystycznym brzmieniu i w niepowtarzalnym śpiewie Toma Yorka."
+      "text": "śpiewie Toma Yorka."
     },
     {
       "start": 5647.22,
+      "end": 5647.59,
+      "text": "No więc zmierzyć"
+    },
+    {
+      "start": 5647.59,
+      "end": 5648.81,
+      "text": "się z czymś takim"
+    },
+    {
+      "start": 5648.81,
+      "end": 5650.28,
+      "text": "to już zdecydowanie"
+    },
+    {
+      "start": 5650.28,
       "end": 5652.28,
-      "text": "No więc zmierzyć się z czymś takim to już zdecydowanie trudniejsze zadanie."
+      "text": "trudniejsze zadanie."
     },
     {
-      "start": 5652.9,
+      "start": 5652.94,
+      "end": 5654.22,
+      "text": "Sprawdźmy zatem,"
+    },
+    {
+      "start": 5654.22,
+      "end": 5655.92,
+      "text": "czy Imperial Triumphant"
+    },
+    {
+      "start": 5655.92,
+      "end": 5657.05,
+      "text": "poradził sobie z"
+    },
+    {
+      "start": 5657.05,
       "end": 5658.62,
-      "text": "Sprawdźmy zatem, czy Imperial Triumphant poradził sobie z Paranoid Android."
+      "text": "Paranoid Android."
     },
     {
-      "start": 6011.65,
-      "end": 6023.67,
-      "text": "Jesteśmy w trójce i mamy obowiązki trójkowe. Skoro więc pojawił się Radiohead, to już dociągniemy do końca audycji w towarzystwie rocka progresywnego."
+      "start": 6012.76,
+      "end": 6013.9,
+      "text": "Jesteśmy w trójce i"
     },
     {
-      "start": 6024.41,
-      "end": 6039.73,
-      "text": "Kanaryjski zespół Wojwot to bogowie. Nie zapraszam do dyskusji. A jedną z ich trzech najlepszych płyt jest bez wątpienia Nothing Face z 1989 roku."
+      "start": 6013.9,
+      "end": 6015.34,
+      "text": "mamy obowiązki trójkowe."
     },
     {
-      "start": 6039.73,
-      "end": 6054.79,
-      "text": "Album, który zaskoczył nas nie tylko odejściem od twardego, thrashowego brzmienia czy riffami ukradzionymi Strawińskiemu, chociaż wtedy o tym nie wiedzieliśmy, ale przede wszystkim przeróbką Pink Floyd."
+      "start": 6015.34,
+      "end": 6016.73,
+      "text": "Skoro więc pojawił"
     },
     {
-      "start": 6055.55,
-      "end": 6064.53,
-      "text": "Zespołu, który młodociani metalowcy uważali za nudziarzy dla starych ludzi, nie bez, a zresztą nic."
+      "start": 6016.73,
+      "end": 6018.12,
+      "text": "się Radiohead, to"
     },
     {
-      "start": 6064.53,
-      "end": 6077.55,
-      "text": "W każdym razie Astronomy Domain w wykonaniu Wojwot to jeden z lepszych lotów w kosmos, jakie udało mi się wykonać przy pomocy muzyki. Polecam Piva."
+      "start": 6018.12,
+      "end": 6019.38,
+      "text": "już dociągniemy do"
     },
     {
-      "start": 6372.04,
-      "end": 6383.3,
-      "text": "W 2010 roku norweski zespół Shining trafił w dziesiątkę. Połączyć wściekłość black metalu z jazzowym szaleństwem przecież to oczywiste."
+      "start": 6019.38,
+      "end": 6021.63,
+      "text": "końca audycji w towarzystwie"
     },
     {
-      "start": 6383.92,
-      "end": 6400.3,
-      "text": "Album Black Jazz brzmiał dokładnie tak, jak się nazywał. Poszły za nim fantastyczne koncerty. Niestety Shining nie wykorzystał szansy, pchając się chwilę później w stronę niedobrych poprockowych refrenów."
+      "start": 6021.63,
+      "end": 6023.66,
+      "text": "rocka progresywnego."
     },
     {
-      "start": 6401.24,
-      "end": 6406.66,
-      "text": "Nie dlatego niedobrych, że poprockowych, tylko dlatego niedobrych, że niedobrych."
+      "start": 6024.48,
+      "end": 6025.98,
+      "text": "Kanadyjski zespół"
     },
     {
-      "start": 6406.66,
-      "end": 6429.98,
-      "text": "No ale cóż, może na Black Jazz wyczerpali temat. Płytę kończy nie Black Jazz, ale Black Rock. Przeróbka 21st Century Schizoid Man, czyli sztandarowego utworu brytyjskiej grupy King Crimson, w której gościnnie śpiewa Grutle Kjelson z Enslaved."
+      "start": 6025.98,
+      "end": 6027.74,
+      "text": "Wojwot to Bogowie."
     },
     {
-      "start": 6430.44,
-      "end": 6436.8,
-      "text": "21st Century Schizoid Man zakończy też naszą audycję. Dobranoc Państwu."
+      "start": 6027.74,
+      "end": 6029.02,
+      "text": "Nie zapraszam do"
+    },
+    {
+      "start": 6029.02,
+      "end": 6031.02,
+      "text": "dyskusji. A jedną z"
+    },
+    {
+      "start": 6031.02,
+      "end": 6033.43,
+      "text": "ich trzech najlepszych"
+    },
+    {
+      "start": 6033.43,
+      "end": 6036.11,
+      "text": "płyt jest bez wątpienia"
+    },
+    {
+      "start": 6036.11,
+      "end": 6038.75,
+      "text": "Nothing Face z 1989"
+    },
+    {
+      "start": 6038.75,
+      "end": 6039.72,
+      "text": "roku."
+    },
+    {
+      "start": 6039.72,
+      "end": 6041.22,
+      "text": "Album, który zaskoczył"
+    },
+    {
+      "start": 6041.22,
+      "end": 6042.67,
+      "text": "nas nie tylko odejściem"
+    },
+    {
+      "start": 6042.67,
+      "end": 6044.33,
+      "text": "od twardego, thrashowego"
+    },
+    {
+      "start": 6044.33,
+      "end": 6045.85,
+      "text": "brzmienia, czy riffami"
+    },
+    {
+      "start": 6045.85,
+      "end": 6048,
+      "text": "ukradzionymi Strawińskiemu,"
+    },
+    {
+      "start": 6048,
+      "end": 6049.45,
+      "text": "chociaż wtedy o tym"
+    },
+    {
+      "start": 6049.45,
+      "end": 6050.58,
+      "text": "nie wiedzieliśmy,"
+    },
+    {
+      "start": 6050.58,
+      "end": 6051.58,
+      "text": "ale przede"
+    },
+    {
+      "start": 6051.58,
+      "end": 6053.8,
+      "text": "wszystkim przeróbką"
+    },
+    {
+      "start": 6053.8,
+      "end": 6054.78,
+      "text": "Pink Floyd."
+    },
+    {
+      "start": 6055.58,
+      "end": 6057.32,
+      "text": "Zespołu, który młodociani"
+    },
+    {
+      "start": 6057.32,
+      "end": 6059.03,
+      "text": "metalowcy uważali"
+    },
+    {
+      "start": 6059.03,
+      "end": 6061.35,
+      "text": "za nudziarzy dla starych"
+    },
+    {
+      "start": 6061.35,
+      "end": 6063.68,
+      "text": "ludzi, nie bez, a zresztą"
+    },
+    {
+      "start": 6063.68,
+      "end": 6064.54,
+      "text": "nic."
+    },
+    {
+      "start": 6064.54,
+      "end": 6065.74,
+      "text": "W każdym razie"
+    },
+    {
+      "start": 6065.74,
+      "end": 6067.35,
+      "text": "Astronomy Domain w"
+    },
+    {
+      "start": 6067.35,
+      "end": 6069.04,
+      "text": "wykonaniu Wojwot to"
+    },
+    {
+      "start": 6069.04,
+      "end": 6070.44,
+      "text": "jeden z lepszych"
+    },
+    {
+      "start": 6070.44,
+      "end": 6071.84,
+      "text": "lotów w kosmos,"
+    },
+    {
+      "start": 6071.84,
+      "end": 6073.34,
+      "text": "jakie udało mi się"
+    },
+    {
+      "start": 6073.34,
+      "end": 6075.04,
+      "text": "wykonać przy pomocy"
+    },
+    {
+      "start": 6075.04,
+      "end": 6077.24,
+      "text": "muzyki. Polecam i"
+    },
+    {
+      "start": 6077.24,
+      "end": 6077.7,
+      "text": "Wam."
+    },
+    {
+      "start": 6373.37,
+      "end": 6375.34,
+      "text": "W 2010 roku norweski"
+    },
+    {
+      "start": 6375.34,
+      "end": 6376.9,
+      "text": "zespół Shining trafił"
+    },
+    {
+      "start": 6376.9,
+      "end": 6378.11,
+      "text": "w dziesiątkę."
+    },
+    {
+      "start": 6378.85,
+      "end": 6379.4,
+      "text": "Połączyć wściekłość"
+    },
+    {
+      "start": 6379.4,
+      "end": 6380.86,
+      "text": "black metalu z jazzowym"
+    },
+    {
+      "start": 6380.86,
+      "end": 6382.29,
+      "text": "szaleństwem przecież"
+    },
+    {
+      "start": 6382.29,
+      "end": 6383.29,
+      "text": "to oczywiste."
+    },
+    {
+      "start": 6384.09,
+      "end": 6385.6,
+      "text": "Album Black Jazz brzmiał"
+    },
+    {
+      "start": 6385.6,
+      "end": 6387.47,
+      "text": "dokładnie tak, jak"
+    },
+    {
+      "start": 6387.47,
+      "end": 6388.79,
+      "text": "się nazywał."
+    },
+    {
+      "start": 6388.79,
+      "end": 6391.01,
+      "text": "Poszły za nim fantastyczne"
+    },
+    {
+      "start": 6391.01,
+      "end": 6392.11,
+      "text": "koncerty."
+    },
+    {
+      "start": 6392.61,
+      "end": 6393.27,
+      "text": "Niestety Shining"
+    },
+    {
+      "start": 6393.27,
+      "end": 6395.08,
+      "text": "nie wykorzystał szansy,"
+    },
+    {
+      "start": 6395.08,
+      "end": 6396.58,
+      "text": "pchając się chwilę"
+    },
+    {
+      "start": 6396.58,
+      "end": 6398.08,
+      "text": "później w stronę"
+    },
+    {
+      "start": 6398.08,
+      "end": 6400.17,
+      "text": "niedobrych poprockowych"
+    },
+    {
+      "start": 6400.17,
+      "end": 6401.15,
+      "text": "refrenów."
+    },
+    {
+      "start": 6401.25,
+      "end": 6402.79,
+      "text": "Nie dlatego niedobrych,"
+    },
+    {
+      "start": 6402.79,
+      "end": 6403.91,
+      "text": "że poprockowych,"
+    },
+    {
+      "start": 6403.91,
+      "end": 6405.58,
+      "text": "tylko dlatego niedobrych,"
+    },
+    {
+      "start": 6405.58,
+      "end": 6406.65,
+      "text": "że niedobrych."
+    },
+    {
+      "start": 6407.33,
+      "end": 6408.43,
+      "text": "No ale cóż, może na"
+    },
+    {
+      "start": 6408.43,
+      "end": 6410.55,
+      "text": "Black Jazz wyczerpali"
+    },
+    {
+      "start": 6410.55,
+      "end": 6411.57,
+      "text": "temat."
+    },
+    {
+      "start": 6412.07,
+      "end": 6412.97,
+      "text": "Płytę kończy nie"
+    },
+    {
+      "start": 6412.97,
+      "end": 6414.39,
+      "text": "Black Jazz, ale"
+    },
+    {
+      "start": 6414.39,
+      "end": 6415.69,
+      "text": "Blackprog."
+    },
+    {
+      "start": 6416.15,
+      "end": 6417.47,
+      "text": "Przeróbka 21st"
+    },
+    {
+      "start": 6417.47,
+      "end": 6419.03,
+      "text": "Century Schizoid"
+    },
+    {
+      "start": 6419.03,
+      "end": 6420.98,
+      "text": "Man, czyli sztandarowego"
+    },
+    {
+      "start": 6420.98,
+      "end": 6422.27,
+      "text": "utworu brytyjskiej"
+    },
+    {
+      "start": 6422.27,
+      "end": 6423.81,
+      "text": "grupy King Crimson,"
+    },
+    {
+      "start": 6424.77,
+      "end": 6425.89,
+      "text": "w której gościnnie"
+    },
+    {
+      "start": 6425.89,
+      "end": 6428.35,
+      "text": "śpiewa Grutle Kjelson"
+    },
+    {
+      "start": 6428.35,
+      "end": 6429.99,
+      "text": "z Enslaved."
+    },
+    {
+      "start": 6430.79,
+      "end": 6432.78,
+      "text": "21st Century Schizoid"
+    },
+    {
+      "start": 6432.78,
+      "end": 6434,
+      "text": "Man zakończy też"
+    },
+    {
+      "start": 6434,
+      "end": 6435.33,
+      "text": "naszą audycję."
+    },
+    {
+      "start": 6435.87,
+      "end": 6436.79,
+      "text": "Dobranoc Państwu."
     }
   ],
   "stats": {
     "windowCount": 21,
-    "transcribedAudioSec": 1492.1,
-    "segmentCount": 164,
-    "characterCount": 15934
-  },
-  "sourceId": "2025-05-14-metalowe-covery-niemetalowych-kawalkow"
+    "transcribedAudioSec": 1361.06,
+    "segmentCount": 838,
+    "characterCount": 15141
+  }
 }
