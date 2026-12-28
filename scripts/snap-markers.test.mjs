@@ -67,7 +67,7 @@ test('znaczniki z „ok” i zmienione ręcznie są pomijane', () => {
 
 test('utwór po zapowiedzi na cichym wstępie zaczyna się zaraz po ostatnim słowie', () => {
   const moves = snapMarkers({
-    peaks: peaks(600, [[0, 600]]),
+    peaks: peaks(600, [[0, 560]]),
     perSec: PER_SEC,
     skipBeforeSec: 0,
     topics: [{ start: 1, label: 'Wejście', _baseIndex: 0 }],
@@ -80,7 +80,7 @@ test('utwór po zapowiedzi na cichym wstępie zaczyna się zaraz po ostatnim sł
 
 test('mowa sprzed poprzedniego znacznika nie przesuwa utworu', () => {
   const moves = snapMarkers({
-    peaks: peaks(600, [[0, 600]]),
+    peaks: peaks(600, [[0, 560]]),
     perSec: PER_SEC,
     skipBeforeSec: 0,
     tracks: [{ start: 3, artist: 'A', title: 'a', _index: 0 }, { start: 25, artist: 'Zespół', title: 'Utwór', _index: 1 }],
