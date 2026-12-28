@@ -1,3 +1,13 @@
+## [1.92.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.91.0...v1.92.0) (2026-12-28)
+
+### Features
+
+* dopasowanie znaczników do granic dźwięku ([#132](https://github.com/tiriana/ciezko-na-sercu-web/issues/132)) ([fe782cd](https://github.com/tiriana/ciezko-na-sercu-web/commit/fe782cdf454463fbb48c69a9ba74f844bee58e25))
+
+### Bug Fixes
+
+* streszczenia i nazwy wejść (52238805983) ([46e1779](https://github.com/tiriana/ciezko-na-sercu-web/commit/46e17793719058ff4a2677fa38cde78bddb5c071))
+
 ## [1.91.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.90.0...v1.91.0) (2026-12-28)
 
 ### Features
