@@ -1,8 +1,7 @@
 name: peaks
 
-# Waveform dla edytora online. Przeglądarka nie policzy go sama (static.prsa.pl nie
-# daje CORS, a AnalyserNode wymaga odtwarzania w czasie rzeczywistym), więc pliki
-# powstają tutaj i leżą w `data/peaks`, skąd edytor czyta je przez raw.githubusercontent.
+# Waveform w `data/peaks` dla `snap-markers` i identyfikacji utworów. Pliki powstają
+# tutaj, bo wymagają ffmpeg; w repo leżą jako dane wejściowe skryptów.
 # Commit idzie z `chore:`, bo to nie zmienia strony — bez typu wydania nie ma deployu.
 
 on:
@@ -57,4 +56,4 @@ jobs:
         # Blok zamiast zwykłej wartości, bo w komunikacie jest „: ”, a tego YAML nie
         # przyjmuje w niecytowanej wartości — cały plik był przez to niepoprawny.
         run: >-
-          bash scripts/push-data.sh "chore(dane): waveform dla edytora online" data/peaks
+          bash scripts/push-data.sh "chore(dane): waveform w data/peaks" data/peaks
