@@ -22,6 +22,8 @@
     "transcribe": "node scripts/transcribe.mjs",
     "episodes": "node scripts/fetch-episodes.mjs",
     "boundaries": "node scripts/snap-boundaries.mjs",
+    "markers": "node scripts/snap-markers.mjs",
+    "test:markers": "node --test scripts/snap-markers.test.mjs",
     "edytor:bez-nadzorcy": "node --watch scripts/edytor.mjs",
     "voiceprint:apply": "node scripts/import-voiceprint.mjs",
     "voiceprint": "node scripts/run-voiceprint.mjs",
