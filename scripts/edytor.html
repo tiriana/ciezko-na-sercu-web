@@ -707,6 +707,7 @@
       }
       .wave-quick-ok.is-topic { top: auto; bottom: 22px; }
       .wave-quick-ok.is-reviewed { background: #1f7a4a; color: #fffdfb; }
+      .wave-quick-ok.is-weak { border-color: #b86e00; color: #b86e00; }
       .wave-quick-ok[hidden] { display: none; }
       .wave-marker-line {
         position: absolute;
@@ -2832,7 +2833,7 @@
       const placeQuickOk = () => {
         const button = $('wave-quick-ok');
         const entry = markerNodes.get(selectedMarkerKey);
-        if (!entry || entry.node.hidden || !entry.marker.reviewKey || !(wave.span > 0)) {
+        if (!entry || entry.node.hidden || (!entry.marker.reviewKey && entry.marker.kind !== 'weak') || !(wave.span > 0)) {
           button.hidden = true;
           return;
         }
@@ -2840,7 +2841,10 @@
         button.hidden = false;
         button.classList.toggle('is-topic', marker.kind === 'topic');
         button.classList.toggle('is-reviewed', Boolean(marker.reviewed));
-        button.title = marker.reviewed ? 'Zdejmij ok (Shift+Enter)' : 'Oznacz jako ok (Shift+Enter)';
+        button.classList.toggle('is-weak', marker.kind === 'weak');
+        button.textContent = marker.kind === 'weak' ? '＋' : '✓';
+        if (marker.kind === 'weak') button.title = 'Zamień na utwór (Enter)';
+        else button.title = marker.reviewed ? 'Zdejmij ok (Shift+Enter)' : 'Oznacz jako ok (Shift+Enter)';
         button.setAttribute('aria-label', button.title);
         button.style.left = `${((marker.time - wave.start) / wave.span) * stageEl().clientWidth + 12}px`;
       };
@@ -3826,8 +3830,18 @@
       closeOnViewportScroll(() => closeMenu());
       closeOnViewportResize(() => closeMenu());
 
+      const promoteWeak = (marker) => {
+        if (addTrackAt(marker.time)) void postWeak({ remove: marker.time });
+      };
+
       const bindWeakMarker = (node, marker) => {
         node.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter') {
+            event.preventDefault();
+            event.stopPropagation();
+            promoteWeak(marker);
+            return;
+          }
           if (event.key !== 'Delete' && event.key !== 'Backspace') return;
           event.preventDefault();
           event.stopPropagation();
@@ -3959,7 +3973,8 @@
       $('wave-quick-ok').addEventListener('click', (event) => {
         event.stopPropagation();
         const marker = markerNodes.get(selectedMarkerKey)?.marker;
-        if (marker) toggleReviewed(marker);
+        if (marker?.kind === 'weak') promoteWeak(marker);
+        else if (marker) toggleReviewed(marker);
       });
 
       const buildMarkers = () => {
