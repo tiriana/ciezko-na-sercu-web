@@ -30,6 +30,7 @@
     <nav class="tabs" role="tablist" aria-label="Widoki">
       <button id="tab-episodes" class="tab" role="tab" aria-selected="true" type="button">Odcinki</button>
       <button id="tab-tags" class="tab" role="tab" aria-selected="false" type="button">Tagi i aliasy</button>
+      <button id="tab-settings" class="tab" role="tab" aria-selected="false" type="button">Ustawienia</button>
     </nav>
 
     <main class="layout" id="view-episodes">
@@ -169,6 +170,21 @@
         <button id="aliases-reset" class="ghost small" type="button">cofnij zmiany</button>
         <span class="hint" id="aliases-hint"></span>
       </div>
+    </main>
+
+    <main class="tags" id="view-settings" hidden>
+      <section aria-labelledby="reporting-title">
+        <h2 id="reporting-title">Zgłaszanie błędów</h2>
+        <p class="muted">
+          Gdy wyłączone, strona odcinka nie pokazuje ikonek „Zgłoś błąd” ani nie ładuje skryptu zgłoszeń.
+          Zapis idzie do <code>data/settings.json</code> jednym commitem.
+        </p>
+        <label class="settings-toggle">
+          <input id="setting-reporting" type="checkbox" disabled />
+          zgłaszanie błędów włączone
+        </label>
+        <p class="hint" id="settings-hint"></p>
+      </section>
     </main>
 
     <dialog id="login">

@@ -78,6 +78,8 @@ const state = {
   aliasBaseFile: null,
   aliasBase: null,
   tagsBusy: false,
+  settings: null,
+  settingsBusy: false,
 };
 
 const setStatus = (text, kind = '') => {
@@ -1135,13 +1137,68 @@ const openTags = async () => {
   }
 };
 
+const SETTINGS_PATH = 'data/settings.json';
+const normalizeSettings = (value) => ({ version: 1, reporting: value?.reporting !== false });
+
+const notifySettings = (text, kind = '') => {
+  const hint = $('#settings-hint');
+  hint.textContent = text;
+  hint.className = `hint ${kind}`;
+};
+
+const refreshSettings = () => {
+  const box = $('#setting-reporting');
+  if (!state.settings) return;
+  box.checked = state.settings.reporting;
+  box.disabled = !currentSession().canPush || state.settingsBusy;
+};
+
+const openSettings = async () => {
+  notifySettings('');
+  try {
+    state.settings = normalizeSettings(await loadJsonFresh(SETTINGS_PATH).catch(() => null));
+  } catch (error) {
+    notifySettings(`nie mogę wczytać ustawień: ${error.message}`, 'error');
+    return;
+  }
+  refreshSettings();
+};
+
+const publishSetting = async (reporting) => {
+  if (!currentSession().canPush) {
+    refreshSettings();
+    return notifySettings('zaloguj się, żeby zmienić ustawienia', 'error');
+  }
+  state.settingsBusy = true;
+  refreshSettings();
+  notifySettings('publikuję…');
+  try {
+    const fresh = normalizeSettings(await loadJsonFresh(SETTINGS_PATH).catch(() => null));
+    const next = { ...fresh, reporting };
+    const result = await publishChanges(
+      `chore(dane): zgłaszanie błędów ${reporting ? 'włączone' : 'wyłączone'} z edytora online`,
+      { [SETTINGS_PATH]: `${JSON.stringify(next, null, 2)}\n` }
+    );
+    state.settings = next;
+    notifySettings(`zapisane: ${result.url}`, 'ok');
+  } catch (error) {
+    if (!currentSession().canPush) bootAuth();
+    notifySettings(error.message, 'error');
+  } finally {
+    state.settingsBusy = false;
+    refreshSettings();
+  }
+};
+
 const showView = (view) => {
-  const tags = view === 'tags';
-  $('#view-episodes').hidden = tags;
-  $('#view-tags').hidden = !tags;
-  $('#tab-episodes').setAttribute('aria-selected', String(!tags));
-  $('#tab-tags').setAttribute('aria-selected', String(tags));
-  if (tags) void openTags();
+  $('#view-episodes').hidden = view !== 'episodes';
+  $('#view-tags').hidden = view !== 'tags';
+  $('#view-settings').hidden = view !== 'settings';
+  $('#tab-episodes').setAttribute('aria-selected', String(view === 'episodes'));
+  $('#tab-tags').setAttribute('aria-selected', String(view === 'tags'));
+  $('#tab-settings').setAttribute('aria-selected', String(view === 'settings'));
+  if (view === 'tags') void openTags();
+  if (view === 'settings') void openSettings();
 };
 
 const setAlias = (from, to) => {
@@ -1380,6 +1437,7 @@ const bootAuth = () => {
   $('#sign-out').hidden = !signedIn;
   refreshPublish();
   refreshAliasSave();
+  refreshSettings();
 };
 
 const openLogin = () => {
@@ -1427,6 +1485,8 @@ const waitForDevice = async (device) => {
 const bind = () => {
   $('#tab-episodes').addEventListener('click', () => showView('episodes'));
   $('#tab-tags').addEventListener('click', () => showView('tags'));
+  $('#tab-settings').addEventListener('click', () => showView('settings'));
+  $('#setting-reporting').addEventListener('change', (event) => void publishSetting(event.target.checked));
   $('#filter').addEventListener('input', renderList);
   $('#tag-search').addEventListener('input', renderTagRows);
   $('#alias-add').addEventListener('click', () => {

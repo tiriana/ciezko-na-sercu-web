@@ -7,7 +7,7 @@ import ReportLink from '../../../components/ReportLink.astro';
 import FragmentProgress from '../../../components/FragmentProgress.astro';
 import TrackPlayIcon from '../../../components/TrackPlayIcon.astro';
 import EpisodePlay from '../../../components/EpisodePlay.astro';
-import { getCatalog, getDuplicates, getEntries, getEpisodeFiles, getTranscripts } from '../../../lib/data';
+import { getCatalog, getDuplicates, getEntries, getEpisodeFiles, getSettings, getTranscripts } from '../../../lib/data';
 import { transcriptParagraphs } from '../../../lib/transcript';
 import { tagId } from '../../../lib/tags';
 import {
@@ -64,7 +64,13 @@ export async function getStaticPaths() {
 }
 
 const { entry, audioEpisodes, older, newer, duplicate } = Astro.props;
-const [catalog, files, transcripts] = await Promise.all([getCatalog(), getEpisodeFiles(), getTranscripts()]);
+const [catalog, files, transcripts, settings] = await Promise.all([
+  getCatalog(),
+  getEpisodeFiles(),
+  getTranscripts(),
+  getSettings(),
+]);
+const reporting = settings.reporting;
 const episode = files.get(entry.id);
 const paragraphs = transcriptParagraphs(transcripts.get(entry.id));
 // Nieopracowany to odcinek bez pliku opracowania albo z plikiem-zaślepką, w którym nie ma
@@ -402,11 +408,13 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
                                 nierozpoznana
                               </span>
                             )}
-                            <ReportLink
-                              element={`${entry.slug}|utwór:${block.index}|${[block.track.artist, block.track.title].filter(Boolean).join(' — ')}`}
-                              class="report-link--row"
-                              variant={block.track.unrecognized ? 'unknown-track' : undefined}
-                            />
+                            {reporting && (
+                              <ReportLink
+                                element={`${entry.slug}|utwór:${block.index}|${[block.track.artist, block.track.title].filter(Boolean).join(' — ')}`}
+                                class="report-link--row"
+                                variant={block.track.unrecognized ? 'unknown-track' : undefined}
+                              />
+                            )}
                           </div>
                           {block.end > block.start && <FragmentProgress />}
                         </td>
@@ -451,10 +459,12 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
                                 <path d="M4 3.5h8A1.5 1.5 0 0 1 13.5 5v5A1.5 1.5 0 0 1 12 11.5H8l-3 2.5v-2.5H4A1.5 1.5 0 0 1 2.5 10V5A1.5 1.5 0 0 1 4 3.5Z" />
                               </svg>
                             </span>
-                            <ReportLink
-                              element={`${entry.slug}|wejście:${block.topics[0].start}|${block.topics[0].label}`}
-                              class="report-link--row"
-                            />
+                            {reporting && (
+                              <ReportLink
+                                element={`${entry.slug}|wejście:${block.topics[0].start}|${block.topics[0].label}`}
+                                class="report-link--row"
+                              />
+                            )}
                           </div>
                           {block.end > block.start && <FragmentProgress />}
                         </td>
@@ -491,7 +501,9 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
                                 <path d="M4 3.5h8A1.5 1.5 0 0 1 13.5 5v5A1.5 1.5 0 0 1 12 11.5H8l-3 2.5v-2.5H4A1.5 1.5 0 0 1 2.5 10V5A1.5 1.5 0 0 1 4 3.5Z" />
                               </svg>
                             </span>
-                            <ReportLink element={`${entry.slug}|wejście:${block.start}|${block.label}`} class="report-link--row" />
+                            {reporting && (
+                              <ReportLink element={`${entry.slug}|wejście:${block.start}|${block.label}`} class="report-link--row" />
+                            )}
                           </div>
                           {block.end > block.start && <FragmentProgress />}
                         </td>
@@ -662,7 +674,9 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
   </main>
 
   <SiteFooter />
-  <script>
-    import '../../../scripts/report.js';
-  </script>
+  {reporting && (
+    <script>
+      import '../../../scripts/report.js';
+    </script>
+  )}
 </Base>

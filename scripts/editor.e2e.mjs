@@ -169,18 +169,21 @@ await page.route('**/*', async (route) => {
   return route.abort();
 });
 
-const pickMarker = async (selector) => {
-  const found = await page.evaluate((query) => {
-    const node = document.querySelector(query);
-    if (!node) return false;
-    const rect = node.getBoundingClientRect();
-    node.dispatchEvent(
-      new PointerEvent('pointerdown', { bubbles: true, button: 0, pointerId: 1, clientX: rect.left + 6, clientY: rect.top + 20 })
-    );
-    node.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, button: 0, pointerId: 1 }));
-    return true;
-  }, selector);
-  if (!found) throw new Error(`nie znaleziono znacznika: ${selector}`);
+const pickMarker = async (selector, index = 0) => {
+  const found = await page.evaluate(
+    ({ query, at }) => {
+      const node = document.querySelectorAll(query)[at];
+      if (!node) return false;
+      const rect = node.getBoundingClientRect();
+      node.dispatchEvent(
+        new PointerEvent('pointerdown', { bubbles: true, button: 0, pointerId: 1, clientX: rect.left + 6, clientY: rect.top + 20 })
+      );
+      node.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, button: 0, pointerId: 1 }));
+      return true;
+    },
+    { query: selector, at: index }
+  );
+  if (!found) throw new Error(`nie znaleziono znacznika: ${selector}[${index}]`);
   await page.waitForSelector('#inspector:not([hidden])');
 };
 
@@ -205,7 +208,8 @@ const dragMarker = async (selector, dx) => {
 /** Utwór z pliku odcinka (nie dodany): tylko on ma akcję „ukryj” i pole końca z pliku. */
 // Znaczniki potrafią leżeć jeden na drugim, więc wybieramy konkretny węzeł i wysyłamy
 // mu zdarzenie wprost, zamiast liczyć na trafienie w stos.
-const selectBaseTrack = () => pickMarker('.wave-marker[data-kind="track"][data-source="base"][data-hidden="0"]');
+const BASE_TRACK = '.wave-marker[data-kind="track"][data-source="base"][data-hidden="0"]';
+const selectBaseTrack = (index = 0) => pickMarker(BASE_TRACK, index);
 
 try {
   await page.goto(`http://localhost:${PORT}/`, { waitUntil: 'networkidle' });
@@ -357,9 +361,16 @@ try {
   else fail('dodany utwór nie trafił do pliku poprawek');
 
   // Menu kontekstowe: prawy przycisk na tle dodaje wejście w miejscu kliknięcia.
+  // Zdarzenie idzie wprost w tło, bo środek waveformu bywa zasłonięty znacznikiem.
   const stage = page.locator('#wave-stage');
   const box = await stage.boundingBox();
-  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2, { button: 'right' });
+  await stage.evaluate(
+    (node, point) =>
+      node.dispatchEvent(
+        new MouseEvent('contextmenu', { bubbles: true, cancelable: true, button: 2, clientX: point.x, clientY: point.y })
+      ),
+    { x: box.x + box.width / 2, y: box.y + box.height / 2 }
+  );
   if (await page.locator('#wave-menu').isVisible()) ok('menu kontekstowe otwiera się na waveformie');
   else fail('menu kontekstowe się nie otworzyło');
   await page.locator('#wave-menu-add').click();
@@ -391,7 +402,9 @@ try {
   await page.locator('#inspect-end').press('Tab');
 
   // Szkic: zmiana ma przetrwać przeładowanie karty (IndexedDB). Zapis jest odroczony
-  // o 0,5 s, więc dajemy mu dojść do skutku przed przeładowaniem.
+  // o 0,5 s, więc dajemy mu dojść do skutku przed przeładowaniem. Edytujemy inny
+  // utwór niż przejrzany, bo zmiana wykonawcy zmienia klucz „przejrzane”.
+  await selectBaseTrack(1);
   await page.locator('#inspect-artist').fill('Szkic po przeładowaniu');
   await page.locator('#inspect-artist').press('Tab');
   await page.waitForTimeout(900);
@@ -402,14 +415,16 @@ try {
   await page.waitForTimeout(300);
   await page.locator('#episodes li button').first().click();
   await page.waitForSelector('.wave-marker');
-  await selectBaseTrack();
+  await selectBaseTrack(1);
   await page.waitForFunction(
     () => document.querySelector('#inspect-artist')?.value === 'Szkic po przeładowaniu',
     null,
     { timeout: 10000 }
   );
   ok('szkic przeżył przeładowanie karty');
+  await selectBaseTrack();
   const reviewAfterReload = await page.locator('#inspect-ok').isChecked();
+
   if (reviewAfterReload === reviewAfterClick) ok('znacznik „przejrzane” wraca z repozytorium po przeładowaniu');
   else fail(`znacznik „przejrzane” nie wrócił z repozytorium (${reviewAfterClick} → ${reviewAfterReload})`);
 
@@ -544,6 +559,31 @@ try {
   } else {
     fail('druga publikacja aliasów nadpisała pierwszą');
   }
+
+  // Ustawienia: przełącznik zgłaszania błędów zapisuje flagę osobnym commitem chore.
+  await page.locator('#tab-settings').click();
+  await page.waitForFunction(() => !document.querySelector('#setting-reporting')?.disabled, null, { timeout: 10000 });
+  const reportingBefore = await page.locator('#setting-reporting').isChecked();
+  if (reportingBefore) ok('ustawienia wczytane z data/settings.json (zgłaszanie włączone)');
+  else fail('zgłaszanie powinno być domyślnie włączone');
+  const beforeSetting = publishes.length;
+  await page.locator('#setting-reporting').click();
+  await page.waitForFunction(() => document.querySelector('#settings-hint')?.textContent.startsWith('zapisane'), null, {
+    timeout: 10000,
+  });
+  const settingPublish = publishes.at(-1);
+  const settingPaths = settingPublish.tree.map((entry) => entry.path);
+  if (settingPaths.includes('data/settings.json')) ok('flaga zgłaszania zapisana do data/settings.json');
+  else fail(`commit bez data/settings.json (jest: ${settingPaths.join(', ')})`);
+  if (/^chore\(dane\): /.test(settingPublish.message ?? '')) ok(`komunikat commita flagi: ${settingPublish.message}`);
+  else fail(`komunikat flagi bez prefiksu chore(dane): ${settingPublish.message}`);
+  if (publishes.length === beforeSetting + 1) ok('zmiana flagi to jeden commit');
+  else fail(`zmiana flagi zrobiła ${publishes.length - beforeSetting} commitów`);
+  const settingBlob = settingPublish.blobs.find(
+    (step) => step.kind === 'blob' && step.content.includes('"reporting": false')
+  );
+  if (settingBlob) ok('flaga w pliku ma wartość false');
+  else fail('flaga w pliku nie została wyłączona');
 
   // Skala odtwarzacza: dla odcinka, którego plik deklaruje dłuższy czas (skala dekodera),
   // oś musi iść za peaks, inaczej waveform i czasy rozjeżdżają się ku końcowi.
