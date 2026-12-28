@@ -1,0 +1,364 @@
+#!/usr/bin/env node
+/**
+ * Pełny obchód odcinka: słabe znaczniki → utwory z #TODO → rozpoznanie w API
+ * Radia i Shazamie → usunięcie wciąż nierozpoznanych → deduplikacja kolejnych
+ * znaczników o tym samym wykonawcy i tytule.
+ *
+ *   node scripts/complete-tracks.mjs <id|slug>... [--write]
+ *
+ * Domyślnie tylko raportuje; `--write` zapisuje zmiany w data/episodes,
+ * data/overrides i data/artifacts. Odcinki z co najmniej jednym „ok” są pomijane.
+ */
+import { execFile } from 'node:child_process';
+import { createHash, randomUUID } from 'node:crypto';
+import { existsSync, readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
+import { mkdir, rename, rm } from 'node:fs/promises';
+import path from 'node:path';
+import { promisify } from 'node:util';
+
+import { applyOverrides, normalize } from '../lib/overrides.mjs';
+import { frozenEpisodes } from './frozen.mjs';
+import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
+import { timelineFor } from './lib/timeline.mjs';
+import { findWeakMarkers } from './lib/weak-markers.mjs';
+
+const run = promisify(execFile);
+const TODO_ARTIST = '#TODO - wykonawca';
+const TODO_TITLE = '#TODO - rozpoznaj piosenkę';
+const AUDIO_CACHE = '.cache/audio';
+
+const args = process.argv.slice(2);
+const write = args.includes('--write');
+const json = args.includes('--json');
+const wanted = args.filter((arg) => !arg.startsWith('--')).flatMap((arg) => arg.split(',').map((v) => v.trim()).filter(Boolean));
+if (wanted.length === 0) {
+  console.error('Użycie: node scripts/complete-tracks.mjs <id|slug>... [--write] [--json]');
+  process.exit(1);
+}
+
+const root = process.cwd();
+const readJson = (file, fallback = null) => {
+  try {
+    return JSON.parse(readFileSync(file, 'utf8'));
+  } catch {
+    return fallback;
+  }
+};
+const writeJson = (file, value) => {
+  mkdirSync(path.dirname(file), { recursive: true });
+  writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
+};
+const round = (value) => Math.round(value * 100) / 100;
+const clean = (value) => normalize(value);
+const isTodo = (track) =>
+  Boolean(track?.unrecognized) ||
+  /#TODO/i.test(`${track?.artist ?? ''} ${track?.title ?? ''}`) ||
+  !String(track?.artist ?? '').trim() ||
+  !String(track?.title ?? '').trim();
+const sameNamedTrack = (left, right) => {
+  const artist = clean(left?.artist);
+  const title = clean(left?.title);
+  return (
+    artist !== '' &&
+    title !== '' &&
+    !artist.startsWith('#todo') &&
+    !title.startsWith('#todo') &&
+    artist === clean(right?.artist) &&
+    title === clean(right?.title)
+  );
+};
+
+const catalog = readJson(path.join(root, 'data/catalog.json'), { episodes: [] });
+const byKey = new Map();
+for (const entry of catalog.episodes ?? []) {
+  byKey.set(entry.id, entry);
+  for (const slug of entry.slugs ?? [entry.slug]) byKey.set(slug, entry);
+}
+const targets = wanted.map((key) => byKey.get(key));
+if (targets.some((entry) => !entry)) {
+  console.error(`Nieznany odcinek: ${wanted.filter((key, index) => !targets[index]).join(', ')}`);
+  process.exit(1);
+}
+
+const frozen = frozenEpisodes(root);
+const peaksIndex = readJson(path.join(root, 'data/peaks/index.json'), { episodes: {} });
+
+const fetchPlaylist = async (date) => {
+  const api = `https://apipr.polskieradio.pl/api/playlist?date=${date}&antenneId=3`;
+  const response = await fetch(api);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const shows = await response.json();
+  const show = shows.find((item) => /ciężko na serc/i.test(item.Title ?? ''));
+  if (!show) throw new Error(`brak audycji w playliście z ${date}`);
+  const showStart = Date.parse(show.Start);
+  const songs = (show.Songs ?? []).map((song, index) => {
+    const startMs = song.Start ? Date.parse(song.Start) : NaN;
+    return {
+      index: index + 1,
+      offsetSec: Number.isFinite(startMs) && Number.isFinite(showStart) ? Math.round((startMs - showStart) / 1000) : null,
+      start: song.Start ?? null,
+      duration: song.Duration ?? null,
+      artist: (song.Artist ?? '').trim() || null,
+      title: (song.Title ?? '').trim() || null,
+      album: song.AlbumTitle ?? null,
+      fileUid: song.FileUID || null,
+    };
+  });
+  return { version: 1, date, showStart: show.Start, source: api, songs };
+};
+
+const matchRadio = (songs, start) => {
+  let best = null;
+  for (const song of songs) {
+    if (!Number.isFinite(song.offsetSec) || (!song.artist && !song.title)) continue;
+    const diff = Math.abs(song.offsetSec - start);
+    if (!best || diff < best.diff) best = { song, diff };
+  }
+  return best && best.diff <= 90 ? best : null;
+};
+
+const audioFile = (id, audioUrl) =>
+  path.join(root, AUDIO_CACHE, `${id}-${createHash('sha1').update(audioUrl).digest('hex').slice(0, 8)}.mp3`);
+
+const ensureAudio = async (id, audioUrl) => {
+  const file = audioFile(id, audioUrl);
+  try {
+    if (statSync(file).size > 1_000_000) return file;
+  } catch {}
+  await mkdir(path.dirname(file), { recursive: true });
+  const temp = `${file}.tmp-${randomUUID()}`;
+  try {
+    await run('curl', ['-sSL', '--fail', '--max-time', '900', '-o', temp, audioUrl], { timeout: 900_000 });
+    await rename(temp, file);
+    return file;
+  } catch (error) {
+    await rm(temp, { force: true }).catch(() => {});
+    throw new Error(`nie udało się pobrać nagrania: ${error.message}`);
+  }
+};
+
+const effectiveStarts = (episode, override) => {
+  const effective = applyOverrides(episode, override);
+  return [
+    ...(effective?.tracks ?? []).map((track) => Number(track.start)),
+    ...(effective?.topics ?? []).map((topic) => Number(topic.start)),
+    ...(override.addTracks ?? []).map((track) => Number(track.start)),
+    ...(override.addTopics ?? []).map((topic) => Number(topic.start)),
+  ].filter(Number.isFinite);
+};
+
+const trackEnd = (track, starts, duration) => {
+  const start = Number(track.start);
+  if (Number.isFinite(track.end) && track.end > start) return track.end;
+  if (track.durationSec > 0) return start + Number(track.durationSec);
+  const next = starts.filter((value) => value > start + 0.001).sort((a, b) => a - b)[0];
+  if (next) return next;
+  return Number.isFinite(duration) && duration > start ? duration : start + 180;
+};
+
+let failures = 0;
+for (const entry of targets) {
+  const id = entry.id;
+  if (frozen.has(id)) {
+    console.log(`${entry.date} ${entry.id.slice(0, 8)}: pominięte — odcinek ma znaczniki „ok”`);
+    continue;
+  }
+  const episodePath = path.join(root, 'data/episodes', `${id}.json`);
+  const overridePath = path.join(root, 'data/overrides', `${id}.json`);
+  const episode = readJson(episodePath, null);
+  if (!episode) {
+    console.error(`${entry.date} ${entry.id.slice(0, 8)}: brak opracowania odcinka`);
+    failures += 1;
+    continue;
+  }
+  const override = readJson(overridePath, null) ?? {
+    version: 1,
+    tracks: [],
+    topics: [],
+    addTracks: [],
+    addTopics: [],
+    credits: { rename: {} },
+  };
+  override.version ??= 1;
+  override.tracks ??= [];
+  override.topics ??= [];
+  override.addTracks ??= [];
+  override.addTopics ??= [];
+  const baseBefore = JSON.stringify(episode);
+  const overrideBefore = JSON.stringify(override);
+  console.log(`\n${entry.date} ${entry.slug} (${id.slice(0, 8)})`);
+
+  const spans = readJson(path.join(root, 'data/artifacts', id, 'speech-spans.json'), null);
+  const peaksInfo = peaksIndex.episodes?.[id];
+  const peaksPath = path.join(root, 'data/peaks', `${id}.bin`);
+  let weak = [];
+  let weakSearched = false;
+  if (!spans || !peaksInfo || !existsSync(peaksPath)) {
+    console.log('  słabe znaczniki: pominięte — brak bloków mowy albo waveformu');
+  } else {
+    weak = findWeakMarkers({
+      peaks: readFileSync(peaksPath),
+      speech: spans.spans ?? [],
+      starts: effectiveStarts(episode, override),
+      perSec: peaksInfo.perSec,
+    });
+    weakSearched = true;
+    console.log(`  słabe znaczniki: ${weak.length}`);
+  }
+
+  const duration = Number(episode.durationSec) || Number(peaksInfo?.durationSec) || null;
+  const knownStarts = effectiveStarts(episode, override).sort((a, b) => a - b);
+  const weakStarts = weak.map((marker) => marker.start);
+  const allStarts = [...knownStarts, ...weakStarts];
+  for (const marker of weak) {
+    const next = allStarts.filter((value) => value > marker.start + 0.001).sort((a, b) => a - b)[0];
+    const requested = next ? next - marker.start : 180;
+    const durationSec = Math.max(0, Math.min(requested, duration ? duration - marker.start : requested));
+    override.addTracks.push({
+      artist: TODO_ARTIST,
+      title: TODO_TITLE,
+      album: '',
+      start: marker.start,
+      durationSec: round(durationSec),
+      unrecognized: true,
+    });
+    console.log(`  + utwór #TODO ${marker.start.toFixed(2)}`);
+  }
+  override.addTracks.sort((left, right) => Number(left.start) - Number(right.start));
+
+  let playlist = readJson(path.join(root, 'data/artifacts', id, 'playlist.json'), null);
+  let playlistFetched = false;
+  let playlistError = null;
+  if (!playlist?.songs) {
+    try {
+      playlist = await fetchPlaylist(entry.date);
+      playlist.episodeId = id;
+      playlistFetched = true;
+    } catch (error) {
+      playlistError = error.message;
+      playlist = null;
+      console.log(`  API Radia: błąd — ${error.message}`);
+    }
+  }
+  const songs = playlist?.songs ?? [];
+  const effectiveBase = new Map((applyOverrides(episode, override).tracks ?? []).map((track) => [track._index, track]));
+  const candidates = [
+    ...episode.tracks
+      .map((track, index) => ({ track, source: 'episode', effective: effectiveBase.get(index) }))
+      .filter((item) => item.effective && isTodo(item.effective)),
+    ...override.addTracks.map((track) => ({ track, source: 'override', effective: track })).filter((item) => isTodo(item.effective)),
+  ];
+  console.log(`  utwory #TODO do sprawdzenia: ${candidates.length}`);
+
+  const lookupErrors = new Set();
+  const remaining = [];
+  for (const item of candidates) {
+    const start = Number(item.track.start);
+    const radio = matchRadio(songs, start);
+    if (radio) {
+      const song = radio.song;
+      if (song.artist?.trim()) item.track.artist = song.artist.trim();
+      if (song.title?.trim()) item.track.title = song.title.trim();
+      if (song.album?.trim()) item.track.album = song.album.trim();
+      delete item.track.unrecognized;
+      delete item.track.contextMiss;
+      console.log(`  API Radia: ${start.toFixed(2)} → ${item.track.artist} — ${item.track.title} (start ±${Math.round(radio.diff)} s)`);
+      continue;
+    }
+    remaining.push(item);
+  }
+
+  const stillTodo = [];
+  for (const item of remaining) {
+    if (playlistError) lookupErrors.add(item.track);
+    stillTodo.push(item);
+  }
+  if (stillTodo.length > 0 && !entry.audioUrl) {
+    for (const item of stillTodo) lookupErrors.add(item.track);
+    console.log(`  Shazam: pominięty — brak audioUrl (${stillTodo.length} utworów)`);
+  } else if (stillTodo.length > 0) {
+    let audio = null;
+    let scale = 1;
+    try {
+      let storedScale = episode.durationSec > 0 && episode.audioDurationSec > 0 ? episode.durationSec / episode.audioDurationSec : null;
+      if (!storedScale) storedScale = (await timelineFor(entry.audioUrl, id)).scale || 1;
+      scale = storedScale;
+      audio = await ensureAudio(id, entry.audioUrl);
+    } catch (error) {
+      for (const item of stillTodo) lookupErrors.add(item.track);
+      console.log(`  Shazam: błąd przygotowania — ${error.message}`);
+    }
+    if (audio) {
+      const startsNow = effectiveStarts(episode, override).sort((a, b) => a - b);
+      for (const item of stillTodo) {
+        const track = item.track;
+        const start = Number(track.start);
+        const end = trackEnd(track, startsNow, duration);
+        try {
+          const result = await recognizeMarkerWithShazam({ audioFile: audio, start, end, scale });
+          if (result.found && result.title?.trim()) {
+            if (result.artist?.trim()) track.artist = result.artist.trim();
+            track.title = result.title.trim();
+            if (result.album?.trim()) track.album = result.album.trim();
+            delete track.unrecognized;
+            delete track.contextMiss;
+            console.log(`  Shazam: ${start.toFixed(2)} → ${track.artist ?? '?'} — ${track.title}`);
+          } else {
+            console.log(`  Shazam: ${start.toFixed(2)} bez trafienia`);
+          }
+        } catch (error) {
+          lookupErrors.add(track);
+          console.log(`  Shazam: ${start.toFixed(2)} błąd — ${error.message}`);
+        }
+      }
+    }
+  }
+
+  const removeEpisode = new Set();
+  const removeOverride = new Set();
+  for (const item of candidates) {
+    if (!isTodo(item.track) || lookupErrors.has(item.track)) continue;
+    const label = `${item.track.artist ?? ''} — ${item.track.title ?? ''}`.trim();
+    console.log(`  usuń nierozpoznany ${Number(item.track.start).toFixed(2)}  ${label}`);
+    if (item.source === 'episode') removeEpisode.add(item.track);
+    else removeOverride.add(item.track);
+  }
+  episode.tracks = episode.tracks.filter((track) => !removeEpisode.has(track));
+  override.addTracks = override.addTracks.filter((track) => !removeOverride.has(track));
+
+  const entries = [
+    ...episode.tracks.map((track) => ({ track, source: 'episode' })),
+    ...override.addTracks.map((track) => ({ track, source: 'override' })),
+  ].sort((left, right) => Number(left.track.start) - Number(right.track.start));
+  const kept = [];
+  const dedupeEpisode = new Set();
+  const dedupeOverride = new Set();
+  for (const item of entries) {
+    const previous = kept.at(-1)?.track;
+    if (previous && sameNamedTrack(previous, item.track)) {
+      if (item.track.end !== undefined) previous.end = item.track.end;
+      previous.durationSec = (previous.durationSec ?? 0) + (item.track.durationSec ?? 0);
+      console.log(`  dedup: ${Number(item.track.start).toFixed(2)} ${item.track.artist} — ${item.track.title}`);
+      if (item.source === 'episode') dedupeEpisode.add(item.track);
+      else dedupeOverride.add(item.track);
+      continue;
+    }
+    kept.push(item);
+  }
+  episode.tracks = episode.tracks.filter((track) => !dedupeEpisode.has(track));
+  override.addTracks = override.addTracks.filter((track) => !dedupeOverride.has(track));
+
+  const episodeChanged = JSON.stringify(episode) !== baseBefore;
+  const overrideChanged = JSON.stringify(override) !== overrideBefore;
+  if (write) {
+    if (episodeChanged) writeJson(episodePath, episode);
+    if (overrideChanged) writeJson(overridePath, override);
+    if (weakSearched) writeJson(path.join(root, 'data/artifacts', id, 'weak-markers.json'), { version: 1, markers: [] });
+    if (playlistFetched && playlist) writeJson(path.join(root, 'data/artifacts', id, 'playlist.json'), playlist);
+    console.log(`  zapisano: ${[episodeChanged && 'episode', overrideChanged && 'override', weakSearched && 'weak-markers', playlistFetched && 'playlist'].filter(Boolean).join(', ') || 'nic'}`);
+  } else if (episodeChanged || overrideChanged || weakSearched || playlistFetched) {
+    console.log('  bez --write nic nie zapisano');
+  }
+  if (json) console.log(JSON.stringify({ episodeId: id, episodeChanged, overrideChanged, weak: weak.length, candidates: candidates.length }));
+}
+if (failures > 0) process.exit(1);

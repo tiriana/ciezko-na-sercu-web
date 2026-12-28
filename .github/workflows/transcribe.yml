@@ -221,6 +221,17 @@ jobs:
       - name: Przytnij końce utworów do początku mowy
         run: node scripts/snap-boundaries.mjs
 
+      # Automatycznie poprawiamy tylko wejścia; starty utworów zostają w raporcie
+      # narzędzia, bo na zestawie odcinków „ok” były mniej pewne. Odcinki z „ok” i
+      # ręcznymi poprawkami są pomijane przez sam skrypt.
+      - name: Doprecyzuj pozycje wejść
+        continue-on-error: true
+        run: |
+          ids=$(git status --porcelain -- data/transcripts | awk '{print $2}' | xargs -r -n1 basename -s .json | paste -sd, -)
+          if [ -n "$ids" ]; then
+            node scripts/snap-markers.mjs --write --topics-only "${ids//,/ }"
+          fi
+
       - run: npm ci
       - run: npm run check
 

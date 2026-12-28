@@ -16,6 +16,7 @@
         --ok: #1f7a4a;
       }
       * { box-sizing: border-box; }
+      [hidden] { display: none !important; }
       body {
         margin: 0;
         font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -145,6 +146,16 @@
       th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
       th { color: var(--muted); font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
       tbody tr.is-selected { background: #e9f5ee; box-shadow: inset 3px 0 var(--ok); }
+      .marker-list { list-style: none; margin: 8px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; }
+      .marker-list-item { display: grid; grid-template-columns: 72px 62px 1fr auto auto; gap: 10px; align-items: center; padding: 6px 10px; border-bottom: 1px solid var(--line); font-size: 13px; }
+      .marker-list-item:last-child { border-bottom: 0; }
+      .marker-list-item.is-selected { background: #e9f5ee; box-shadow: inset 3px 0 var(--ok); }
+      .marker-list-item.is-dimmed { opacity: .35; }
+      .marker-list-time { font-variant-numeric: tabular-nums; color: var(--muted); }
+      .marker-list-kind { color: var(--muted); font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+      .marker-list-length { color: var(--muted); font-variant-numeric: tabular-nums; }
+      .marker-list-ok { color: var(--muted); font-size: 11.5px; }
+      .marker-list-item.is-reviewed .marker-list-ok { color: var(--ok); font-weight: 600; }
       td input[type="text"] { width: 100%; border: 1px solid transparent; background: none; padding: 3px 4px; font: inherit; border-radius: 4px; }
       td input[type="text"]:focus { border-color: var(--accent); outline: none; background: #fff; }
       td input[type="number"] { width: 84px; padding: 3px 5px; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-variant-numeric: tabular-nums; }
@@ -851,9 +862,9 @@
       <h1>Edytor</h1>
       <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-expanded="true" aria-controls="episode-sidebar">☰ Odcinki</button>
       <nav class="tabs" aria-label="Sekcje">
-        <a href="#/odcinki" data-tab="odcinki">Odcinki</a>
-        <a href="#/tagi" data-tab="tagi">Tagi</a>
-        <a href="#/ustawienia" data-tab="ustawienia">Ustawienia</a>
+        <a href="/odcinki" data-tab="odcinki">Odcinki</a>
+        <a href="/tagi" data-tab="tagi">Tagi</a>
+        <a href="/ustawienia" data-tab="ustawienia">Ustawienia</a>
       </nav>
       <span class="hint" id="tab-hint">klik w czas = przewiń, „weź czas” = wpisz pozycję z playera</span>
       <button type="button" class="reload-prompt" id="reload-prompt" hidden>
@@ -907,13 +918,7 @@
 
     <div class="view" id="view-ustawienia" hidden>
       <main class="main tags-main">
-        <h2>Zgłaszanie błędów</h2>
-        <p class="hint-line">
-          Gdy wyłączone, strona odcinka nie pokazuje ikonek „Zgłoś błąd” ani nie ładuje skryptu zgłoszeń.
-          Zapis idzie do <code>data/settings.json</code>, zmiana działa po <code>npm run build</code>.
-        </p>
         <label><input id="setting-reporting" type="checkbox" disabled /> zgłaszanie błędów włączone</label>
-        <p class="hint-line" id="settings-status"></p>
       </main>
     </div>
 
@@ -1059,39 +1064,9 @@
             <p class="hint-line" id="previousTitles" hidden></p>
           </div>
 
-          <h3>Utwory</h3>
-          <table>
-            <thead>
-              <tr><th>Wykonawca</th><th>Tytuł</th><th>Album</th><th>Start</th><th>Czas</th><th></th></tr>
-            </thead>
-            <tbody id="tracks"></tbody>
-          </table>
-
-          <h3>Dodane utwory</h3>
-          <table>
-            <thead>
-              <tr><th>Wykonawca</th><th>Tytuł</th><th>Album</th><th>Start</th><th>Czas</th><th>Nierozp.</th><th></th></tr>
-            </thead>
-            <tbody id="add-tracks"></tbody>
-          </table>
-          <p class="hint-line"><button type="button" id="add-track">Dodaj utwór</button></p>
-
-          <h3>Wejścia</h3>
-          <table>
-            <thead>
-              <tr><th>Etykieta</th><th>Start</th><th></th></tr>
-            </thead>
-            <tbody id="topics"></tbody>
-          </table>
-
-          <h3>Dodane wejścia</h3>
-          <table>
-            <thead>
-              <tr><th>Etykieta</th><th>Start</th><th></th></tr>
-            </thead>
-            <tbody id="add-topics"></tbody>
-          </table>
-          <p class="hint-line"><button type="button" id="add-topic">Dodaj wejście</button></p>
+          <h3>Znaczniki</h3>
+          <ol class="marker-list" id="marker-list"></ol>
+          <p class="hint-line">Lista tylko do odczytu — edycja przez menu kontekstowe znacznika.</p>
 
           <div class="restore" id="restore"></div>
 
@@ -1209,7 +1184,6 @@
           close();
         });
       };
-      const fieldInputs = new WeakMap();
       const topicBase = new WeakMap();
 
       // Etykieta znacznika z setnymi: fmt zaokrągla do pełnych sekund i przy edycji
@@ -1318,13 +1292,6 @@
         button.textContent = label;
         button.addEventListener('click', onClick);
         return button;
-      };
-
-      const usePlayerTime = (input) => {
-        // Ta sama dokładność co przy znacznikach: 10 ms, nie cała sekunda.
-        input.value = String(Math.round($('audio').currentTime * 100) / 100);
-        // Programowe ustawienie value nie odpala „input”, więc stan trzeba zaktualizować ręcznie.
-        input.dispatchEvent(new Event('input'));
       };
 
       // --- Auto-zapis ---
@@ -1992,241 +1959,13 @@
         }, 2500);
       };
 
+      // Lista readonly; edycja pól odbywa się w dialogu znacznika (menu kontekstowe → Edytuj…).
       const renderTracks = () => {
-        const body = $('tracks');
-        body.textContent = '';
-        state.tracks.forEach((track, index) => {
-          const tr = document.createElement('tr');
-          tr.dataset.markerObjectKey = String(objectKey(track));
-
-          const artist = document.createElement('td');
-          const artistInput = document.createElement('input');
-          artistInput.type = 'text';
-          artistInput.value = track.artist ?? '';
-          artistInput.addEventListener('input', () => editField(track, 'artist', () => {
-            track.artist = artistInput.value;
-            waveSync();
-          }));
-          artist.append(artistInput);
-
-          const title = document.createElement('td');
-          const titleInput = document.createElement('input');
-          titleInput.type = 'text';
-          titleInput.value = track.title ?? '';
-          titleInput.addEventListener('input', () => editField(track, 'title', () => {
-            track.title = titleInput.value;
-            waveSync();
-          }));
-          title.append(titleInput);
-
-          const album = document.createElement('td');
-          const albumInput = document.createElement('input');
-          albumInput.type = 'text';
-          albumInput.value = track.album ?? '';
-          albumInput.placeholder = '(brak)';
-          albumInput.addEventListener('input', () => editField(track, 'album', () => (track.album = albumInput.value)));
-          album.append(albumInput);
-
-          const start = document.createElement('td');
-          const startInput = document.createElement('input');
-          startInput.type = 'number';
-          startInput.step = '0.01';
-          startInput.value = String(track.start ?? 0);
-          startInput.addEventListener('input', () => editField(track, 'start', () => {
-            const reviewKey = reviewKeyOf('start', track);
-            track.start = Number(startInput.value);
-            clearReviewedOnMove(reviewKey);
-            waveSync();
-          }));
-          start.append(startInput, rowButton('weź', () => usePlayerTime(startInput)), rowButton('▶', () => seek(track.start)));
-
-          const duration = document.createElement('td');
-          const durationInput = document.createElement('input');
-          durationInput.type = 'number';
-          durationInput.value = String(fragmentLength(track, true) ?? track.durationSec ?? 0);
-          durationInput.addEventListener('input', () => editField(track, 'durationSec', () => {
-            track.durationSec = Number(durationInput.value);
-            track.end = undefined;
-            waveSync();
-          }));
-          duration.append(durationInput);
-          fieldInputs.set(track, { start: startInput, duration: durationInput, artist: artistInput, title: titleInput, album: albumInput });
-
-          const actions = document.createElement('td');
-          const hide = rowButton('ukryj', () => {
-            pushUndo();
-            markDirty();
-            state.hiddenTracks.push({ artist: track.artist, title: track.title, album: track.album, hide: true });
-            state.tracks.splice(index, 1);
-            renderTracks();
-            renderRestore();
-          });
-          actions.append(hide);
-
-          tr.append(artist, title, album, start, duration, actions);
-          body.append(tr);
-        });
-        syncTrackLengths();
+        renderMarkerList();
         waveSync();
       };
-
-      const renderTopics = () => {
-        const body = $('topics');
-        body.textContent = '';
-        state.topics.forEach((topic, index) => {
-          const tr = document.createElement('tr');
-          tr.dataset.markerObjectKey = String(objectKey(topic));
-
-          const label = document.createElement('td');
-          const labelInput = document.createElement('input');
-          labelInput.type = 'text';
-          labelInput.value = topic.label ?? '';
-          labelInput.placeholder = 'Nowe wejście';
-          labelInput.addEventListener('input', () => editField(topic, 'label', () => {
-            topic.label = labelInput.value;
-            waveSync();
-          }));
-          label.append(labelInput);
-
-          const start = document.createElement('td');
-          const startInput = document.createElement('input');
-          startInput.type = 'number';
-          startInput.step = '0.01';
-          startInput.value = String(topic.start ?? 0);
-          startInput.addEventListener('input', () => editField(topic, 'start', () => {
-            const reviewKey = reviewKeyOf('topic', topic);
-            topic.start = Number(startInput.value);
-            clearReviewedOnMove(reviewKey);
-            waveSync();
-          }));
-          start.append(startInput, rowButton('weź', () => usePlayerTime(startInput)), rowButton('▶', () => seek(topic.start)));
-          fieldInputs.set(topic, { start: startInput });
-
-          const actions = document.createElement('td');
-          actions.append(
-            rowButton('ukryj', () => {
-              pushUndo();
-              markDirty();
-              state.hiddenTopics.push({ time: topic.start, label: topic.label, hide: true });
-              state.topics.splice(index, 1);
-              renderTopics();
-              renderRestore();
-            })
-          );
-
-          tr.append(label, start, actions);
-          body.append(tr);
-        });
-        syncTrackLengths();
-        waveSync();
-      };
-
-      const renderAdded = () => {
-        const trackBody = $('add-tracks');
-        trackBody.textContent = '';
-        state.addTracks
-          .map((track, index) => ({ track, index }))
-          .sort((left, right) => Number(left.track.start) - Number(right.track.start))
-          .forEach(({ track, index }) => {
-          const tr = document.createElement('tr');
-          tr.dataset.markerObjectKey = String(objectKey(track));
-          const cells = [
-            ['artist', 'text', 'wykonawca nierozpoznany'],
-            ['title', 'text', 'tytuł nierozpoznany'],
-            ['album', 'text', '(brak)'],
-            ['start', 'number', '0'],
-            ['durationSec', 'number', '0'],
-          ];
-          const inputs = {};
-          for (const [field, type, placeholder] of cells) {
-            const td = document.createElement('td');
-            const input = document.createElement('input');
-            input.type = type;
-            input.value = String(track[field] ?? '');
-            input.placeholder = placeholder;
-            input.addEventListener('input', () => editField(track, field, () => {
-              const reviewKey = field === 'start' ? reviewKeyOf('start', track) : null;
-              track[field] = type === 'number' ? Number(input.value) : input.value;
-              if (reviewKey) clearReviewedOnMove(reviewKey);
-              waveSync();
-            }));
-            inputs[field] = input;
-            td.append(input);
-            if (field === 'start') td.append(rowButton('weź', () => usePlayerTime(input)));
-            tr.append(td);
-          }
-          fieldInputs.set(track, inputs);
-          const unrecognizedCell = document.createElement('td');
-          const unrecognizedBox = document.createElement('input');
-          unrecognizedBox.type = 'checkbox';
-          unrecognizedBox.title = 'Nierozpoznany utwór: strona pokazuje przy nim plakietkę';
-          unrecognizedBox.checked = Boolean(track.unrecognized);
-          unrecognizedBox.addEventListener('change', () => {
-            pushUndo();
-            markDirty();
-            if (unrecognizedBox.checked) track.unrecognized = true;
-            else delete track.unrecognized;
-          });
-          unrecognizedCell.append(unrecognizedBox);
-          tr.append(unrecognizedCell);
-          const actions = document.createElement('td');
-          actions.append(
-            rowButton('usuń', () => {
-              pushUndo();
-              markDirty();
-              state.addTracks.splice(index, 1);
-              renderAdded();
-            })
-          );
-          tr.append(actions);
-          trackBody.append(tr);
-          });
-
-        const topicBody = $('add-topics');
-        topicBody.textContent = '';
-        state.addTopics.forEach((topic, index) => {
-          const tr = document.createElement('tr');
-          tr.dataset.markerObjectKey = String(objectKey(topic));
-          const labelCell = document.createElement('td');
-          const labelInput = document.createElement('input');
-          labelInput.type = 'text';
-          labelInput.value = topic.label ?? '';
-          labelInput.placeholder = 'Nowe wejście';
-          labelInput.addEventListener('input', () => editField(topic, 'label', () => {
-            topic.label = labelInput.value;
-            waveSync();
-          }));
-          labelCell.append(labelInput);
-
-          const startCell = document.createElement('td');
-          const startInput = document.createElement('input');
-          startInput.type = 'number';
-          startInput.step = '0.01';
-          startInput.value = String(topic.start ?? 0);
-          startInput.addEventListener('input', () => editField(topic, 'start', () => {
-            const reviewKey = reviewKeyOf('topic', topic);
-            topic.start = Number(startInput.value);
-            clearReviewedOnMove(reviewKey);
-            waveSync();
-          }));
-          startCell.append(startInput, rowButton('weź', () => usePlayerTime(startInput)));
-          fieldInputs.set(topic, { start: startInput, label: labelInput });
-
-          const actions = document.createElement('td');
-          actions.append(
-            rowButton('usuń', () => {
-              pushUndo();
-              markDirty();
-              state.addTopics.splice(index, 1);
-              renderAdded();
-            })
-          );
-          tr.append(labelCell, startCell, actions);
-          topicBody.append(tr);
-        });
-        syncTrackLengths();
-        waveSync();
-      };
+      const renderTopics = renderTracks;
+      const renderAdded = renderTracks;
 
       const renderRestore = () => {
         const box = $('restore');
@@ -2426,6 +2165,7 @@
         // bo po przesunięciu `start` zmienia się i klucz przestałby pasować.
         state.topics.forEach((topic, index) => topicBase.set(topic, { ...state.baseTopics[index] }));
         state.addTracks = (data.addTracks ?? []).map((track) => ({ ...track }));
+        dedupeLoadedTracks();
         state.addTopics = (data.addTopics ?? []).map((topic) => ({ ...topic }));
         state.hiddenTracks = (data.raw?.tracks ?? []).filter((fix) => fix.hide);
         state.hiddenTopics = (data.raw?.topics ?? []).filter((fix) => fix.hide);
@@ -2642,6 +2382,44 @@
         ...state.addTopics.map((object) => ({ object, track: false, start: Number(object.start), end: topicEnd(object) })),
       ];
 
+      const sameNamedTrack = (left, right) => {
+        const clean = (value) => String(value ?? '').normalize('NFC').trim().toLowerCase();
+        const leftArtist = clean(left.artist);
+        const leftTitle = clean(left.title);
+        return (
+          leftArtist !== '' &&
+          leftTitle !== '' &&
+          !leftArtist.startsWith('#todo') &&
+          !leftTitle.startsWith('#todo') &&
+          leftArtist === clean(right.artist) &&
+          leftTitle === clean(right.title)
+        );
+      };
+
+      // Ta sama zasada co w buildzie: kolejne znaczniki tego samego wykonawcy i tytułu
+      // zwijamy do pierwszego, zanim lista i waveform zobaczą duplikaty.
+      const dedupeLoadedTracks = () => {
+        const all = [
+          ...state.tracks.map((track) => ({ track, added: false })),
+          ...state.addTracks.map((track) => ({ track, added: true })),
+        ].sort((left, right) => Number(left.track.start) - Number(right.track.start));
+        const kept = [];
+        const dropped = new Set();
+        for (const entry of all) {
+          const previous = kept.at(-1)?.track;
+          if (previous && sameNamedTrack(previous, entry.track)) {
+            if (entry.track.end !== undefined) previous.end = entry.track.end;
+            previous.durationSec = (previous.durationSec ?? 0) + (entry.track.durationSec ?? 0);
+            dropped.add(entry.track);
+            continue;
+          }
+          kept.push(entry);
+        }
+        if (dropped.size === 0) return;
+        state.tracks = state.tracks.filter((track) => !dropped.has(track));
+        state.addTracks = state.addTracks.filter((track) => !dropped.has(track));
+      };
+
       const nextFragmentAfter = (object) => {
         const start = Number(object.start);
         return fragments()
@@ -2662,26 +2440,6 @@
       };
 
       const formatFragmentLength = (seconds) => (Number.isFinite(seconds) ? fmt(Math.floor(Math.max(0, seconds))) : '—');
-
-      const syncTrackLengths = () => {
-        for (const track of [...state.tracks, ...state.addTracks]) {
-          const input = fieldInputs.get(track)?.duration ?? fieldInputs.get(track)?.durationSec;
-          if (!input) continue;
-          const next = nextFragmentAfter(track);
-          const length = fragmentLength(track, true) ?? 0;
-          if (next) {
-            input.type = 'text';
-            input.readOnly = true;
-            input.title = `Długość wynika z następnego znacznika (${fmtPrecise(next.start)} s). Przesuń go, aby ją zmienić.`;
-            input.value = formatFragmentLength(length);
-          } else {
-            input.type = 'number';
-            input.readOnly = false;
-            input.title = 'Ostatni fragment: można edytować jego długość.';
-            if (document.activeElement !== input) input.value = String(length);
-          }
-        }
-      };
 
       const precedingFragment = (marker, time) => {
         let best = null;
@@ -2752,6 +2510,40 @@
         for (const topic of state.topics) push('topic', topic, Number(topic.start), 2, `Wejście: ${topic.label?.trim() || 'bez etykiety'}`);
         for (const topic of state.addTopics) push('topic', topic, Number(topic.start), 2, `Wejście: ${topic.label?.trim() || 'bez etykiety'}`);
         return markers;
+      };
+
+      const renderMarkerList = () => {
+        const body = $('marker-list');
+        if (!body) return;
+        body.textContent = '';
+        const markers = collectMarkers()
+          .filter((marker) => marker.kind !== 'weak')
+          .sort((left, right) => left.time - right.time || left.priority - right.priority);
+        for (const marker of markers) {
+          const row = document.createElement('li');
+          row.className = 'marker-list-item';
+          row.dataset.markerKey = marker.key;
+          row.dataset.markerObjectKey = String(objectKey(marker.object));
+          if (marker.reviewed) row.classList.add('is-reviewed');
+          if (marker.key === selectedMarkerKey) row.classList.add('is-selected');
+          const time = document.createElement('span');
+          time.className = 'marker-list-time';
+          time.textContent = fmtPrecise(marker.time);
+          const kind = document.createElement('span');
+          kind.className = 'marker-list-kind';
+          kind.textContent = marker.kind === 'start' ? 'utwór' : 'wejście';
+          const text = document.createElement('span');
+          text.textContent = marker.kind === 'start' ? trackName(marker.object) : marker.object.label?.trim() || 'bez etykiety';
+          const length = document.createElement('span');
+          length.className = 'marker-list-length';
+          length.textContent = formatFragmentLength(fragmentLength(marker.object, marker.kind === 'start'));
+          const status = document.createElement('span');
+          status.className = 'marker-list-ok';
+          status.textContent = marker.reviewed ? '✓ ok' : 'bez ok';
+          row.append(time, kind, text, length, status);
+          body.append(row);
+        }
+        applyMarkerFilter();
       };
 
       const collectWeak = () =>
@@ -2901,7 +2693,7 @@
           entry.node.classList.toggle('is-selected', selected);
           entry.node.title = markerHint(entry.marker);
         }
-        for (const row of document.querySelectorAll('tr.is-selected[data-marker-object-key]')) row.classList.remove('is-selected');
+        for (const row of document.querySelectorAll('.marker-list-item.is-selected')) row.classList.remove('is-selected');
         renderActiveMarker();
         const link = new URL(location.href);
         const selectedMarker = markerNodes.get(selectedMarkerKey)?.marker;
@@ -2909,7 +2701,7 @@
         else link.searchParams.delete('m');
         if (link.href !== location.href) history.replaceState(null, '', link);
         if (!selectedMarkerKey) return;
-        const row = document.querySelector(`tr[data-marker-object-key="${selectedObjectKey}"]`);
+        const row = document.querySelector(`.marker-list-item[data-marker-key="${selectedMarkerKey}"]`);
         row?.classList.add('is-selected');
       };
 
@@ -2974,11 +2766,8 @@
         marker.object.start = next;
         // Zrzut cofania jest już zrobiony, więc Ctrl+Z przywróci i czas, i „ok”.
         clearReviewedOnMove(marker.reviewKey);
-        const inputs = fieldInputs.get(marker.object);
-        if (inputs?.start) inputs.start.value = String(next);
         // Koniec poprzedniego fragmentu to ten początek — bez tolerancji i bez przerw.
         if (previous) setFragmentEnd(previous, next);
-        syncTrackLengths();
       };
 
       const placeMarker = (node, marker) => {
@@ -3630,17 +3419,6 @@
           object.label = values.label;
         }
 
-        const inputs = fieldInputs.get(object);
-        if (inputs) {
-          if (inputs.start) inputs.start.value = String(snapSeconds(marker.time));
-          if (inputs.durationSec && values.durationSec !== undefined) inputs.durationSec.value = String(values.durationSec);
-          if (inputs.duration && values.durationSec !== undefined) inputs.duration.value = String(values.durationSec);
-          if (inputs.artist) inputs.artist.value = object.artist ?? '';
-          if (inputs.title) inputs.title.value = object.title ?? '';
-          if (inputs.album) inputs.album.value = object.album ?? '';
-          if (inputs.label) inputs.label.value = object.label ?? '';
-        }
-
         // Zmiana nazwy przenosi też „ok”, inaczej pieczątka osierociłaby się na starym kluczu.
         const newReviewKey = reviewKeyOf(marker.kind, object);
         if (oldReviewKey && oldReviewKey !== newReviewKey) {
@@ -4129,6 +3907,7 @@
           const finish = () => {
             cleanup();
             if (!moved) seek(marker.time);
+            else renderMarkerList();
           };
           node.addEventListener('pointermove', move);
           node.addEventListener('pointerup', finish);
@@ -4155,6 +3934,7 @@
           const step = event.altKey ? 0.01 : event.shiftKey ? 1 : 0.1;
           moveStart(marker, marker.time + (event.key === 'ArrowRight' ? step : -step));
           placeMarker(node, marker);
+          renderMarkerList();
         });
       };
 
@@ -4176,6 +3956,11 @@
         for (const entry of markerNodes.values()) {
           const matches = needle === '' || markerSearchText(entry.marker).includes(needle);
           entry.node.classList.toggle('is-dimmed', !matches);
+        }
+        for (const row of document.querySelectorAll('.marker-list-item')) {
+          const marker = markerNodes.get(row.dataset.markerKey)?.marker;
+          const matches = needle === '' || !marker || markerSearchText(marker).includes(needle);
+          row.classList.toggle('is-dimmed', !matches);
         }
       };
 
@@ -4264,7 +4049,7 @@
           markerNodes.delete(key);
         }
         positionMarkers();
-        syncTrackLengths();
+        renderMarkerList();
         if (selectedMarkerKey && !markerNodes.has(selectedMarkerKey)) clearMarkerSelection();
         else syncMarkerSelection();
         updateNav();
@@ -4689,20 +4474,6 @@
         $('wave-filter').value = '';
         applyMarkerFilter();
         syncMarkerFilterUrl();
-      });
-
-      $('add-track').addEventListener('click', () => {
-        pushUndo();
-        markDirty();
-        state.addTracks.push({ artist: TODO_TRACK_ARTIST, title: TODO_TRACK_TITLE, album: '', start: 0, durationSec: 0, unrecognized: true });
-        renderAdded();
-      });
-
-      $('add-topic').addEventListener('click', () => {
-        pushUndo();
-        markDirty();
-        state.addTopics.push({ label: TODO_TOPIC_LABEL, start: 0 });
-        renderAdded();
       });
 
       const saveEpisode = async (payloadOverride = null) => {
@@ -5262,7 +5033,6 @@
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ reporting: box.checked }),
         });
-        $('settings-status').textContent = response.ok ? 'zapisane — zbuduj stronę (npm run build)' : 'błąd zapisu';
         if (!response.ok) box.checked = !box.checked;
         box.disabled = false;
       });
@@ -5271,27 +5041,61 @@
         if (wave.id && confirm('Policzyć waveform od nowa? Trwa ok. minuty.')) void openWave(wave.id, true);
       });
 
+      const tabFromPath = () => {
+        const path = location.pathname.replace(/\/+$/, '') || '/';
+        if (path === '/tagi') return 'tagi';
+        if (path === '/ustawienia') return 'ustawienia';
+        return 'odcinki';
+      };
+
       const showTab = (tab) => {
-        const tags = tab === 'tagi';
-        $('view-tagi').hidden = !tags;
+        $('view-tagi').hidden = tab !== 'tagi';
         $('view-ustawienia').hidden = tab !== 'ustawienia';
         $('view-odcinki').hidden = tab !== 'odcinki';
-        $('tab-hint').textContent = tags
-          ? 'wariant po lewej pokazuje się na stronie jako etykieta po prawej'
-          : 'klik w czas = przewiń, „weź czas” = wpisz pozycję z playera';
+        $('tab-hint').hidden = tab === 'ustawienia';
+        $('tab-hint').textContent =
+          tab === 'tagi'
+            ? 'wariant po lewej pokazuje się na stronie jako etykieta po prawej'
+            : tab === 'odcinki'
+              ? 'klik w czas = przewiń, „weź czas” = wpisz pozycję z playera'
+              : '';
+        $('sidebar-toggle').hidden = tab !== 'odcinki';
         for (const link of document.querySelectorAll('[data-tab]')) {
           link.setAttribute('aria-current', String(link.dataset.tab === tab));
         }
       };
 
       const route = () => {
-        const tab = { '#/tagi': 'tagi', '#/ustawienia': 'ustawienia' }[location.hash] ?? 'odcinki';
+        const tab = tabFromPath();
+        if (location.pathname === '/' || /^\/(odcinki|tagi|ustawienia)\/$/.test(location.pathname)) {
+          const url = new URL(location.href);
+          url.pathname = `/${tab}`;
+          history.replaceState(null, '', url);
+        }
         showTab(tab);
         if (tab === 'tagi') loadTags();
         if (tab === 'ustawienia') loadSettings();
       };
 
-      window.addEventListener('hashchange', route);
+      for (const link of document.querySelectorAll('[data-tab]')) {
+        link.addEventListener('click', (event) => {
+          if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault();
+          const url = new URL(location.href);
+          const tab = link.dataset.tab;
+          url.pathname = `/${tab}`;
+          url.hash = '';
+          if (tab === 'odcinki') {
+            if (state.episode?.id && !url.searchParams.has('id')) url.searchParams.set('id', state.episode.id);
+          } else {
+            url.search = '';
+          }
+          if (url.href !== location.href) history.pushState(null, '', url);
+          route();
+        });
+      }
+
+      window.addEventListener('popstate', route);
       route();
     </script>
   </body>

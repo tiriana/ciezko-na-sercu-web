@@ -8,14 +8,11 @@
 import { createServer } from 'node:http';
 import { execFile, spawn } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
-import { appendFile, readFile, writeFile, rename, readdir, mkdir, mkdtemp, rm, stat } from 'node:fs/promises';
+import { appendFile, readFile, writeFile, rename, readdir, mkdir, rm, stat } from 'node:fs/promises';
 import { watch } from 'node:fs';
-import { tmpdir } from 'node:os';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
-
-import { Shazam } from 'node-shazam';
 
 import {
   aliasCandidates,
@@ -34,7 +31,8 @@ import {
 } from '../lib/overrides.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
 import { mediaDurationOf, timelineFor } from './lib/timeline.mjs';
-import { findTrackGaps, toWeakMarkers } from './lib/track-gaps.mjs';
+import { findWeakMarkers } from './lib/weak-markers.mjs';
+import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = resolve(process.env.EDITOR_DATA_DIR ?? join(ROOT, 'data'));
@@ -262,11 +260,7 @@ const peaksInFlight = new Map();
 const computePeaks = (audioUrl) => peaksFromAudio(audioUrl, { perSec: PEAKS_PER_SEC });
 
 const run = promisify(execFile);
-const SHAZAM_PROBE_SEC = 12;
-const SHAZAM_TIMEOUT_MS = 30_000;
-const shazam = new Shazam();
 const audioDownloads = new Map();
-
 const audioFile = (id, audioUrl) =>
   join(AUDIO, `${id}-${createHash('sha1').update(audioUrl).digest('hex').slice(0, 8)}.mp3`);
 
@@ -292,94 +286,13 @@ const ensureAudio = async (id, audioUrl) => {
   return job;
 };
 
-// Próbki bierzemy w skali odtwarzacza (czas znacznika), a ffmpeg tnie z pliku
-// w skali dekodera, więc pozycję dzielimy przez skalę.
-const shazamProbePlan = (start, end) => {
-  const duration = Math.max(0, end - start);
-  if (duration < 1) return [];
-  const clip = Math.min(SHAZAM_PROBE_SEC, Math.max(4, duration - 0.5));
-  const latest = Math.max(0, duration - clip);
-  const offsets = [2, 15, 45].map((offset) => Math.min(offset, latest));
-  return [...new Set(offsets.map((offset) => Math.round(offset * 100) / 100))].map((offset) => ({
-    playerStart: start + offset,
-    clip,
-  }));
-};
-
-const shazamField = (sections, field) => {
-  for (const section of sections ?? []) {
-    for (const entry of section.metadata ?? []) {
-      if (entry.title === field && entry.text) return entry.text;
-    }
-  }
-  return '';
-};
-
 const recognizeWithShazam = async (episode, id, entry, start, end) => {
   let scale = episode?.durationSec > 0 && episode?.audioDurationSec > 0
     ? episode.durationSec / episode.audioDurationSec
     : null;
   if (!scale) scale = (await timelineFor(entry.audioUrl, id)).scale || 1;
   const audio = await ensureAudio(id, entry.audioUrl);
-  const probes = shazamProbePlan(start, end);
-  if (probes.length === 0) return { found: false };
-  const work = await mkdtemp(join(tmpdir(), 'cns-shazam-'));
-  let lastError = null;
-  try {
-    for (const [index, probe] of probes.entries()) {
-      const clip = join(work, `probe-${index}.wav`);
-      const realStart = probe.playerStart / scale;
-      const realLength = probe.clip / scale;
-      try {
-        await run('ffmpeg', [
-          '-hide_banner', '-loglevel', 'error', '-y',
-          '-ss', String(realStart), '-t', String(realLength), '-i', audio,
-          '-ar', '44100', '-ac', '1', '-c:a', 'pcm_s16le', clip,
-        ], { timeout: 30_000 });
-        let response = null;
-        for (let attempt = 0; attempt < 2; attempt += 1) {
-          try {
-            response = await Promise.race([
-              shazam.recognise(clip, 'en-US'),
-              new Promise((_, reject) => setTimeout(() => reject(new Error('Shazam nie odpowiedział')), SHAZAM_TIMEOUT_MS)),
-            ]);
-            break;
-          } catch (error) {
-            lastError = error;
-            if (attempt === 0) await new Promise((resolve) => setTimeout(resolve, 2500));
-          }
-        }
-        const found = response?.track;
-        if (!found?.title) {
-          await new Promise((resolve) => setTimeout(resolve, 1200));
-          continue;
-        }
-        const offset = response?.matches?.[0]?.offset;
-        const songStart = Number.isFinite(offset) ? Math.round((probe.playerStart - offset * scale) * 100) / 100 : null;
-        return {
-          found: true,
-          artist: found.subtitle ?? '',
-          title: found.title,
-          album: shazamField(found.sections, 'Album'),
-          start: songStart,
-          attempts: index + 1,
-        };
-      } catch (error) {
-        lastError = error;
-        await new Promise((resolve) => setTimeout(resolve, 1200));
-      } finally {
-        await rm(clip, { force: true });
-      }
-    }
-    if (lastError) {
-      throw new Error(/Unexpected token|fetch failed|network/i.test(lastError.message)
-        ? 'Shazam chwilowo nie odpowiada — spróbuj za chwilę'
-        : lastError.message);
-    }
-    return { found: false, attempts: probes.length };
-  } finally {
-    await rm(work, { recursive: true, force: true });
-  }
+  return recognizeMarkerWithShazam({ audioFile: audio, start, end, scale });
 };
 
 // Waveform musi być w skali odtwarzacza (nagłówek mp3 bywa krótszy niż realne audio),
@@ -412,7 +325,8 @@ const loadPeaks = async (id, audioUrl, { refresh = false } = {}) => {
 const handleRequest = async (req, res) => {
   try {
     const url = new URL(req.url ?? '/', `http://localhost:${PORT}`);
-    if (url.pathname === '/') {
+    const pagePath = url.pathname.replace(/\/+$/, '') || '/';
+    if (['/', '/odcinki', '/tagi', '/ustawienia'].includes(pagePath)) {
       // Bez tego przeglądarka trzyma starą wersję edytora i nowe skróty „nie działają”.
       res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' });
       res.end(await readFile(join(ROOT, 'scripts', 'edytor.html'), 'utf8'));
@@ -453,7 +367,7 @@ const handleRequest = async (req, res) => {
         if (!spans) return json(res, 409, { error: 'brak bloków mowy tego odcinka — bez nich nie odróżnię muzyki od rozmowy' });
         const peaks = await loadPeaks(id, entry.audioUrl);
         const starts = (payload.starts ?? []).map(Number).filter(Number.isFinite);
-        markers = toWeakMarkers(findTrackGaps(peaks, { speech: spans.spans ?? [], starts }));
+        markers = findWeakMarkers({ peaks, speech: spans.spans ?? [], starts });
       }
       await mkdir(dirname(file), { recursive: true });
       await writeJson(file, { version: 1, markers });

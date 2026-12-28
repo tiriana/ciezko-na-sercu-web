@@ -4,10 +4,11 @@
  * początku muzyki), a wejście do początku wypowiedzi, gdy prowadzący zaczął mówić
  * w outrze. Korzysta z gotowych `speech-spans.json` i `data/peaks`.
  *
- *   node scripts/snap-markers.mjs [--report | --write] [id|slug ...]
+ *   node scripts/snap-markers.mjs [--report | --write] [--topics-only] [id|slug ...]
  *
- * Bez `--write` tylko raportuje propozycje. Odcinki i znaczniki z „ok” oraz
- * znaczniki zmienione w `data/overrides` są nietykalne.
+ * Bez `--write` tylko raportuje propozycje. `--topics-only` zapisuje wyłącznie
+ * przesunięcia wejść, zostawiając starty utworów w raporcie. Odcinki i znaczniki
+ * z „ok” oraz znaczniki zmienione w `data/overrides` są nietykalne.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -65,6 +66,7 @@ const fixOverlaps = (episode) => {
 
 const args = process.argv.slice(2);
 const write = args.includes('--write');
+const topicsOnly = args.includes('--topics-only');
 const wanted = args.filter((arg) => !arg.startsWith('--'));
 
 if (write && wanted.length === 0) {
@@ -142,7 +144,9 @@ for (const entry of targets) {
     );
   }
   if (!write) continue;
-  for (const move of moves) {
+  const writable = topicsOnly ? moves.filter((move) => move.kind === 'topic') : moves;
+  if (writable.length === 0) continue;
+  for (const move of writable) {
     if (move.kind === 'track') episode.tracks[move.baseIndex].start = move.to;
     else episode.topics[move.baseIndex].start = move.to;
   }

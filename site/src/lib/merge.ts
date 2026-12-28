@@ -35,7 +35,8 @@ function mergeAliases(tags: Episode['tags'], aliases: Aliases, types: TagTypes):
 }
 
 // Shazam czasem nie zna wykonawcy ("None") albo dzieli ten sam utwór na dwa bloki.
-// Bez tego na stronie widać „None" i dwa razy ten sam tytuł pod rząd.
+// Bez tego na stronie widać „None" i dwa razy ten sam tytuł pod rząd. Kolejne
+// znaczniki tego samego wykonawcy i tytułu (nawet z ciszą między nimi) to jeden wpis.
 export function sanitizeEpisode(episode: Episode): void {
   episode.tags = episode.tags.filter((tag) => tag.label !== 'None' && tag.label !== 'null');
   episode.tracks = episode.tracks.map((track) => ({
@@ -44,17 +45,21 @@ export function sanitizeEpisode(episode: Episode): void {
   }));
 
   const merged: Episode['tracks'] = [];
+  const namedTrack = (track: Episode['tracks'][number]) => {
+    const artist = normalizeText(track.artist ?? '');
+    const title = normalizeText(track.title ?? '');
+    return artist !== '' && title !== '' && !artist.startsWith('#todo') && !title.startsWith('#todo');
+  };
   for (const track of episode.tracks) {
     const previous = merged.at(-1);
     const sameTrack =
       previous &&
-      previous.artist === track.artist &&
-      previous.title === track.title &&
-      previous.album === track.album &&
-      previous.end !== undefined &&
-      Math.abs(previous.end - track.start) <= 1;
+      namedTrack(previous) &&
+      namedTrack(track) &&
+      normalizeText(previous.artist ?? '') === normalizeText(track.artist ?? '') &&
+      normalizeText(previous.title ?? '') === normalizeText(track.title ?? '');
     if (sameTrack) {
-      previous.end = track.end;
+      if (track.end !== undefined) previous.end = track.end;
       previous.durationSec = (previous.durationSec ?? 0) + (track.durationSec ?? 0);
       continue;
     }
