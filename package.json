@@ -12,9 +12,6 @@
     "check": "node scripts/check-data.mjs",
     "queue": "node scripts/queue.mjs",
     "edytor": "node scripts/edytor-run.mjs",
-    "editor:build": "node scripts/build-editor.mjs",
-    "editor:serve": "node scripts/editor-serve.mjs",
-    "test:editor": "node scripts/editor.e2e.mjs",
     "peaks": "node scripts/compute-peaks.mjs",
     "test:e2e": "node scripts/e2e-tagi.mjs",
     "smoke:release": "node scripts/smoke-release.mjs",
@@ -49,7 +46,8 @@
     "episode": "node scripts/build-episode.mjs",
     "spans": "${SPANS_PYTHON:-python3} scripts/speech_spans.py",
     "resolve": "${SPANS_PYTHON:-python3} scripts/resolve_tracks.py",
-    "playlist": "node scripts/playlist-tracks.mjs"
+    "playlist": "node scripts/playlist-tracks.mjs",
+    "test:merge": "node --test site/src/lib/merge.test.mjs"
   },
   "dependencies": {
     "astro": "^7.4.11",

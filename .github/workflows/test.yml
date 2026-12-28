@@ -1,0 +1,38 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lib/**'
+      - 'site/src/lib/*.test.mjs'
+      - 'package.json'
+      - '.github/workflows/test.yml'
+  pull_request:
+    paths:
+      - 'lib/**'
+      - 'site/src/lib/*.test.mjs'
+      - 'package.json'
+      - '.github/workflows/test.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5
+        with:
+          cache: true
+
+      - name: Zainstaluj zależności
+        run: npm ci
+
+      - name: Testy wspólnych modułów
+        run: |
+          npm run test:overrides
+          npm run test:aliases
+          npm run test:tags
