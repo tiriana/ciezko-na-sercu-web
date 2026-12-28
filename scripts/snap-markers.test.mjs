@@ -1,0 +1,65 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+
+import { reviewKeyOf, snapMarkers } from './lib/markers.mjs';
+
+const PER_SEC = 20;
+const peaks = (length, active) => {
+  const values = new Array(length).fill(10);
+  for (const [from, to] of active) {
+    for (let index = from; index < to; index += 1) values[index] = 200;
+  }
+  return Buffer.from(values);
+};
+
+const snap = (input) => snapMarkers({ peaks: peaks(400, [[60, 100]]), perSec: PER_SEC, skipBeforeSec: 0, ...input });
+
+test('wejście w środku mowy cofa się do początku dźwięku', () => {
+  const moves = snap({ topics: [{ start: 3.4, label: 'Temat', _baseIndex: 0 }] });
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].kind, 'topic');
+  assert.equal(moves[0].to, 2.95);
+});
+
+test('wejście w ciszy przed mową zostaje, gdy następny dźwięk jest daleko', () => {
+  const moves = snap({ topics: [{ start: 2, label: 'Temat', _baseIndex: 0 }] });
+  assert.deepEqual(moves, []);
+});
+
+test('początek utworu w końcówce mowy przechodzi za jej koniec', () => {
+  const moves = snap({
+    tracks: [{ start: 6.5, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+    speech: [{ start: 3, end: 7 }],
+  });
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 7.3);
+});
+
+test('początek utworu głęboko w długiej mowie zostaje nietknięty', () => {
+  const moves = snap({
+    tracks: [{ start: 4, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+    speech: [{ start: 3, end: 10 }],
+  });
+  assert.deepEqual(moves, []);
+});
+
+test('czas mowy przeliczany jest skalą odtwarzacza', () => {
+  const moves = snap({
+    tracks: [{ start: 249, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+    speech: [{ start: 300, end: 500 }],
+    scale: 0.5,
+  });
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 250.3);
+});
+
+test('znaczniki z „ok” i zmienione ręcznie są pomijane', () => {
+  const track = { start: 6.5, artist: 'Zespół', title: 'Utwór', _index: 0 };
+  const topic = { start: 3.4, label: 'Temat', _baseIndex: 0 };
+  const speech = [{ start: 3, end: 7 }];
+  assert.deepEqual(
+    snap({ tracks: [track], topics: [topic], speech, marks: { [reviewKeyOf('track', track)]: true, [reviewKeyOf('topic', topic)]: true } }),
+    []
+  );
+  assert.deepEqual(snap({ tracks: [track], topics: [topic], speech, protectedTracks: new Set([0]), protectedTopics: new Set([0]) }), []);
+});

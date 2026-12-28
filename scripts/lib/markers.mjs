@@ -1,0 +1,139 @@
+import { normalize } from '../../lib/overrides.mjs';
+
+const round = (value) => Math.round(value * 100) / 100;
+
+export const reviewKeyOf = (kind, object) => {
+  if (kind === 'topic') {
+    const label = normalize(object.label);
+    return label ? `p:${label}` : `p:${Number(object.start).toFixed(2)}`;
+  }
+  const name = [normalize(object.artist), normalize(object.title)].filter(Boolean).join('|');
+  return name ? `t:${name}` : `t:${Number(object.start).toFixed(2)}`;
+};
+
+// Cisza w peaks to szum anteny, nie muzyka; próg bierzemy z dolnych 5% odcinka.
+const activityThreshold = (peaks) => {
+  const counts = new Array(256).fill(0);
+  for (const value of peaks) counts[value] += 1;
+  const target = peaks.length * 0.05;
+  let sum = 0;
+  let quiet = 0;
+  for (let value = 0; value < 256; value += 1) {
+    sum += counts[value];
+    if (sum >= target) {
+      quiet = value;
+      break;
+    }
+  }
+  return Math.max(40, quiet + 5);
+};
+
+const onsetBefore = (time, peaks, perSec, threshold, maxBackSec, minQuietFrames) => {
+  const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
+  if (peaks[frame] < threshold) return null;
+  let quiet = 0;
+  const floor = Math.max(0, frame - Math.ceil(maxBackSec * perSec));
+  for (let index = frame; index >= floor; index -= 1) {
+    if (peaks[index] < threshold) {
+      quiet += 1;
+      if (quiet >= minQuietFrames) return round((index + quiet) / perSec - 0.05);
+    } else quiet = 0;
+  }
+  return null;
+};
+
+const onsetAfter = (time, peaks, perSec, threshold, maxForwardSec) => {
+  const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
+  const end = Math.min(peaks.length - 1, frame + Math.ceil(maxForwardSec * perSec));
+  for (let index = frame + 1; index <= end; index += 1) {
+    if (peaks[index] >= threshold) return round(index / perSec - 0.05);
+  }
+  return null;
+};
+
+const findTopicSnap = (time, options) => {
+  const { peaks, perSec, threshold, skipBeforeSec, minTopicDeltaSec, topicBackSec, topicForwardSec } = options;
+  if (time < skipBeforeSec) return null;
+  const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
+  if (peaks[frame] >= threshold) {
+    const candidate = onsetBefore(time, peaks, perSec, threshold, topicBackSec, 3);
+    return candidate !== null && time - candidate >= minTopicDeltaSec ? candidate : null;
+  }
+  const candidate = onsetAfter(time, peaks, perSec, threshold, topicForwardSec);
+  return candidate !== null && candidate - time >= minTopicDeltaSec ? candidate : null;
+};
+
+const findTrackSnap = (time, options) => {
+  const { speech, peaks, perSec, threshold, skipBeforeSec, minTrackDeltaSec, speechLeadSec, trackBackSec } = options;
+  if (time < skipBeforeSec) return null;
+  const inside = speech.find((span) => span.start <= time && span.end >= time);
+  if (inside) {
+    // Długi blok mowy pod znacznikiem to najpewniej prowadzący w intrze, nie spóźniony start.
+    if (inside.end - time > 3) return null;
+    const candidate = round(inside.end + speechLeadSec);
+    return candidate - time >= minTrackDeltaSec ? candidate : null;
+  }
+  const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
+  if (peaks[frame] < threshold) return null;
+  const previous = speech.filter((span) => span.end <= time).sort((left, right) => right.end - left.end)[0];
+  const candidate = onsetBefore(time, peaks, perSec, threshold, trackBackSec, 5);
+  if (candidate === null || (previous && candidate < previous.end - 0.1)) return null;
+  return time - candidate >= minTrackDeltaSec ? candidate : null;
+};
+
+export function snapMarkers({
+  tracks = [],
+  topics = [],
+  speech = [],
+  peaks,
+  perSec,
+  scale = 1,
+  marks = {},
+  protectedTracks = new Set(),
+  protectedTopics = new Set(),
+  skipBeforeSec = 30,
+  minTopicDeltaSec = 0.3,
+  minTrackDeltaSec = 0.5,
+  speechLeadSec = 0.3,
+  topicBackSec = 8,
+  topicForwardSec = 0.5,
+  trackBackSec = 10,
+}) {
+  if (!peaks?.length || !(perSec > 0)) return [];
+  const threshold = activityThreshold(peaks);
+  const scaledSpeech = speech
+    .map((span) => ({ start: round(span.start * scale), end: round(span.end * scale) }))
+    .sort((left, right) => left.start - right.start);
+  const options = {
+    speech: scaledSpeech,
+    peaks,
+    perSec,
+    threshold,
+    skipBeforeSec,
+    minTopicDeltaSec,
+    minTrackDeltaSec,
+    speechLeadSec,
+    topicBackSec,
+    topicForwardSec,
+    trackBackSec,
+  };
+  const moves = [];
+
+  for (const topic of topics) {
+    if (topic._baseIndex === undefined || protectedTopics.has(topic._baseIndex)) continue;
+    if (marks[reviewKeyOf('topic', topic)]) continue;
+    const to = findTopicSnap(topic.start, options);
+    if (to === null || to === topic.start) continue;
+    moves.push({ kind: 'topic', baseIndex: topic._baseIndex, key: reviewKeyOf('topic', topic), from: topic.start, to, delta: round(to - topic.start), label: topic.label });
+  }
+
+  for (const track of tracks) {
+    if (track._index === undefined || protectedTracks.has(track._index)) continue;
+    if (marks[reviewKeyOf('track', track)]) continue;
+    const to = findTrackSnap(track.start, options);
+    if (to === null || to === track.start) continue;
+    moves.push({ kind: 'track', baseIndex: track._index, key: reviewKeyOf('track', track), from: track.start, to, delta: round(to - track.start), label: [track.artist, track.title].filter(Boolean).join(' — ') });
+  }
+
+  return moves.sort((left, right) => left.from - right.from);
+}
