@@ -1,3 +1,10 @@
+## [1.92.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.92.0...v1.92.1) (2026-12-28)
+
+### Bug Fixes
+
+* tagi i czasy wejść (52276849457) ([387de16](https://github.com/tiriana/ciezko-na-sercu-web/commit/387de1685720d5641a0f74fd18f88c8528373c29))
+* zgłoszenie fragmentu wysyła się dopiero po kliknięciu Wyślij ([#139](https://github.com/tiriana/ciezko-na-sercu-web/issues/139)) ([b3970da](https://github.com/tiriana/ciezko-na-sercu-web/commit/b3970da103cdc3aff62591966ab894677a2a3908))
+
 ## [1.92.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.91.0...v1.92.0) (2026-12-28)
 
 ### Features
