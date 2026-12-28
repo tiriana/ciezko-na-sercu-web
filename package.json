@@ -48,7 +48,8 @@
     "metadata": "node scripts/fetch-episode-metadata.mjs",
     "episode": "node scripts/build-episode.mjs",
     "spans": "${SPANS_PYTHON:-python3} scripts/speech_spans.py",
-    "resolve": "${SPANS_PYTHON:-python3} scripts/resolve_tracks.py"
+    "resolve": "${SPANS_PYTHON:-python3} scripts/resolve_tracks.py",
+    "playlist": "node scripts/playlist-tracks.mjs"
   },
   "dependencies": {
     "astro": "^7.4.11",

@@ -968,6 +968,20 @@
                   aria-label="Rozpoznaj słabe znaczniki utworów z przerw w dźwięku"
                   disabled
                 >≈ przerwy</button>
+                <button
+                  type="button"
+                  id="wave-shazam-todo"
+                  title="Rozpoznaj w Shazam wszystkie znaczniki utworów z #TODO"
+                  aria-label="Rozpoznaj w Shazam wszystkie znaczniki utworów z #TODO"
+                  disabled
+                >Shazam #TODO</button>
+                <button
+                  type="button"
+                  id="wave-radio-todo"
+                  title="Rozpoznaj z API Polskiego Radia wszystkie znaczniki utworów z #TODO"
+                  aria-label="Rozpoznaj z API Polskiego Radia wszystkie znaczniki utworów z #TODO"
+                  disabled
+                >API Radia #TODO</button>
                 <button type="button" id="wave-prev" title="Poprzedni znacznik" aria-label="Poprzedni znacznik" disabled>‹</button>
                 <button type="button" id="wave-next" title="Następny znacznik" aria-label="Następny znacznik" disabled>›</button>
                 <button
@@ -1114,7 +1128,7 @@
       </button>
       <button type="button" role="menuitem" id="wave-menu-add-track">
         <span class="menu-mark menu-mark--track" aria-hidden="true"></span>
-        <span class="menu-text"><span>Dodaj utwór tutaj</span><small id="wave-menu-track-time"></small></span>
+        <span class="menu-text"><span id="wave-menu-add-track-text">Dodaj utwór tutaj</span><small id="wave-menu-track-time"></small></span>
       </button>
       <button type="button" role="menuitem" id="wave-menu-ok" hidden>
         <span id="wave-menu-ok-text">Oznacz jako ok</span>
@@ -1123,6 +1137,14 @@
       <button type="button" role="menuitem" id="wave-menu-edit" hidden>
         <span>Edytuj…</span>
         <small id="wave-menu-edit-mark"></small>
+      </button>
+      <button type="button" role="menuitem" id="wave-menu-shazam" hidden>
+        <span>Rozpoznaj w Shazam</span>
+        <small id="wave-menu-shazam-mark"></small>
+      </button>
+      <button type="button" role="menuitem" id="wave-menu-radio" hidden>
+        <span>Rozpoznaj z API Radia</span>
+        <small id="wave-menu-radio-mark"></small>
       </button>
       <button type="button" role="menuitem" id="wave-menu-merge" hidden>
         <span>Wtop w poprzedni</span>
@@ -2505,7 +2527,7 @@
       };
 
       const setWaveTools = (enabled) => {
-        for (const id of ['wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-add', 'wave-add-track', 'wave-find-weak', 'wave-recompute']) $(id).disabled = !enabled;
+        for (const id of ['wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-add', 'wave-add-track', 'wave-find-weak', 'wave-shazam-todo', 'wave-radio-todo', 'wave-recompute']) $(id).disabled = !enabled;
       };
 
       const drawWave = () => {
@@ -2604,6 +2626,12 @@
 
       const trackName = (track) =>
         `${track.artist?.trim() || 'bez wykonawcy'} — ${track.title?.trim() || 'bez tytułu'}`;
+
+      const isUnknownTrack = (track) =>
+        Boolean(track.unrecognized) ||
+        !track.artist?.trim() ||
+        !track.title?.trim() ||
+        /#TODO/i.test(`${track.artist ?? ''} ${track.title ?? ''}`);
 
       // Fragmenty osi: każdy utwór i każde wejście. Koniec fragmentu to początek następnego,
       // więc znaczników końca nie ma — początek tnie poprzedni fragment.
@@ -3728,18 +3756,27 @@
         menuOpener = opener;
         menuMarker = marker;
         const previous = marker ? previousSameKind(marker) : null;
+        const weak = marker?.kind === 'weak';
         $('wave-menu-add').hidden = Boolean(marker);
-        $('wave-menu-add-track').hidden = Boolean(marker);
-        $('wave-menu-ok').hidden = !marker;
-        $('wave-menu-edit').hidden = !marker;
-        $('wave-menu-merge').hidden = !previous;
+        $('wave-menu-add-track').hidden = Boolean(marker) && !weak;
+        $('wave-menu-add-track-text').textContent = weak ? 'Dodaj utwór' : 'Dodaj utwór tutaj';
+        $('wave-menu-ok').hidden = !marker || weak;
+        $('wave-menu-edit').hidden = !marker || weak;
+        const unknownTrack = marker?.kind === 'start' && isUnknownTrack(marker.object);
+        const radioTrack = marker?.kind === 'start';
+        $('wave-menu-shazam').hidden = !unknownTrack;
+        $('wave-menu-radio').hidden = !radioTrack;
+        $('wave-menu-merge').hidden = !previous || weak;
         $('wave-menu-remove').hidden = !marker;
         if (marker) {
           $('wave-menu-edit-mark').textContent = marker.name;
+          if (unknownTrack) $('wave-menu-shazam-mark').textContent = `${marker.name}, ${fmtPrecise(marker.time)}`;
+          if (radioTrack) $('wave-menu-radio-mark').textContent = `${marker.name}, ${fmtPrecise(marker.time)}`;
           $('wave-menu-remove-mark').textContent = marker.name;
           $('wave-menu-merge-mark').textContent = previous ? `${previous.name}, ${fmtPrecise(previous.time)}` : '';
           $('wave-menu-ok-text').textContent = marker.reviewed ? 'Odznacz ok' : 'Oznacz jako ok';
           $('wave-menu-mark').textContent = `${marker.name}, ${fmtPrecise(marker.time)}`;
+          $('wave-menu-track-time').textContent = weak ? `${marker.name}, ${fmtPrecise(marker.time)}` : '';
         } else {
           $('wave-menu-time').textContent = fmtPrecise(time);
           $('wave-menu-track-time').textContent = fmtPrecise(time);
@@ -3756,7 +3793,8 @@
       $('wave-menu-remove').addEventListener('click', () => {
         const marker = menuMarker;
         closeMenu();
-        if (marker) deleteMarker(marker);
+        if (marker?.kind === 'weak') void postWeak({ remove: marker.time });
+        else if (marker) deleteMarker(marker);
       });
 
       $('wave-menu-edit').addEventListener('click', () => {
@@ -3765,6 +3803,203 @@
         closeMenu();
         if (marker) openEdit(marker, opener);
       });
+
+      let shazamBusy = false;
+
+      const requestShazam = async (id, start, end) => {
+        const response = await fetch('/api/recognize', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ id, start, end }),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(data.error ?? `serwer odpowiedział ${response.status}`);
+        return data;
+      };
+
+      const applyShazamResult = (marker, data, start) => {
+        const object = marker.object;
+        const bounds = startBounds(marker);
+        pushUndo();
+        if (data.artist?.trim()) object.artist = data.artist.trim();
+        if (data.title?.trim()) object.title = data.title.trim();
+        if (data.album?.trim()) object.album = data.album.trim();
+        if (state.addTracks.includes(object)) delete object.unrecognized;
+        let moved = false;
+        const nextStart = Number(data.start);
+        if (Number.isFinite(nextStart)) {
+          const candidate = Math.round(nextStart * 100) / 100;
+          if (candidate >= bounds.low && candidate <= bounds.high && Math.abs(candidate - start) <= 30) {
+            clearReviewedOnMove(marker.reviewKey);
+            object.start = candidate;
+            if (bounds.previous) setFragmentEnd(bounds.previous, candidate);
+            moved = true;
+          }
+        }
+        markDirty();
+        renderTracks();
+        renderAdded();
+        buildMarkers();
+        return moved;
+      };
+
+      const recognizeMarker = async (marker, { announce = true } = {}) => {
+        if (!state.episode || marker?.kind !== 'start') return 'error';
+        const object = marker.object;
+        const id = state.episode.id;
+        const start = Number(object.start);
+        const end = fragmentEnd(object, true) ?? start + 60;
+        if (announce) setStatus('saving', 'Shazam: szukam…', 'rozpoznawanie utworu');
+        try {
+          const data = await requestShazam(id, start, end);
+          if (state.episode?.id !== id) return 'changed';
+          if (!data.found) {
+            if (announce) noteStatus('Shazam nie rozpoznał utworu');
+            return 'none';
+          }
+          const moved = applyShazamResult(marker, data, start);
+          if (announce) {
+            noteStatus(`Shazam: ${object.artist} — ${object.title}${moved ? ` · start ${fmtPrecise(object.start)}` : ''}`);
+          }
+          return 'found';
+        } catch (error) {
+          if (announce) noteStatus(`Shazam: ${error.message}`);
+          return 'error';
+        }
+      };
+
+      const recognizeTrackMarker = async (marker) => {
+        if (shazamBusy) return;
+        shazamBusy = true;
+        try {
+          await recognizeMarker(marker);
+        } finally {
+          shazamBusy = false;
+        }
+      };
+
+      const recognizeAllTodoTracks = async () => {
+        if (shazamBusy || !state.episode) return;
+        const id = state.episode.id;
+        const candidates = collectMarkers().filter(
+          (marker) => marker.kind === 'start' && /#TODO/i.test(`${marker.object.artist ?? ''} ${marker.object.title ?? ''}`)
+        );
+        if (candidates.length === 0) return noteStatus('brak znaczników utworów z #TODO');
+        const button = $('wave-shazam-todo');
+        shazamBusy = true;
+        button.disabled = true;
+        let found = 0;
+        let errors = 0;
+        try {
+          for (const [index, marker] of candidates.entries()) {
+            if (state.episode?.id !== id) break;
+            setStatus('saving', `Shazam #TODO: ${index + 1}/${candidates.length}…`, 'rozpoznawanie utworów z #TODO');
+            const result = await recognizeMarker(marker, { announce: false });
+            if (state.episode?.id !== id) break;
+            if (result === 'found') found += 1;
+            else if (result === 'error') errors += 1;
+          }
+          if (state.episode?.id === id) {
+            noteStatus(`Shazam #TODO: rozpoznano ${found} z ${candidates.length}${errors ? `, błędów ${errors}` : ''}`);
+          }
+        } finally {
+          shazamBusy = false;
+          if (state.episode?.id === id) button.disabled = false;
+        }
+      };
+
+      $('wave-menu-shazam').addEventListener('click', () => {
+        const marker = menuMarker;
+        closeMenu();
+        if (marker) void recognizeTrackMarker(marker);
+      });
+
+      let radioBusy = false;
+      const recognizeFromRadio = async (marker, { announce = true } = {}) => {
+        if (!state.episode || marker?.kind !== 'start') return 'error';
+        const object = marker.object;
+        const id = state.episode.id;
+        if (announce) setStatus('saving', 'API Radia: szukam…', 'rozpoznawanie z playlisty Polskiego Radia');
+        try {
+          const response = await fetch('/api/radio-match', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ id, start: Number(object.start) }),
+          });
+          const data = await response.json().catch(() => ({}));
+          if (state.episode?.id !== id) return 'changed';
+          if (!response.ok) {
+            if (announce) noteStatus(`API Radia: ${data.error ?? `serwer odpowiedział ${response.status}`}`);
+            return 'error';
+          }
+          if (!data.found) {
+            if (announce) noteStatus('API Radia: nie znalazłem utworu w pobliżu tego znacznika');
+            return 'none';
+          }
+          pushUndo();
+          if (data.song.artist?.trim()) object.artist = data.song.artist.trim();
+          if (data.song.title?.trim()) object.title = data.song.title.trim();
+          if (data.song.album?.trim()) object.album = data.song.album.trim();
+          if (state.addTracks.includes(object)) delete object.unrecognized;
+          markDirty();
+          renderTracks();
+          renderAdded();
+          buildMarkers();
+          if (announce) noteStatus(`API Radia: ${object.artist} — ${object.title} (start ±${Math.round(data.diff)} s)`);
+          return 'found';
+        } catch (error) {
+          if (announce) noteStatus(`API Radia: ${error.message}`);
+          return 'error';
+        }
+      };
+
+      const recognizeTrackFromRadio = async (marker) => {
+        if (radioBusy) return;
+        radioBusy = true;
+        try {
+          await recognizeFromRadio(marker);
+        } finally {
+          radioBusy = false;
+        }
+      };
+
+      const recognizeAllTodoFromRadio = async () => {
+        if (radioBusy || shazamBusy || !state.episode) return;
+        const id = state.episode.id;
+        const candidates = collectMarkers().filter(
+          (marker) => marker.kind === 'start' && /#TODO/i.test(`${marker.object.artist ?? ''} ${marker.object.title ?? ''}`)
+        );
+        if (candidates.length === 0) return noteStatus('brak znaczników utworów z #TODO');
+        const button = $('wave-radio-todo');
+        radioBusy = true;
+        button.disabled = true;
+        let found = 0;
+        let errors = 0;
+        try {
+          for (const [index, marker] of candidates.entries()) {
+            if (state.episode?.id !== id) break;
+            setStatus('saving', `API Radia #TODO: ${index + 1}/${candidates.length}…`, 'rozpoznawanie z playlisty Polskiego Radia');
+            const result = await recognizeFromRadio(marker, { announce: false });
+            if (state.episode?.id !== id) break;
+            if (result === 'found') found += 1;
+            else if (result === 'error') errors += 1;
+          }
+          if (state.episode?.id === id) {
+            noteStatus(`API Radia #TODO: rozpoznano ${found} z ${candidates.length}${errors ? `, błędów ${errors}` : ''}`);
+          }
+        } finally {
+          radioBusy = false;
+          if (state.episode?.id === id) button.disabled = false;
+        }
+      };
+
+      $('wave-menu-radio').addEventListener('click', () => {
+        const marker = menuMarker;
+        closeMenu();
+        if (marker) void recognizeTrackFromRadio(marker);
+      });
+
+      $('wave-radio-todo').addEventListener('click', () => void recognizeAllTodoFromRadio());
 
       $('wave-menu-merge').addEventListener('click', () => {
         const marker = menuMarker;
@@ -3804,8 +4039,10 @@
 
       $('wave-menu-add-track').addEventListener('click', () => {
         const time = menuTime;
+        const marker = menuMarker;
         closeMenu();
-        addTrackAt(time);
+        if (marker?.kind === 'weak') promoteWeak(marker);
+        else addTrackAt(time);
       });
 
       document.addEventListener(
@@ -3940,6 +4177,14 @@
           const matches = needle === '' || markerSearchText(entry.marker).includes(needle);
           entry.node.classList.toggle('is-dimmed', !matches);
         }
+      };
+
+      const syncMarkerFilterUrl = () => {
+        const link = new URL(location.href);
+        const value = $('wave-filter').value.trim();
+        if (value) link.searchParams.set('f', value);
+        else link.searchParams.delete('f');
+        if (link.href !== location.href) history.replaceState(null, '', link);
       };
 
       const positionMarkers = () => {
@@ -4363,7 +4608,7 @@
         const markerNode = event.target.closest('.wave-marker');
         if (markerNode) {
           const entry = markerNodes.get(markerNode.dataset.markerKey);
-          if (!entry || entry.marker.kind === 'weak') return;
+          if (!entry) return;
           event.preventDefault();
           openMenuAt(event.clientX, event.clientY, entry.marker.time, markerNode, entry.marker);
           return;
@@ -4432,12 +4677,18 @@
 
       $('filter').addEventListener('input', renderList);
 
-      $('wave-filter').addEventListener('input', applyMarkerFilter);
+      const initialMarkerFilter = new URLSearchParams(location.search).get('f');
+      if (initialMarkerFilter) $('wave-filter').value = initialMarkerFilter;
+      $('wave-filter').addEventListener('input', () => {
+        applyMarkerFilter();
+        syncMarkerFilterUrl();
+      });
       $('wave-filter').addEventListener('keydown', (event) => {
         if (event.key !== 'Escape' || !$('wave-filter').value) return;
         event.preventDefault();
         $('wave-filter').value = '';
         applyMarkerFilter();
+        syncMarkerFilterUrl();
       });
 
       $('add-track').addEventListener('click', () => {

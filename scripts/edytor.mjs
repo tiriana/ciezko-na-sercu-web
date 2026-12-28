@@ -6,12 +6,16 @@
  * Edytuje wyłącznie warstwę poprawek, więc kolejny import z taggera niczego nie kasuje.
  */
 import { createServer } from 'node:http';
-import { spawn } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
-import { appendFile, readFile, writeFile, rename, readdir, mkdir, rm, stat } from 'node:fs/promises';
+import { appendFile, readFile, writeFile, rename, readdir, mkdir, mkdtemp, rm, stat } from 'node:fs/promises';
 import { watch } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { promisify } from 'node:util';
+
+import { Shazam } from 'node-shazam';
 
 import {
   aliasCandidates,
@@ -29,7 +33,7 @@ import {
   validateSavePayload,
 } from '../lib/overrides.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
-import { mediaDurationOf } from './lib/timeline.mjs';
+import { mediaDurationOf, timelineFor } from './lib/timeline.mjs';
 import { findTrackGaps, toWeakMarkers } from './lib/track-gaps.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -38,6 +42,7 @@ const PORT = Number(process.env.PORT ?? 4330);
 const CACHE = resolve(process.env.EDITOR_CACHE_DIR ?? join(ROOT, '.cache'));
 const LOG = join(CACHE, 'edytor.log');
 const PEAKS = join(CACHE, 'peaks');
+const AUDIO = join(CACHE, 'audio');
 // Szkice i dziennik zapisów trzymamy poza `data/`, bo to nie jest treść strony:
 // mają ratować pracę, a nie trafiać do repozytorium.
 const DRAFTS = join(CACHE, 'drafts');
@@ -256,6 +261,127 @@ const peaksInFlight = new Map();
 
 const computePeaks = (audioUrl) => peaksFromAudio(audioUrl, { perSec: PEAKS_PER_SEC });
 
+const run = promisify(execFile);
+const SHAZAM_PROBE_SEC = 12;
+const SHAZAM_TIMEOUT_MS = 30_000;
+const shazam = new Shazam();
+const audioDownloads = new Map();
+
+const audioFile = (id, audioUrl) =>
+  join(AUDIO, `${id}-${createHash('sha1').update(audioUrl).digest('hex').slice(0, 8)}.mp3`);
+
+const ensureAudio = async (id, audioUrl) => {
+  const file = audioFile(id, audioUrl);
+  try {
+    if ((await stat(file)).size > 1_000_000) return file;
+  } catch {}
+  if (audioDownloads.has(file)) return audioDownloads.get(file);
+  const job = (async () => {
+    await mkdir(AUDIO, { recursive: true });
+    const temp = `${file}.tmp-${randomUUID()}`;
+    try {
+      await run('curl', ['-sSL', '--fail', '--max-time', '900', '-o', temp, audioUrl], { timeout: 900_000 });
+      await rename(temp, file);
+      return file;
+    } catch (error) {
+      await rm(temp, { force: true }).catch(() => {});
+      throw new Error(`nie udało się pobrać nagrania: ${error.message}`);
+    }
+  })().finally(() => audioDownloads.delete(file));
+  audioDownloads.set(file, job);
+  return job;
+};
+
+// Próbki bierzemy w skali odtwarzacza (czas znacznika), a ffmpeg tnie z pliku
+// w skali dekodera, więc pozycję dzielimy przez skalę.
+const shazamProbePlan = (start, end) => {
+  const duration = Math.max(0, end - start);
+  if (duration < 1) return [];
+  const clip = Math.min(SHAZAM_PROBE_SEC, Math.max(4, duration - 0.5));
+  const latest = Math.max(0, duration - clip);
+  const offsets = [2, 15, 45].map((offset) => Math.min(offset, latest));
+  return [...new Set(offsets.map((offset) => Math.round(offset * 100) / 100))].map((offset) => ({
+    playerStart: start + offset,
+    clip,
+  }));
+};
+
+const shazamField = (sections, field) => {
+  for (const section of sections ?? []) {
+    for (const entry of section.metadata ?? []) {
+      if (entry.title === field && entry.text) return entry.text;
+    }
+  }
+  return '';
+};
+
+const recognizeWithShazam = async (episode, id, entry, start, end) => {
+  let scale = episode?.durationSec > 0 && episode?.audioDurationSec > 0
+    ? episode.durationSec / episode.audioDurationSec
+    : null;
+  if (!scale) scale = (await timelineFor(entry.audioUrl, id)).scale || 1;
+  const audio = await ensureAudio(id, entry.audioUrl);
+  const probes = shazamProbePlan(start, end);
+  if (probes.length === 0) return { found: false };
+  const work = await mkdtemp(join(tmpdir(), 'cns-shazam-'));
+  let lastError = null;
+  try {
+    for (const [index, probe] of probes.entries()) {
+      const clip = join(work, `probe-${index}.wav`);
+      const realStart = probe.playerStart / scale;
+      const realLength = probe.clip / scale;
+      try {
+        await run('ffmpeg', [
+          '-hide_banner', '-loglevel', 'error', '-y',
+          '-ss', String(realStart), '-t', String(realLength), '-i', audio,
+          '-ar', '44100', '-ac', '1', '-c:a', 'pcm_s16le', clip,
+        ], { timeout: 30_000 });
+        let response = null;
+        for (let attempt = 0; attempt < 2; attempt += 1) {
+          try {
+            response = await Promise.race([
+              shazam.recognise(clip, 'en-US'),
+              new Promise((_, reject) => setTimeout(() => reject(new Error('Shazam nie odpowiedział')), SHAZAM_TIMEOUT_MS)),
+            ]);
+            break;
+          } catch (error) {
+            lastError = error;
+            if (attempt === 0) await new Promise((resolve) => setTimeout(resolve, 2500));
+          }
+        }
+        const found = response?.track;
+        if (!found?.title) {
+          await new Promise((resolve) => setTimeout(resolve, 1200));
+          continue;
+        }
+        const offset = response?.matches?.[0]?.offset;
+        const songStart = Number.isFinite(offset) ? Math.round((probe.playerStart - offset * scale) * 100) / 100 : null;
+        return {
+          found: true,
+          artist: found.subtitle ?? '',
+          title: found.title,
+          album: shazamField(found.sections, 'Album'),
+          start: songStart,
+          attempts: index + 1,
+        };
+      } catch (error) {
+        lastError = error;
+        await new Promise((resolve) => setTimeout(resolve, 1200));
+      } finally {
+        await rm(clip, { force: true });
+      }
+    }
+    if (lastError) {
+      throw new Error(/Unexpected token|fetch failed|network/i.test(lastError.message)
+        ? 'Shazam chwilowo nie odpowiada — spróbuj za chwilę'
+        : lastError.message);
+    }
+    return { found: false, attempts: probes.length };
+  } finally {
+    await rm(work, { recursive: true, force: true });
+  }
+};
+
 // Waveform musi być w skali odtwarzacza (nagłówek mp3 bywa krótszy niż realne audio),
 // inaczej kreska i znaczniki rozjeżdżają się ku końcowi audycji. `v2` unieważnia cache
 // policzony w starej skali.
@@ -402,6 +528,71 @@ const handleRequest = async (req, res) => {
         tags: tagRows(labels, file),
       });
       return;
+    }
+
+    if (url.pathname === '/api/radio-match' && req.method === 'POST') {
+      const payload = JSON.parse(await readBody(req));
+      const id = String(payload.id ?? '');
+      const start = Number(payload.start);
+      if (!Number.isFinite(start)) return json(res, 400, { error: 'nieprawidłowy czas znacznika' });
+      const entry = (await loadCatalog()).episodes.find((item) => item.id === id);
+      if (!entry) return json(res, 404, { error: 'nie ma takiego odcinka' });
+      const playlistPath = join(DATA, 'artifacts', id, 'playlist.json');
+      let playlist = await readJson(playlistPath, null);
+      if (!playlist?.songs) {
+        try {
+          const api = `https://apipr.polskieradio.pl/api/playlist?date=${entry.date}&antenneId=3`;
+          const response = await fetch(api);
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          const shows = await response.json();
+          const show = shows.find((item) => /ciężko na serc/i.test(item.Title ?? ''));
+          if (!show) throw new Error(`brak audycji w playliście z ${entry.date}`);
+          const showStart = Date.parse(show.Start);
+          const songs = (show.Songs ?? []).map((song, index) => {
+            const startMs = song.Start ? Date.parse(song.Start) : NaN;
+            return {
+              index: index + 1,
+              offsetSec: Number.isFinite(startMs) && Number.isFinite(showStart) ? Math.round((startMs - showStart) / 1000) : null,
+              start: song.Start ?? null,
+              duration: song.Duration ?? null,
+              artist: (song.Artist ?? '').trim() || null,
+              title: (song.Title ?? '').trim() || null,
+              album: song.AlbumTitle ?? null,
+              fileUid: song.FileUID || null,
+            };
+          });
+          playlist = { version: 1, episodeId: id, date: entry.date, showStart: show.Start, source: api, songs };
+          await mkdir(dirname(playlistPath), { recursive: true });
+          await writeJson(playlistPath, playlist);
+        } catch (error) {
+          return json(res, 502, { error: `API Radia: ${error.message}` });
+        }
+      }
+      const candidates = (playlist.songs ?? []).filter(
+        (song) => Number.isFinite(song.offsetSec) && (song.artist || song.title)
+      );
+      let best = null;
+      for (const song of candidates) {
+        const diff = Math.abs(song.offsetSec - start);
+        if (!best || diff < best.diff) best = { song, diff };
+      }
+      if (!best || best.diff > 90) return json(res, 200, { found: false });
+      return json(res, 200, { found: true, song: best.song, diff: best.diff });
+    }
+
+    if (url.pathname === '/api/recognize' && req.method === 'POST') {
+      const payload = JSON.parse(await readBody(req));
+      const id = String(payload.id ?? '');
+      const start = Number(payload.start);
+      const end = Number(payload.end);
+      if (!Number.isFinite(start) || !Number.isFinite(end) || end <= start) {
+        return json(res, 400, { error: 'nieprawidłowy zakres znacznika' });
+      }
+      const entry = (await loadCatalog()).episodes.find((item) => item.id === id);
+      if (!entry?.audioUrl) return json(res, 404, { error: 'nie ma takiego odcinka albo nagrania' });
+      const episodes = await loadEpisodes();
+      const result = await recognizeWithShazam(episodes.get(id), id, entry, start, end);
+      return json(res, 200, result);
     }
 
     if (url.pathname === '/api/settings' && req.method === 'GET') {

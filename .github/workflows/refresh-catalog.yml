@@ -51,6 +51,12 @@ jobs:
           ids=$(git ls-files --others --exclude-standard data/episodes | xargs -r -n1 basename -s .json | paste -sd, -)
           echo "ids=$ids" >> "$GITHUB_OUTPUT"
 
+      # Playlista z API Polskiego Radia daje wykonawców i tytuły niezależnie od Shazama.
+      # Jeden odczyt na dobę, zapisany jako artefakt odcinka; brak playlisty nie blokuje publikacji.
+      - name: Pobierz playlisty Polskiego Radia
+        continue-on-error: true
+        run: node scripts/playlist-tracks.mjs --missing --write --delay 1000
+
       - name: Zainstaluj zależności
         run: npm ci
 
@@ -60,7 +66,7 @@ jobs:
       - name: Zapisz zmiany
         id: commit
         run: |
-          bash scripts/push-data.sh "Katalog odcinków: odświeżenie ze strony audycji ($(date -u +%Y-%m-%d))" data/catalog.json data/episodes
+          bash scripts/push-data.sh "Katalog odcinków: odświeżenie ze strony audycji ($(date -u +%Y-%m-%d))" data/catalog.json data/episodes data/artifacts
 
       # Push wykonany GITHUB_TOKEN-em nie uruchamia innych workflowów, więc deploy odpalamy
       # jawnie — workflow_dispatch jest jedynym wyjątkiem od tej reguły. Symulacja także

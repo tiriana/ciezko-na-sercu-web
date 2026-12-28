@@ -55,6 +55,12 @@ jobs:
 
       - run: npm ci
 
+      # Niedokończone playlisty z wcześniejszych przebiegów (albo nowy odcinek przed
+      # refresh-catalog) — identify używa ich do korekty etykiet Shazama.
+      - name: Uzupełnij playlisty Polskiego Radia
+        continue-on-error: true
+        run: node scripts/playlist-tracks.mjs --missing --write --delay 1000
+
       - name: Rozpoznaj utwory
         env:
           EPISODES: ${{ inputs.episodes }}
@@ -119,7 +125,7 @@ jobs:
       - name: Commit
         id: commit
         run: |
-          bash scripts/push-data.sh "fix: rozpoznane utwory Shazamem (${GITHUB_RUN_ID})" data/episodes data/overrides
+          bash scripts/push-data.sh "fix: rozpoznane utwory Shazamem (${GITHUB_RUN_ID})" data/episodes data/overrides data/artifacts
 
       - name: Stan etapów
         if: always()

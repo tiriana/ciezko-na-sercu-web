@@ -18,6 +18,7 @@ import { Shazam } from 'node-shazam';
 
 import { frozenEpisodes } from './frozen.mjs';
 import { timelineFor, toPlayer } from './lib/timeline.mjs';
+import { findTrackGaps } from './lib/track-gaps.mjs';
 
 const run = promisify(execFile);
 
@@ -82,6 +83,7 @@ const round = (value) => Math.round(value * 100) / 100;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 const catalog = await readJson('data/catalog.json');
+const peaksIndex = await readJson('data/peaks/index.json').catch(() => null);
 const byKey = new Map();
 for (const episode of catalog.episodes) {
   byKey.set(episode.id, episode);
@@ -234,6 +236,55 @@ try {
     const tracks = [];
     let probes = 0;
 
+    // Playlista Polskiego Radia jest źródłem etykiet: Shazam podaje trafienia,
+    // a dopasowanie po przybliżonym czasie (API ma dokładność do minuty) poprawia
+    // wykonawcę i tytuł, także gdy Shazam pomylił utwór.
+    const playlist = await readJson(`data/artifacts/${entry.id}/playlist.json`).catch(() => null);
+    const playlistSongs = (playlist?.songs ?? [])
+      .filter((song) => Number.isFinite(song.offsetSec))
+      .map((song) => ({ ...song, playerStart: song.offsetSec * timeline.scale }));
+    const usedPlaylist = new Set();
+    const playlistMatch = (startPlayer) => {
+      let best = null;
+      for (const [index, song] of playlistSongs.entries()) {
+        if (usedPlaylist.has(index)) continue;
+        const diff = Math.abs(song.playerStart - startPlayer);
+        if (diff > 90) continue;
+        if (!best || diff < best.diff) best = { index, song, diff };
+      }
+      if (!best) return null;
+      usedPlaylist.add(best.index);
+      return best.song;
+    };
+
+    // Poza siatką sondujemy też końce przerw w dźwięku: to typowe granice piosenek
+    // puszczonych jedna po drugiej, których siatka co 60 s może w ogóle nie trafić.
+    const gapProbes = [];
+    const peaksMeta = peaksIndex?.episodes?.[entry.id];
+    if (peaksMeta?.audioUrl === entry.audioUrl && peaksMeta.perSec > 0) {
+      try {
+        const peaks = await readFile(`data/peaks/${entry.id}.bin`);
+        const speechInPeaksScale = windows.map((window) => ({
+          start: window.start * timeline.scale,
+          end: window.end * timeline.scale,
+        }));
+        const gaps = findTrackGaps(peaks, { speech: speechInPeaksScale, starts: [], perSec: peaksMeta.perSec });
+        const used = new Set();
+        for (const [, to] of gaps) {
+          const realTime = to / timeline.scale;
+          const block = blocks.find((item) => realTime >= item.start && realTime <= item.end);
+          if (!block) continue;
+          const start = round(Math.min(Math.max(realTime + 2, block.start), block.end - 3));
+          const end = round(Math.min(start + PROBE.probeSec, block.end));
+          if (end - start < 3 || used.has(Math.round(start))) continue;
+          used.add(Math.round(start));
+          gapProbes.push({ start, end, blockEnd: block.end });
+        }
+      } catch {
+        // brak pliku peaks — zostaje sama siatka
+      }
+    }
+
     const audioFile = join(work, `${entry.id}.mp3`);
     try {
       await downloadAudio(entry.audioUrl, audioFile);
@@ -246,39 +297,41 @@ try {
       // Zbieramy trafienia z każdej sondy i dopiero z nich składamy utwory: offset
       // mówi, gdzie w piosence jesteśmy, więc start = czas sondy − offset.
       const hits = [];
+      const allProbes = blocks.flatMap((block) =>
+        gridProbes(block, grid).map((probe) => ({ ...probe, blockEnd: block.end }))
+      );
+      allProbes.push(...gapProbes);
       let failures = 0;
-      grid: for (const block of blocks) {
-        for (const probe of gridProbes(block, grid)) {
-          const clip = join(work, `${entry.id}-${Math.round(probe.start)}.wav`);
-          try {
-            await extractClip(audioFile, probe.start, probe.end - probe.start, clip);
-            const response = await recognize(clip);
-            probes += 1;
-            failures = 0;
-            const found = response?.track;
-            if (found?.title) {
-              hits.push({
-                artist: found.subtitle?.trim() || null,
-                title: found.title.trim(),
-                album: metadata(found.sections, 'Album'),
-                probeStart: probe.start,
-                blockEnd: block.end,
-                offset: response?.matches?.[0]?.offset ?? null,
-              });
-            }
-          } catch (error) {
-            probes += 1;
-            failures += 1;
-            console.error(`   ${entry.slug}@${Math.round(probe.start)}: ${error.message}`);
-            if (failures >= MAX_CONSECUTIVE_ERRORS) {
-              console.log(`— ${entry.slug}: ${failures} próbek pod rząd bez odpowiedzi, zostawiam resztę`);
-              break grid;
-            }
-          } finally {
-            await rm(clip, { force: true });
+      grid: for (const probe of allProbes) {
+        const clip = join(work, `${entry.id}-${Math.round(probe.start)}.wav`);
+        try {
+          await extractClip(audioFile, probe.start, probe.end - probe.start, clip);
+          const response = await recognize(clip);
+          probes += 1;
+          failures = 0;
+          const found = response?.track;
+          if (found?.title) {
+            hits.push({
+              artist: found.subtitle?.trim() || null,
+              title: found.title.trim(),
+              album: metadata(found.sections, 'Album'),
+              probeStart: probe.start,
+              blockEnd: probe.blockEnd,
+              offset: response?.matches?.[0]?.offset ?? null,
+            });
           }
-          await sleep(SHAZAM_DELAY_MS);
+        } catch (error) {
+          probes += 1;
+          failures += 1;
+          console.error(`   ${entry.slug}@${Math.round(probe.start)}: ${error.message}`);
+          if (failures >= MAX_CONSECUTIVE_ERRORS) {
+            console.log(`— ${entry.slug}: ${failures} próbek pod rząd bez odpowiedzi, zostawiam resztę`);
+            break grid;
+          }
+        } finally {
+          await rm(clip, { force: true });
         }
+        await sleep(SHAZAM_DELAY_MS);
       }
 
       const grouped = new Map();
@@ -300,15 +353,16 @@ try {
         if (end - song.start < MIN_MUSIC_SEC / 3) continue;
         const startPlayer = toPlayer(song.start, timeline.scale);
         const endPlayer = toPlayer(end, timeline.scale);
+        const fromPlaylist = playlistMatch(startPlayer);
         tracks.push({
           start: startPlayer,
           end: endPlayer,
           durationSec: round(endPlayer - startPlayer),
-          artist: song.artist,
-          title: song.title,
-          album: song.album,
+          artist: fromPlaylist?.artist ?? song.artist,
+          title: fromPlaylist?.title ?? song.title,
+          album: fromPlaylist?.album ?? song.album,
           confidence: CONFIDENCE,
-          sources: ['shazam'],
+          sources: fromPlaylist ? ['shazam', 'playlista'] : ['shazam'],
           links: [],
         });
       }
@@ -349,15 +403,16 @@ try {
 
         const startPlayer = toPlayer(block.start, timeline.scale);
         const endPlayer = toPlayer(block.end, timeline.scale);
+        const fromPlaylist = playlistMatch(startPlayer);
         tracks.push({
           start: startPlayer,
           end: endPlayer,
           durationSec: round(endPlayer - startPlayer),
-          artist: found.subtitle?.trim() || null,
-          title: found.title.trim(),
-          album: metadata(found.sections, 'Album'),
+          artist: fromPlaylist?.artist ?? (found.subtitle?.trim() || null),
+          title: fromPlaylist?.title ?? found.title.trim(),
+          album: fromPlaylist?.album ?? metadata(found.sections, 'Album'),
           confidence: CONFIDENCE,
-          sources: ['shazam'],
+          sources: fromPlaylist ? ['shazam', 'playlista'] : ['shazam'],
           links: [],
         });
       }
