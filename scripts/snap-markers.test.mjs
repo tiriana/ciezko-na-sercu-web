@@ -1,5 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 
 import { reviewKeyOf, snapMarkers } from './lib/markers.mjs';
 
@@ -62,4 +63,10 @@ test('znaczniki z „ok” i zmienione ręcznie są pomijane', () => {
     []
   );
   assert.deepEqual(snap({ tracks: [track], topics: [topic], speech, protectedTracks: new Set([0]), protectedTopics: new Set([0]) }), []);
+});
+
+test('--write bez odcinków kończy się błędem', () => {
+  const result = spawnSync(process.execPath, [new URL('./snap-markers.mjs', import.meta.url).pathname, '--write'], { encoding: 'utf8' });
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /--write wymaga wskazania odcinków/);
 });

@@ -67,6 +67,11 @@ const args = process.argv.slice(2);
 const write = args.includes('--write');
 const wanted = args.filter((arg) => !arg.startsWith('--'));
 
+if (write && wanted.length === 0) {
+  console.error('--write wymaga wskazania odcinków (id lub slug).');
+  process.exit(1);
+}
+
 const root = process.cwd();
 const catalog = readJson(path.join(root, 'data/catalog.json'), { episodes: [] });
 const byKey = new Map();
