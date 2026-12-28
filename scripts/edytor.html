@@ -678,6 +678,9 @@
       .wave-marker:focus .wave-marker-line,
       .wave-marker.is-selected .wave-marker-line { width: 2px; margin-left: -1px; }
       .wave-marker.is-topic { color: #1f6f6b; }
+      .wave-marker.is-weak { color: #b86e00; cursor: pointer; opacity: 0.75; }
+      .wave-marker.is-weak .wave-marker-line { background: none; border-left: 1.5px dashed currentColor; width: 0; }
+      .wave-marker.is-weak .wave-marker-dot { background: var(--surface); border: 2px solid currentColor; box-sizing: border-box; top: 14px; }
       /* Nakładające się znaczniki leżą jeden na drugim; o tym, który jest wyżej,
          decyduje kolejność warstw, a najechanie i fokus zawsze wyciągają swój. */
       .wave-marker { z-index: 2; }
@@ -957,6 +960,13 @@
                   aria-label="Dodaj utwór w miejscu kursora"
                   disabled
                 >＋ utwór</button>
+                <button
+                  type="button"
+                  id="wave-find-weak"
+                  title="Rozpoznaj słabe znaczniki utworów, wnioskując z przerw w dźwięku"
+                  aria-label="Rozpoznaj słabe znaczniki utworów z przerw w dźwięku"
+                  disabled
+                >≈ przerwy</button>
                 <button type="button" id="wave-prev" title="Poprzedni znacznik" aria-label="Poprzedni znacznik" disabled>‹</button>
                 <button type="button" id="wave-next" title="Następny znacznik" aria-label="Następny znacznik" disabled>›</button>
                 <button
@@ -2352,7 +2362,11 @@
         audio.play();
       };
 
+      let weakMarkers = [];
+
       const openEpisode = async (id, { deferAutoSelection = false } = {}) => {
+        const urlNow = new URL(location.href);
+        const wantedMarker = urlNow.searchParams.get('id') === id ? urlNow.searchParams.get('m') : null;
         cancelAutoSave();
         pendingAutoSelection = null;
         pendingDraft = null;
@@ -2392,6 +2406,7 @@
         state.addTopics = (data.addTopics ?? []).map((topic) => ({ ...topic }));
         state.hiddenTracks = (data.raw?.tracks ?? []).filter((fix) => fix.hide);
         state.hiddenTopics = (data.raw?.topics ?? []).filter((fix) => fix.hide);
+        weakMarkers = (data.weakMarkers ?? []).map((item) => ({ ...item }));
 
         $('empty').hidden = true;
         $('editor').hidden = false;
@@ -2432,7 +2447,12 @@
         pendingAutoSelection = async () => {
           const [loaded] = await Promise.all([reviewedReady, waveReady]);
           if (!loaded || state.episode?.id !== data.id || wave.id !== data.id || !wave.peaks) return;
-          selectFirstUnreviewed();
+          const wanted = Number(wantedMarker);
+          const target = wantedMarker === null
+            ? null
+            : [...markerNodes.values()].map((entry) => entry.marker).find((marker) => Math.abs(marker.time - wanted) < 0.006);
+          if (target) selectMarker(target);
+          else selectFirstUnreviewed();
         };
         if (!deferAutoSelection) void pendingAutoSelection();
         offerDraft(data.id);
@@ -2484,7 +2504,7 @@
       };
 
       const setWaveTools = (enabled) => {
-        for (const id of ['wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-add', 'wave-add-track', 'wave-recompute']) $(id).disabled = !enabled;
+        for (const id of ['wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-add', 'wave-add-track', 'wave-find-weak', 'wave-recompute']) $(id).disabled = !enabled;
       };
 
       const drawWave = () => {
@@ -2705,6 +2725,18 @@
         return markers;
       };
 
+      const collectWeak = () =>
+        weakMarkers.map((item) => ({
+          kind: 'weak',
+          object: item,
+          time: Number(item.start),
+          priority: 3,
+          name: `Słaby znacznik utworu (cisza ${Number(item.silence).toFixed(1)} s)`,
+          reviewKey: null,
+          reviewed: false,
+          key: `weak:${Number(item.start).toFixed(2)}`,
+        }));
+
       const updateCounts = () => {
         const node = $('wave-count');
         const markers = collectMarkers();
@@ -2792,6 +2824,7 @@
       const MIN_FRAGMENT = 1;
 
       const markerHint = (marker) => {
+        if (marker.kind === 'weak') return `${marker.name}, ${fmtPrecise(marker.time)} — do sprawdzenia`;
         const length = fragmentLength(marker.object, marker.kind === 'start');
         return `${marker.name}, ${fmtPrecise(marker.time)}; długość ${formatFragmentLength(length)} — przeciągnij albo ←/→; Del usuwa; Shift+Enter = ok`;
       };
@@ -2821,6 +2854,10 @@
           node.textContent = 'Nie wybrano znacznika';
           return;
         }
+        if (marker.kind === 'weak') {
+          node.textContent = `${marker.name} · ${fmtPrecise(marker.time)} · do sprawdzenia`;
+          return;
+        }
         const length = fragmentLength(marker.object, marker.kind === 'start');
         const status = marker.reviewed ? 'ok' : 'bez ok';
         node.textContent = `${marker.name} · ${fmtPrecise(marker.time)} · długość ${formatFragmentLength(length)} · ${status}`;
@@ -2834,6 +2871,11 @@
         }
         for (const row of document.querySelectorAll('tr.is-selected[data-marker-object-key]')) row.classList.remove('is-selected');
         renderActiveMarker();
+        const link = new URL(location.href);
+        const selectedMarker = markerNodes.get(selectedMarkerKey)?.marker;
+        if (selectedMarker) link.searchParams.set('m', selectedMarker.time.toFixed(2));
+        else link.searchParams.delete('m');
+        if (link.href !== location.href) history.replaceState(null, '', link);
         if (!selectedMarkerKey) return;
         const row = document.querySelector(`tr[data-marker-object-key="${selectedObjectKey}"]`);
         row?.classList.add('is-selected');
@@ -3784,7 +3826,27 @@
       closeOnViewportScroll(() => closeMenu());
       closeOnViewportResize(() => closeMenu());
 
+      const bindWeakMarker = (node, marker) => {
+        node.addEventListener('keydown', (event) => {
+          if (event.key !== 'Delete' && event.key !== 'Backspace') return;
+          event.preventDefault();
+          event.stopPropagation();
+          void postWeak({ remove: marker.time });
+        });
+        node.addEventListener('pointerdown', (event) => {
+          if (event.button !== 0 || !wave.peaks) return;
+          event.stopPropagation();
+          event.preventDefault();
+          node.focus({ preventScroll: true });
+          selectedMarkerKey = marker.key;
+          selectedObjectKey = objectKey(marker.object);
+          syncMarkerSelection();
+          seek(marker.time);
+        });
+      };
+
       const bindMarker = (node, marker) => {
+        if (marker.kind === 'weak') return bindWeakMarker(node, marker);
         node.addEventListener('pointerdown', (event) => {
           if (event.button !== 0 || !wave.peaks) return;
           event.stopPropagation();
@@ -3903,7 +3965,7 @@
       const buildMarkers = () => {
         const container = $('wave-markers');
         const focusedKey = document.activeElement?.dataset?.markerKey;
-        const markers = collectMarkers();
+        const markers = [...collectMarkers(), ...collectWeak()];
         const seen = new Set();
         for (const marker of markers) {
           seen.add(marker.key);
@@ -4257,6 +4319,28 @@
       $('wave-add').addEventListener('click', () => addTopicAt($('audio').currentTime));
       $('wave-add-track').addEventListener('click', () => addTrackAt($('audio').currentTime));
 
+      const postWeak = async (body) => {
+        const id = state.episode?.id;
+        if (!id) return;
+        const response = await fetch('/api/weak-markers', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ id, ...body }),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) return noteStatus(data.error ?? `serwer odpowiedział ${response.status}`);
+        if (state.episode?.id !== id) return;
+        weakMarkers = data.markers;
+        buildMarkers();
+        return data.markers;
+      };
+
+      $('wave-find-weak').addEventListener('click', async () => {
+        const starts = collectMarkers().map((marker) => marker.time);
+        const found = await postWeak({ starts });
+        if (found) noteStatus(`słabe znaczniki: ${found.length}`);
+      });
+
       stageEl().addEventListener('contextmenu', (event) => {
         if (!wave.peaks) return;
         // Na znaczniku nie ma jeszcze własnych akcji — zostawiamy menu przeglądarki
@@ -4264,7 +4348,7 @@
         const markerNode = event.target.closest('.wave-marker');
         if (markerNode) {
           const entry = markerNodes.get(markerNode.dataset.markerKey);
-          if (!entry) return;
+          if (!entry || entry.marker.kind === 'weak') return;
           event.preventDefault();
           openMenuAt(event.clientX, event.clientY, entry.marker.time, markerNode, entry.marker);
           return;

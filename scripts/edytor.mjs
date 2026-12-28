@@ -30,6 +30,7 @@ import {
 } from '../lib/overrides.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
 import { mediaDurationOf } from './lib/timeline.mjs';
+import { findTrackGaps, toWeakMarkers } from './lib/track-gaps.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = resolve(process.env.EDITOR_DATA_DIR ?? join(ROOT, 'data'));
@@ -311,6 +312,28 @@ const handleRequest = async (req, res) => {
       return json(res, 200, { version: 1, id, reviewed: data.episodes?.[id] ?? {} });
     }
 
+    if (url.pathname === '/api/weak-markers' && req.method === 'POST') {
+      const payload = JSON.parse(await readBody(req));
+      const id = String(payload.id ?? '');
+      const entry = (await loadCatalog()).episodes.find((item) => item.id === id);
+      if (!entry) return json(res, 404, { error: 'nie ma takiego odcinka' });
+      const file = join(DATA, 'artifacts', id, 'weak-markers.json');
+      const current = (await readJson(file, { markers: [] })).markers ?? [];
+      let markers;
+      if (payload.remove !== undefined) {
+        markers = current.filter((item) => Math.abs(item.start - Number(payload.remove)) > 0.006);
+      } else {
+        const spans = await readJson(join(DATA, 'artifacts', id, 'speech-spans.json'), null);
+        if (!spans) return json(res, 409, { error: 'brak bloków mowy tego odcinka — bez nich nie odróżnię muzyki od rozmowy' });
+        const peaks = await loadPeaks(id, entry.audioUrl);
+        const starts = (payload.starts ?? []).map(Number).filter(Number.isFinite);
+        markers = toWeakMarkers(findTrackGaps(peaks, { speech: spans.spans ?? [], starts }));
+      }
+      await mkdir(dirname(file), { recursive: true });
+      await writeJson(file, { version: 1, markers });
+      return json(res, 200, { ok: true, markers });
+    }
+
     if (url.pathname === '/api/reviewed' && req.method === 'POST') {
       const payload = JSON.parse(await readBody(req));
       const id = String(payload.id ?? '');
@@ -464,6 +487,7 @@ const handleRequest = async (req, res) => {
         previousTitles: entry.previousTitles ?? [],
         title: titles.titles?.[id]?.title ?? '',
         hasEpisode: episodes.has(id),
+        weakMarkers: (await readJson(join(DATA, 'artifacts', id, 'weak-markers.json'), { markers: [] })).markers ?? [],
         tracks: applyOverrides(episodes.get(id), overrides.get(id))?.tracks ?? [],
         topics: applyOverrides(episodes.get(id), overrides.get(id))?.topics ?? [],
         original: {
