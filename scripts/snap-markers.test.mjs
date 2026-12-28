@@ -65,6 +65,30 @@ test('znaczniki z „ok” i zmienione ręcznie są pomijane', () => {
   assert.deepEqual(snap({ tracks: [track], topics: [topic], speech, protectedTracks: new Set([0]), protectedTopics: new Set([0]) }), []);
 });
 
+test('utwór po zapowiedzi na cichym wstępie zaczyna się zaraz po ostatnim słowie', () => {
+  const moves = snapMarkers({
+    peaks: peaks(600, [[0, 600]]),
+    perSec: PER_SEC,
+    skipBeforeSec: 0,
+    topics: [{ start: 1, label: 'Wejście', _baseIndex: 0 }],
+    tracks: [{ start: 25, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+    speech: [{ start: 2, end: 12 }],
+  }).filter((move) => move.kind === 'track');
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 12.3);
+});
+
+test('mowa sprzed poprzedniego znacznika nie przesuwa utworu', () => {
+  const moves = snapMarkers({
+    peaks: peaks(600, [[0, 600]]),
+    perSec: PER_SEC,
+    skipBeforeSec: 0,
+    tracks: [{ start: 3, artist: 'A', title: 'a', _index: 0 }, { start: 25, artist: 'Zespół', title: 'Utwór', _index: 1 }],
+    speech: [{ start: 0.5, end: 2.5 }],
+  });
+  assert.deepEqual(moves, []);
+});
+
 test('--write bez odcinków kończy się błędem', () => {
   const result = spawnSync(process.execPath, [new URL('./snap-markers.mjs', import.meta.url).pathname, '--write'], { encoding: 'utf8' });
   assert.equal(result.status, 1);

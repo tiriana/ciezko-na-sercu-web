@@ -63,6 +63,16 @@ const findTopicSnap = (time, options) => {
   return candidate !== null && candidate - time >= minTopicDeltaSec ? candidate : null;
 };
 
+// Cicha końcówka zapowiedzi i wstęp utworu nie są ciszą w peaks, więc nie ma progu do
+// wykrycia startu — ale gdy między poprzednim znacznikiem a tym jest tylko zapowiedź,
+// muzyka zaczyna się zaraz po jej ostatnim słowie.
+const musicAfterAnnouncement = (time, previous, { markerStarts, speechLeadSec, announcementGapSec }) => {
+  if (!previous || time - previous.end > announcementGapSec) return null;
+  const before = markerStarts.filter((start) => start < time - 0.01).at(-1);
+  if (before === undefined || before > previous.start) return null;
+  return round(previous.end + speechLeadSec);
+};
+
 const findTrackSnap = (time, options) => {
   const { speech, peaks, perSec, threshold, skipBeforeSec, minTrackDeltaSec, speechLeadSec, trackBackSec } = options;
   if (time < skipBeforeSec) return null;
@@ -76,7 +86,8 @@ const findTrackSnap = (time, options) => {
   const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
   if (peaks[frame] < threshold) return null;
   const previous = speech.filter((span) => span.end <= time).sort((left, right) => right.end - left.end)[0];
-  const candidate = onsetBefore(time, peaks, perSec, threshold, trackBackSec, 5);
+  const onset = onsetBefore(time, peaks, perSec, threshold, trackBackSec, 5);
+  const candidate = onset ?? musicAfterAnnouncement(time, previous, options);
   if (candidate === null || (previous && candidate < previous.end - 0.1)) return null;
   return time - candidate >= minTrackDeltaSec ? candidate : null;
 };
@@ -98,6 +109,7 @@ export function snapMarkers({
   topicBackSec = 8,
   topicForwardSec = 0.5,
   trackBackSec = 10,
+  announcementGapSec = 25,
 }) {
   if (!peaks?.length || !(perSec > 0)) return [];
   const threshold = activityThreshold(peaks);
@@ -116,6 +128,8 @@ export function snapMarkers({
     topicBackSec,
     topicForwardSec,
     trackBackSec,
+    announcementGapSec,
+    markerStarts: [...tracks.map((track) => track.start), ...topics.map((topic) => topic.start)].sort((left, right) => left - right),
   };
   const moves = [];
 
