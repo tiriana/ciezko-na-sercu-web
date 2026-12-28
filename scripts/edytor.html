@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Edytor osi czasu</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <style>
       :root {
         --bg: #f4f2ef;
@@ -106,6 +107,7 @@
       .list button .episode-list__title-text { flex: 1 1 auto; min-width: 0; }
       .episode-progress-slot { display: inline-flex; flex: 0 0 7px; width: 7px; height: 7px; }
       .list button .episode-all-ok { display: block; width: 7px; height: 7px; border-radius: 50%; background: var(--ok); }
+      .list button .episode-some-ok { display: block; width: 7px; height: 7px; box-sizing: border-box; border-radius: 50%; border: 1.5px solid var(--ok); }
       .list time { display: block; color: var(--muted); font-size: 11px; }
       .main { padding: 16px 20px 60px; }
       .empty { color: var(--muted); }
@@ -297,7 +299,7 @@
         font-weight: 600;
       }
       .outbox-sync[hidden] { display: none; }
-      #editor > .toolbar .reload-prompt {
+      header .reload-prompt {
         padding: 3px 9px;
         border: 1px solid #d99b00;
         border-radius: 5px;
@@ -308,9 +310,9 @@
         font-weight: 600;
         cursor: pointer;
       }
-      #editor > .toolbar .reload-prompt:hover { background: #fbe9c2; color: #7a5a08; border-color: #b88300; }
-      #editor > .toolbar .reload-prompt[hidden] { display: none; }
-      #editor > .toolbar .reload-prompt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+      header .reload-prompt:hover { background: #fbe9c2; color: #7a5a08; border-color: #b88300; }
+      header .reload-prompt[hidden] { display: none; }
+      header .reload-prompt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
       .auto-save {
         display: inline-flex;
         align-items: center;
@@ -683,6 +685,26 @@
       .wave-marker.is-reviewed { z-index: 3; }
       .wave-marker:hover, .wave-marker:focus,
       .wave-marker.is-selected { z-index: 5; }
+      .wave-quick-ok {
+        position: absolute;
+        top: 22px;
+        z-index: 6;
+        width: 20px;
+        height: 20px;
+        padding: 0;
+        border: 1.5px solid #1f7a4a;
+        border-radius: 50%;
+        background: var(--surface);
+        color: #1f7a4a;
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 1;
+        cursor: pointer;
+        pointer-events: auto;
+      }
+      .wave-quick-ok.is-topic { top: auto; bottom: 22px; }
+      .wave-quick-ok.is-reviewed { background: #1f7a4a; color: #fffdfb; }
+      .wave-quick-ok[hidden] { display: none; }
       .wave-marker-line {
         position: absolute;
         top: 0;
@@ -784,6 +806,20 @@
         cursor: pointer;
       }
       .wave-fallback button:hover { border-color: var(--accent); color: var(--accent); }
+      .wave-active {
+        margin: 0;
+        padding: 0 10px;
+        height: 30px;
+        line-height: 30px;
+        border-top: 1px solid var(--line);
+        font-size: 12.5px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-variant-numeric: tabular-nums;
+        color: var(--muted);
+      }
+      .wave-active.is-active { color: var(--text); }
       .wave-hint { margin: 0; padding: 5px 10px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); }
 
       @media (max-width: 760px) {
@@ -816,6 +852,9 @@
         <a href="#/ustawienia" data-tab="ustawienia">Ustawienia</a>
       </nav>
       <span class="hint" id="tab-hint">klik w czas = przewiń, „weź czas” = wpisz pozycję z playera</span>
+      <button type="button" class="reload-prompt" id="reload-prompt" hidden>
+        nowa wersja edytora — zapisz pracę i odśwież
+      </button>
     </header>
 
     <aside class="net-banner" id="net-banner" role="alert" hidden>
@@ -948,7 +987,9 @@
               aria-label="Waveform nagrania: kółko przybliża, strzałki przesuwają okno, klik przewija, prawy przycisk dodaje wejście lub utwór"
             >
               <canvas id="wave-canvas" aria-hidden="true"></canvas>
-              <div class="wave-markers" id="wave-markers"></div>
+              <div class="wave-markers" id="wave-markers">
+                <button type="button" class="wave-quick-ok" id="wave-quick-ok" hidden>✓</button>
+              </div>
               <div class="wave-playhead" id="wave-playhead" hidden></div>
               <p class="wave-status" id="wave-status" hidden></p>
               <div class="wave-fallback" id="wave-fallback" hidden>
@@ -960,6 +1001,7 @@
                 <button type="button" id="wave-retry">spróbuj ponownie</button>
               </div>
             </div>
+            <p class="wave-active" id="wave-active" aria-live="polite">Nie wybrano znacznika</p>
             <p class="wave-hint">
               kółko = zoom, tło = przesuń, klik = przewiń, dwuklik = graj, spacja = graj/pauza; Shift+N = wejście, Shift+T = utwór; znaczniki: przeciągnij, Tab + ←/→ (Shift = 1 s), Del usuń, Shift+Enter = ok, N/P albo przyciski „bez ok” = następny/poprzedni bez ok; początek tnie poprzedni fragment
             </p>
@@ -1045,9 +1087,6 @@
               auto-zapis
             </label>
             <span class="outbox-sync" id="outbox-sync" role="status" aria-live="polite" hidden>synchronizacja…</span>
-            <button type="button" class="reload-prompt" id="reload-prompt" hidden>
-              edytor zmieniony — odśwież
-            </button>
             <span class="save-state" id="status" data-state="clean" role="status" aria-live="polite">
               <span class="save-dot" aria-hidden="true"></span>
               <span class="save-text">brak zmian</span>
@@ -1175,12 +1214,16 @@
           const slot = button.querySelector('.episode-progress-slot');
           if (!slot) continue;
           slot.textContent = '';
-          if (!progress || progress.total === 0 || progress.ok !== progress.total) continue;
+          if (!progress || progress.total === 0 || progress.ok === 0) continue;
+          const all = progress.ok === progress.total;
           const dot = document.createElement('span');
-          dot.className = 'episode-all-ok';
+          dot.className = all ? 'episode-all-ok' : 'episode-some-ok';
           dot.setAttribute('role', 'img');
-          dot.setAttribute('aria-label', 'wszystkie znaczniki oznaczone jako ok');
-          dot.title = 'wszystkie znaczniki oznaczone jako ok';
+          const hint = all
+            ? 'wszystkie znaczniki oznaczone jako ok'
+            : `zamrożony przed automatami: ${progress.ok} z ${progress.total} znaczników ok`;
+          dot.setAttribute('aria-label', hint);
+          dot.title = hint;
           slot.append(dot);
         }
       };
@@ -2331,6 +2374,9 @@
           return;
         }
         state.episode = data;
+        const link = new URL(location.href);
+        link.searchParams.set('id', data.id);
+        history.replaceState(null, '', link);
         reviewed = new Set();
         undoStack.length = 0;
         editBurst.key = null;
@@ -2750,6 +2796,36 @@
         return `${marker.name}, ${fmtPrecise(marker.time)}; długość ${formatFragmentLength(length)} — przeciągnij albo ←/→; Del usuwa; Shift+Enter = ok`;
       };
 
+      const placeQuickOk = () => {
+        const button = $('wave-quick-ok');
+        const entry = markerNodes.get(selectedMarkerKey);
+        if (!entry || entry.node.hidden || !entry.marker.reviewKey || !(wave.span > 0)) {
+          button.hidden = true;
+          return;
+        }
+        const { marker } = entry;
+        button.hidden = false;
+        button.classList.toggle('is-topic', marker.kind === 'topic');
+        button.classList.toggle('is-reviewed', Boolean(marker.reviewed));
+        button.title = marker.reviewed ? 'Zdejmij ok (Shift+Enter)' : 'Oznacz jako ok (Shift+Enter)';
+        button.setAttribute('aria-label', button.title);
+        button.style.left = `${((marker.time - wave.start) / wave.span) * stageEl().clientWidth + 12}px`;
+      };
+
+      const renderActiveMarker = () => {
+        const marker = markerNodes.get(selectedMarkerKey)?.marker;
+        const node = $('wave-active');
+        node.classList.toggle('is-active', Boolean(marker));
+        placeQuickOk();
+        if (!marker) {
+          node.textContent = 'Nie wybrano znacznika';
+          return;
+        }
+        const length = fragmentLength(marker.object, marker.kind === 'start');
+        const status = marker.reviewed ? 'ok' : 'bez ok';
+        node.textContent = `${marker.name} · ${fmtPrecise(marker.time)} · długość ${formatFragmentLength(length)} · ${status}`;
+      };
+
       const syncMarkerSelection = () => {
         for (const [key, entry] of markerNodes) {
           const selected = key === selectedMarkerKey;
@@ -2757,6 +2833,7 @@
           entry.node.title = markerHint(entry.marker);
         }
         for (const row of document.querySelectorAll('tr.is-selected[data-marker-object-key]')) row.classList.remove('is-selected');
+        renderActiveMarker();
         if (!selectedMarkerKey) return;
         const row = document.querySelector(`tr[data-marker-object-key="${selectedObjectKey}"]`);
         row?.classList.add('is-selected');
@@ -2837,6 +2914,7 @@
         const label = `${marker.name}, ${fmtPrecise(marker.time)}`;
         node.setAttribute('aria-label', label);
         node.title = markerHint(marker);
+        if (marker.key === selectedMarkerKey) renderActiveMarker();
       };
 
       // Skoki po znacznikach: ‹/› (oraz przecinek i kropka na scenie) tylko przesuwają
@@ -3402,8 +3480,6 @@
         const opener = editOpener;
         editOpener = null;
         if (!keepFocus) opener?.focus?.({ preventScroll: true });
-        // Nowy kod czekał na to zamknięcie; chwila zwłoki pozwala dojść zapisowi.
-        if (staleCode) setTimeout(reloadWithFreshCode, 600);
       };
 
       const snapSeconds = (value) => Math.round(Number(value) * 100) / 100;
@@ -3714,6 +3790,9 @@
           event.stopPropagation();
           event.preventDefault();
           node.focus({ preventScroll: true });
+          selectedMarkerKey = marker.key;
+          selectedObjectKey = objectKey(marker.object);
+          syncMarkerSelection();
           const rect = stageEl().getBoundingClientRect();
           const originX = event.clientX;
           let moved = false;
@@ -3791,6 +3870,7 @@
         const width = stageEl().clientWidth;
         if (!wave.peaks || !wave.span || !width) {
           for (const entry of markerNodes.values()) entry.node.hidden = true;
+          placeQuickOk();
           return;
         }
 
@@ -3808,7 +3888,17 @@
           node.style.left = `${x}px`;
           node.setAttribute('aria-label', `${marker.name}, ${fmtPrecise(marker.time)}`);
         }
+        placeQuickOk();
       };
+
+      for (const type of ['pointerdown', 'mousedown', 'dblclick', 'contextmenu']) {
+        $('wave-quick-ok').addEventListener(type, (event) => event.stopPropagation());
+      }
+      $('wave-quick-ok').addEventListener('click', (event) => {
+        event.stopPropagation();
+        const marker = markerNodes.get(selectedMarkerKey)?.marker;
+        if (marker) toggleReviewed(marker);
+      });
 
       const buildMarkers = () => {
         const container = $('wave-markers');
@@ -4530,7 +4620,6 @@
 
       const reloadPrompt = $('reload-prompt');
       let serverMtime = null;
-      let staleCode = false;
 
       // `?v=` unieważnia cache przeglądarki i bfcache: bez tego zdarzało się, że karta
       // po przeładowaniu dalej miała stary plik i nowe zachowanie „nie działało”.
@@ -4551,12 +4640,7 @@
         // znaczy, że karta jest starsza niż kod (np. po restarcie serwera).
         const stale = first ? mtime > pageLoadedAt : changed;
         if (!stale) return;
-        staleCode = true;
         reloadPrompt.hidden = false;
-        // Kopia robocza i sesja wracają po przeładowaniu same, więc podmieniamy stronę
-        // bez pytania. Czekamy tylko na zamknięcie okna edycji, bo w nim jest wpisany
-        // tekst, którego nie ma jeszcze w żadnym stanie.
-        if (editForm.hidden) reloadWithFreshCode();
       };
 
       const eventsSource = new EventSource('/api/events');
@@ -4616,12 +4700,13 @@
         sweepDrafts();
         const saved = takeSession();
         await load();
-        if (saved) {
+        const requested = new URLSearchParams(location.search).get('id');
+        // Link z ?id= innego odcinka wygrywa z sesją; odświeżenie tego samego ją zachowuje.
+        if (saved && (!requested || requested === saved.id)) {
           await restoreSession(saved);
           return;
         }
         // Bez sesji i bez ?id= otwieramy najnowszy odcinek, żeby edytor nigdy nie był pusty.
-        const requested = new URLSearchParams(location.search).get('id');
         const target = episodes.some((entry) => entry.id === requested) ? requested : episodes[0]?.id;
         if (!target) return;
         $('empty').textContent = 'wczytuję odcinek…';

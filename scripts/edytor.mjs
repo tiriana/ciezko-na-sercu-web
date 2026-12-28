@@ -292,6 +292,12 @@ const handleRequest = async (req, res) => {
       return;
     }
 
+    if (url.pathname === '/favicon.svg') {
+      res.writeHead(200, { 'content-type': 'image/svg+xml; charset=utf-8', 'cache-control': 'no-store' });
+      res.end(await readFile(join(ROOT, 'scripts', 'edytor-favicon.svg'), 'utf8'));
+      return;
+    }
+
     // Szybka sonda dla karty, która straciła SSE: lekka, bez czytania danych.
     if (url.pathname === '/api/health') {
       return json(res, 200, { ok: true, uptime: Math.round(process.uptime()), pid: process.pid });
