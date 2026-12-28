@@ -2728,6 +2728,29 @@ main {
   }
 }
 
+.audio-bar__nav {
+  display: none;
+  place-items: center;
+  width: 40px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.audio-bar__nav svg {
+  width: 22px;
+  height: 22px;
+}
+
+.audio-bar__nav:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
 .audio-bar__extras {
   display: flex;
   flex: 0 0 auto;
@@ -2884,7 +2907,98 @@ main {
   display: none;
 }
 
-@media (max-width: 860px) {
+/* Telefon: trzy rzędy — tytuł z zamknięciem, oś czasu na całą szerokość, transport ze skokiem.
+   Głośność znika (są przyciski w telefonie), a oś dostaje duży obszar dotyku. */
+@media (max-width: 720px) {
+  .audio-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'meta close'
+      'timeline timeline'
+      'transport transport';
+    gap: 6px 12px;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .audio-bar__badge,
+  .audio-bar__volume {
+    display: none;
+  }
+
+  .audio-bar__meta {
+    grid-area: meta;
+  }
+
+  .audio-bar__title {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .audio-bar__extras {
+    display: contents;
+  }
+
+  .audio-bar__close {
+    grid-area: close;
+    width: 44px;
+    height: 44px;
+    margin: -6px -12px 0 0;
+    align-self: start;
+    justify-self: end;
+  }
+
+  .audio-bar__timeline {
+    grid-area: timeline;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 8px 0;
+  }
+
+  .audio-bar__time {
+    width: auto;
+    min-width: 4.4ch;
+    font-size: 13px;
+  }
+
+  .audio-bar__progress {
+    height: 6px;
+  }
+
+  .audio-bar__progress::before {
+    content: '';
+    position: absolute;
+    inset: -16px 0;
+  }
+
+  .audio-bar__transport {
+    grid-area: transport;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .audio-bar__nav {
+    display: inline-grid;
+  }
+
+  .audio-bar__skip {
+    min-width: 40px;
+    height: 48px;
+    font-size: 14px;
+  }
+
+  .audio-bar__toggle {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .audio-bar__jump {
+    display: none;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 860px) {
   .audio-bar {
     flex-wrap: wrap;
     gap: 10px 14px;
@@ -2893,40 +3007,14 @@ main {
 
   .audio-bar__meta {
     flex: 1 1 100%;
-    order: 1;
-  }
-
-  .audio-bar__transport {
-    order: 2;
   }
 
   .audio-bar__timeline {
     flex: 1 1 120px;
-    order: 3;
-  }
-
-  .audio-bar__extras {
-    order: 4;
   }
 
   .audio-bar__volume input {
     width: 56px;
-  }
-}
-
-@media (max-width: 480px) {
-  .audio-bar__jump-toggle {
-    width: 34px;
-    padding: 0;
-  }
-
-  .audio-bar__jump-toggle span {
-    display: none;
-  }
-
-  .audio-bar__jump-menu {
-    right: auto;
-    left: 0;
   }
 }
 

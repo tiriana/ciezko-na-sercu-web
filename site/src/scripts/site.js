@@ -187,8 +187,8 @@ const setupBar = () => {
       jumpMenu.querySelector('button:not(:disabled)')?.focus({ preventScroll: true });
     }
   });
-  jumpMenu?.addEventListener('click', (event) => {
-    const button = event.target instanceof Element ? event.target.closest('button') : null;
+  bar.addEventListener('click', (event) => {
+    const button = event.target instanceof Element ? event.target.closest('[data-jump-marker], [data-jump-episode]') : null;
     if (!button || button.disabled) return;
     if (button.dataset.jumpMarker) jumpToMarker(Number(button.dataset.jumpMarker));
     if (button.dataset.jumpEpisode) jumpToEpisode(Number(button.dataset.jumpEpisode));
@@ -531,11 +531,12 @@ const nextMarkerStart = (starts, current) => starts.find((start) => start > curr
 
 const episodeIndex = () => audioEpisodes.findIndex((episode) => episode.slug === audio?.dataset.slug);
 
-const setJumpState = (button, enabled, label, reason = label) => {
-  if (!button) return;
-  button.disabled = !enabled;
-  button.setAttribute('aria-label', label);
-  button.title = enabled ? label : reason;
+const setJumpState = (buttons, enabled, label, reason = label) => {
+  for (const button of buttons) {
+    button.disabled = !enabled;
+    button.setAttribute('aria-label', label);
+    button.title = enabled ? label : reason;
+  }
 };
 
 const syncJumpControls = () => {
@@ -552,13 +553,13 @@ const syncJumpControls = () => {
       ? 'Skoki wymagają nagrania dostępnego na stronie odcinka'
       : 'W tym odcinku nie ma znaczników programu';
   setJumpState(
-    bar.querySelector('[data-jump-marker="-1"]'),
+    bar.querySelectorAll('[data-jump-marker="-1"]'),
     !markerUnavailable && previousMarker !== null,
     'Poprzedni znacznik',
     markerUnavailable ? markerReason : 'Nie ma wcześniejszego znacznika w tym odcinku'
   );
   setJumpState(
-    bar.querySelector('[data-jump-marker="1"]'),
+    bar.querySelectorAll('[data-jump-marker="1"]'),
     !markerUnavailable && nextMarker !== null,
     'Następny znacznik',
     markerUnavailable ? markerReason : 'Nie ma następnego znacznika w tym odcinku'
@@ -567,13 +568,13 @@ const syncJumpControls = () => {
   const index = episodeIndex();
   const canFindEpisode = index >= 0;
   setJumpState(
-    bar.querySelector('[data-jump-episode="-1"]'),
+    bar.querySelectorAll('[data-jump-episode="-1"]'),
     canFindEpisode && index > 0,
     'Poprzednia audycja',
     canFindEpisode ? 'Brak nowszej audycji w katalogu' : 'Najpierw uruchom audycję z katalogu'
   );
   setJumpState(
-    bar.querySelector('[data-jump-episode="1"]'),
+    bar.querySelectorAll('[data-jump-episode="1"]'),
     canFindEpisode && index < audioEpisodes.length - 1,
     'Następna audycja',
     canFindEpisode ? 'Brak starszej audycji w katalogu' : 'Najpierw uruchom audycję z katalogu'
