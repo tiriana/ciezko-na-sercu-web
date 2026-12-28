@@ -99,6 +99,8 @@ const loadAliasFile = async () => {
 // Etykiety z odcinków plus nazwy z creditsów — wspólne z edytorem online.
 const labelsOfData = async () => collectLabels([...(await loadEpisodes()).values()]);
 
+const SETTINGS_PATH = join(DATA, 'settings.json');
+const loadSettings = () => readJson(SETTINGS_PATH, { version: 1, reporting: true });
 const loadTitles = () => readJson(join(DATA, 'titles.json'), { version: 1, titles: {} });
 const loadOverrides = async () => {
   const map = new Map();
@@ -259,7 +261,8 @@ const computePeaks = (audioUrl) => peaksFromAudio(audioUrl, { perSec: PEAKS_PER_
 // Adres nagrania w nazwie pliku: podmiana audioUrl w katalogu unieważnia cache.
 const peaksFile = (id, audioUrl) => join(PEAKS, `${id}-${createHash('sha1').update(audioUrl).digest('hex').slice(0, 8)}-v2.bin`);
 
-const loadPeaks = async (id, audioUrl) => {
+const loadPeaks = async (id, audioUrl, { refresh = false } = {}) => {
+  if (refresh) await rm(peaksFile(id, audioUrl), { force: true });
   try {
     const cached = await readFile(peaksFile(id, audioUrl));
     if (cached.length > 0) return cached;
@@ -346,7 +349,7 @@ const handleRequest = async (req, res) => {
       if (!entry) return json(res, 404, { error: 'nie ma takiego odcinka' });
       if (!entry.audioUrl) return json(res, 503, { error: 'katalog nie ma adresu nagrania dla tego odcinka' });
       try {
-        const data = await loadPeaks(id, entry.audioUrl);
+        const data = await loadPeaks(id, entry.audioUrl, { refresh: url.searchParams.has('refresh') });
         res.writeHead(200, {
           'content-type': 'application/octet-stream',
           'content-length': data.length,
@@ -372,6 +375,17 @@ const handleRequest = async (req, res) => {
       return;
     }
 
+    if (url.pathname === '/api/settings' && req.method === 'GET') {
+      return json(res, 200, { reporting: (await loadSettings()).reporting !== false });
+    }
+
+    if (url.pathname === '/api/settings' && req.method === 'POST') {
+      const payload = JSON.parse(await readBody(req));
+      if (typeof payload.reporting !== 'boolean') return json(res, 400, { error: 'reporting musi być wartością logiczną' });
+      await writeJson(SETTINGS_PATH, { ...(await loadSettings()), version: 1, reporting: payload.reporting });
+      return json(res, 200, { ok: true, reporting: payload.reporting });
+    }
+
     if (req.method === 'POST' && url.pathname === '/api/aliases') {
       const file = normalizeAliasFile(JSON.parse(await readBody(req)));
       const problems = aliasProblems(file.aliases);
@@ -395,6 +409,7 @@ const handleRequest = async (req, res) => {
             displayTitle: titles.titles?.[entry.id]?.title ?? entry.title,
             audioUrl: entry.audioUrl,
             edited: episodes.has(entry.id),
+            scaleMissing: episodes.has(entry.id) && !episodes.get(entry.id).audioDurationSec,
           }))
           .sort((a, b) => (a.date < b.date ? 1 : -1)),
       });
@@ -440,6 +455,7 @@ const handleRequest = async (req, res) => {
         durationSec: episodes.get(id)?.durationSec ?? entry.durationSec ?? null,
         audioDurationSec: episodes.get(id)?.audioDurationSec ?? null,
         originalTitle: entry.title,
+        previousTitles: entry.previousTitles ?? [],
         title: titles.titles?.[id]?.title ?? '',
         hasEpisode: episodes.has(id),
         tracks: applyOverrides(episodes.get(id), overrides.get(id))?.tracks ?? [],

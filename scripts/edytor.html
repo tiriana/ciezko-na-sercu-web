@@ -813,6 +813,7 @@
       <nav class="tabs" aria-label="Sekcje">
         <a href="#/odcinki" data-tab="odcinki">Odcinki</a>
         <a href="#/tagi" data-tab="tagi">Tagi</a>
+        <a href="#/ustawienia" data-tab="ustawienia">Ustawienia</a>
       </nav>
       <span class="hint" id="tab-hint">klik w czas = przewiń, „weź czas” = wpisz pozycję z playera</span>
     </header>
@@ -858,6 +859,18 @@
         <input id="tag-search" type="search" placeholder="Filtruj etykiety…" />
         <p class="hint-line" id="tag-count"></p>
         <ul class="tag-index" id="tag-index"></ul>
+      </main>
+    </div>
+
+    <div class="view" id="view-ustawienia" hidden>
+      <main class="main tags-main">
+        <h2>Zgłaszanie błędów</h2>
+        <p class="hint-line">
+          Gdy wyłączone, strona odcinka nie pokazuje ikonek „Zgłoś błąd” ani nie ładuje skryptu zgłoszeń.
+          Zapis idzie do <code>data/settings.json</code>, zmiana działa po <code>npm run build</code>.
+        </p>
+        <label><input id="setting-reporting" type="checkbox" disabled /> zgłaszanie błędów włączone</label>
+        <p class="hint-line" id="settings-status"></p>
       </main>
     </div>
 
@@ -924,6 +937,7 @@
                 <button type="button" id="wave-out" title="Oddal" aria-label="Oddal waveform" disabled>−</button>
                 <button type="button" id="wave-in" title="Przybliż" aria-label="Przybliż waveform" disabled>+</button>
                 <button type="button" id="wave-all" disabled>całość</button>
+                <button type="button" id="wave-recompute" title="Policz waveform od nowa (cache w .cache/peaks)" disabled>przelicz</button>
               </span>
             </div>
             <div
@@ -975,6 +989,7 @@
             <label for="title">Tytuł nieoficjalny (puste = tytuł z katalogu)</label>
             <input id="title" type="text" />
             <p class="hint-line" id="originalTitle"></p>
+            <p class="hint-line" id="previousTitles" hidden></p>
           </div>
 
           <h3>Utwory</h3>
@@ -1206,7 +1221,8 @@
           slot.className = 'episode-progress-slot';
           title.append(titleText, slot);
           const date = document.createElement('time');
-          date.textContent = `${entry.date}${entry.edited ? ' · poprawki' : ''}`;
+          date.textContent = `${entry.date}${entry.edited ? ' · poprawki' : ''}${entry.scaleMissing ? ' · ⚠ skala?' : ''}`;
+          if (entry.scaleMissing) date.title = 'Nie znamy długości pliku — nie wiadomo, czy znaczniki są w skali odtwarzacza.';
           button.append(title, date);
           button.addEventListener('click', () => {
             // Porzucenie niezapisanych zmian musi być świadome — inaczej jeden klik
@@ -2337,6 +2353,8 @@
         $('originalTitle').textContent = data.hasEpisode
           ? `W katalogu: ${data.originalTitle}`
           : 'Ten odcinek nie ma jeszcze opracowania (brak tracklisty).';
+        $('previousTitles').hidden = !(data.previousTitles ?? []).length;
+        $('previousTitles').textContent = `Poprzednie tytuły: ${(data.previousTitles ?? []).join(' · ')}`;
         const audio = $('audio');
         audio.src = data.audioUrl ?? '';
         audio.currentTime = 0;
@@ -2420,7 +2438,7 @@
       };
 
       const setWaveTools = (enabled) => {
-        for (const id of ['wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-add', 'wave-add-track']) $(id).disabled = !enabled;
+        for (const id of ['wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-add', 'wave-add-track', 'wave-recompute']) $(id).disabled = !enabled;
       };
 
       const drawWave = () => {
@@ -3927,12 +3945,13 @@
         });
       }
 
-      const fetchPeaks = (id) => {
+      const fetchPeaks = (id, refresh = false) => {
+        if (refresh) peaksCache.delete(id);
         if (peaksCache.has(id)) return Promise.resolve(peaksCache.get(id));
         if (peaksPending.has(id)) return peaksPending.get(id);
         const job = (async () => {
           try {
-            const response = await fetch(`/api/peaks?id=${encodeURIComponent(id)}`);
+            const response = await fetch(`/api/peaks?id=${encodeURIComponent(id)}${refresh ? '&refresh=1' : ''}`);
             if (!response.ok) {
               let reason = `serwer odpowiedział ${response.status}`;
               if ((response.headers.get('content-type') ?? '').includes('json')) {
@@ -3972,7 +3991,7 @@
         drawWave();
       };
 
-      const openWave = async (id) => {
+      const openWave = async (id, refresh = false) => {
         const token = (wave.token += 1);
         wave.id = id;
         wave.peaks = null;
@@ -3996,7 +4015,7 @@
           }
         }, 1000);
 
-        const result = await fetchPeaks(id);
+        const result = await fetchPeaks(id, refresh);
         if (token !== wave.token) return;
         clearInterval(wave.loadingTimer);
         if (result.error) {
@@ -4792,10 +4811,35 @@
         if (response.ok) await loadTags();
       });
 
+      const loadSettings = async () => {
+        const box = $('setting-reporting');
+        const data = await (await fetch('/api/settings')).json();
+        box.checked = data.reporting;
+        box.disabled = false;
+      };
+
+      $('setting-reporting').addEventListener('change', async (event) => {
+        const box = event.target;
+        box.disabled = true;
+        const response = await fetch('/api/settings', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ reporting: box.checked }),
+        });
+        $('settings-status').textContent = response.ok ? 'zapisane — zbuduj stronę (npm run build)' : 'błąd zapisu';
+        if (!response.ok) box.checked = !box.checked;
+        box.disabled = false;
+      });
+
+      $('wave-recompute').addEventListener('click', () => {
+        if (wave.id && confirm('Policzyć waveform od nowa? Trwa ok. minuty.')) void openWave(wave.id, true);
+      });
+
       const showTab = (tab) => {
         const tags = tab === 'tagi';
         $('view-tagi').hidden = !tags;
-        $('view-odcinki').hidden = tags;
+        $('view-ustawienia').hidden = tab !== 'ustawienia';
+        $('view-odcinki').hidden = tab !== 'odcinki';
         $('tab-hint').textContent = tags
           ? 'wariant po lewej pokazuje się na stronie jako etykieta po prawej'
           : 'klik w czas = przewiń, „weź czas” = wpisz pozycję z playera';
@@ -4805,9 +4849,10 @@
       };
 
       const route = () => {
-        const tab = location.hash === '#/tagi' ? 'tagi' : 'odcinki';
+        const tab = { '#/tagi': 'tagi', '#/ustawienia': 'ustawienia' }[location.hash] ?? 'odcinki';
         showTab(tab);
         if (tab === 'tagi') loadTags();
+        if (tab === 'ustawienia') loadSettings();
       };
 
       window.addEventListener('hashchange', route);
