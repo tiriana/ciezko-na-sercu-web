@@ -4,1260 +4,4556 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 110156160,
-  "fileMtimeMs": 1789151148133.0706,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0,
-      "end": 13.5
+      "start": 0.38,
+      "end": 4.92
     },
     {
       "index": 1,
-      "start": 396.32,
-      "end": 514.52
+      "start": 9.12,
+      "end": 11.16
     },
     {
       "index": 2,
-      "start": 1218.4,
-      "end": 1334.72
+      "start": 397.76,
+      "end": 512.6
     },
     {
       "index": 3,
-      "start": 1647.08,
-      "end": 1652.32
+      "start": 1219.45,
+      "end": 1333.11
     },
     {
       "index": 4,
-      "start": 1697.64,
-      "end": 1700.89
+      "start": 2045.02,
+      "end": 2124.38
     },
     {
       "index": 5,
-      "start": 2044.1,
-      "end": 2445.98
+      "start": 2130.38,
+      "end": 2206.28
     },
     {
       "index": 6,
-      "start": 2679.27,
-      "end": 3058.2
+      "start": 2214.34,
+      "end": 2250.3
     },
     {
       "index": 7,
-      "start": 3287.11,
-      "end": 3395.96
+      "start": 2257.8,
+      "end": 2296.52
     },
     {
       "index": 8,
-      "start": 3699.84,
-      "end": 3795.93
+      "start": 2305.7,
+      "end": 2405.02
     },
     {
       "index": 9,
-      "start": 4002.98,
-      "end": 4012.44
+      "start": 2405.02,
+      "end": 2444.64
     },
     {
       "index": 10,
-      "start": 4219.68,
-      "end": 4462.11
+      "start": 2681.4,
+      "end": 2702.16
     },
     {
       "index": 11,
-      "start": 4733.7,
-      "end": 5000.96
+      "start": 2711.4,
+      "end": 2733.28
     },
     {
       "index": 12,
-      "start": 5220.71,
-      "end": 5572.6
+      "start": 2741.4,
+      "end": 2777.54
     },
     {
       "index": 13,
-      "start": 5750.08,
-      "end": 5945.44
+      "start": 2781.79,
+      "end": 2806.59
+    },
+    {
+      "index": 14,
+      "start": 2811.79,
+      "end": 2845.91
+    },
+    {
+      "index": 15,
+      "start": 2850.01,
+      "end": 2949.79
+    },
+    {
+      "index": 16,
+      "start": 2954.35,
+      "end": 2999.67
+    },
+    {
+      "index": 17,
+      "start": 3013.61,
+      "end": 3045.87
+    },
+    {
+      "index": 18,
+      "start": 3051.79,
+      "end": 3056.45
+    },
+    {
+      "index": 19,
+      "start": 3288.12,
+      "end": 3393.58
+    },
+    {
+      "index": 20,
+      "start": 3701.53,
+      "end": 3793.81
+    },
+    {
+      "index": 21,
+      "start": 4004.16,
+      "end": 4011.36
+    },
+    {
+      "index": 22,
+      "start": 4220.8,
+      "end": 4294.44
+    },
+    {
+      "index": 23,
+      "start": 4301.16,
+      "end": 4362.3
+    },
+    {
+      "index": 24,
+      "start": 4369.3,
+      "end": 4460.02
+    },
+    {
+      "index": 25,
+      "start": 4734.62,
+      "end": 4885.96
+    },
+    {
+      "index": 26,
+      "start": 4889.2,
+      "end": 4974.62
+    },
+    {
+      "index": 27,
+      "start": 4974.62,
+      "end": 4987.9
+    },
+    {
+      "index": 28,
+      "start": 4992.74,
+      "end": 4999.84
+    },
+    {
+      "index": 29,
+      "start": 5222.27,
+      "end": 5255.93
+    },
+    {
+      "index": 30,
+      "start": 5265.07,
+      "end": 5289.83
+    },
+    {
+      "index": 31,
+      "start": 5293.09,
+      "end": 5327.69
+    },
+    {
+      "index": 32,
+      "start": 5332.99,
+      "end": 5340.31
+    },
+    {
+      "index": 33,
+      "start": 5350.93,
+      "end": 5439.47
+    },
+    {
+      "index": 34,
+      "start": 5447.47,
+      "end": 5467.29
+    },
+    {
+      "index": 35,
+      "start": 5482.99,
+      "end": 5570.59
+    },
+    {
+      "index": 36,
+      "start": 5751.29,
+      "end": 5943.97
     }
   ],
   "segments": [
     {
-      "start": 0,
-      "end": 1.44,
-      "text": "Trójka"
+      "start": 0.38,
+      "end": 3.59,
+      "text": "Trójka. Program Trzeci"
     },
     {
-      "start": 1.44,
-      "end": 5.2,
-      "text": "Program Trzeci Polskiego Radia"
+      "start": 3.59,
+      "end": 4.92,
+      "text": "Polskiego Radia."
     },
     {
-      "start": 5.2,
-      "end": 11.28,
-      "text": "Ciężko na sercu"
+      "start": 9.12,
+      "end": 11.16,
+      "text": "Ciężko na sercu."
     },
     {
-      "start": 11.28,
-      "end": 13.5,
-      "text": "Ciężko na sercu"
+      "start": 397.76,
+      "end": 398.75,
+      "text": "Ta urocza piosenka,"
     },
     {
-      "start": 397.06,
-      "end": 408.06,
-      "text": "Ta urocza piosenka, którą pozwoliłem sobie powitać Was w dzisiejszym wydaniu Ciężko na sercu, nosi tytuł In Meetings Hearts Beat Closer, a więc coś w rodzaju"
+      "start": 398.75,
+      "end": 399.68,
+      "text": "którą pozwoliłem"
     },
     {
-      "start": 408.06,
-      "end": 419.98,
-      "text": "Podczas spotkań serca biją bliżej siebie. Mogło to by być motto festiwalu Roadburn, który odbywa się co roku w Tilburgu na południu Niderlandów"
+      "start": 399.68,
+      "end": 400.71,
+      "text": "sobie powitać Was w"
     },
     {
-      "start": 419.98,
+      "start": 400.71,
+      "end": 401.66,
+      "text": "dzisiejszym wydaniu"
+    },
+    {
+      "start": 401.66,
+      "end": 403.23,
+      "text": "Ciężko na sercu,"
+    },
+    {
+      "start": 403.23,
+      "end": 404.82,
+      "text": "nosi tytuł In Meetings"
+    },
+    {
+      "start": 404.82,
+      "end": 406.24,
+      "text": "Hearts Beat Closer,"
+    },
+    {
+      "start": 406.24,
+      "end": 408.05,
+      "text": "a więc coś w rodzaju"
+    },
+    {
+      "start": 408.05,
+      "end": 409.78,
+      "text": "Podczas spotkań serca"
+    },
+    {
+      "start": 409.78,
+      "end": 411.56,
+      "text": "biją bliżej siebie."
+    },
+    {
+      "start": 411.98,
+      "end": 413.06,
+      "text": "Mogło to by być"
+    },
+    {
+      "start": 413.06,
+      "end": 414.32,
+      "text": "motto festiwalu"
+    },
+    {
+      "start": 414.32,
+      "end": 416.24,
+      "text": "Roadburn, który odbywa"
+    },
+    {
+      "start": 416.24,
+      "end": 417.87,
+      "text": "się co roku w Tilburgu"
+    },
+    {
+      "start": 417.87,
+      "end": 419.72,
+      "text": "na południu Niderlandów"
+    },
+    {
+      "start": 419.72,
+      "end": 421.12,
+      "text": "i podczas którego"
+    },
+    {
+      "start": 421.12,
+      "end": 422.7,
+      "text": "serca uczestników"
+    },
+    {
+      "start": 422.7,
+      "end": 424.13,
+      "text": "nie tylko biją bliżej"
+    },
+    {
+      "start": 424.13,
+      "end": 425.93,
+      "text": "siebie, ale i szybciej"
+    },
+    {
+      "start": 425.93,
       "end": 427.82,
-      "text": "i podczas którego serca uczestników nie tylko biją bliżej siebie, ale i szybciej od nadmiaru emocji."
+      "text": "od nadmiaru emocji."
     },
     {
-      "start": 429.18,
+      "start": 428.6,
+      "end": 431.03,
+      "text": "Utwór, którego wysłuchaliśmy"
+    },
+    {
+      "start": 431.03,
+      "end": 432.38,
+      "text": "to wspólne dzieło"
+    },
+    {
+      "start": 432.38,
+      "end": 434.07,
+      "text": "amerykańskich grup"
+    },
+    {
+      "start": 434.07,
+      "end": 435.29,
+      "text": "The Body i Thou,"
+    },
+    {
+      "start": 435.29,
+      "end": 436.88,
+      "text": "które nie występowały"
+    },
+    {
+      "start": 436.88,
+      "end": 438.5,
+      "text": "tym razem wspólnie,"
+    },
+    {
+      "start": 438.5,
+      "end": 440.15,
+      "text": "ale osobno, tudzież"
+    },
+    {
+      "start": 440.15,
+      "end": 441.38,
+      "text": "w różnych innych"
+    },
+    {
+      "start": 441.38,
       "end": 443.1,
-      "text": "Utwór, którego wysłuchaliśmy to wspólne dzieło amerykańskich grup The Body i Thou, które nie występowały tym razem wspólnie, ale osobno, tudzież w różnych innych konfiguracjach."
+      "text": "konfiguracjach."
     },
     {
-      "start": 443.1,
-      "end": 450.2,
-      "text": "O czym za chwilę, bo póki co formalnością musi stać się zadość."
+      "start": 443.64,
+      "end": 445.05,
+      "text": "O czym za chwilę,"
     },
     {
-      "start": 450.84,
-      "end": 452.04,
-      "text": "Dobry wieczór Państwu."
+      "start": 445.05,
+      "end": 447.52,
+      "text": "bo póki co formalnością"
     },
     {
-      "start": 452.42,
-      "end": 459.84,
-      "text": "Kłania się Jarek Szubrycht, którego rolą jest puszczanie Wam wieczorową porą muzyki tak brzydkiej, że aż pięknej."
+      "start": 447.52,
+      "end": 450.18,
+      "text": "musi stać się zadość."
+    },
+    {
+      "start": 450.44,
+      "end": 452.19,
+      "text": "Dobry wieczór Państwu,"
+    },
+    {
+      "start": 452.19,
+      "end": 454.03,
+      "text": "kłania się Jarek Szubrycht,"
+    },
+    {
+      "start": 454.03,
+      "end": 455.91,
+      "text": "którego rolą jest puszczanie"
+    },
+    {
+      "start": 455.91,
+      "end": 457.14,
+      "text": "Wam wieczorową porą"
+    },
+    {
+      "start": 457.14,
+      "end": 458.63,
+      "text": "muzyki tak brzydkiej,"
+    },
+    {
+      "start": 458.63,
+      "end": 459.86,
+      "text": "że aż pięknej."
     },
     {
       "start": 460.54,
-      "end": 465.68,
-      "text": "Audycja nazywa się Ciężko na sercu, a jej wydawcą jest Mariusz Owczarek."
+      "end": 461.3,
+      "text": "Audycja nazywa się"
     },
     {
-      "start": 466.22,
-      "end": 474.88,
-      "text": "Dzisiaj wydanie specjalne, poświęcone festiwalowi Roadburn, na którego kolejną edycję niestety przyjdzie czekać prawie rok."
+      "start": 461.3,
+      "end": 462.74,
+      "text": "Ciężko na sercu, a"
     },
     {
-      "start": 476.02,
-      "end": 490.82,
-      "text": "Podsumujemy sobie bowiem edycję 2025, która odbyła się w Wielkanoc i na której wystąpił mój ulubiony współczesny zespół metalowy, tudzież okołometalowy, czyli The Body."
+      "start": 462.74,
+      "end": 464,
+      "text": "jej wydawcą jest"
     },
     {
-      "start": 491.32,
-      "end": 496.42,
-      "text": "Dali świetny koncert z This Fig i jeszcze lepszy samotnie."
+      "start": 464,
+      "end": 465.7,
+      "text": "Mariusz Owczarek."
+    },
+    {
+      "start": 466.82,
+      "end": 466.88,
+      "text": "Dzisiaj wydanie"
+    },
+    {
+      "start": 466.88,
+      "end": 468.5,
+      "text": "specjalne, poświęcone"
+    },
+    {
+      "start": 468.5,
+      "end": 470.18,
+      "text": "festiwalowi Roadburn,"
+    },
+    {
+      "start": 470.18,
+      "end": 471.46,
+      "text": "na którego kolejną"
+    },
+    {
+      "start": 471.46,
+      "end": 472.58,
+      "text": "edycję niestety"
+    },
+    {
+      "start": 472.58,
+      "end": 473.78,
+      "text": "przyjdzie czekać"
+    },
+    {
+      "start": 473.78,
+      "end": 474.86,
+      "text": "prawie rok."
+    },
+    {
+      "start": 475.92,
+      "end": 477.41,
+      "text": "Podsumujemy sobie"
+    },
+    {
+      "start": 477.41,
+      "end": 479.82,
+      "text": "bowiem edycję 2025,"
+    },
+    {
+      "start": 479.82,
+      "end": 481.29,
+      "text": "która odbyła się w"
+    },
+    {
+      "start": 481.29,
+      "end": 482.61,
+      "text": "Wielkanoc i na"
+    },
+    {
+      "start": 482.61,
+      "end": 483.92,
+      "text": "której wystąpił mój"
+    },
+    {
+      "start": 483.92,
+      "end": 485.6,
+      "text": "ulubiony współczesny"
+    },
+    {
+      "start": 485.6,
+      "end": 487.08,
+      "text": "zespół metalowy,"
+    },
+    {
+      "start": 487.08,
+      "end": 489.11,
+      "text": "tudzież okołometalowy,"
+    },
+    {
+      "start": 489.11,
+      "end": 490.8,
+      "text": "czyli The Body."
+    },
+    {
+      "start": 491.6,
+      "end": 492.74,
+      "text": "Dali świetny koncert"
+    },
+    {
+      "start": 492.74,
+      "end": 493.7,
+      "text": "z This Fig i"
+    },
+    {
+      "start": 493.7,
+      "end": 496.4,
+      "text": "jeszcze lepszy samotnie."
     },
     {
       "start": 497.3,
+      "end": 497.87,
+      "text": "Miejmy więc to za"
+    },
+    {
+      "start": 497.87,
+      "end": 500.2,
+      "text": "sobą, podwójne uderzenie"
+    },
+    {
+      "start": 500.2,
       "end": 501.3,
-      "text": "Miejmy więc to za sobą, podwójne uderzenie The Body."
+      "text": "The Body."
     },
     {
-      "start": 501.84,
+      "start": 501.88,
+      "end": 503.35,
+      "text": "Najpierw z Felicją"
+    },
+    {
+      "start": 503.35,
+      "end": 505.1,
+      "text": "Częt, a więc rzeczoną"
+    },
+    {
+      "start": 505.1,
+      "end": 506.65,
+      "text": "This Fig, a później"
+    },
+    {
+      "start": 506.65,
+      "end": 507.97,
+      "text": "już bez gości, w"
+    },
+    {
+      "start": 507.97,
+      "end": 509.74,
+      "text": "podstawowym duecie,"
+    },
+    {
+      "start": 509.74,
+      "end": 511.21,
+      "text": "oko w oko, z pustką"
+    },
+    {
+      "start": 511.21,
       "end": 512.6,
-      "text": "Najpierw z Felicją Częt, a więc rzeczoną This Fig, a później już bez gości w podstawowym duecie, oko w oko, z pustką i rozpaczą."
+      "text": "i rozpaczą."
     },
     {
-      "start": 512.6,
-      "end": 514.52,
-      "text": "Muzyka"
+      "start": 1219.45,
+      "end": 1220.51,
+      "text": "Na początek powiem"
     },
     {
-      "start": 1219.18,
-      "end": 1223.64,
-      "text": "Na początek powiem wam, czego w Roadburn nie lubię, nie cierpię wręcz."
+      "start": 1220.51,
+      "end": 1221.71,
+      "text": "wam, czego w Roadburn"
     },
     {
-      "start": 1224.28,
-      "end": 1228.4,
-      "text": "Choć przez pięć dni jak głupi biegam od sceny do sceny,"
+      "start": 1221.71,
+      "end": 1222.99,
+      "text": "nie lubię, nie cierpię"
     },
     {
-      "start": 1228.88,
-      "end": 1232.94,
-      "text": "staję w kolejkach do miejsc, które mieszczą mniej ludzi niż jest chętnych,"
+      "start": 1222.99,
+      "end": 1223.63,
+      "text": "wręcz."
     },
     {
-      "start": 1233.38,
-      "end": 1240.36,
-      "text": "choć walczę najzielniej jak potrafię i tak pod koniec czuję gorycz porażki."
+      "start": 1224.27,
+      "end": 1225.33,
+      "text": "Choć przez pięć dni"
     },
     {
-      "start": 1240.88,
-      "end": 1244.08,
-      "text": "Bo nie zobaczyłem wszystkiego, co chciałem."
+      "start": 1225.33,
+      "end": 1226.89,
+      "text": "jak głupi biegam od"
     },
     {
-      "start": 1244.08,
-      "end": 1247.28,
-      "text": "Bo ktoś mi opowiada o koncercie, z którego zrezygnowałem,"
+      "start": 1226.89,
+      "end": 1228.41,
+      "text": "sceny do sceny,"
     },
     {
-      "start": 1247.7,
-      "end": 1252.28,
-      "text": "wybierając inny i oczywiście twierdzi, że to był najlepszy koncert festiwalu,"
+      "start": 1228.87,
+      "end": 1229.45,
+      "text": "staję w kolejkach"
     },
     {
-      "start": 1252.38,
-      "end": 1258.2,
-      "text": "a więc ja już zaczynam żałować, że pewnie nie wybrałem najlepiej."
+      "start": 1229.45,
+      "end": 1230.42,
+      "text": "do miejsc, które"
     },
     {
-      "start": 1258.94,
-      "end": 1265.12,
-      "text": "Na szczęście nad tą goryczą, nad tym FOMO dominuje słodycz zwycięstwa."
+      "start": 1230.42,
+      "end": 1231.29,
+      "text": "mieszczą mniej"
     },
     {
-      "start": 1265.24,
-      "end": 1268.2,
-      "text": "Bo jednak widziałem mnóstwo fantastycznych koncertów,"
+      "start": 1231.29,
+      "end": 1232.93,
+      "text": "ludzi niż jest chętnych,"
     },
     {
-      "start": 1268.72,
-      "end": 1271.48,
-      "text": "zarówno artystów, których już znam i cenię"
+      "start": 1233.37,
+      "end": 1235.11,
+      "text": "choć walczę najzielniej"
     },
     {
-      "start": 1271.48,
-      "end": 1275.1,
-      "text": "i z myślą, o których tam jechałem,"
+      "start": 1235.11,
+      "end": 1236.77,
+      "text": "jak potrafię i tak"
     },
     {
-      "start": 1275.1,
-      "end": 1278.82,
-      "text": "jak i takich, o których dowiedziałem się na miejscu,"
+      "start": 1236.77,
+      "end": 1239.19,
+      "text": "pod koniec czuję gorycz,"
     },
     {
-      "start": 1279.82,
-      "end": 1282.92,
-      "text": "ale poniosłem w serduszku do domu."
+      "start": 1239.19,
+      "end": 1240.35,
+      "text": "porażki."
     },
     {
-      "start": 1283.72,
-      "end": 1285.76,
-      "text": "Mówię o tym wszystkim, żeby uprzedzić,"
+      "start": 1240.87,
+      "end": 1241.7,
+      "text": "Bo nie zobaczyłem"
     },
     {
-      "start": 1285.86,
-      "end": 1288.94,
-      "text": "drogich słuchaczy, że mój szlak przez Roadburn"
+      "start": 1241.7,
+      "end": 1243.08,
+      "text": "wszystkiego, co"
     },
     {
-      "start": 1288.94,
-      "end": 1292.06,
-      "text": "to absolutnie subiektywny wybór."
+      "start": 1243.08,
+      "end": 1244.07,
+      "text": "chciałem."
     },
     {
-      "start": 1292.68,
-      "end": 1296.88,
-      "text": "Ktoś mógł biegać po festiwalu równie intensywnie jak ja"
+      "start": 1244.19,
+      "end": 1245.1,
+      "text": "Bo ktoś mi opowiada"
     },
     {
-      "start": 1296.88,
-      "end": 1301.68,
-      "text": "i wynieść z niego zupełnie inne muzyczne wspomnienia."
+      "start": 1245.1,
+      "end": 1245.92,
+      "text": "o koncercie, z"
     },
     {
-      "start": 1302.4,
-      "end": 1306.12,
-      "text": "A teraz na chwilę się zamknę i pozwolę mówić muzyce."
+      "start": 1245.92,
+      "end": 1247.29,
+      "text": "którego zrezygnowałem,"
     },
     {
-      "start": 1307.12,
-      "end": 1312.48,
-      "text": "Przed nami trzy zespoły, czy właściwie dwa zespoły i jeden solista,"
+      "start": 1247.63,
+      "end": 1248.83,
+      "text": "wybierając inny i"
     },
     {
-      "start": 1313.06,
-      "end": 1317.16,
-      "text": "których koncerty na tegorocznym Roadburn były niemałym wydarzeniem."
+      "start": 1248.83,
+      "end": 1250.51,
+      "text": "oczywiście twierdzi,"
     },
     {
-      "start": 1318.12,
-      "end": 1323.24,
-      "text": "I zarazem będzie to ten zestaw, ta trójka,"
+      "start": 1250.51,
+      "end": 1251.32,
+      "text": "że to był najlepszy"
     },
     {
-      "start": 1324.04,
-      "end": 1327.48,
-      "text": "doskonałym dowodem na to, jak bardzo eklektyczny"
+      "start": 1251.32,
+      "end": 1252.27,
+      "text": "koncert festiwalu,"
     },
     {
-      "start": 1327.48,
-      "end": 1330.52,
-      "text": "i odważny jest to festiwal."
+      "start": 1252.37,
+      "end": 1254.08,
+      "text": "a więc ja już zaczynam"
     },
     {
-      "start": 1331.16,
-      "end": 1333.1,
+      "start": 1254.08,
+      "end": 1255.78,
+      "text": "żałować, że pewnie"
+    },
+    {
+      "start": 1255.78,
+      "end": 1258.19,
+      "text": "nie wybrałem najlepiej."
+    },
+    {
+      "start": 1258.99,
+      "end": 1259.97,
+      "text": "Na szczęście nad tą"
+    },
+    {
+      "start": 1259.97,
+      "end": 1262.12,
+      "text": "goryczą, nad tym FOMO"
+    },
+    {
+      "start": 1262.12,
+      "end": 1263.77,
+      "text": "dominuje słodycz"
+    },
+    {
+      "start": 1263.77,
+      "end": 1265.11,
+      "text": "zwycięstwa."
+    },
+    {
+      "start": 1265.25,
+      "end": 1266.16,
+      "text": "Bo jednak widziałem"
+    },
+    {
+      "start": 1266.16,
+      "end": 1267.45,
+      "text": "mnóstwo fantastycznych"
+    },
+    {
+      "start": 1267.45,
+      "end": 1268.21,
+      "text": "koncertów,"
+    },
+    {
+      "start": 1268.73,
+      "end": 1269.79,
+      "text": "zarówno artystów,"
+    },
+    {
+      "start": 1269.79,
+      "end": 1270.95,
+      "text": "których już znam i"
+    },
+    {
+      "start": 1270.95,
+      "end": 1272.68,
+      "text": "cenię i z myślą, o"
+    },
+    {
+      "start": 1272.68,
+      "end": 1275.11,
+      "text": "których tam jechałem,"
+    },
+    {
+      "start": 1275.45,
+      "end": 1276.37,
+      "text": "jak i takich, o"
+    },
+    {
+      "start": 1276.37,
+      "end": 1277.74,
+      "text": "których dowiedziałem"
+    },
+    {
+      "start": 1277.74,
+      "end": 1278.81,
+      "text": "się na miejscu,"
+    },
+    {
+      "start": 1279.85,
+      "end": 1281.67,
+      "text": "ale poniosłem w serduszku"
+    },
+    {
+      "start": 1281.67,
+      "end": 1282.93,
+      "text": "do domu."
+    },
+    {
+      "start": 1283.73,
+      "end": 1284.13,
+      "text": "Mówię o tym"
+    },
+    {
+      "start": 1284.13,
+      "end": 1285.75,
+      "text": "wszystkim, żeby uprzedzić,"
+    },
+    {
+      "start": 1285.75,
+      "end": 1287.25,
+      "text": "drogich słuchaczy,"
+    },
+    {
+      "start": 1287.41,
+      "end": 1288.55,
+      "text": "że mój szlak przez"
+    },
+    {
+      "start": 1288.55,
+      "end": 1290.3,
+      "text": "Roadburn to absolutnie"
+    },
+    {
+      "start": 1290.3,
+      "end": 1292.07,
+      "text": "subiektywny wybór."
+    },
+    {
+      "start": 1292.73,
+      "end": 1294.06,
+      "text": "Ktoś mógł biegać po"
+    },
+    {
+      "start": 1294.06,
+      "end": 1295.35,
+      "text": "festiwalu równie"
+    },
+    {
+      "start": 1295.35,
+      "end": 1296.87,
+      "text": "intensywnie jak ja"
+    },
+    {
+      "start": 1296.87,
+      "end": 1298.26,
+      "text": "i wynieść z niego"
+    },
+    {
+      "start": 1298.26,
+      "end": 1300.27,
+      "text": "zupełnie inne muzyczne"
+    },
+    {
+      "start": 1300.27,
+      "end": 1301.69,
+      "text": "wspomnienia."
+    },
+    {
+      "start": 1302.41,
+      "end": 1303.29,
+      "text": "A teraz na chwilę"
+    },
+    {
+      "start": 1303.29,
+      "end": 1305.19,
+      "text": "się zamknę i pozwolę"
+    },
+    {
+      "start": 1305.19,
+      "end": 1306.87,
+      "text": "mówić muzyce."
+    },
+    {
+      "start": 1307.55,
+      "end": 1308.87,
+      "text": "Przed nami trzy zespoły,"
+    },
+    {
+      "start": 1308.87,
+      "end": 1310.93,
+      "text": "czy właściwie dwa zespoły"
+    },
+    {
+      "start": 1310.93,
+      "end": 1312.49,
+      "text": "i jeden solista,"
+    },
+    {
+      "start": 1313.09,
+      "end": 1314.07,
+      "text": "których koncerty na"
+    },
+    {
+      "start": 1314.07,
+      "end": 1315.13,
+      "text": "tegorocznym Roadburn"
+    },
+    {
+      "start": 1315.13,
+      "end": 1317.17,
+      "text": "były niemałym wydarzeniem."
+    },
+    {
+      "start": 1318.11,
+      "end": 1320.15,
+      "text": "I zarazem będzie to,"
+    },
+    {
+      "start": 1320.15,
+      "end": 1323.23,
+      "text": "ten zestaw, ta trójka,"
+    },
+    {
+      "start": 1324.03,
+      "end": 1325.19,
+      "text": "doskonałym dowodem"
+    },
+    {
+      "start": 1325.19,
+      "end": 1326.64,
+      "text": "na to, jak bardzo"
+    },
+    {
+      "start": 1326.64,
+      "end": 1327.49,
+      "text": "eklektyczny"
+    },
+    {
+      "start": 1327.49,
+      "end": 1329.17,
+      "text": "i odważny jest to"
+    },
+    {
+      "start": 1329.17,
+      "end": 1330.53,
+      "text": "festiwal."
+    },
+    {
+      "start": 1331.17,
+      "end": 1333.11,
       "text": "Zapnijcie pasy, lecimy."
     },
     {
-      "start": 1647.08,
-      "end": 1652.32,
-      "text": "\"Sevda olmasaydı da, gönülle donasaydı\""
+      "start": 2045.02,
+      "end": 2046.41,
+      "text": "Co tu się działo?"
     },
     {
-      "start": 1697.64,
-      "end": 1700.9,
-      "text": "Güzellerin içinde"
+      "start": 2046.41,
+      "end": 2048.59,
+      "text": "Najpierw Oransi Pazuzu"
     },
     {
-      "start": 2044.1,
+      "start": 2048.59,
+      "end": 2050.07,
+      "text": "ze swoim post-black"
+    },
+    {
+      "start": 2050.07,
+      "end": 2051.54,
+      "text": "metalem kosmicznym"
+    },
+    {
+      "start": 2051.54,
+      "end": 2053.12,
+      "text": "i leśnym zarazem."
+    },
+    {
+      "start": 2053.9,
+      "end": 2054.49,
+      "text": "Potem Altingan,"
+    },
+    {
+      "start": 2054.49,
+      "end": 2055.88,
+      "text": "czyli mistrzowi"
+    },
+    {
+      "start": 2055.88,
       "end": 2058.26,
-      "text": "Co tu się działo? Najpierw Oransi Pazuzu ze swoim post-black metalem kosmicznym i leśnym zarazem, potem Altingan, czyli mistrzowi anatolijskiej psychodeli."
+      "text": "anatolijskiej psychodeli."
     },
     {
-      "start": 2058.68,
+      "start": 2059,
+      "end": 2059.59,
+      "text": "Z myślą o koncercie"
+    },
+    {
+      "start": 2059.59,
+      "end": 2061.03,
+      "text": "na Roadburn wybrali"
+    },
+    {
+      "start": 2061.03,
+      "end": 2062.28,
+      "text": "swoje najcięższe"
+    },
+    {
+      "start": 2062.28,
+      "end": 2063.76,
+      "text": "numery, ale i tak"
+    },
+    {
+      "start": 2063.76,
+      "end": 2065.48,
+      "text": "brzmieli jak goście"
+    },
+    {
+      "start": 2065.48,
+      "end": 2067.18,
+      "text": "z innego świata."
+    },
+    {
+      "start": 2067.64,
+      "end": 2068.91,
+      "text": "I dobrze, bo była"
+    },
+    {
+      "start": 2068.91,
+      "end": 2070.64,
+      "text": "to bardzo ciekawa"
+    },
+    {
+      "start": 2070.64,
       "end": 2073.14,
-      "text": "Z myślą o koncercie na Roadburn wybrali swoje najcięższe numery, ale i tak brzmieli jak goście z innego świata. I dobrze, bo była to bardzo ciekawa odskocznia od łomotu."
+      "text": "odskocznia od Łomotu."
     },
     {
       "start": 2073.14,
+      "end": 2075.54,
+      "text": "A skoro o Łomocie mowa,"
+    },
+    {
+      "start": 2075.54,
+      "end": 2078.39,
+      "text": "The Bug, który zafundował"
+    },
+    {
+      "start": 2078.39,
+      "end": 2081.49,
+      "text": "Tilburgowi nalot dywanowy,"
+    },
+    {
+      "start": 2081.49,
+      "end": 2082.18,
+      "text": "zrobił na"
+    },
+    {
+      "start": 2082.18,
+      "end": 2083.63,
+      "text": "wszystkich ogromne"
+    },
+    {
+      "start": 2083.63,
       "end": 2084.6,
-      "text": "A skoro o łomocie mowa, The Bug, który zafundował Tilburgowi nalot dywanowy, zrobił na wszystkich ogromne wrażenie."
+      "text": "wrażenie."
     },
     {
       "start": 2085,
-      "end": 2100.02,
-      "text": "Zostały zgliszcza z moich uszu, mimo zatyczek, strzępy, ale piękne to było i już nie mogę się doczekać The Baga burzącego basami gdańską stocznię na tegorocznym Mystiku."
+      "end": 2086.52,
+      "text": "Zostały zgliszcza z"
     },
     {
-      "start": 2102.18,
+      "start": 2086.52,
+      "end": 2088.24,
+      "text": "moich uszu, mimo"
+    },
+    {
+      "start": 2088.24,
+      "end": 2090.41,
+      "text": "zatyczek, strzępy,"
+    },
+    {
+      "start": 2090.41,
+      "end": 2092.28,
+      "text": "ale piękne to było."
+    },
+    {
+      "start": 2092.78,
+      "end": 2093.58,
+      "text": "I już nie mogę się"
+    },
+    {
+      "start": 2093.58,
+      "end": 2094.97,
+      "text": "doczekać The Buga"
+    },
+    {
+      "start": 2094.97,
+      "end": 2096.99,
+      "text": "burzącego basami gdańską"
+    },
+    {
+      "start": 2096.99,
+      "end": 2098.91,
+      "text": "stocznię na tegorocznym"
+    },
+    {
+      "start": 2098.91,
+      "end": 2100,
+      "text": "Mystiku."
+    },
+    {
+      "start": 2101.26,
+      "end": 2103.26,
+      "text": "Spróbujmy zatem ustalić"
+    },
+    {
+      "start": 2103.26,
+      "end": 2104.78,
+      "text": "jak to możliwe, że"
+    },
+    {
+      "start": 2104.78,
+      "end": 2106.4,
+      "text": "te odległe muzyczne"
+    },
+    {
+      "start": 2106.4,
+      "end": 2107.84,
+      "text": "światy spotykają"
+    },
+    {
+      "start": 2107.84,
+      "end": 2109.88,
+      "text": "się na jednym festiwalu"
+    },
+    {
+      "start": 2109.88,
+      "end": 2111.33,
+      "text": "i o dziwo ma to"
+    },
+    {
+      "start": 2111.33,
       "end": 2113.18,
-      "text": "Możemy zatem ustalić, jak to możliwe, że te odległe muzyczne światy spotykają się na jednym festiwalu i o dziwo ma to wszystko sens."
+      "text": "wszystko sens."
     },
     {
       "start": 2113.18,
+      "end": 2115.43,
+      "text": "Rozmawiam z Becky"
+    },
+    {
+      "start": 2115.43,
+      "end": 2117.84,
+      "text": "Laverty, która na"
+    },
+    {
+      "start": 2117.84,
+      "end": 2119.78,
+      "text": "Roadburn łączy"
+    },
+    {
+      "start": 2119.78,
+      "end": 2122.46,
+      "text": "kilka ważnych ról,"
+    },
+    {
+      "start": 2122.46,
       "end": 2124.38,
-      "text": "Rozmawiam z Becky Laverty, która na Roadburn łączy kilka ważnych ról, ale po kolei."
+      "text": "ale po kolei."
     },
     {
-      "start": 2125.18,
-      "end": 2132.18,
-      "text": "Zaczęłam w 2014 roku."
+      "start": 2130.38,
+      "end": 2132.37,
+      "text": "Zaczęłam w 2014"
     },
     {
-      "start": 2132.18,
-      "end": 2138.18,
-      "text": "zajmowałam się wtedy mediami i komunikacją międzynarodową."
+      "start": 2132.37,
+      "end": 2132.96,
+      "text": "roku."
     },
     {
-      "start": 2138.18,
-      "end": 2146.18,
-      "text": "Moja praca polegała na informowaniu ludzi o tym, co robimy, zapraszaniu dziennikarzy i prezentowaniu zespołów, które grały na festiwalu."
+      "start": 2133.68,
+      "end": 2134.18,
+      "text": "Zajmowałam się"
     },
     {
-      "start": 2146.18,
-      "end": 2150.18,
-      "text": "W kolejnych latach moje obowiązki ewoluowały."
+      "start": 2134.18,
+      "end": 2134.94,
+      "text": "wtedy mediami i"
     },
     {
-      "start": 2150.18,
-      "end": 2161.18,
-      "text": "Zajęłam się programem poza muzycznym, a że byłam w niemal codziennym kontakcie z Wolterem, zaczął mnie pytać, co myślę o zespołach, które zamierza zaprosić."
+      "start": 2134.94,
+      "end": 2137.22,
+      "text": "komunikacją międzynarodową."
     },
     {
-      "start": 2161.18,
-      "end": 2166.18,
-      "text": "Więc on zaczął mnie pytania, co ja myślałam o bandach, których powinien wybrać i tak dalej."
+      "start": 2137.92,
+      "end": 2138.67,
+      "text": "Moja praca polegała"
     },
     {
-      "start": 2166.18,
-      "end": 2168.18,
-      "text": "Więc to była dość naturalna ewoluowa."
+      "start": 2138.67,
+      "end": 2139.91,
+      "text": "na informowaniu"
     },
     {
-      "start": 2168.18,
-      "end": 2170.18,
-      "text": "A potem kilka lat temu..."
+      "start": 2139.91,
+      "end": 2141.7,
+      "text": "ludzi o tym, co robimy,"
     },
     {
-      "start": 2171.18,
-      "end": 2180.18,
-      "text": "Kilka lat temu stałam się częścią ekipy zajmującej się programem, oficjalnie chyba w czasie, kiedy nie mieliśmy Roadburn w okresie pandemii."
+      "start": 2142.34,
+      "end": 2143.31,
+      "text": "zapraszaniu dziennikarzy"
     },
     {
-      "start": 2181.18,
-      "end": 2187.18,
-      "text": "Walter jest dyrektorem artystycznym, a ja i Dan współtworzymy z nim radę programową."
+      "start": 2143.31,
+      "end": 2144.99,
+      "text": "i prezentowaniu zespołów,"
     },
     {
-      "start": 2187.18,
-      "end": 2197.18,
-      "text": "Niezmiennie zajmuję się programem poza muzycznym, robię wiele rzeczy związanych z komunikacją, chociaż 013 też ma ekipę od promocji."
+      "start": 2144.99,
+      "end": 2146.8,
+      "text": "które grały na festiwalu."
     },
     {
-      "start": 2198.18,
-      "end": 2203.18,
-      "text": "Piszę notatki o zespołach, z dumą i starannością prezentując naszych artystów."
+      "start": 2147.5,
+      "end": 2148.13,
+      "text": "W kolejnych latach"
     },
     {
-      "start": 2203.18,
-      "end": 2206.18,
-      "text": "Chcę ich przedstawiać z jak najlepszej strony."
+      "start": 2148.13,
+      "end": 2150.34,
+      "text": "moje obowiązki ewoluowały."
     },
     {
-      "start": 2214.18,
-      "end": 2223.18,
-      "text": "Skoro zajmuję się programem, Becky jest odpowiednią adresatką pytania, które nurtuje muzyków, fanów, ale i samych organizatorów."
+      "start": 2151.22,
+      "end": 2152.36,
+      "text": "Zajęłam się programem"
     },
     {
-      "start": 2224.18,
-      "end": 2227.18,
-      "text": "Czym właściwie jest tak zwany zespół Roadburnowy?"
+      "start": 2152.36,
+      "end": 2153.54,
+      "text": "pozamuzycznym, a że"
     },
     {
-      "start": 2228.18,
-      "end": 2231.18,
-      "text": "Jakie cechy powinien posiadać?"
+      "start": 2153.54,
+      "end": 2155.11,
+      "text": "byłam w niemal codziennym"
     },
     {
-      "start": 2232.18,
-      "end": 2244.18,
-      "text": "No bo nie chodzi przecież o sam styl muzyczny czy wizerunek, bo gdzie Orancy Pazuzu, gdzie Altingan, gdzie The Bug, by wspomnieć tylko ten zestaw, który przed chwilą wybrzmiał."
+      "start": 2155.11,
+      "end": 2156.54,
+      "text": "kontakcie z Walterem,"
     },
     {
-      "start": 2245.18,
-      "end": 2249.18,
-      "text": "Musi być więc coś jeszcze, coś niełatwego do zdefiniowania."
+      "start": 2157.28,
+      "end": 2157.79,
+      "text": "zaczął mnie pytać,"
     },
     {
-      "start": 2249.18,
-      "end": 2259.18,
-      "text": "Myślę, że nie ma na to recepty."
+      "start": 2157.79,
+      "end": 2159.26,
+      "text": "co myślę o zespołach,"
     },
     {
-      "start": 2260.18,
+      "start": 2159.26,
+      "end": 2160.94,
+      "text": "które zamierza zaprosić."
+    },
+    {
+      "start": 2160.94,
+      "end": 2163.18,
+      "text": "Zajęłam się programem"
+    },
+    {
+      "start": 2163.18,
+      "end": 2165.02,
+      "text": "pozamuzycznym, a że"
+    },
+    {
+      "start": 2165.02,
+      "end": 2169.57,
+      "text": "Kilka lat temu stałam"
+    },
+    {
+      "start": 2169.57,
+      "end": 2173.46,
+      "text": "się częścią ekipy"
+    },
+    {
+      "start": 2173.46,
+      "end": 2174.56,
+      "text": "zajmującej się"
+    },
+    {
+      "start": 2174.56,
+      "end": 2176.31,
+      "text": "programem, oficjalnie"
+    },
+    {
+      "start": 2176.31,
+      "end": 2177.1,
+      "text": "chyba w czasie,"
+    },
+    {
+      "start": 2177.1,
+      "end": 2178.09,
+      "text": "kiedy nie mieliśmy"
+    },
+    {
+      "start": 2178.09,
+      "end": 2179.07,
+      "text": "Roadburn w okresie"
+    },
+    {
+      "start": 2179.07,
+      "end": 2179.82,
+      "text": "pandemii."
+    },
+    {
+      "start": 2181.3,
+      "end": 2181.72,
+      "text": "Walter jest dyrektorem"
+    },
+    {
+      "start": 2181.72,
+      "end": 2183.32,
+      "text": "artystycznym, a ja"
+    },
+    {
+      "start": 2183.32,
+      "end": 2184.93,
+      "text": "i Dan współtworzymy"
+    },
+    {
+      "start": 2184.93,
+      "end": 2187.04,
+      "text": "z nim radę programową."
+    },
+    {
+      "start": 2188.48,
+      "end": 2189.74,
+      "text": "Niezmiennie zajmuję"
+    },
+    {
+      "start": 2189.74,
+      "end": 2191.79,
+      "text": "się programem pozamuzycznym,"
+    },
+    {
+      "start": 2191.79,
+      "end": 2192.97,
+      "text": "robię wiele rzeczy"
+    },
+    {
+      "start": 2192.97,
+      "end": 2194.49,
+      "text": "związanych z komunikacją,"
+    },
+    {
+      "start": 2194.49,
+      "end": 2195.9,
+      "text": "chociaż 013 też ma"
+    },
+    {
+      "start": 2195.9,
+      "end": 2197.28,
+      "text": "ekipę od promocji."
+    },
+    {
+      "start": 2198.26,
+      "end": 2199.2,
+      "text": "Piszę notatki o zespołach,"
+    },
+    {
+      "start": 2199.2,
+      "end": 2200.64,
+      "text": "z dumą i starannością"
+    },
+    {
+      "start": 2200.64,
+      "end": 2202.09,
+      "text": "prezentując naszych"
+    },
+    {
+      "start": 2202.09,
+      "end": 2203.6,
+      "text": "artystów. Chcę ich"
+    },
+    {
+      "start": 2203.6,
+      "end": 2204.8,
+      "text": "przedstawiać z jak"
+    },
+    {
+      "start": 2204.8,
+      "end": 2206.28,
+      "text": "najlepszej strony."
+    },
+    {
+      "start": 2214.34,
+      "end": 2215.58,
+      "text": "Skoro zajmuję się"
+    },
+    {
+      "start": 2215.58,
+      "end": 2216.76,
+      "text": "programem, Becky"
+    },
+    {
+      "start": 2216.76,
+      "end": 2218.65,
+      "text": "jest odpowiednią adresatką"
+    },
+    {
+      "start": 2218.65,
+      "end": 2220.35,
+      "text": "pytania, które nurtuje"
+    },
+    {
+      "start": 2220.35,
+      "end": 2221.73,
+      "text": "muzyków, fanów, ale"
+    },
+    {
+      "start": 2221.73,
+      "end": 2223.78,
+      "text": "i samych organizatorów."
+    },
+    {
+      "start": 2224.42,
+      "end": 2225.38,
+      "text": "Czym właściwie jest"
+    },
+    {
+      "start": 2225.38,
+      "end": 2226.68,
+      "text": "tak zwany zespół"
+    },
+    {
+      "start": 2226.68,
+      "end": 2228.06,
+      "text": "Roadburnowy?"
+    },
+    {
+      "start": 2228.76,
+      "end": 2230.22,
+      "text": "Jakie cechy powinien"
+    },
+    {
+      "start": 2230.22,
+      "end": 2231.56,
+      "text": "posiadać?"
+    },
+    {
+      "start": 2232.14,
+      "end": 2233.24,
+      "text": "No bo nie chodzi"
+    },
+    {
+      "start": 2233.24,
+      "end": 2234.58,
+      "text": "przecież o sam styl"
+    },
+    {
+      "start": 2234.58,
+      "end": 2236.45,
+      "text": "muzyczny czy wizerunek,"
+    },
+    {
+      "start": 2236.45,
+      "end": 2238.23,
+      "text": "bo gdzie Orancy Pazuzu,"
+    },
+    {
+      "start": 2238.23,
+      "end": 2239.66,
+      "text": "gdzie Altingan,"
+    },
+    {
+      "start": 2239.66,
+      "end": 2240.98,
+      "text": "gdzie The Bug, by"
+    },
+    {
+      "start": 2240.98,
+      "end": 2242.09,
+      "text": "wspomnieć tylko ten"
+    },
+    {
+      "start": 2242.09,
+      "end": 2243.45,
+      "text": "zestaw, który przed"
+    },
+    {
+      "start": 2243.45,
+      "end": 2244.92,
+      "text": "chwilą wybrzmiał."
+    },
+    {
+      "start": 2245.56,
+      "end": 2246.27,
+      "text": "Musi być więc coś"
+    },
+    {
+      "start": 2246.27,
+      "end": 2248.39,
+      "text": "jeszcze, coś niełatwego"
+    },
+    {
+      "start": 2248.39,
+      "end": 2250.3,
+      "text": "do zdefiniowania."
+    },
+    {
+      "start": 2257.8,
+      "end": 2258.78,
+      "text": "Myślę, że nie ma na"
+    },
+    {
+      "start": 2258.78,
+      "end": 2259.6,
+      "text": "to recepty."
+    },
+    {
+      "start": 2260.44,
+      "end": 2260.49,
+      "text": "Czasem jest to"
+    },
+    {
+      "start": 2260.49,
+      "end": 2261.54,
+      "text": "również kwestia"
+    },
+    {
+      "start": 2261.54,
       "end": 2262.18,
-      "text": "Czasem jest to również kwestia czasu."
+      "text": "czasu."
     },
     {
-      "start": 2262.18,
-      "end": 2266.18,
-      "text": "Nie pracujemy z konkretnymi kwotami poświęconymi poszczególnym gatunkom."
+      "start": 2262.88,
+      "end": 2263.04,
+      "text": "Nie pracujemy z"
     },
     {
-      "start": 2266.18,
-      "end": 2275.18,
-      "text": "Nie mamy na przykład zbyt wiele death metalu na Roadburn, ale death metal na Roadburn może się sprawdzić w odpowiednim kontekście."
+      "start": 2263.04,
+      "end": 2264.24,
+      "text": "konkretnymi kwotami"
     },
     {
-      "start": 2276.18,
-      "end": 2282.18,
-      "text": "Możemy zaprosić kilka zespołów death metalowych, które nam się podobają, jeśli ułożą się w sensowny wzór."
+      "start": 2264.24,
+      "end": 2265.89,
+      "text": "poświęconymi poszczególnym"
     },
     {
-      "start": 2283.18,
-      "end": 2288.18,
-      "text": "Nie ma sensu dzień wypełniony folkiem z jednym zespołem death metalowym wstawionym w środek."
+      "start": 2265.89,
+      "end": 2266.72,
+      "text": "gatunkom."
     },
     {
-      "start": 2289.18,
-      "end": 2296.18,
-      "text": "W ubiegłym roku mieliśmy jednak Blood Incantation, a to otworzyło możliwości dla innych zbliżonych stylistycznie zespołów."
+      "start": 2267.46,
+      "end": 2267.51,
+      "text": "Nie mamy na"
     },
     {
-      "start": 2306.18,
-      "end": 2311.18,
-      "text": "Jednego roku możesz nie być więc zespołem Roadburnowym, ale już następnego tak."
+      "start": 2267.51,
+      "end": 2268.44,
+      "text": "przykład zbyt wiele"
     },
     {
-      "start": 2312.18,
-      "end": 2314.18,
-      "text": "I to nie musi być twoja ewolucja, ale nasza."
+      "start": 2268.44,
+      "end": 2270.04,
+      "text": "deathmetalu na Roadburn,"
     },
     {
-      "start": 2315.18,
-      "end": 2317.18,
-      "text": "Kontekst jest naprawdę ważny."
+      "start": 2270.88,
+      "end": 2271.22,
+      "text": "ale deathmetal na"
     },
     {
-      "start": 2318.18,
-      "end": 2319.18,
-      "text": "Do tego odpowiedni czas."
+      "start": 2271.22,
+      "end": 2272.36,
+      "text": "Roadburn może się"
     },
     {
-      "start": 2320.18,
-      "end": 2322.18,
-      "text": "I jak zawsze powtarzamy, szósty zmysł."
+      "start": 2272.36,
+      "end": 2273.14,
+      "text": "sprawdzić w"
     },
     {
-      "start": 2323.18,
-      "end": 2324.18,
-      "text": "To jak układanie puzzli."
+      "start": 2273.14,
+      "end": 2275.12,
+      "text": "odpowiednim kontekście."
     },
     {
-      "start": 2325.18,
-      "end": 2326.18,
-      "text": "Czy ten zespół pasuje do tamtego?"
+      "start": 2276.04,
+      "end": 2276.09,
+      "text": "Możemy zaprosić"
     },
     {
-      "start": 2327.18,
-      "end": 2328.18,
+      "start": 2276.09,
+      "end": 2277.02,
+      "text": "kilka zespołów"
+    },
+    {
+      "start": 2277.02,
+      "end": 2278.3,
+      "text": "deathmetalowych,"
+    },
+    {
+      "start": 2278.3,
+      "end": 2279.46,
+      "text": "które nam się podobają,"
+    },
+    {
+      "start": 2280.5,
+      "end": 2280.84,
+      "text": "jeśli ułożą się w"
+    },
+    {
+      "start": 2280.84,
+      "end": 2282.26,
+      "text": "sensowny wzór."
+    },
+    {
+      "start": 2283.48,
+      "end": 2283.67,
+      "text": "Nie ma sensu dzień"
+    },
+    {
+      "start": 2283.67,
+      "end": 2285.02,
+      "text": "wypełniony fall,"
+    },
+    {
+      "start": 2285.02,
+      "end": 2286.3,
+      "text": "z jednym zespołem"
+    },
+    {
+      "start": 2286.3,
+      "end": 2287.99,
+      "text": "defmetalowym wstawionym"
+    },
+    {
+      "start": 2287.99,
+      "end": 2288.64,
+      "text": "w środek."
+    },
+    {
+      "start": 2289.1,
+      "end": 2289.61,
+      "text": "W ubiegłym roku"
+    },
+    {
+      "start": 2289.61,
+      "end": 2290.53,
+      "text": "mieliśmy jednak"
+    },
+    {
+      "start": 2290.53,
+      "end": 2291.84,
+      "text": "Blood Incantation,"
+    },
+    {
+      "start": 2292.58,
+      "end": 2292.86,
+      "text": "a to otworzyło"
+    },
+    {
+      "start": 2292.86,
+      "end": 2293.98,
+      "text": "możliwości dla"
+    },
+    {
+      "start": 2293.98,
+      "end": 2295.2,
+      "text": "innych zbliżonych"
+    },
+    {
+      "start": 2295.2,
+      "end": 2296.52,
+      "text": "stylistycznie zespołów."
+    },
+    {
+      "start": 2305.7,
+      "end": 2305.71,
+      "text": "nie być więc zespołem"
+    },
+    {
+      "start": 2305.71,
+      "end": 2308.98,
+      "text": "roadburnowym,"
+    },
+    {
+      "start": 2309.7,
+      "end": 2310.4,
+      "text": "ale już następnego"
+    },
+    {
+      "start": 2310.4,
+      "end": 2310.96,
+      "text": "tak."
+    },
+    {
+      "start": 2311.72,
+      "end": 2312.08,
+      "text": "I to nie musi być"
+    },
+    {
+      "start": 2312.08,
+      "end": 2313.72,
+      "text": "twoja ewolucja, ale"
+    },
+    {
+      "start": 2313.72,
+      "end": 2314.38,
+      "text": "nasza."
+    },
+    {
+      "start": 2315.02,
+      "end": 2315.8,
+      "text": "Kontekst jest"
+    },
+    {
+      "start": 2315.8,
+      "end": 2316.88,
+      "text": "naprawdę ważny."
+    },
+    {
+      "start": 2317.76,
+      "end": 2318.33,
+      "text": "Do tego odpowiedni"
+    },
+    {
+      "start": 2318.33,
+      "end": 2319,
+      "text": "czas."
+    },
+    {
+      "start": 2319.86,
+      "end": 2320.99,
+      "text": "I jak zawsze powtarzamy,"
+    },
+    {
+      "start": 2320.99,
+      "end": 2322.3,
+      "text": "szósty zmysł."
+    },
+    {
+      "start": 2323.14,
+      "end": 2323.45,
+      "text": "To jak układanie"
+    },
+    {
+      "start": 2323.45,
+      "end": 2324.24,
+      "text": "puzzli."
+    },
+    {
+      "start": 2324.52,
+      "end": 2325.71,
+      "text": "Czy ten zespół pasuje"
+    },
+    {
+      "start": 2325.71,
+      "end": 2326.74,
+      "text": "do tamtego?"
+    },
+    {
+      "start": 2327.46,
+      "end": 2328.44,
       "text": "I nie chodzi o gatunek."
     },
     {
-      "start": 2329.18,
-      "end": 2332.18,
-      "text": "Nie zastanawiamy się, czy mamy wystarczająco dużo dłumu albo folku."
+      "start": 2328.92,
+      "end": 2329.43,
+      "text": "Nie zastanawiamy"
     },
     {
-      "start": 2333.18,
-      "end": 2339.18,
-      "text": "Czasem tylko upewniamy się, czy pomiędzy gatunkami istnieje równowaga, ale nie zaczynamy rozmowy w stylu:"
+      "start": 2329.43,
+      "end": 2331.07,
+      "text": "się, czy mamy wystarczająco"
     },
     {
-      "start": 2340.18,
-      "end": 2342.18,
-      "text": "\"Potrzebujemy dziesięć kapel folkowych. Kto pierwszy?\""
+      "start": 2331.07,
+      "end": 2333,
+      "text": "dużo dłumu albo folku."
     },
     {
-      "start": 2343.18,
-      "end": 2346.18,
-      "text": "Idziemy więc śladem Waltera, jego artystycznej wizji,"
+      "start": 2333.8,
+      "end": 2334.67,
+      "text": "Czasem tylko upewniamy"
     },
     {
-      "start": 2347.18,
-      "end": 2352.18,
-      "text": "ale kierujemy się przeczuciem i układamy tę układankę kawałek po kawałku."
+      "start": 2334.67,
+      "end": 2335.8,
+      "text": "się, czy pomiędzy"
     },
     {
-      "start": 2354.18,
-      "end": 2356.18,
-      "text": "Nie można się zgłosić na Roadburn."
+      "start": 2335.8,
+      "end": 2336.84,
+      "text": "gatunkami istnieje"
     },
     {
-      "start": 2357.18,
-      "end": 2361.18,
-      "text": "Nie ma nawet konkursu, w którym zwycięstwo zapewniałoby występ na festiwalu."
+      "start": 2336.84,
+      "end": 2337.5,
+      "text": "równowaga,"
     },
     {
-      "start": 2362.18,
-      "end": 2370.18,
-      "text": "Pytam zatem Becky, czy to możliwe, żeby Roadburn otworzył się odrobinę szerzej na artystów z Europy Wschodniej."
+      "start": 2337.72,
+      "end": 2338.45,
+      "text": "ale nie zaczynamy"
     },
     {
-      "start": 2371.18,
-      "end": 2382.18,
-      "text": "Nie uważam, żebyśmy byli zamknięci, ale rzeczywiście ludzie często pytają, co zrobić, żeby zagrać na Roadburn."
+      "start": 2338.45,
+      "end": 2339.3,
+      "text": "rozmowy w stylu"
     },
     {
-      "start": 2383.18,
-      "end": 2387.18,
-      "text": "Czy trzeba mieć agenta? Jak dostać się w zasięg naszego radaru?"
+      "start": 2339.3,
+      "end": 2340.76,
+      "text": "potrzebujemy 10 kapel"
     },
     {
-      "start": 2388.18,
-      "end": 2391.18,
-      "text": "Szczera odpowiedź brzmi: musisz robić swoje."
+      "start": 2340.76,
+      "end": 2341.64,
+      "text": "folkowych, kto"
     },
     {
-      "start": 2392.18,
-      "end": 2394.18,
-      "text": "Musisz to robić z Roadburn czy bez."
+      "start": 2341.64,
+      "end": 2342.4,
+      "text": "pierwszy."
     },
     {
-      "start": 2395.18,
-      "end": 2396.18,
+      "start": 2343.24,
+      "end": 2344.36,
+      "text": "Idziemy więc śladem"
+    },
+    {
+      "start": 2344.36,
+      "end": 2345.96,
+      "text": "Waltera, jego artystycznej"
+    },
+    {
+      "start": 2345.96,
+      "end": 2346.42,
+      "text": "wizji,"
+    },
+    {
+      "start": 2347.12,
+      "end": 2347.69,
+      "text": "ale kierujemy się"
+    },
+    {
+      "start": 2347.69,
+      "end": 2349.55,
+      "text": "przeczuciem i układamy"
+    },
+    {
+      "start": 2349.55,
+      "end": 2351.14,
+      "text": "tę układankę kawałek"
+    },
+    {
+      "start": 2351.14,
+      "end": 2352,
+      "text": "po kawałku."
+    },
+    {
+      "start": 2354.3,
+      "end": 2354.31,
+      "text": "Nie można się zgłosić"
+    },
+    {
+      "start": 2354.31,
+      "end": 2355.92,
+      "text": "na roadburn."
+    },
+    {
+      "start": 2356.48,
+      "end": 2357.43,
+      "text": "Nie ma nawet konkursu,"
+    },
+    {
+      "start": 2357.43,
+      "end": 2358.78,
+      "text": "w którym zwycięstwo"
+    },
+    {
+      "start": 2358.78,
+      "end": 2360.48,
+      "text": "zapewniałoby występ"
+    },
+    {
+      "start": 2360.48,
+      "end": 2361.58,
+      "text": "na festiwalu."
+    },
+    {
+      "start": 2362.3,
+      "end": 2363.59,
+      "text": "Pytam zatem Becky,"
+    },
+    {
+      "start": 2363.59,
+      "end": 2364.73,
+      "text": "czy to możliwe,"
+    },
+    {
+      "start": 2364.73,
+      "end": 2365.94,
+      "text": "żeby roadburn otworzył"
+    },
+    {
+      "start": 2365.94,
+      "end": 2367.14,
+      "text": "się odrobinę szerzej"
+    },
+    {
+      "start": 2367.14,
+      "end": 2368.67,
+      "text": "na artystów z Europy"
+    },
+    {
+      "start": 2368.67,
+      "end": 2369.86,
+      "text": "Wschodniej?"
+    },
+    {
+      "start": 2371.02,
+      "end": 2374.09,
+      "text": "Nie uważam, żebyśmy"
+    },
+    {
+      "start": 2374.09,
+      "end": 2377.9,
+      "text": "byli zamknięci."
+    },
+    {
+      "start": 2378.86,
+      "end": 2379.13,
+      "text": "Ale rzeczywiście"
+    },
+    {
+      "start": 2379.13,
+      "end": 2380.86,
+      "text": "ludzie często pytają,"
+    },
+    {
+      "start": 2380.86,
+      "end": 2382.17,
+      "text": "co zrobić, żeby zagrać"
+    },
+    {
+      "start": 2382.17,
+      "end": 2383.18,
+      "text": "na roadburn."
+    },
+    {
+      "start": 2383.36,
+      "end": 2384.92,
+      "text": "Czy trzeba mieć agenta?"
+    },
+    {
+      "start": 2385.58,
+      "end": 2385.89,
+      "text": "Jak dostać się w"
+    },
+    {
+      "start": 2385.89,
+      "end": 2386.87,
+      "text": "zasięg naszego"
+    },
+    {
+      "start": 2386.87,
+      "end": 2387.6,
+      "text": "radaru?"
+    },
+    {
+      "start": 2388.58,
+      "end": 2389.14,
+      "text": "Szczera odpowiedź"
+    },
+    {
+      "start": 2389.14,
+      "end": 2390.71,
+      "text": "brzmi, musisz robić"
+    },
+    {
+      "start": 2390.71,
+      "end": 2391.4,
+      "text": "swoje."
+    },
+    {
+      "start": 2392.26,
+      "end": 2392.77,
+      "text": "Musisz to robić z"
+    },
+    {
+      "start": 2392.77,
+      "end": 2394.44,
+      "text": "roadburn czy bez."
+    },
+    {
+      "start": 2395.12,
+      "end": 2396.48,
       "text": "Iść swoją ścieżką."
     },
     {
-      "start": 2397.18,
-      "end": 2403.18,
-      "text": "Ludzie, którzy mają własną wizję muzyki i pozostają jej wierni, w końcu zostaną dostrzeżeni."
+      "start": 2397.4,
+      "end": 2398.21,
+      "text": "Ludzie, którzy mają"
     },
     {
-      "start": 2404.18,
-      "end": 2414.18,
-      "text": "Natomiast ludzie, którzy desperacko pragną znaleźć się w kręgu naszego radaru, raczej nas zniechęcają."
+      "start": 2398.21,
+      "end": 2399.88,
+      "text": "własną wizję muzyki"
     },
     {
-      "start": 2415.18,
-      "end": 2417.18,
-      "text": "Wróćcie innym razem, mówimy im."
+      "start": 2399.88,
+      "end": 2401.79,
+      "text": "i pozostają jej wierni,"
     },
     {
-      "start": 2418.18,
-      "end": 2425.18,
-      "text": "Musisz podążać za swoją wizją aż do momentu, kiedy już właściwie nie potrzebujesz Roadburn, bo i tak robisz swoje."
+      "start": 2401.79,
+      "end": 2402.64,
+      "text": "w końcu zostaną"
     },
     {
-      "start": 2426.18,
-      "end": 2428.18,
-      "text": "Na pewno nie zamykamy się na żaden kraj."
+      "start": 2402.64,
+      "end": 2403.64,
+      "text": "dostrzeżeni."
     },
     {
-      "start": 2429.18,
-      "end": 2431.18,
-      "text": "Są przecież kraje odleglejsze od Twojego."
+      "start": 2403.64,
+      "end": 2405.02,
+      "text": "Nie ma wierni."
     },
     {
-      "start": 2432.18,
-      "end": 2436.18,
-      "text": "Takie, z których trudniej jest sprowadzić artystów ze względu na koszty i wizy."
+      "start": 2405.02,
+      "end": 2408.49,
+      "text": "Natomiast ludzie,"
+    },
+    {
+      "start": 2408.49,
+      "end": 2410.33,
+      "text": "którzy desperacko"
+    },
+    {
+      "start": 2410.33,
+      "end": 2411.3,
+      "text": "pragną znaleźć się"
+    },
+    {
+      "start": 2411.3,
+      "end": 2412.15,
+      "text": "w kręgu naszego"
+    },
+    {
+      "start": 2412.15,
+      "end": 2413.44,
+      "text": "radaru, raczej nas"
+    },
+    {
+      "start": 2413.44,
+      "end": 2414.52,
+      "text": "zniechęcają."
+    },
+    {
+      "start": 2415.2,
+      "end": 2416.27,
+      "text": "Wróćcie innym razem,"
+    },
+    {
+      "start": 2416.27,
+      "end": 2417.36,
+      "text": "mówimy im."
+    },
+    {
+      "start": 2418.52,
+      "end": 2418.53,
+      "text": "Musisz podążać za"
+    },
+    {
+      "start": 2418.53,
+      "end": 2419.58,
+      "text": "swoją wizją aż do"
+    },
+    {
+      "start": 2419.58,
+      "end": 2420.88,
+      "text": "momentu, kiedy już"
+    },
+    {
+      "start": 2420.88,
+      "end": 2421.99,
+      "text": "właściwie nie"
+    },
+    {
+      "start": 2421.99,
+      "end": 2423.73,
+      "text": "potrzebujesz Roadburn,"
+    },
+    {
+      "start": 2423.73,
+      "end": 2424.62,
+      "text": "bo i tak robisz"
+    },
+    {
+      "start": 2424.62,
+      "end": 2425.26,
+      "text": "swoje."
+    },
+    {
+      "start": 2426.48,
+      "end": 2426.89,
+      "text": "Na pewno nie zamykamy"
+    },
+    {
+      "start": 2426.89,
+      "end": 2428.5,
+      "text": "się na żaden kraj."
+    },
+    {
+      "start": 2428.5,
+      "end": 2430.35,
+      "text": "Są przecież kraje odleglejsze"
+    },
+    {
+      "start": 2430.35,
+      "end": 2431.53,
+      "text": "od Twojego, takie z"
+    },
+    {
+      "start": 2431.53,
+      "end": 2432.6,
+      "text": "których trudniej"
+    },
+    {
+      "start": 2432.6,
+      "end": 2434.44,
+      "text": "jest sprowadzić artystów,"
+    },
+    {
+      "start": 2434.44,
+      "end": 2435.82,
+      "text": "ze względu na koszty"
+    },
+    {
+      "start": 2435.82,
+      "end": 2437.18,
+      "text": "i wizy, ale dla nas"
     },
     {
       "start": 2437.18,
-      "end": 2441.18,
-      "text": "Ale dla nas nie ma granic geograficznych i artystycznych."
+      "end": 2439.19,
+      "text": "nie ma granic geograficznych"
     },
     {
-      "start": 2679.27,
-      "end": 2686.29,
-      "text": "Roadburn to jeden z niewielu festiwali zdominowanych przez szeroko pojęte ciężkie brzmienia,"
+      "start": 2439.19,
+      "end": 2440.58,
+      "text": "i artystycznych."
     },
     {
-      "start": 2686.29,
-      "end": 2690.67,
-      "text": "na których kobiety na scenie nie są wyjątkiem, lecz regułą."
+      "start": 2440.58,
+      "end": 2442.95,
+      "text": "Nie ma granic geograficznych"
     },
     {
-      "start": 2691.55,
-      "end": 2696.93,
-      "text": "Czyżby to właśnie Becky dbała o równość i odpowiednią reprezentację kobiet w programie?"
+      "start": 2442.95,
+      "end": 2444.64,
+      "text": "i artystycznych."
     },
     {
-      "start": 2697.83,
-      "end": 2702.17,
-      "text": "Nie zawsze bowiem tak było, to zmiana, która nastąpiła w ostatnich latach."
+      "start": 2681.4,
+      "end": 2682.44,
+      "text": "To jeden z niewielu"
     },
     {
-      "start": 2709.27,
-      "end": 2718.83,
-      "text": "Nie stosujemy parytetów. Nie mam pojęcia, czy tegoroczny Roadburn jest zrównoważony pod względem płci."
+      "start": 2682.44,
+      "end": 2683.84,
+      "text": "festiwali zdominowanych"
     },
     {
-      "start": 2718.83,
-      "end": 2724.39,
-      "text": "Nie liczyłam tego. Czasem zbyt skrupulatne pilnowanie takiej równowagi nie pomaga."
+      "start": 2683.84,
+      "end": 2684.98,
+      "text": "przez szeroko pojęte"
     },
     {
-      "start": 2725.31,
-      "end": 2733.29,
-      "text": "Z drugiej strony dobrze jest zauważyć, że kobiety i osoby niebinarne są w ciężkiej muzyce raczej niedoreprezentowane."
+      "start": 2684.98,
+      "end": 2686.28,
+      "text": "ciężkie brzmienia,"
     },
     {
-      "start": 2739.27,
-      "end": 2748.45,
-      "text": "Zadaniem ludzi takich jak my jest pokazanie, że ciężka muzyka ma różne oblicza."
+      "start": 2686.28,
+      "end": 2687.57,
+      "text": "na których kobiety"
     },
     {
-      "start": 2748.45,
-      "end": 2758.75,
-      "text": "Nie możemy mieć wszystkiego na jednej edycji festiwalu, ale skoro naszą misją jest sprowadzenie na Roadburn różnorodnej, progresywnej, ciężkiej muzyki,"
+      "start": 2687.57,
+      "end": 2689.5,
+      "text": "na scenie nie są wyjątkiem,"
     },
     {
-      "start": 2759.57,
-      "end": 2766.43,
-      "text": "naszym zadaniem jest również wychodzenie poza własne doświadczenie, opuszczanie naszej strefy komfortu."
+      "start": 2689.5,
+      "end": 2690.66,
+      "text": "lecz regułą."
     },
     {
-      "start": 2767.55,
-      "end": 2774.97,
-      "text": "W Radzie Programowej mamy dwóch mężczyzn, ale oni również rozglądają się za kobietami i artystami niebinarnymi."
+      "start": 2691.58,
+      "end": 2691.87,
+      "text": "Czyżby to właśnie"
     },
     {
-      "start": 2775.73,
-      "end": 2776.85,
+      "start": 2691.87,
+      "end": 2693.31,
+      "text": "Becky dbała o równość"
+    },
+    {
+      "start": 2693.31,
+      "end": 2695.53,
+      "text": "i odpowiednią reprezentację"
+    },
+    {
+      "start": 2695.53,
+      "end": 2696.96,
+      "text": "kobiet w programie?"
+    },
+    {
+      "start": 2697.8,
+      "end": 2698.11,
+      "text": "Nie zawsze bowiem"
+    },
+    {
+      "start": 2698.11,
+      "end": 2699.55,
+      "text": "tak było, to zmiana,"
+    },
+    {
+      "start": 2699.55,
+      "end": 2700.68,
+      "text": "która nastąpiła w"
+    },
+    {
+      "start": 2700.68,
+      "end": 2702.16,
+      "text": "ostatnich latach."
+    },
+    {
+      "start": 2711.4,
+      "end": 2713.83,
+      "text": "Nie stosujemy parytetów."
+    },
+    {
+      "start": 2713.83,
+      "end": 2714.87,
+      "text": "Nie mam pojęcia,"
+    },
+    {
+      "start": 2714.87,
+      "end": 2716.34,
+      "text": "czy tegoroczny roadburn"
+    },
+    {
+      "start": 2716.34,
+      "end": 2717.48,
+      "text": "jest zrównoważony"
+    },
+    {
+      "start": 2717.48,
+      "end": 2718.67,
+      "text": "pod względem płci,"
+    },
+    {
+      "start": 2718.67,
+      "end": 2720.16,
+      "text": "nie liczyłam tego."
+    },
+    {
+      "start": 2721.08,
+      "end": 2721.63,
+      "text": "Czasem zbyt skrupulatne"
+    },
+    {
+      "start": 2721.63,
+      "end": 2722.77,
+      "text": "pilnowanie takiej"
+    },
+    {
+      "start": 2722.77,
+      "end": 2724.4,
+      "text": "równowagi nie pomaga."
+    },
+    {
+      "start": 2725.32,
+      "end": 2725.6,
+      "text": "Z drugiej strony"
+    },
+    {
+      "start": 2725.6,
+      "end": 2727.27,
+      "text": "dobrze jest zauważyć,"
+    },
+    {
+      "start": 2727.27,
+      "end": 2728.53,
+      "text": "że kobiety i osoby"
+    },
+    {
+      "start": 2728.53,
+      "end": 2730.29,
+      "text": "niebinarne są w ciężkiej"
+    },
+    {
+      "start": 2730.29,
+      "end": 2733.28,
+      "text": "muzyce raczej niedoreprezentowane."
+    },
+    {
+      "start": 2741.4,
+      "end": 2742.79,
+      "text": "Zadaniem ludzi"
+    },
+    {
+      "start": 2742.79,
+      "end": 2744.2,
+      "text": "takich jak my jest"
+    },
+    {
+      "start": 2744.2,
+      "end": 2746.1,
+      "text": "pokazanie, że ciężka"
+    },
+    {
+      "start": 2746.1,
+      "end": 2748.5,
+      "text": "muzyka ma różne oblicza."
+    },
+    {
+      "start": 2749.16,
+      "end": 2749.51,
+      "text": "Nie możemy mieć"
+    },
+    {
+      "start": 2749.51,
+      "end": 2750.98,
+      "text": "wszystkiego na jednej"
+    },
+    {
+      "start": 2750.98,
+      "end": 2752.36,
+      "text": "edycji festiwalu,"
+    },
+    {
+      "start": 2752.36,
+      "end": 2753.8,
+      "text": "ale skoro naszą misją"
+    },
+    {
+      "start": 2753.8,
+      "end": 2755.08,
+      "text": "jest sprowadzenie"
+    },
+    {
+      "start": 2755.08,
+      "end": 2757,
+      "text": "na roadburn różnorodnej,"
+    },
+    {
+      "start": 2757,
+      "end": 2758.22,
+      "text": "progresywnej, ciężkiej"
+    },
+    {
+      "start": 2758.22,
+      "end": 2758.76,
+      "text": "muzyki,"
+    },
+    {
+      "start": 2759.58,
+      "end": 2759.88,
+      "text": "naszym zadaniem"
+    },
+    {
+      "start": 2759.88,
+      "end": 2761.64,
+      "text": "jest również wychodzenie"
+    },
+    {
+      "start": 2761.64,
+      "end": 2763.64,
+      "text": "poza własne doświadczenie,"
+    },
+    {
+      "start": 2763.64,
+      "end": 2765,
+      "text": "opuszczanie naszej"
+    },
+    {
+      "start": 2765,
+      "end": 2766.42,
+      "text": "strefy komfortu."
+    },
+    {
+      "start": 2766.42,
+      "end": 2768.1,
+      "text": "W Radzie Programowej"
+    },
+    {
+      "start": 2768.1,
+      "end": 2769.92,
+      "text": "mamy dwóch mężczyzn,"
+    },
+    {
+      "start": 2769.92,
+      "end": 2771.79,
+      "text": "ale oni również rozglądają"
+    },
+    {
+      "start": 2771.79,
+      "end": 2772.97,
+      "text": "się za kobietami i"
+    },
+    {
+      "start": 2772.97,
+      "end": 2775,
+      "text": "artystami niebinarnymi."
+    },
+    {
+      "start": 2775.74,
+      "end": 2777.54,
       "text": "To także moje zadanie."
     },
     {
-      "start": 2786.85,
+      "start": 2781.79,
+      "end": 2788.47,
+      "text": "Stawiamy na różnorodność"
+    },
+    {
+      "start": 2788.47,
+      "end": 2789.69,
+      "text": "pod względem płci,"
+    },
+    {
+      "start": 2789.69,
       "end": 2791.29,
-      "text": "Stawiamy na różnorodność pod względem płci, ale też kraju pochodzenia."
+      "text": "ale też kraju pochodzenia."
     },
     {
       "start": 2792.13,
-      "end": 2797.55,
-      "text": "W Niderlandach i Belgii, albo w Wielkiej Brytanii, gdzie mieszkam, jest mnóstwo fantastycznych artystów,"
+      "end": 2792.41,
+      "text": "W Niderlandach i"
     },
     {
-      "start": 2798.93,
-      "end": 2806.55,
-      "text": "ale gdybyśmy zwracali uwagę tylko na to, co dzieje się po sąsiedzku, ominęłyby nas wiele znakomitych zjawisk."
+      "start": 2792.41,
+      "end": 2794.19,
+      "text": "Belgii, albo w Wielkiej"
     },
     {
-      "start": 2810.55,
-      "end": 2817.31,
-      "text": "Może parę lat temu, kiedy układaliśmy program, musiałam się o to upominać."
+      "start": 2794.19,
+      "end": 2795.23,
+      "text": "Brytanii, gdzie"
+    },
+    {
+      "start": 2795.23,
+      "end": 2795.63,
+      "text": "mieszkam,"
+    },
+    {
+      "start": 2795.63,
+      "end": 2797.38,
+      "text": "jest mnóstwo fantastycznych"
+    },
+    {
+      "start": 2797.38,
+      "end": 2799.23,
+      "text": "artystów, ale gdybyśmy"
+    },
+    {
+      "start": 2799.23,
+      "end": 2800.55,
+      "text": "zwracali uwagę"
+    },
+    {
+      "start": 2800.55,
+      "end": 2801.33,
+      "text": "tylko na to,"
+    },
+    {
+      "start": 2801.43,
+      "end": 2803.31,
+      "text": "co dzieje się po sąsiedzku,"
+    },
+    {
+      "start": 2803.31,
+      "end": 2804.72,
+      "text": "ominęłoby nas wiele"
+    },
+    {
+      "start": 2804.72,
+      "end": 2806.59,
+      "text": "znakomitych zjawisk."
+    },
+    {
+      "start": 2811.79,
+      "end": 2813.15,
+      "text": "Może parę lat temu,"
+    },
+    {
+      "start": 2813.15,
+      "end": 2814.45,
+      "text": "kiedy układaliśmy"
+    },
+    {
+      "start": 2814.45,
+      "end": 2815.85,
+      "text": "program, musiałam"
+    },
+    {
+      "start": 2815.85,
+      "end": 2817.29,
+      "text": "się o to upominać."
     },
     {
       "start": 2818.07,
+      "end": 2819.04,
+      "text": "Mieliśmy już potwierdzonych"
+    },
+    {
+      "start": 2819.04,
+      "end": 2820.02,
+      "text": "część zespołów i"
+    },
+    {
+      "start": 2820.02,
       "end": 2820.95,
-      "text": "Mieliśmy już potwierdzonych część zespołów i wtedy mówiłam,"
+      "text": "wtedy mówiłam,"
     },
     {
-      "start": 2821.33,
+      "start": 2821.31,
+      "end": 2822.18,
+      "text": "sami mężczyźni,"
+    },
+    {
+      "start": 2822.18,
+      "end": 2823.37,
+      "text": "musimy zaprosić"
+    },
+    {
+      "start": 2823.37,
+      "end": 2824.54,
+      "text": "jakieś kobiety,"
+    },
+    {
+      "start": 2824.54,
       "end": 2825.63,
-      "text": "sami mężczyźni, musimy zaprosić jakieś kobiety, gdzie one są."
+      "text": "gdzie one są?"
     },
     {
-      "start": 2827.09,
+      "start": 2826.63,
+      "end": 2827.04,
+      "text": "Nie chodziło jednak"
+    },
+    {
+      "start": 2827.04,
+      "end": 2828.34,
+      "text": "o parytety, lecz o"
+    },
+    {
+      "start": 2828.34,
       "end": 2830.09,
-      "text": "Nie chodziło jednak o parytety, lecz o poczucie równowagi."
+      "text": "poczucie równowagi."
     },
     {
-      "start": 2830.09,
-      "end": 2832.67,
-      "text": "A równowaga ma wiele twarzy."
+      "start": 2831.23,
+      "end": 2831.26,
+      "text": "A równowaga ma"
     },
     {
-      "start": 2833.35,
+      "start": 2831.26,
+      "end": 2833.29,
+      "text": "wiele twarzy. Dotyczy"
+    },
+    {
+      "start": 2833.29,
       "end": 2834.49,
-      "text": "Dotyczy też gatunków."
+      "text": "też gatunków."
     },
     {
-      "start": 2835.25,
-      "end": 2837.87,
-      "text": "Nie jesteśmy festiwalem metalowym, choć mamy tu metal."
+      "start": 2835.27,
+      "end": 2835.87,
+      "text": "Nie jesteśmy festiwalem"
+    },
+    {
+      "start": 2835.87,
+      "end": 2836.85,
+      "text": "metalowym, choć"
+    },
+    {
+      "start": 2836.85,
+      "end": 2837.85,
+      "text": "mamy tu metal."
     },
     {
       "start": 2838.61,
+      "end": 2839.35,
+      "text": "Nie jesteśmy festiwalem"
+    },
+    {
+      "start": 2839.35,
+      "end": 2840.67,
+      "text": "folkowym, chociaż"
+    },
+    {
+      "start": 2840.67,
       "end": 2841.65,
-      "text": "Nie jesteśmy festiwalem folkowym, chociaż folk też mamy."
+      "text": "folk też mamy."
     },
     {
-      "start": 2842.73,
-      "end": 2845.89,
-      "text": "Gdyby tu grali sami mężczyźni, to nie byłby Roadburn."
+      "start": 2841.79,
+      "end": 2843.13,
+      "text": "Gdyby tu grali sami"
     },
     {
-      "start": 2849.99,
-      "end": 2855.73,
-      "text": "Częścią doświadczenia Roadburn, oprócz samej muzyki, tego przyjaznego miejsca, jakim jest Tilburg,"
+      "start": 2843.13,
+      "end": 2844.46,
+      "text": "mężczyźni, to nie"
     },
     {
-      "start": 2855.85,
+      "start": 2844.46,
+      "end": 2845.91,
+      "text": "byłby Roadburn."
+    },
+    {
+      "start": 2850.01,
+      "end": 2851.57,
+      "text": "Roadburn, oprócz"
+    },
+    {
+      "start": 2851.57,
+      "end": 2853.79,
+      "text": "samej muzyki, tego"
+    },
+    {
+      "start": 2853.79,
+      "end": 2854.83,
+      "text": "przyjaznego miejsca,"
+    },
+    {
+      "start": 2854.93,
+      "end": 2855.8,
+      "text": "jakim jest Tilburg,"
+    },
+    {
+      "start": 2855.8,
+      "end": 2856.63,
+      "text": "przebywania wśród"
+    },
+    {
+      "start": 2856.63,
+      "end": 2858.13,
+      "text": "festiwalowej społeczności,"
+    },
+    {
+      "start": 2858.91,
+      "end": 2860.48,
+      "text": "jest również ekspozycja"
+    },
+    {
+      "start": 2860.48,
+      "end": 2862.29,
+      "text": "na pewnego rodzaju"
+    },
+    {
+      "start": 2862.29,
       "end": 2863.61,
-      "text": "przebywania wśród festiwalowej społeczności, jest również ekspozycja na pewnego rodzaju wartości."
+      "text": "wartości."
     },
     {
       "start": 2864.47,
-      "end": 2869.17,
-      "text": "Nawet jeśli Roadburn nie nazywa ich wprost, nie wyciąga na sztandary,"
+      "end": 2865.23,
+      "text": "Nawet jeśli Roadburn"
     },
     {
-      "start": 2869.17,
+      "start": 2865.23,
+      "end": 2867.11,
+      "text": "nie nazywa ich wprost,"
+    },
+    {
+      "start": 2867.11,
+      "end": 2869.17,
+      "text": "nie wyciąga na sztandary,"
+    },
+    {
+      "start": 2869.29,
+      "end": 2870.4,
+      "text": "wszyscy to czują i"
+    },
+    {
+      "start": 2870.4,
+      "end": 2871.69,
+      "text": "wiedzą, że chodzi o"
+    },
+    {
+      "start": 2871.69,
+      "end": 2873.03,
+      "text": "budowanie właśnie"
+    },
+    {
+      "start": 2873.03,
       "end": 2874.21,
-      "text": "wszyscy to czują i wiedzą, że chodzi o budowanie właśnie poczucia wspólnoty,"
+      "text": "poczucia wspólnoty,"
     },
     {
       "start": 2874.73,
+      "end": 2876.08,
+      "text": "że chodzi o otwartość"
+    },
+    {
+      "start": 2876.08,
       "end": 2877.61,
-      "text": "że chodzi o otwartość i tolerancję."
+      "text": "i tolerancję."
     },
     {
-      "start": 2878.53,
+      "start": 2878.51,
+      "end": 2879.38,
+      "text": "Pytam zatem Becky,"
+    },
+    {
+      "start": 2879.38,
+      "end": 2881.44,
+      "text": "na ile to są świadome"
+    },
+    {
+      "start": 2881.44,
+      "end": 2883.29,
+      "text": "działania twórców"
+    },
+    {
+      "start": 2883.29,
       "end": 2884.41,
-      "text": "Pytam zatem Becky, na ile to są świadome działania twórców festiwalu,"
+      "text": "festiwalu,"
     },
     {
-      "start": 2884.61,
+      "start": 2884.63,
+      "end": 2885.84,
+      "text": "a na ile po prostu"
+    },
+    {
+      "start": 2885.84,
+      "end": 2888.19,
+      "text": "samo wychodzi z połączenia"
+    },
+    {
+      "start": 2888.19,
       "end": 2890.53,
-      "text": "a na ile po prostu samo wychodzi z połączenia tych energii twórczych,"
+      "text": "tych energii twórczych,"
     },
     {
-      "start": 2890.61,
+      "start": 2890.63,
+      "end": 2892.34,
+      "text": "tych idei, które artyści"
+    },
+    {
+      "start": 2892.34,
+      "end": 2893.86,
+      "text": "przywożą do Tilburga"
+    },
+    {
+      "start": 2893.86,
       "end": 2894.65,
-      "text": "tych idei, które artyści przywożą do Tilburga ze sobą."
+      "text": "ze sobą."
     },
     {
-      "start": 2904.65,
-      "end": 2908.01,
-      "text": "Przez wiele, wiele lat przychodziło nam to zupełnie naturalnie."
+      "start": 2894.65,
+      "end": 2895.87,
+      "text": "I think for many,"
     },
     {
-      "start": 2908.01,
+      "start": 2895.87,
+      "end": 2897.02,
+      "text": "many years it was"
+    },
+    {
+      "start": 2897.02,
+      "end": 2898.33,
+      "text": "something that was"
+    },
+    {
+      "start": 2898.33,
+      "end": 2901.51,
+      "text": "natural and things,"
+    },
+    {
+      "start": 2901.51,
+      "end": 2901.79,
+      "text": "I"
+    },
+    {
+      "start": 2901.79,
+      "end": 2905.3,
+      "text": "Przez wiele, wiele"
+    },
+    {
+      "start": 2905.3,
+      "end": 2906.56,
+      "text": "lat przychodziło"
+    },
+    {
+      "start": 2906.56,
+      "end": 2907.31,
+      "text": "nam to zupełnie"
+    },
+    {
+      "start": 2907.31,
+      "end": 2908.24,
+      "text": "naturalnie, ale"
+    },
+    {
+      "start": 2908.24,
+      "end": 2909.59,
+      "text": "świat poza Roadburn"
+    },
+    {
+      "start": 2909.59,
       "end": 2911.51,
-      "text": "Ale świat poza Roadburn drastycznie się zmienił."
+      "text": "drastycznie się zmienił."
     },
     {
-      "start": 2912.43,
+      "start": 2911.51,
+      "end": 2912.8,
+      "text": "Nie czujemy się już"
+    },
+    {
+      "start": 2912.8,
+      "end": 2914.32,
+      "text": "na Roadburn, tą bańką"
+    },
+    {
+      "start": 2914.32,
+      "end": 2915.84,
+      "text": "kompletnie izolowaną"
+    },
+    {
+      "start": 2915.84,
+      "end": 2917.05,
+      "text": "od świata, którą"
+    },
+    {
+      "start": 2917.05,
       "end": 2918.51,
-      "text": "Nie czujemy się już na Roadburn, tą bańką kompletnie izolowaną od świata, którą kiedyś byliśmy."
+      "text": "kiedyś byliśmy."
     },
     {
       "start": 2919.05,
-      "end": 2922.13,
-      "text": "Niektóre elementy tego świata zakradły się do Roadburn,"
+      "end": 2919.74,
+      "text": "Niektóre elementy"
     },
     {
-      "start": 2922.75,
+      "start": 2919.74,
+      "end": 2921.12,
+      "text": "tego świata zakradły"
+    },
+    {
+      "start": 2921.12,
+      "end": 2922.27,
+      "text": "się do Roadburn,"
+    },
+    {
+      "start": 2922.27,
+      "end": 2923.81,
+      "text": "więc nasza społeczność"
+    },
+    {
+      "start": 2923.81,
+      "end": 2925.11,
+      "text": "musiała się w pewien"
+    },
+    {
+      "start": 2925.11,
       "end": 2927.01,
-      "text": "więc nasza społeczność musiała się w pewien sposób zredefiniować."
+      "text": "sposób zredefiniować."
     },
     {
-      "start": 2927.89,
-      "end": 2938.39,
-      "text": "Rozmawiamy o tym wszystkim, ale podobnie jak z parytetem płci nie chcemy stosować sztywnych reguł i na przykład zapraszać zespołów o określonych poglądach."
+      "start": 2928.07,
+      "end": 2929.09,
+      "text": "Rozmawiamy o tym"
     },
     {
-      "start": 2938.39,
-      "end": 2940.79,
-      "text": "Ale faszystów też tu nie chcemy."
+      "start": 2929.09,
+      "end": 2930.1,
+      "text": "wszystkim, ale"
     },
     {
-      "start": 2941.11,
-      "end": 2944.89,
-      "text": "To nie są zespoły dla Roadburn, nawet jeśli nagrywają znakomite płyty."
+      "start": 2930.1,
+      "end": 2931.61,
+      "text": "podobnie jak z parytetem"
     },
     {
-      "start": 2945.75,
-      "end": 2949.81,
-      "text": "Nie chcemy słuchać muzyki tworzonej przez ludzi o odrażających przekonaniach."
+      "start": 2931.61,
+      "end": 2932.68,
+      "text": "płci, nie chcemy"
     },
     {
-      "start": 2952.81,
-      "end": 2968.81,
-      "text": "Dla mnie to łatwa decyzja, ale trudności może sprawiać to, że często pracujemy z zespołami spod ziemiach."
+      "start": 2932.68,
+      "end": 2933.9,
+      "text": "stosować sztywnych"
+    },
+    {
+      "start": 2933.9,
+      "end": 2935.29,
+      "text": "reguł i na przykład"
+    },
+    {
+      "start": 2935.29,
+      "end": 2936.52,
+      "text": "zapraszać zespołów"
+    },
+    {
+      "start": 2936.52,
+      "end": 2938.43,
+      "text": "o określonych poglądach."
+    },
+    {
+      "start": 2938.43,
+      "end": 2939.68,
+      "text": "Ale faszystów też"
+    },
+    {
+      "start": 2939.68,
+      "end": 2940.99,
+      "text": "tu nie chcemy. To"
+    },
+    {
+      "start": 2940.99,
+      "end": 2941.9,
+      "text": "nie są zespoły dla"
+    },
+    {
+      "start": 2941.9,
+      "end": 2942.88,
+      "text": "Roadburn, nawet"
+    },
+    {
+      "start": 2942.88,
+      "end": 2944.4,
+      "text": "jeśli nagrywają znakomite"
+    },
+    {
+      "start": 2944.4,
+      "end": 2945.01,
+      "text": "płyty."
+    },
+    {
+      "start": 2945.71,
+      "end": 2946.07,
+      "text": "Nie chcemy słuchać"
+    },
+    {
+      "start": 2946.07,
+      "end": 2947.06,
+      "text": "muzyki tworzonej"
+    },
+    {
+      "start": 2947.06,
+      "end": 2948.59,
+      "text": "przez ludzi o odrażających"
+    },
+    {
+      "start": 2948.59,
+      "end": 2949.79,
+      "text": "przekonaniach."
+    },
+    {
+      "start": 2954.35,
+      "end": 2959.48,
+      "text": "Dla mnie to łatwa"
+    },
+    {
+      "start": 2959.48,
+      "end": 2963.19,
+      "text": "decyzja."
+    },
+    {
+      "start": 2964.27,
+      "end": 2964.5,
+      "text": "Ale trudności może"
+    },
+    {
+      "start": 2964.5,
+      "end": 2965.55,
+      "text": "sprawiać to, że"
+    },
+    {
+      "start": 2965.55,
+      "end": 2966.83,
+      "text": "często pracujemy z"
+    },
+    {
+      "start": 2966.83,
+      "end": 2968.79,
+      "text": "zespołami spod ziemiach."
     },
     {
       "start": 2969.51,
+      "end": 2970.03,
+      "text": "Nie wszystkie mają"
+    },
+    {
+      "start": 2970.03,
+      "end": 2971.5,
+      "text": "strony internetowe,"
+    },
+    {
+      "start": 2971.5,
+      "end": 2973.11,
+      "text": "nie zawsze można znaleźć"
+    },
+    {
+      "start": 2973.11,
       "end": 2974.51,
-      "text": "Nie wszystkie mają strony internetowe, nie zawsze można znaleźć w sieci ich teksty,"
+      "text": "w sieci ich teksty,"
     },
     {
-      "start": 2975.17,
+      "start": 2974.51,
+      "end": 2975.6,
+      "text": "nie zawsze wprost"
+    },
+    {
+      "start": 2975.6,
+      "end": 2977.39,
+      "text": "mówią o swoich poglądach."
+    },
+    {
+      "start": 2977.99,
+      "end": 2979.01,
+      "text": "Niektóre nawet nigdy"
+    },
+    {
+      "start": 2979.01,
       "end": 2980.19,
-      "text": "nie zawsze wprost mówią o swoich poglądach, niektóre nawet nigdy nie udzieliły wywiadu."
+      "text": "nie udzieliły wywiadu."
     },
     {
-      "start": 2980.91,
-      "end": 2982.03,
-      "text": "Niczego o nich nie wiadomo."
+      "start": 2980.19,
+      "end": 2981.2,
+      "text": "Niczego o nich nie"
     },
     {
-      "start": 2983.37,
-      "end": 2987.07,
-      "text": "Sami przecież nie przesłuchujemy zespołów przed ich zaproszeniem i nie pytamy,"
+      "start": 2981.2,
+      "end": 2981.93,
+      "text": "wiadomo."
     },
     {
-      "start": 2987.61,
+      "start": 2983.33,
+      "end": 2984.77,
+      "text": "przesłuchujemy zespołów"
+    },
+    {
+      "start": 2984.77,
+      "end": 2986.24,
+      "text": "przed ich zaproszeniem"
+    },
+    {
+      "start": 2986.24,
+      "end": 2987.3,
+      "text": "i nie pytamy, a"
+    },
+    {
+      "start": 2987.3,
+      "end": 2988.49,
+      "text": "jakie macie poglądy"
+    },
+    {
+      "start": 2988.49,
       "end": 2989.41,
-      "text": "a jakie macie poglądy polityczne?"
+      "text": "polityczne?"
     },
     {
-      "start": 2990.43,
+      "start": 2990.41,
+      "end": 2990.88,
+      "text": "W tym miejscu pomaga"
+    },
+    {
+      "start": 2990.88,
       "end": 2992.61,
-      "text": "W tym miejscu pomaga nasza społeczność."
+      "text": "nasza społeczność."
     },
     {
       "start": 2993.51,
-      "end": 2998.01,
-      "text": "Ludzie, którym ufamy, polecają nam nowe zespoły i możemy ich zapytać."
+      "end": 2994.37,
+      "text": "Ludzie, którym ufamy,"
     },
     {
-      "start": 2998.55,
+      "start": 2994.37,
+      "end": 2996.22,
+      "text": "polecają nam nowe zespoły"
+    },
+    {
+      "start": 2996.22,
+      "end": 2997.99,
+      "text": "i możemy ich zapytać."
+    },
+    {
+      "start": 2998.83,
       "end": 2999.67,
       "text": "Skąd ich znasz?"
     },
     {
-      "start": 3013.63,
+      "start": 3013.61,
       "end": 3016.35,
-      "text": "Sieć społeczna bardzo pomaga Roadburnowi."
+      "text": "bardzo pomaga Roadburnowi."
     },
     {
       "start": 3016.93,
-      "end": 3019.07,
-      "text": "To działa organicznie od wielu lat."
+      "end": 3017.95,
+      "text": "To działa organicznie"
     },
     {
-      "start": 3020.17,
-      "end": 3023.13,
-      "text": "Teraz jednak musimy być bardziej ostrożni, bo jak wspomniałam,"
+      "start": 3017.95,
+      "end": 3018.97,
+      "text": "od wielu lat."
     },
     {
-      "start": 3023.65,
-      "end": 3025.13,
-      "text": "świat bardzo szybko się zmienia."
+      "start": 3020.15,
+      "end": 3020.2,
+      "text": "Teraz jednak musimy"
+    },
+    {
+      "start": 3020.2,
+      "end": 3021.79,
+      "text": "być bardziej ostrożeni."
+    },
+    {
+      "start": 3021.79,
+      "end": 3023.46,
+      "text": "bo jak wspomniałam,"
+    },
+    {
+      "start": 3023.46,
+      "end": 3024.24,
+      "text": "świat bardzo szybko"
+    },
+    {
+      "start": 3024.24,
+      "end": 3025.11,
+      "text": "się zmienia."
     },
     {
       "start": 3026.21,
+      "end": 3026.71,
+      "text": "I chociaż rzeczywistość"
+    },
+    {
+      "start": 3026.71,
+      "end": 3028.01,
+      "text": "zakradła się na"
+    },
+    {
+      "start": 3028.01,
       "end": 3028.53,
-      "text": "I chociaż rzeczywistość zakradła się na Roadburn,"
+      "text": "Roadburn,"
     },
     {
-      "start": 3028.55,
+      "start": 3029.27,
+      "end": 3029.65,
+      "text": "chcemy, żeby ten"
+    },
+    {
+      "start": 3029.65,
+      "end": 3031.09,
+      "text": "festiwal różnił się"
+    },
+    {
+      "start": 3031.09,
+      "end": 3032.25,
+      "text": "nieco od prawdziwego"
+    },
+    {
+      "start": 3032.25,
       "end": 3032.83,
-      "text": "chcemy, żeby ten festiwal różnił się nieco od prawdziwego życia."
+      "text": "życia."
     },
     {
-      "start": 3033.73,
-      "end": 3036.99,
-      "text": "To powinno być miejsce, w którym możesz być sobą."
+      "start": 3033.71,
+      "end": 3034.03,
+      "text": "To powinno być"
+    },
+    {
+      "start": 3034.03,
+      "end": 3035.55,
+      "text": "miejsce, w którym"
+    },
+    {
+      "start": 3035.55,
+      "end": 3036.97,
+      "text": "możesz być sobą."
     },
     {
       "start": 3038.03,
+      "end": 3038.27,
+      "text": "Wśród ludzi, z"
+    },
+    {
+      "start": 3038.27,
+      "end": 3039.85,
+      "text": "którymi łączą cię"
+    },
+    {
+      "start": 3039.85,
       "end": 3041.45,
-      "text": "Wśród ludzi, z którymi łączą cię te same wartości,"
+      "text": "te same wartości,"
     },
     {
       "start": 3042.01,
+      "end": 3042.34,
+      "text": "gdzie czujesz się"
+    },
+    {
+      "start": 3042.34,
       "end": 3043.21,
-      "text": "gdzie czujesz się bezpiecznie."
+      "text": "bezpiecznie."
     },
     {
       "start": 3043.87,
+      "end": 3044.7,
+      "text": "Jesteś częścią tej"
+    },
+    {
+      "start": 3044.7,
       "end": 3045.87,
-      "text": "Jesteś częścią tej wspólnoty."
+      "text": "wspólnoty."
     },
     {
-      "start": 3045.87,
-      "end": 3048.57,
-      "text": "To jest miejsce, gdzie jest miejsce, gdzie można być i zewnętrznie,"
+      "start": 3051.79,
+      "end": 3053.33,
+      "text": "Wśród ludzi, które"
     },
     {
-      "start": 3048.57,
-      "end": 3049.89,
-      "text": "gdzie można być i zewnętrznie się zewnętrznie."
+      "start": 3053.33,
+      "end": 3054.7,
+      "text": "są wśród ludzi, wśród"
     },
     {
-      "start": 3049.89,
-      "end": 3051.03,
-      "text": "Zobaczcie się zewnętrznie."
+      "start": 3054.7,
+      "end": 3056.45,
+      "text": "ludzi, wśród ludzi."
     },
     {
-      "start": 3051.03,
-      "end": 3052.55,
-      "text": "Zobaczcie się, gdzie można być bezpieczny."
+      "start": 3288.12,
+      "end": 3289.13,
+      "text": "To był mój dziesiąty"
     },
     {
-      "start": 3052.55,
-      "end": 3054.23,
-      "text": "Zobaczcie się, gdzie można być zewnętrznie."
+      "start": 3289.13,
+      "end": 3290.58,
+      "text": "lub jedenasty roadburn,"
     },
     {
-      "start": 3054.23,
-      "end": 3055.19,
-      "text": "Zobaczcie się, gdzie można być zewnętrznie."
+      "start": 3290.58,
+      "end": 3291.57,
+      "text": "więc już nic nie"
     },
     {
-      "start": 3055.19,
-      "end": 3056.71,
-      "text": "Zobaczcie się, gdzie można być społeczeństwa."
+      "start": 3291.57,
+      "end": 3293.12,
+      "text": "powinno mnie dziwić."
     },
     {
-      "start": 3056.71,
-      "end": 3057.29,
-      "text": "Zobaczcie się, gdzie można być zewnętrznie."
+      "start": 3293.12,
+      "end": 3294.24,
+      "text": "Ale jednak, ten"
     },
     {
-      "start": 3057.29,
-      "end": 3058.21,
-      "text": "Zobaczcie się, gdzie można być zewnętrznie."
+      "start": 3294.24,
+      "end": 3296.16,
+      "text": "festiwal potrafi zaskoczyć"
     },
     {
-      "start": 3287.11,
-      "end": 3307.09,
-      "text": "To był mój dziesiąty lub jedenasty Roadburn, więc już nic nie powinno mnie dziwić, ale jednak ten festiwal potrafi zaskoczyć i powiem Wam, że takiego koncertu, takiej muzyki, jaką dostarczyli Hiszpan Frente Abierto ze swoją kompanią jeszcze nie widziałem i nie słyszałem."
+      "start": 3296.16,
+      "end": 3297.24,
+      "text": "i powiem Wam, że"
     },
     {
-      "start": 3307.09,
-      "end": 3326.69,
-      "text": "A kiedy o tym mówię, brzmi to banalnie. To było połączenie flamenco z metalem. Ale jeśli wyobrażacie sobie jakąś ornamentykę flamenco, gitarową solówkę w tym stylu, dołączoną do zwykłych metalowych piosenek, to zupełnie błądzicie."
+      "start": 3297.24,
+      "end": 3298.58,
+      "text": "takiego koncertu,"
     },
     {
-      "start": 3326.69,
-      "end": 3339.87,
-      "text": "Ten metal był bardzo ponury, lawirujący gdzieś w okolicach Dumu i Sladżu, natomiast flamenco prawdziwe, pełne pasji i rozpaczy."
+      "start": 3298.58,
+      "end": 3300.34,
+      "text": "takiej muzyki, jaką"
     },
     {
-      "start": 3340.09,
-      "end": 3357.71,
-      "text": "Frente Abierto, lider zespołu, zaprosił do współpracy wielkie gwiazdy tego oryginalnego, żeby nie powiedzieć ortodoksyjnego flamenco, Lelen Soto i Sebastiana Cruza, którzy absolutnie wspaniale śpiewali."
+      "start": 3300.34,
+      "end": 3301.76,
+      "text": "dostarczyli Hiszpan"
     },
     {
-      "start": 3357.71,
-      "end": 3366.27,
-      "text": "I to jeszcze połączono z sugestywnymi filmami. Cały ten pakiet robił wielkie wrażenie."
+      "start": 3301.76,
+      "end": 3302.98,
+      "text": "Frente Abierto ze"
     },
     {
-      "start": 3367.49,
-      "end": 3382.65,
-      "text": "Płyta Frente Abierto i jego kompanii, zatytułowana Guerra e Toro Eso, czyli Wojna o Wszystko, dopiero się ukaże, ale ja już mogę zaprezentować Wam jej fragment, co czynie z wielką radością."
+      "start": 3302.98,
+      "end": 3304.33,
+      "text": "swoją kompanią,"
     },
     {
-      "start": 3382.65,
-      "end": 3393.61,
-      "text": "W tym akurat utworze, zatytułowanym Loque en el Mundo Vale, śpiewa inna legenda flamenco Ines Bacán. Posłuchajcie."
+      "start": 3304.33,
+      "end": 3305.8,
+      "text": "jeszcze nie widziałem"
     },
     {
-      "start": 3700.72,
-      "end": 3718.18,
-      "text": "Jest drugi, a może nawet trzeci dzień festiwalu, przed południe, 11.30, a przed jednym z klubów stoi już długa, długa kolejka, bo półtorej godziny później ma tam się odbyć pierwszy koncert tego dnia."
+      "start": 3305.8,
+      "end": 3307.1,
+      "text": "i nie słyszałem."
     },
     {
-      "start": 3718.18,
-      "end": 3731.86,
-      "text": "Takie rzeczy tylko na Roadburn. Kto grał? Witch Club Satan. I ten koncert miał być wielkim wydarzeniem. Zespół jest na fali wznoszącej niestety kłopoty techniczne."
+      "start": 3308,
+      "end": 3309.05,
+      "text": "A kiedy o tym mówię,"
     },
     {
-      "start": 3731.86,
-      "end": 3744.76,
-      "text": "Ciągła walka z awarią instrumentu basistki sprawiły, że atmosfera trochę siadła. Widać było, że dziewczyny, bo to kobiecy zespół, są coraz bardziej zdenerwowane."
+      "start": 3309.05,
+      "end": 3311.22,
+      "text": "brzmi to banalnie."
     },
     {
-      "start": 3745.48,
-      "end": 3761.6,
-      "text": "Szkoda. Mimo to było naprawdę dobrze, naprawdę intrygująco. To black metal. Black metalist Krieg twierdzą norweskie wiedźmy z Witch Club Satan i trudno się z nimi spierać."
+      "start": 3311.22,
+      "end": 3312.69,
+      "text": "To było połączenie"
     },
     {
-      "start": 3762.52,
-      "end": 3779.16,
-      "text": "Ich koncerty to też Krieg, też wojna, chociaż ten swój feministyczny, żarliwy black metal, wściekły muzycznie, odważny wizualnie, nie będę opowiadał szczegółów, ale sprawdźcie przy okazji,"
+      "start": 3312.69,
+      "end": 3314.52,
+      "text": "flamenco z metalem."
     },
     {
-      "start": 3779.8,
-      "end": 3793.8,
-      "text": "łączą z elementami wręcz bajkowymi, słodkimi. Krótko mówiąc, Witch Club Satan to jest trochę takie połączenie domowych melodii z Darktron."
+      "start": 3314.92,
+      "end": 3316.3,
+      "text": "Ale jeśli wyobrażacie"
     },
     {
-      "start": 4002.98,
-      "end": 4012.44,
-      "text": "Wszystkie prawa zastrzeżone."
+      "start": 3316.3,
+      "end": 3317.03,
+      "text": "sobie jakąś"
     },
     {
-      "start": 4220.68,
+      "start": 3317.03,
+      "end": 3318.56,
+      "text": "ornamentykę flamenco,"
+    },
+    {
+      "start": 3318.56,
+      "end": 3319.78,
+      "text": "nie wiem, gitarową"
+    },
+    {
+      "start": 3319.78,
+      "end": 3321.2,
+      "text": "solówkę w tym stylu,"
+    },
+    {
+      "start": 3321.2,
+      "end": 3322.87,
+      "text": "dołączoną do zwykłych"
+    },
+    {
+      "start": 3322.87,
+      "end": 3324.7,
+      "text": "metalowych piosenek,"
+    },
+    {
+      "start": 3324.7,
+      "end": 3326.7,
+      "text": "to zupełnie błądzicie."
+    },
+    {
+      "start": 3327.48,
+      "end": 3328.06,
+      "text": "Ten metal był"
+    },
+    {
+      "start": 3328.06,
+      "end": 3331,
+      "text": "bardzo ponury, lawirujący"
+    },
+    {
+      "start": 3331,
+      "end": 3332.96,
+      "text": "gdzieś w okolicach"
+    },
+    {
+      "start": 3332.96,
+      "end": 3334.78,
+      "text": "Dumu i Sladżu."
+    },
+    {
+      "start": 3335.46,
+      "end": 3336.49,
+      "text": "Natomiast flamenco"
+    },
+    {
+      "start": 3336.49,
+      "end": 3338.37,
+      "text": "prawdziwe, pełne"
+    },
+    {
+      "start": 3338.37,
+      "end": 3339.86,
+      "text": "pasji i rozpaczy."
+    },
+    {
+      "start": 3340.22,
+      "end": 3341.37,
+      "text": "Frente Abierto,"
+    },
+    {
+      "start": 3341.37,
+      "end": 3343.13,
+      "text": "lider zespołu, zaprosił"
+    },
+    {
+      "start": 3343.13,
+      "end": 3344.49,
+      "text": "do współpracy wielkie"
+    },
+    {
+      "start": 3344.49,
+      "end": 3346.36,
+      "text": "gwiazdy tego oryginalnego,"
+    },
+    {
+      "start": 3346.36,
+      "end": 3347.72,
+      "text": "żeby nie powiedzieć"
+    },
+    {
+      "start": 3347.72,
+      "end": 3349.88,
+      "text": "ortodoksyjnego flamenco,"
+    },
+    {
+      "start": 3350.4,
+      "end": 3352.23,
+      "text": "Lelę Soto i Sebastiana"
+    },
+    {
+      "start": 3352.23,
+      "end": 3353.86,
+      "text": "Cruza, którzy"
+    },
+    {
+      "start": 3353.86,
+      "end": 3356.24,
+      "text": "absolutnie wspaniale"
+    },
+    {
+      "start": 3356.24,
+      "end": 3357.72,
+      "text": "śpiewali."
+    },
+    {
+      "start": 3358.76,
+      "end": 3359.52,
+      "text": "I to jeszcze połączono"
+    },
+    {
+      "start": 3359.52,
+      "end": 3361.78,
+      "text": "z sugestywnymi filmami."
+    },
+    {
+      "start": 3363.4,
+      "end": 3363.98,
+      "text": "Cały ten pakiet robił"
+    },
+    {
+      "start": 3363.98,
+      "end": 3366.24,
+      "text": "wielkie wrażenie."
+    },
+    {
+      "start": 3366.92,
+      "end": 3368.47,
+      "text": "Płyta Frente Abierto"
+    },
+    {
+      "start": 3368.47,
+      "end": 3369.83,
+      "text": "i jego kompanii,"
+    },
+    {
+      "start": 3369.83,
+      "end": 3371.79,
+      "text": "zatytułowana Guerra"
+    },
+    {
+      "start": 3371.79,
+      "end": 3373.51,
+      "text": "e Toro Eso, czyli"
+    },
+    {
+      "start": 3373.51,
+      "end": 3374.86,
+      "text": "Wojna o Wszystko,"
+    },
+    {
+      "start": 3374.86,
+      "end": 3376.56,
+      "text": "dopiero się ukaże,"
+    },
+    {
+      "start": 3377.22,
+      "end": 3378.81,
+      "text": "ale ja już mogę zaprezentować"
+    },
+    {
+      "start": 3378.81,
+      "end": 3380.25,
+      "text": "Wam jej fragment,"
+    },
+    {
+      "start": 3380.25,
+      "end": 3381.6,
+      "text": "co czynie z wielką"
+    },
+    {
+      "start": 3381.6,
+      "end": 3382.64,
+      "text": "radością."
+    },
+    {
+      "start": 3383.46,
+      "end": 3384.28,
+      "text": "W tym akurat utworze,"
+    },
+    {
+      "start": 3384.28,
+      "end": 3385.82,
+      "text": "zatytułowanym Loque"
+    },
+    {
+      "start": 3385.82,
+      "end": 3388.03,
+      "text": "en el Mundo Vale, śpiewa"
+    },
+    {
+      "start": 3388.03,
+      "end": 3390.4,
+      "text": "inna legenda flamenco"
+    },
+    {
+      "start": 3390.4,
+      "end": 3391.96,
+      "text": "Ines Bacán."
+    },
+    {
+      "start": 3392.9,
+      "end": 3393.58,
+      "text": "Posłuchajcie."
+    },
+    {
+      "start": 3701.53,
+      "end": 3702.69,
+      "text": "Drugi, a może nawet"
+    },
+    {
+      "start": 3702.69,
+      "end": 3704.68,
+      "text": "trzeci dzień festiwalu,"
+    },
+    {
+      "start": 3704.68,
+      "end": 3708.05,
+      "text": "przed południe, 11.30,"
+    },
+    {
+      "start": 3708.05,
+      "end": 3710.07,
+      "text": "a przed jednym z klubów"
+    },
+    {
+      "start": 3710.07,
+      "end": 3712.31,
+      "text": "stoi już długa, długa"
+    },
+    {
+      "start": 3712.31,
+      "end": 3713.39,
+      "text": "kolejka,"
+    },
+    {
+      "start": 3713.39,
+      "end": 3714.63,
+      "text": "bo półtorej godziny"
+    },
+    {
+      "start": 3714.63,
+      "end": 3715.75,
+      "text": "później ma tam się"
+    },
+    {
+      "start": 3715.75,
+      "end": 3717.24,
+      "text": "odbyć pierwszy koncert"
+    },
+    {
+      "start": 3717.24,
+      "end": 3718.57,
+      "text": "tego dnia. Takie"
+    },
+    {
+      "start": 3718.57,
+      "end": 3719.55,
+      "text": "rzeczy tylko na"
+    },
+    {
+      "start": 3719.55,
+      "end": 3720.45,
+      "text": "Roadburn."
+    },
+    {
+      "start": 3721.17,
+      "end": 3722.48,
+      "text": "Kto grał? Witch"
+    },
+    {
+      "start": 3722.48,
+      "end": 3724.47,
+      "text": "Club Satan. I ten"
+    },
+    {
+      "start": 3724.47,
+      "end": 3725.61,
+      "text": "koncert miał być"
+    },
+    {
+      "start": 3725.61,
+      "end": 3727.39,
+      "text": "wielkim wydarzeniem."
+    },
+    {
+      "start": 3728.11,
+      "end": 3729.25,
+      "text": "Zespół jest na fali"
+    },
+    {
+      "start": 3729.25,
+      "end": 3730.35,
+      "text": "wznoszącej niestety"
+    },
+    {
+      "start": 3730.35,
+      "end": 3731.85,
+      "text": "kłopoty techniczne."
+    },
+    {
+      "start": 3732.01,
+      "end": 3733.48,
+      "text": "Ciągła walka z awarią"
+    },
+    {
+      "start": 3733.48,
+      "end": 3735.21,
+      "text": "instrumentu basistki"
+    },
+    {
+      "start": 3735.21,
+      "end": 3737.11,
+      "text": "sprawiły, że atmosfera"
+    },
+    {
+      "start": 3737.11,
+      "end": 3738.61,
+      "text": "trochę siadła."
+    },
+    {
+      "start": 3738.61,
+      "end": 3740.68,
+      "text": "Widać było, że dziewczyny,"
+    },
+    {
+      "start": 3740.68,
+      "end": 3742.16,
+      "text": "bo to kobiecy zespół,"
+    },
+    {
+      "start": 3742.16,
+      "end": 3744.77,
+      "text": "są coraz bardziej zdenerwowane."
+    },
+    {
+      "start": 3745.49,
+      "end": 3746.42,
+      "text": "Szkoda. Mimo to"
+    },
+    {
+      "start": 3746.42,
+      "end": 3747.77,
+      "text": "było naprawdę"
+    },
+    {
+      "start": 3747.77,
+      "end": 3749.75,
+      "text": "dobrze, naprawdę"
+    },
+    {
+      "start": 3749.75,
+      "end": 3751.19,
+      "text": "intrygująco."
+    },
+    {
+      "start": 3752.55,
+      "end": 3753.79,
+      "text": "To black metal."
+    },
+    {
+      "start": 3753.79,
+      "end": 3755.39,
+      "text": "Black metalist Krieg,"
+    },
+    {
+      "start": 3755.39,
+      "end": 3756.81,
+      "text": "twierdzą norweskie"
+    },
+    {
+      "start": 3756.81,
+      "end": 3757.79,
+      "text": "wiedźmy z Witch"
+    },
+    {
+      "start": 3757.79,
+      "end": 3759.39,
+      "text": "Club Satan i trudno"
+    },
+    {
+      "start": 3759.39,
+      "end": 3761.61,
+      "text": "się z nimi spierać."
+    },
+    {
+      "start": 3762.53,
+      "end": 3763.85,
+      "text": "Ich koncerty to też"
+    },
+    {
+      "start": 3763.85,
+      "end": 3766.47,
+      "text": "Krieg, też wojna."
+    },
+    {
+      "start": 3767.09,
+      "end": 3768.25,
+      "text": "Chociaż ten swój"
+    },
+    {
+      "start": 3768.25,
+      "end": 3770.68,
+      "text": "feministyczny, żarliwy"
+    },
+    {
+      "start": 3770.68,
+      "end": 3772.96,
+      "text": "black metal, wściekły"
+    },
+    {
+      "start": 3772.96,
+      "end": 3774.79,
+      "text": "muzycznie, odważny"
+    },
+    {
+      "start": 3774.79,
+      "end": 3776.01,
+      "text": "wizualnie,"
+    },
+    {
+      "start": 3776.01,
+      "end": 3777.17,
+      "text": "Nie, nie będę opowiadał"
+    },
+    {
+      "start": 3777.17,
+      "end": 3777.96,
+      "text": "szczegółów, ale"
+    },
+    {
+      "start": 3777.96,
+      "end": 3779.17,
+      "text": "sprawdźcie przy okazji."
+    },
+    {
+      "start": 3779.83,
+      "end": 3781.29,
+      "text": "Łączą z elementami"
+    },
+    {
+      "start": 3781.29,
+      "end": 3784.87,
+      "text": "wręcz bajkowymi, słodkimi."
+    },
+    {
+      "start": 3785.75,
+      "end": 3786.41,
+      "text": "Krótko mówiąc,"
+    },
+    {
+      "start": 3786.41,
+      "end": 3788.18,
+      "text": "Witch Club Satan to"
+    },
+    {
+      "start": 3788.18,
+      "end": 3789.96,
+      "text": "jest trochę takie"
+    },
+    {
+      "start": 3789.96,
+      "end": 3791.71,
+      "text": "połączenie domowych"
+    },
+    {
+      "start": 3791.71,
+      "end": 3793.81,
+      "text": "melodii z Darktron."
+    },
+    {
+      "start": 4004.16,
+      "end": 4005.06,
+      "text": "Hey, this is Stid"
+    },
+    {
+      "start": 4005.06,
+      "end": 4005.78,
+      "text": "from Chat Pile."
+    },
+    {
+      "start": 4005.94,
+      "end": 4006.8,
+      "text": "I'm Luther Manhole."
+    },
+    {
+      "start": 4007.66,
+      "end": 4007.8,
+      "text": "And you're"
+    },
+    {
+      "start": 4007.8,
+      "end": 4009.17,
+      "text": "listening to With a"
+    },
+    {
+      "start": 4009.17,
+      "end": 4010,
+      "text": "Heavy Heart on"
+    },
+    {
+      "start": 4010,
+      "end": 4010.8,
+      "text": "Channel 3."
+    },
+    {
+      "start": 4010.8,
+      "end": 4011.36,
+      "text": "KONIEC!"
+    },
+    {
+      "start": 4220.8,
+      "end": 4221.84,
+      "text": "Panowie z Chet Pile"
+    },
+    {
+      "start": 4221.84,
+      "end": 4222.3,
+      "text": "już nam się"
+    },
+    {
+      "start": 4222.3,
+      "end": 4223.74,
+      "text": "przedstawili, muzycznie"
+    },
+    {
+      "start": 4223.74,
       "end": 4224.36,
-      "text": "Panowie z Chet Pile już nam się przedstawili, muzycznie również."
+      "text": "również."
     },
     {
-      "start": 4225.04,
+      "start": 4225.18,
+      "end": 4225.95,
+      "text": "Fantastyczny to zespół"
+    },
+    {
+      "start": 4225.95,
+      "end": 4227.26,
+      "text": "i jeden z najlepszych"
+    },
+    {
+      "start": 4227.26,
+      "end": 4228.63,
+      "text": "koncertów tegorocznego"
+    },
+    {
+      "start": 4228.63,
       "end": 4229.28,
-      "text": "Fantastyczny to zespół i jeden z najlepszych koncertów tegorocznego Roadburn."
+      "text": "Roadburn."
     },
     {
-      "start": 4230.16,
+      "start": 4230.18,
+      "end": 4230.64,
+      "text": "Postarałem się więc"
+    },
+    {
+      "start": 4230.64,
+      "end": 4232.48,
+      "text": "o wywiad, żeby przybliżyć"
+    },
+    {
+      "start": 4232.48,
+      "end": 4233.68,
+      "text": "Państwu trochę tę"
+    },
+    {
+      "start": 4233.68,
       "end": 4234.18,
-      "text": "Postarałem się więc o wywiad, żeby przybliżyć Państwu trochę tę grupę"
+      "text": "grupę"
     },
     {
       "start": 4234.18,
-      "end": 4241.32,
-      "text": "z nadzieją, że i u nas będą pięknie rosnąć i zaczną do nas regularnie przyjeżdżać."
+      "end": 4235.61,
+      "text": "z nadzieją, że i u"
+    },
+    {
+      "start": 4235.61,
+      "end": 4236.94,
+      "text": "nas będą pięknie"
+    },
+    {
+      "start": 4236.94,
+      "end": 4238.48,
+      "text": "rosnąć i zaczną do"
+    },
+    {
+      "start": 4238.48,
+      "end": 4241.3,
+      "text": "nas regularnie przyjeżdżać."
     },
     {
       "start": 4242.02,
-      "end": 4245.1,
-      "text": "Uprzedzam, że jakość techniczna materiału nie jest najlepsza,"
+      "end": 4242.55,
+      "text": "Uprzedzam, że jakość"
+    },
+    {
+      "start": 4242.55,
+      "end": 4243.8,
+      "text": "techniczna materiału"
+    },
+    {
+      "start": 4243.8,
+      "end": 4245.08,
+      "text": "nie jest najlepsza,"
     },
     {
       "start": 4245.18,
+      "end": 4246.93,
+      "text": "ale wiecie, to festiwal,"
+    },
+    {
+      "start": 4246.93,
       "end": 4248.26,
-      "text": "ale wiecie, to festiwal, warunki polowe."
+      "text": "warunki polowe."
     },
     {
-      "start": 4249.5,
-      "end": 4253.94,
-      "text": "Panowie wchodzą sobie w słowo, jeden kończy zdanie rozpoczęte przez drugiego,"
+      "start": 4249.04,
+      "end": 4250.06,
+      "text": "Panowie wchodzą"
     },
     {
-      "start": 4254.08,
+      "start": 4250.06,
+      "end": 4250.97,
+      "text": "sobie w słowo,"
+    },
+    {
+      "start": 4250.97,
+      "end": 4252.12,
+      "text": "jeden kończy zdanie"
+    },
+    {
+      "start": 4252.12,
+      "end": 4253.2,
+      "text": "rozpoczęte przez"
+    },
+    {
+      "start": 4253.2,
+      "end": 4253.96,
+      "text": "drugiego,"
+    },
+    {
+      "start": 4254.56,
+      "end": 4254.92,
+      "text": "więc doszedłem do"
+    },
+    {
+      "start": 4254.92,
+      "end": 4255.82,
+      "text": "wniosku, że nie"
+    },
+    {
+      "start": 4255.82,
       "end": 4257.1,
-      "text": "więc doszedłem do wniosku, że nie będę ich rozdzielał,"
+      "text": "będę ich rozdzielał,"
     },
     {
       "start": 4257.52,
+      "end": 4258.08,
+      "text": "że w tłumaczeniu"
+    },
+    {
+      "start": 4258.08,
+      "end": 4259.06,
+      "text": "staną się jednym"
+    },
+    {
+      "start": 4259.06,
+      "end": 4260.32,
+      "text": "wspólnym głosem Chet"
+    },
+    {
+      "start": 4260.32,
       "end": 4260.82,
-      "text": "że w tłumaczeniu staną się jednym wspólnym głosem Chet Pile."
+      "text": "Pile."
     },
     {
       "start": 4261.24,
+      "end": 4262.69,
+      "text": "Zresztą tam w tle słychać,"
+    },
+    {
+      "start": 4262.69,
+      "end": 4264.41,
+      "text": "jak druga połowa zespołu"
+    },
+    {
+      "start": 4264.41,
       "end": 4266.42,
-      "text": "Zresztą tam w tle słychać, jak druga połowa zespołu udziela innego wywiadu,"
+      "text": "udziela innego wywiadu,"
     },
     {
       "start": 4266.46,
+      "end": 4268.16,
+      "text": "więc macie pełen"
+    },
+    {
+      "start": 4268.16,
       "end": 4269.32,
-      "text": "więc macie pełen pakiet."
+      "text": "pakiet."
     },
     {
       "start": 4270.16,
-      "end": 4273.06,
-      "text": "A naszą rozmowę zacząłem od Live at Roadburn,"
+      "end": 4271.29,
+      "text": "A naszą rozmowę zacząłem"
     },
     {
-      "start": 4273.2,
+      "start": 4271.29,
+      "end": 4273.06,
+      "text": "od Live at Roadburn,"
+    },
+    {
+      "start": 4273.22,
+      "end": 4275.06,
+      "text": "czyli albumu koncertowego"
+    },
+    {
+      "start": 4275.06,
+      "end": 4276.44,
+      "text": "zarejestrowanego"
+    },
+    {
+      "start": 4276.44,
       "end": 4277.64,
-      "text": "czyli albumu koncertowego zarejestrowanego przez Chet Pile"
+      "text": "przez Chet Pile."
     },
     {
       "start": 4277.64,
-      "end": 4283.08,
-      "text": "dwa lata wcześniej w Tilburgu, który właśnie teraz miał swoją premierę."
+      "end": 4278.83,
+      "text": "Dwa lata wcześniej"
     },
     {
-      "start": 4283.76,
+      "start": 4278.83,
+      "end": 4280.13,
+      "text": "w Tilburgu, który"
+    },
+    {
+      "start": 4280.13,
+      "end": 4281.79,
+      "text": "właśnie teraz miał"
+    },
+    {
+      "start": 4281.79,
+      "end": 4283.06,
+      "text": "swoją premierę."
+    },
+    {
+      "start": 4283.72,
+      "end": 4284.66,
+      "text": "Zapytałem, czy taki"
+    },
+    {
+      "start": 4284.66,
+      "end": 4285.91,
+      "text": "był plan, czy w"
+    },
+    {
+      "start": 4285.91,
+      "end": 4288.5,
+      "text": "2023 roku przyjeżdżali"
+    },
+    {
+      "start": 4288.5,
+      "end": 4289.91,
+      "text": "do Niderlandów na"
+    },
+    {
+      "start": 4289.91,
       "end": 4290.46,
-      "text": "Zapytałem, czy taki był plan, czy w 2023 roku przyjeżdżali do Niderlandów na Roadburn"
+      "text": "Roadburn"
     },
     {
       "start": 4290.46,
-      "end": 4294.42,
-      "text": "z myślą o nagraniu płyty koncertowej."
+      "end": 4292.17,
+      "text": "z myślą o nagraniu"
     },
     {
-      "start": 4298.9,
+      "start": 4292.17,
+      "end": 4294.44,
+      "text": "płyty koncertowej."
+    },
+    {
+      "start": 4301.16,
+      "end": 4302.1,
+      "text": "Nie mieliśmy pojęcia,"
+    },
+    {
+      "start": 4302.1,
       "end": 4302.82,
-      "text": "Nie mieliśmy pojęcia, co jest grane."
+      "text": "co jest grane."
     },
     {
-      "start": 4303.5,
-      "end": 4305.92,
-      "text": "Dopiero kiedy zeszliśmy ze sceny, usłyszeliśmy,"
+      "start": 4303.52,
+      "end": 4304.4,
+      "text": "Dopiero kiedy zeszliśmy"
     },
     {
-      "start": 4306.46,
+      "start": 4304.4,
+      "end": 4305.9,
+      "text": "ze sceny, usłyszeliśmy,"
+    },
+    {
+      "start": 4306.44,
+      "end": 4307.32,
+      "text": "a tak przy okazji,"
+    },
+    {
+      "start": 4307.7,
       "end": 4308.88,
-      "text": "a tak przy okazji, nagraliśmy Wasz koncert."
+      "text": "nagraliśmy Wasz koncert."
     },
     {
-      "start": 4309.74,
-      "end": 4312.34,
-      "text": "Posłuchaliśmy tego i okazało się, że brzmi fajnie."
+      "start": 4309.76,
+      "end": 4310.62,
+      "text": "Posłuchaliśmy tego"
+    },
+    {
+      "start": 4310.62,
+      "end": 4311.51,
+      "text": "i okazało się, że"
+    },
+    {
+      "start": 4311.51,
+      "end": 4312.32,
+      "text": "brzmi fajnie."
     },
     {
       "start": 4312.9,
+      "end": 4313.44,
+      "text": "Nie było zbyt wielu"
+    },
+    {
+      "start": 4313.44,
       "end": 4314.18,
-      "text": "Nie było zbyt wielu pomyłek."
+      "text": "pomyłek."
     },
     {
       "start": 4314.96,
-      "end": 4320.38,
-      "text": "Tylko zagraliśmy bardzo szybko, o 30% szybciej od oryginalnego tempa tych utworów."
+      "end": 4315.38,
+      "text": "Tylko zagraliśmy"
     },
     {
-      "start": 4321.3,
+      "start": 4315.38,
+      "end": 4316.56,
+      "text": "bardzo szybko,"
+    },
+    {
+      "start": 4316.64,
+      "end": 4318.58,
+      "text": "o 30% szybciej"
+    },
+    {
+      "start": 4318.58,
+      "end": 4319.66,
+      "text": "od oryginalnego tempa"
+    },
+    {
+      "start": 4319.66,
+      "end": 4320.38,
+      "text": "tych utworów."
+    },
+    {
+      "start": 4321,
+      "end": 4322.02,
+      "text": "Dzięki temu materiał"
+    },
+    {
+      "start": 4322.02,
       "end": 4323.04,
-      "text": "Dzięki temu materiał ma swój charakter."
+      "text": "ma swój charakter."
     },
     {
       "start": 4323.72,
+      "end": 4324.86,
+      "text": "Nie gramy z metronomem,"
+    },
+    {
+      "start": 4324.92,
       "end": 4326.1,
-      "text": "Nie gramy z metronomem, więc tempa mogą pływać."
+      "text": "więc tempa mogą pływać."
     },
     {
       "start": 4326.22,
+      "end": 4327,
+      "text": "Koncert ma swoje"
+    },
+    {
+      "start": 4327,
       "end": 4327.48,
-      "text": "Koncert ma swoje prawa."
+      "text": "prawa."
     },
     {
-      "start": 4328.18,
-      "end": 4333.48,
-      "text": "Byliśmy trochę zdenerwowani, bo to był największy koncert, jaki graliśmy w tamtym czasie."
+      "start": 4328.5,
+      "end": 4329.96,
+      "text": "Byliśmy trochę zdenerwowani,"
     },
     {
-      "start": 4334.12,
+      "start": 4330.54,
+      "end": 4331.32,
+      "text": "bo to był największy"
+    },
+    {
+      "start": 4331.32,
+      "end": 4332.04,
+      "text": "koncert,"
+    },
+    {
+      "start": 4332.16,
+      "end": 4332.99,
+      "text": "jaki graliśmy w tamtym"
+    },
+    {
+      "start": 4332.99,
+      "end": 4333.46,
+      "text": "czasie."
+    },
+    {
+      "start": 4334.24,
+      "end": 4334.75,
+      "text": "Później zagraliśmy"
+    },
+    {
+      "start": 4334.75,
       "end": 4336.12,
-      "text": "Później zagraliśmy kilka większych."
+      "text": "kilka większych."
     },
     {
       "start": 4337.56,
+      "end": 4338.07,
+      "text": "Roadburn wrzucił"
+    },
+    {
+      "start": 4338.07,
+      "end": 4339.2,
+      "text": "potem na swoją"
+    },
+    {
+      "start": 4339.2,
+      "end": 4340.2,
+      "text": "stronę fragmenty"
+    },
+    {
+      "start": 4340.2,
       "end": 4340.8,
-      "text": "Roadburn wrzucił potem na swoją stronę fragmenty tych nagrań,"
+      "text": "tych nagrań,"
     },
     {
-      "start": 4341.42,
-      "end": 4342.94,
-      "text": "więc fani zaczęli dopytywać."
+      "start": 4340.8,
+      "end": 4342.11,
+      "text": "Więc fani zaczęli"
     },
     {
-      "start": 4343.86,
+      "start": 4342.11,
+      "end": 4343.36,
+      "text": "dopytywać, a że"
+    },
+    {
+      "start": 4343.36,
+      "end": 4344.78,
+      "text": "zawsze chcieliśmy"
+    },
+    {
+      "start": 4344.78,
       "end": 4346.14,
-      "text": "A że zawsze chcieliśmy nagrać płytę koncertową,"
+      "text": "nagrać płytę koncertową,"
     },
     {
-      "start": 4347.08,
+      "start": 4346.14,
+      "end": 4347.73,
+      "text": "poprosiliśmy Gerada"
+    },
+    {
+      "start": 4347.73,
+      "end": 4349.06,
+      "text": "Stimfla, z którym"
+    },
+    {
+      "start": 4349.06,
+      "end": 4350.46,
+      "text": "pracujemy od lat,"
+    },
+    {
+      "start": 4350.46,
       "end": 4352.42,
-      "text": "poprosiliśmy Gereda Stimfla, z którym pracujemy od lat, żeby nam to zmiksował."
+      "text": "żeby nam to zmiksował."
     },
     {
-      "start": 4353.56,
-      "end": 4355.4,
-      "text": "Wysłaliśmy mu nagrania do Filadelfii,"
+      "start": 4353.58,
+      "end": 4353.94,
+      "text": "Wysłaliśmy mu nagrania"
     },
     {
-      "start": 4355.4,
+      "start": 4353.94,
+      "end": 4355,
+      "text": "do Filadelfii,"
+    },
+    {
+      "start": 4355,
+      "end": 4355.92,
+      "text": "zrobił swoje i"
+    },
+    {
+      "start": 4355.92,
+      "end": 4357.24,
+      "text": "teraz płyta ukazała"
+    },
+    {
+      "start": 4357.24,
       "end": 4358.46,
-      "text": "zrobił swoje i teraz płyta ukazała się na winylu."
+      "text": "się na winylu."
     },
     {
-      "start": 4359.06,
-      "end": 4361.02,
-      "text": "Brzmi dobrze, jestem zachwycony."
+      "start": 4359.46,
+      "end": 4360.99,
+      "text": "jestem zachwycony."
     },
     {
-      "start": 4361.36,
-      "end": 4362.32,
+      "start": 4360.99,
+      "end": 4362.3,
       "text": "Ludziom też się podoba."
     },
     {
-      "start": 4367.02,
-      "end": 4375.24,
-      "text": "Czy pierwszy koncert przed tak dużą publicznością w tak ogromnym klubie z taką produkcją"
+      "start": 4369.3,
+      "end": 4370.68,
+      "text": "Czy pierwszy koncert"
     },
     {
-      "start": 4375.24,
+      "start": 4370.68,
+      "end": 4371.59,
+      "text": "przed tak dużą"
+    },
+    {
+      "start": 4371.59,
+      "end": 4372.87,
+      "text": "publicznością w tak"
+    },
+    {
+      "start": 4372.87,
+      "end": 4374,
+      "text": "ogromnym klubie z"
+    },
+    {
+      "start": 4374,
+      "end": 4374.99,
+      "text": "taką produkcją"
+    },
+    {
+      "start": 4374.99,
       "end": 4377.06,
-      "text": "trochę ich nie onieśmielał?"
+      "text": "trochę ich nie oneśmielał?"
     },
     {
       "start": 4377.86,
-      "end": 4380.86,
-      "text": "To jest fantastyczne na Roadburn, swoją drogą,"
+      "end": 4378.54,
+      "text": "To jest fantastyczne"
     },
     {
-      "start": 4380.86,
-      "end": 4384.1,
-      "text": "że zespoły, które zwykle grają w małych klubach,"
+      "start": 4378.54,
+      "end": 4379.93,
+      "text": "na Roadburn, swoją"
     },
     {
-      "start": 4384.64,
+      "start": 4379.93,
+      "end": 4381.38,
+      "text": "drogą, że zespoły,"
+    },
+    {
+      "start": 4381.38,
+      "end": 4382.69,
+      "text": "które zwykle grają"
+    },
+    {
+      "start": 4382.69,
+      "end": 4384.14,
+      "text": "w małych klubach,"
+    },
+    {
+      "start": 4384.14,
+      "end": 4386.15,
+      "text": "tu dostają do dyspozycji"
+    },
+    {
+      "start": 4386.15,
+      "end": 4387.66,
+      "text": "scenę i oprawę, o"
+    },
+    {
+      "start": 4387.66,
+      "end": 4388.96,
+      "text": "jakiej zwykle nie"
+    },
+    {
+      "start": 4388.96,
       "end": 4390.04,
-      "text": "tu dostają do dyspozycji scenę i oprawę, o jakiej zwykle nie mogą marzyć,"
+      "text": "mogą marzyć,"
     },
     {
-      "start": 4390.3,
+      "start": 4390.04,
+      "end": 4391.17,
+      "text": "ale to wcale nie"
+    },
+    {
+      "start": 4391.17,
+      "end": 4392.49,
+      "text": "znaczy, że na nią"
+    },
+    {
+      "start": 4392.49,
+      "end": 4393.76,
+      "text": "nie zasługują i że"
+    },
+    {
+      "start": 4393.76,
+      "end": 4394.97,
+      "text": "nie wiedzą, co z"
+    },
+    {
+      "start": 4394.97,
       "end": 4396.22,
-      "text": "ale to wcale nie znaczy, że na nią nie zasługują i że nie wiedzą, co z tym zrobić."
+      "text": "tym zrobić."
     },
     {
-      "start": 4396.84,
-      "end": 4398.8,
-      "text": "Zwykle stają na wysokości zadania,"
+      "start": 4396.8,
+      "end": 4398.48,
+      "text": "Zwykle stają na wysokości"
     },
     {
-      "start": 4399.7,
-      "end": 4403.38,
-      "text": "dowodząc, że prawdziwe jest stare żołnierskie przysłowie,"
+      "start": 4398.48,
+      "end": 4399.91,
+      "text": "zadania, dowodząc,"
     },
     {
-      "start": 4403.86,
+      "start": 4399.91,
+      "end": 4401.07,
+      "text": "że prawdziwe jest"
+    },
+    {
+      "start": 4401.07,
+      "end": 4402.27,
+      "text": "stare żołnierskie"
+    },
+    {
+      "start": 4402.27,
+      "end": 4403.54,
+      "text": "przysłowie, że"
+    },
+    {
+      "start": 4403.54,
+      "end": 4405,
+      "text": "każdy szeregowiec"
+    },
+    {
+      "start": 4405,
+      "end": 4406.62,
+      "text": "nosi w plecaku buławę"
+    },
+    {
+      "start": 4406.62,
       "end": 4408.18,
-      "text": "że każdy szeregowiec nosi w plecaku buławę marszałkowską."
+      "text": "marszałkowską."
     },
     {
-      "start": 4408.18,
-      "end": 4414.32,
-      "text": "Było inaczej, ale kiedy już znaleźliśmy się na scenie,"
+      "start": 4408.66,
+      "end": 4410.04,
+      "text": "Było inaczej, ale"
     },
     {
-      "start": 4414.78,
-      "end": 4416.94,
-      "text": "czuliśmy się jak na każdym innym koncercie."
+      "start": 4410.04,
+      "end": 4411.72,
+      "text": "kiedy już znaleźliśmy"
     },
     {
-      "start": 4417.02,
+      "start": 4411.72,
+      "end": 4413.5,
+      "text": "się na scenie, czuliśmy"
+    },
+    {
+      "start": 4413.5,
+      "end": 4414.84,
+      "text": "się jak na każdym"
+    },
+    {
+      "start": 4414.84,
+      "end": 4416.42,
+      "text": "innym koncercie."
+    },
+    {
+      "start": 4417.42,
+      "end": 4418.23,
+      "text": "Kiedy grasz dla"
+    },
+    {
+      "start": 4418.23,
+      "end": 4419.29,
+      "text": "wielkiego tłumu, i"
+    },
+    {
+      "start": 4419.29,
+      "end": 4420.48,
+      "text": "tak widzisz tylko"
+    },
+    {
+      "start": 4420.48,
+      "end": 4421.25,
+      "text": "ludzi w pierwszych"
+    },
+    {
+      "start": 4421.25,
       "end": 4421.98,
-      "text": "Kiedy grasz dla wielkiego tłumu, i tak widzisz tylko ludzi w pierwszych rzędach."
+      "text": "rzędach."
     },
     {
       "start": 4422.56,
@@ -1265,484 +4561,1609 @@
       "text": "Światła cię oślepiają."
     },
     {
-      "start": 4424.88,
+      "start": 4424.9,
+      "end": 4426.64,
+      "text": "bo to mi ułatwia dysocjację,"
+    },
+    {
+      "start": 4426.64,
+      "end": 4427.56,
+      "text": "kiedy jestem na"
+    },
+    {
+      "start": 4427.56,
       "end": 4428.3,
-      "text": "Dla mnie to lepiej, bo to mi ułatwia dysocjację, kiedy jestem na scenie."
+      "text": "scenie."
     },
     {
-      "start": 4429.44,
-      "end": 4432.56,
-      "text": "Czasem czuję tremę, ale po latach, nawet wtedy,"
+      "start": 4429.42,
+      "end": 4430.02,
+      "text": "Czasem czuję tremę,"
     },
     {
-      "start": 4433.08,
-      "end": 4435.38,
-      "text": "zamieniła się raczej w ekscytację niż strach."
+      "start": 4430.02,
+      "end": 4430.84,
+      "text": "ale po latach,"
     },
     {
-      "start": 4436.28,
+      "start": 4430.84,
+      "end": 4432.58,
+      "text": "nawet wtedy, zamieniła"
+    },
+    {
+      "start": 4432.58,
+      "end": 4434.23,
+      "text": "się raczej w ekscytację"
+    },
+    {
+      "start": 4434.23,
+      "end": 4435.36,
+      "text": "niż strach."
+    },
+    {
+      "start": 4436.3,
+      "end": 4436.33,
+      "text": "Jeśli dźwięk na"
+    },
+    {
+      "start": 4436.33,
+      "end": 4437.61,
+      "text": "scenie jest dobry,"
+    },
+    {
+      "start": 4437.61,
       "end": 4439.52,
-      "text": "Jeśli dźwięk na scenie jest dobry, cała trema mnie opuszcza."
+      "text": "cała trema mnie opuszcza."
     },
     {
       "start": 4440.18,
-      "end": 4443.06,
-      "text": "Kiedy tylko dociera do mnie, że wszystko brzmi tak, jak powinno,"
+      "end": 4441.07,
+      "text": "Kiedy tylko dociera"
     },
     {
-      "start": 4443.64,
+      "start": 4441.07,
+      "end": 4441.53,
+      "text": "do mnie, że"
+    },
+    {
+      "start": 4441.53,
+      "end": 4442.42,
+      "text": "wszystko brzmi tak,"
+    },
+    {
+      "start": 4442.42,
+      "end": 4443.36,
+      "text": "jak powinno, niech"
+    },
+    {
+      "start": 4443.36,
       "end": 4444.62,
-      "text": "niech się dzieje, co chcę."
+      "text": "się dzieje, co chcę."
     },
     {
-      "start": 4445.3,
-      "end": 4446.96,
-      "text": "A tutaj brzmienie było świetne."
+      "start": 4444.62,
+      "end": 4445.82,
+      "text": "A tutaj brzmienie"
     },
     {
-      "start": 4449.02,
+      "start": 4445.82,
+      "end": 4446.98,
+      "text": "było świetne."
+    },
+    {
+      "start": 4448.94,
+      "end": 4449.88,
+      "text": "kłamią, czy"
+    },
+    {
+      "start": 4449.88,
+      "end": 4452.18,
+      "text": "rzeczywiście tak świetnie"
+    },
+    {
+      "start": 4452.18,
       "end": 4453.3,
-      "text": "Sprawdzimy, czy nie kłamią, czy rzeczywiście tak świetnie brzmiało."
+      "text": "brzmiało."
     },
     {
-      "start": 4453.3,
-      "end": 4457.38,
-      "text": "Słuchamy Crawl Space z albumu koncertowego"
+      "start": 4453.9,
+      "end": 4454.69,
+      "text": "Słuchamy Crawl"
     },
     {
-      "start": 4457.38,
+      "start": 4454.69,
+      "end": 4457.24,
+      "text": "Space z albumu koncertowego"
+    },
+    {
+      "start": 4457.24,
+      "end": 4458.73,
+      "text": "Chad Pyle Live at"
+    },
+    {
+      "start": 4458.73,
       "end": 4460.02,
-      "text": "Chet Pyle live at Roadburn."
+      "text": "Roadburn."
     },
     {
-      "start": 4734.7,
+      "start": 4734.62,
+      "end": 4735.81,
+      "text": "Chad Pyle doskonale"
+    },
+    {
+      "start": 4735.81,
+      "end": 4737.06,
+      "text": "pasuje do Roadburn,"
+    },
+    {
+      "start": 4737.06,
+      "end": 4738.13,
+      "text": "ale zastanawiałem"
+    },
+    {
+      "start": 4738.13,
+      "end": 4739.03,
+      "text": "się, jak na co"
+    },
+    {
+      "start": 4739.03,
+      "end": 4740.18,
+      "text": "dzień wygląda ich"
+    },
+    {
+      "start": 4740.18,
       "end": 4741.28,
-      "text": "Chad Pyle doskonale pasuje do Roadburn, ale zastanawiałem się, jak na co dzień wygląda ich publiczność."
+      "text": "publiczność."
     },
     {
       "start": 4741.86,
+      "end": 4742.23,
+      "text": "Dla kogo grają w"
+    },
+    {
+      "start": 4742.23,
+      "end": 4744.36,
+      "text": "Stanach? Dla metalowców?"
+    },
+    {
+      "start": 4744.36,
+      "end": 4745.42,
+      "text": "Dla punków?"
+    },
+    {
+      "start": 4746.06,
+      "end": 4746.89,
+      "text": "Podobają się pewnie"
+    },
+    {
+      "start": 4746.89,
+      "end": 4748.43,
+      "text": "i jednym, i drugim,"
+    },
+    {
+      "start": 4748.43,
+      "end": 4749.9,
+      "text": "ale zarazem nigdzie"
+    },
+    {
+      "start": 4749.9,
+      "end": 4751.1,
+      "text": "nie mogą się czuć"
+    },
+    {
+      "start": 4751.1,
       "end": 4752.84,
-      "text": "Dla kogo grają w Stanach? Dla metalowców? Dla punków? Podobają się pewnie i jednym, i drugim, ale zarazem nigdzie nie mogą się czuć jak u siebie w domu."
+      "text": "jak u siebie w domu."
     },
     {
       "start": 4752.84,
-      "end": 4766.22,
-      "text": "To dla nas prawdziwe błogosławieństwo. Tam u siebie podobamy się starym fanom noise rocka, którzy pamiętają początki wytwórni Amphetamine Reptile."
+      "end": 4756.05,
+      "text": "To dla nas prawdziwe"
     },
     {
-      "start": 4767.12,
+      "start": 4756.05,
+      "end": 4759.68,
+      "text": "błogosławieństwo."
+    },
+    {
+      "start": 4760.24,
+      "end": 4761.34,
+      "text": "Tam u siebie podobamy"
+    },
+    {
+      "start": 4761.34,
+      "end": 4762.18,
+      "text": "się starym fanom"
+    },
+    {
+      "start": 4762.18,
+      "end": 4763.3,
+      "text": "noise rocka, którzy"
+    },
+    {
+      "start": 4763.3,
+      "end": 4764.32,
+      "text": "pamiętają początki"
+    },
+    {
+      "start": 4764.32,
+      "end": 4765.47,
+      "text": "wytwórni Amphetamine"
+    },
+    {
+      "start": 4765.47,
+      "end": 4766.22,
+      "text": "Reptile."
+    },
+    {
+      "start": 4766.64,
+      "end": 4768.23,
+      "text": "Lubią nas też 20-letnie"
+    },
+    {
+      "start": 4768.23,
+      "end": 4769.32,
+      "text": "trans kobiety i"
+    },
+    {
+      "start": 4769.32,
+      "end": 4771,
+      "text": "dzieciaki słuchające"
+    },
+    {
+      "start": 4771,
       "end": 4772.56,
-      "text": "Lubią nas też 20-letnie trans kobiety i dzieciaki słuchające mrocznego metalu."
+      "text": "mrocznego metalu."
     },
     {
       "start": 4773.72,
-      "end": 4776.64,
-      "text": "Czasem widzę, jak bardzo różni ludzie rozmawiają o nas w sieci."
+      "end": 4773.74,
+      "text": "Czasem widzę, jak"
     },
     {
-      "start": 4777.08,
+      "start": 4773.74,
+      "end": 4774.91,
+      "text": "bardzo różni ludzie"
+    },
+    {
+      "start": 4774.91,
+      "end": 4776,
+      "text": "rozmawiają o nas w"
+    },
+    {
+      "start": 4776,
+      "end": 4776.66,
+      "text": "sieci."
+    },
+    {
+      "start": 4777.2,
+      "end": 4778.39,
+      "text": "Moje ulubione zespoły"
+    },
+    {
+      "start": 4778.39,
+      "end": 4779.9,
+      "text": "to Ellison Chains,"
+    },
+    {
+      "start": 4779.9,
+      "end": 4781.15,
+      "text": "Linkin Park i Chad"
+    },
+    {
+      "start": 4781.15,
       "end": 4781.9,
-      "text": "Moje ulubione zespoły to Ellison Chains, Linkin Park i Chad Pyle."
+      "text": "Pyle."
     },
     {
-      "start": 4782.68,
+      "start": 4782.66,
+      "end": 4782.86,
+      "text": "W porządku, a więc"
+    },
+    {
+      "start": 4782.86,
+      "end": 4783.52,
+      "text": "lubią nas też"
+    },
+    {
+      "start": 4783.52,
+      "end": 4784.94,
+      "text": "ludzie, którzy słuchają"
+    },
+    {
+      "start": 4784.94,
       "end": 4786.44,
-      "text": "W porządku, a więc lubią nas też ludzie, którzy słuchają mainstreamowego metalu."
+      "text": "mainstreamowego metalu."
     },
     {
       "start": 4787.62,
+      "end": 4788.81,
+      "text": "Nie jesteśmy wielkim"
+    },
+    {
+      "start": 4788.81,
+      "end": 4789.74,
+      "text": "zespołem, ale dla"
+    },
+    {
+      "start": 4789.74,
+      "end": 4790.68,
+      "text": "niektórych fanów"
+    },
+    {
+      "start": 4790.68,
+      "end": 4791.79,
+      "text": "jesteśmy przepustką"
+    },
+    {
+      "start": 4791.79,
       "end": 4792.84,
-      "text": "Nie jesteśmy wielkim zespołem, ale dla niektórych fanów jesteśmy przepustką do noise rocka."
+      "text": "do noise rocka."
     },
     {
       "start": 4793.38,
-      "end": 4796.64,
-      "text": "Dzięki nam odkrywają zespoły, które nas inspirowały."
+      "end": 4794.2,
+      "text": "Dzięki nam odkrywają"
+    },
+    {
+      "start": 4794.2,
+      "end": 4795.48,
+      "text": "zespoły, które nas"
+    },
+    {
+      "start": 4795.48,
+      "end": 4796.62,
+      "text": "inspirowały."
     },
     {
       "start": 4797.16,
-      "end": 4799.96,
-      "text": "Takie jak The Jesus Lizard, Big Black czy Shellac."
+      "end": 4797.82,
+      "text": "Takie jak The Jesus"
     },
     {
-      "start": 4800.74,
+      "start": 4797.82,
+      "end": 4798.94,
+      "text": "Lizard, Big Black"
+    },
+    {
+      "start": 4798.94,
+      "end": 4799.94,
+      "text": "czy Shellac."
+    },
+    {
+      "start": 4800.86,
+      "end": 4801.4,
+      "text": "Naszą pierwszą dużą"
+    },
+    {
+      "start": 4801.4,
+      "end": 4802.77,
+      "text": "trasę zagraliśmy z"
+    },
+    {
+      "start": 4802.77,
       "end": 4804.16,
-      "text": "Naszą pierwszą dużą trasę zagraliśmy z Lingwa Ignota."
+      "text": "Lingwa Ignota."
     },
     {
       "start": 4804.72,
-      "end": 4811.86,
-      "text": "Trudno o projekty bardziej odległe w spektrum artystycznej, ciężkiej muzyki, ale i w tym świecie nas zaakceptowano."
+      "end": 4805.24,
+      "text": "Trudno o projekty"
     },
     {
-      "start": 4812.54,
-      "end": 4818.86,
-      "text": "Ale zapraszają nas na wspólne koncerty, również kapele, które grają znacznie bardziej lekkostrawnego rocka."
+      "start": 4805.24,
+      "end": 4806.39,
+      "text": "bardziej odległe w"
     },
     {
-      "start": 4819.62,
+      "start": 4806.39,
+      "end": 4807.82,
+      "text": "spektrum artystycznej"
+    },
+    {
+      "start": 4807.82,
+      "end": 4809.1,
+      "text": "ciężkiej muzyki,"
+    },
+    {
+      "start": 4809.82,
+      "end": 4810.48,
+      "text": "ale i w tym świecie"
+    },
+    {
+      "start": 4810.48,
+      "end": 4812.16,
+      "text": "nas zaakceptowano."
+    },
+    {
+      "start": 4813.02,
+      "end": 4813.87,
+      "text": "Ale zapraszają nas"
+    },
+    {
+      "start": 4813.87,
+      "end": 4814.91,
+      "text": "na wspólne koncerty,"
+    },
+    {
+      "start": 4814.91,
+      "end": 4815.82,
+      "text": "również kapele,"
+    },
+    {
+      "start": 4815.82,
+      "end": 4816.91,
+      "text": "które grają znacznie"
+    },
+    {
+      "start": 4816.91,
+      "end": 4818.26,
+      "text": "bardziej lekkostrawnego"
+    },
+    {
+      "start": 4818.26,
+      "end": 4818.84,
+      "text": "rocka."
+    },
+    {
+      "start": 4819.64,
+      "end": 4819.94,
+      "text": "Tutaj rozmawiałem"
+    },
+    {
+      "start": 4819.94,
+      "end": 4821.24,
+      "text": "na przykład z muzykami"
+    },
+    {
+      "start": 4821.24,
+      "end": 4822.2,
+      "text": "Human Impact,"
+    },
+    {
+      "start": 4822.2,
+      "end": 4823.51,
+      "text": "którzy są na scenie"
+    },
+    {
+      "start": 4823.51,
       "end": 4824.22,
-      "text": "Tutaj rozmawiałem na przykład z muzykami Human Impact, którzy są na scenie od zawsze."
+      "text": "od zawsze."
     },
     {
-      "start": 4824.38,
-      "end": 4827.04,
-      "text": "I oni też mówili, że uwielbiają nasz zespół."
+      "start": 4824.4,
+      "end": 4825.25,
+      "text": "I oni też mówili,"
+    },
+    {
+      "start": 4825.25,
+      "end": 4826.34,
+      "text": "że uwielbiają nasz"
+    },
+    {
+      "start": 4826.34,
+      "end": 4827.02,
+      "text": "zespół."
     },
     {
       "start": 4827.88,
+      "end": 4828,
+      "text": "To aż dziwne, że"
+    },
+    {
+      "start": 4828,
+      "end": 4829.07,
+      "text": "tak wiele różnych"
+    },
+    {
+      "start": 4829.07,
+      "end": 4830.05,
+      "text": "środowisk się do"
+    },
+    {
+      "start": 4830.05,
       "end": 4831.2,
-      "text": "To aż dziwne, że tak wiele różnych środowisk się do nas przyznaje."
+      "text": "nas przyznaje."
     },
     {
       "start": 4831.2,
-      "end": 4842.34,
-      "text": "Ten ekumeniczny aspekt muzyki Chet Pile sprawia, że trudno ich jednoznacznie sklasyfikować, czy nawet opisać."
+      "end": 4835.03,
+      "text": "Ten ekumeniczny aspekt"
+    },
+    {
+      "start": 4835.03,
+      "end": 4837.78,
+      "text": "muzyki Chat Pile"
+    },
+    {
+      "start": 4837.78,
+      "end": 4839.23,
+      "text": "sprawia, że trudno"
+    },
+    {
+      "start": 4839.23,
+      "end": 4840.15,
+      "text": "ich jednoznacznie"
+    },
+    {
+      "start": 4840.15,
+      "end": 4841.26,
+      "text": "sklasyfikować, czy"
+    },
+    {
+      "start": 4841.26,
+      "end": 4842.36,
+      "text": "nawet opisać."
     },
     {
       "start": 4842.98,
+      "end": 4844.61,
+      "text": "Po Roadburn 2023"
+    },
+    {
+      "start": 4844.61,
+      "end": 4846.53,
+      "text": "znajomi pytali mnie,"
+    },
+    {
+      "start": 4846.53,
+      "end": 4848.06,
+      "text": "co najbardziej mi"
+    },
+    {
+      "start": 4848.06,
       "end": 4849.56,
-      "text": "Po Roadburn 2023 znajomi pytali mnie, co najbardziej mi się podobało."
+      "text": "się podobało."
     },
     {
       "start": 4850.34,
-      "end": 4852.38,
-      "text": "Wymieniałem m.in. Chet Pile właśnie."
+      "end": 4851.27,
+      "text": "Wymieniałem m.in."
     },
     {
-      "start": 4853.58,
-      "end": 4856.36,
-      "text": "Zatem padało kolejne pytanie, a co oni grają?"
+      "start": 4851.27,
+      "end": 4852.74,
+      "text": "Chat Pile właśnie,"
     },
     {
-      "start": 4856.98,
-      "end": 4863.58,
-      "text": "No i tu zaczynały się schody, chociaż jako dziennikarz zajmujący się zawodowo opisywaniem muzyki,"
+      "start": 4852.74,
+      "end": 4854.62,
+      "text": "zatem padało kolejne."
     },
     {
-      "start": 4863.66,
-      "end": 4869.02,
-      "text": "tańczeniem o architekturze powinienem umieć udzielać takich odpowiedzi."
+      "start": 4854.62,
+      "end": 4856.5,
+      "text": "A co oni grają? No"
     },
     {
-      "start": 4869.8,
-      "end": 4880,
-      "text": "Chet Pile to nie metal, to zespół rockowy, niech będzie, że noise rockowy albo postpunkowy, grający ładne, zgrabne piosenki."
+      "start": 4856.5,
+      "end": 4857.58,
+      "text": "i tu zaczynały się"
     },
     {
-      "start": 4880.9,
+      "start": 4857.58,
+      "end": 4858.68,
+      "text": "schody, chociaż"
+    },
+    {
+      "start": 4858.68,
+      "end": 4859.64,
+      "text": "jako dziennikarz"
+    },
+    {
+      "start": 4859.64,
+      "end": 4861,
+      "text": "zajmujący się zawodowo"
+    },
+    {
+      "start": 4861,
+      "end": 4863.57,
+      "text": "opisywaniem muzyki,"
+    },
+    {
+      "start": 4863.57,
+      "end": 4865.51,
+      "text": "tańczeniem o architekturze"
+    },
+    {
+      "start": 4865.51,
+      "end": 4867.37,
+      "text": "powinienem umieć udzielać"
+    },
+    {
+      "start": 4867.37,
+      "end": 4869.04,
+      "text": "takich odpowiedzi."
+    },
+    {
+      "start": 4869.5,
+      "end": 4870.68,
+      "text": "Chad Pyle to nie"
+    },
+    {
+      "start": 4870.68,
+      "end": 4872.04,
+      "text": "metal, to zespół"
+    },
+    {
+      "start": 4872.04,
+      "end": 4873.34,
+      "text": "rockowy, niech"
+    },
+    {
+      "start": 4873.34,
+      "end": 4874.68,
+      "text": "będzie, że noise"
+    },
+    {
+      "start": 4874.68,
+      "end": 4876.88,
+      "text": "rockowy albo postpunkowy,"
+    },
+    {
+      "start": 4876.88,
+      "end": 4878.78,
+      "text": "grający ładne, zgrabne"
+    },
+    {
+      "start": 4878.78,
+      "end": 4880.83,
+      "text": "piosenki. Ale brzmi"
+    },
+    {
+      "start": 4880.83,
+      "end": 4882.7,
+      "text": "nieładnie, bo brzmi"
+    },
+    {
+      "start": 4882.7,
+      "end": 4884.68,
+      "text": "bardzo ciężko, wręcz"
+    },
+    {
+      "start": 4884.68,
       "end": 4885.96,
-      "text": "Ale brzmi nieładnie, bo brzmi bardzo ciężko, wręcz totalnie."
+      "text": "totalnie."
     },
     {
-      "start": 4889.04,
-      "end": 4890.36,
-      "text": "Kochamy Nirwany."
+      "start": 4889.2,
+      "end": 4890.94,
+      "text": "Kochamy Nirwany. Jesteśmy"
     },
     {
-      "start": 4891.16,
-      "end": 4893.3,
-      "text": "Jesteśmy jak Nirvana, która nisko się stroi."
+      "start": 4890.94,
+      "end": 4892.14,
+      "text": "jak Nirvana, która"
     },
     {
-      "start": 4893.6,
-      "end": 4897.8,
-      "text": "Nie, żebym porównywał nas do jednego z najwspanialszych zespołów w historii."
+      "start": 4892.14,
+      "end": 4893.34,
+      "text": "nisko się stroi."
     },
     {
-      "start": 4898.5,
+      "start": 4893.34,
+      "end": 4894.7,
+      "text": "Nie, żebym porównywał"
+    },
+    {
+      "start": 4894.7,
+      "end": 4895.64,
+      "text": "nas do jednego z"
+    },
+    {
+      "start": 4895.64,
+      "end": 4897.36,
+      "text": "najwspanialszych zespołów"
+    },
+    {
+      "start": 4897.36,
+      "end": 4898.27,
+      "text": "w historii, nie"
+    },
+    {
+      "start": 4898.27,
+      "end": 4899.28,
+      "text": "jesteśmy aż tak"
+    },
+    {
+      "start": 4899.28,
+      "end": 4900.59,
+      "text": "dobrzy, ale kradniemy"
+    },
+    {
+      "start": 4900.59,
       "end": 4902.6,
-      "text": "Nie jesteśmy aż tak dobrzy, ale kradniemy od nich struktury piosenek."
+      "text": "od nich struktury piosenek."
     },
     {
-      "start": 4903.26,
-      "end": 4907.6,
-      "text": "Jest chwytliwy riff, grasz go głośno, a kiedy wchodzi wokal trochę ciszej."
+      "start": 4903.28,
+      "end": 4904.13,
+      "text": "Jest chwytliwy riff,"
     },
     {
-      "start": 4908.12,
+      "start": 4904.13,
+      "end": 4905.16,
+      "text": "grasz go głośno, a"
+    },
+    {
+      "start": 4905.16,
+      "end": 4906.37,
+      "text": "kiedy wchodzi wokal"
+    },
+    {
+      "start": 4906.37,
+      "end": 4907.46,
+      "text": "trochę ciszej, w"
+    },
+    {
+      "start": 4907.46,
       "end": 4909.42,
-      "text": "W refrenie znowu głośniej."
+      "text": "refrenie znowu głośniej."
     },
     {
-      "start": 4910.44,
-      "end": 4912.4,
-      "text": "Pixis też uwielbiamy i Sonic Youth."
+      "start": 4910.14,
+      "end": 4911.05,
+      "text": "Pixis też uwielbiamy"
     },
     {
-      "start": 4912.68,
-      "end": 4919.02,
-      "text": "Sonic Youth bywali bardziej eksperymentalni, ale wszystkie trzy wymienione zespoły działały w pewnych ramach."
+      "start": 4911.05,
+      "end": 4912.52,
+      "text": "i Sonic Youth."
     },
     {
-      "start": 4919.04,
-      "end": 4920.88,
+      "start": 4912.52,
+      "end": 4913.46,
+      "text": "Sonic Youth bywali"
+    },
+    {
+      "start": 4913.46,
+      "end": 4915.1,
+      "text": "bardziej eksperymentalni,"
+    },
+    {
+      "start": 4915.1,
+      "end": 4916.16,
+      "text": "ale wszystkie trzy"
+    },
+    {
+      "start": 4916.16,
+      "end": 4917.3,
+      "text": "wymienione zespoły"
+    },
+    {
+      "start": 4917.3,
+      "end": 4918.4,
+      "text": "działały w pewnych"
+    },
+    {
+      "start": 4918.4,
+      "end": 4919.04,
+      "text": "ramach."
+    },
+    {
+      "start": 4919.2,
+      "end": 4920.87,
       "text": "Pisały chwytliwe piosenki."
     },
     {
-      "start": 4921.82,
+      "start": 4920.87,
+      "end": 4922.23,
+      "text": "Nine Inch Nails też"
+    },
+    {
+      "start": 4922.23,
       "end": 4923.8,
-      "text": "Nine Inch Nails też można tu wymienić."
+      "text": "można tu wymienić."
     },
     {
       "start": 4924.66,
+      "end": 4924.93,
+      "text": "Chodzi o zespoły,"
+    },
+    {
+      "start": 4924.93,
+      "end": 4926.54,
+      "text": "które grają trzyminutowe"
+    },
+    {
+      "start": 4926.54,
+      "end": 4927.75,
+      "text": "piosenki, ale jak w"
+    },
+    {
+      "start": 4927.75,
+      "end": 4929.71,
+      "text": "naszym przypadku, wstrzykują"
+    },
+    {
+      "start": 4929.71,
+      "end": 4930.65,
+      "text": "w te trzy minuty"
+    },
+    {
+      "start": 4930.65,
+      "end": 4932.02,
+      "text": "naprawdę ekstremalne"
+    },
+    {
+      "start": 4932.02,
       "end": 4933.1,
-      "text": "Chodzi o zespoły, które grają trzyminutowe piosenki, ale jak w naszym przypadku, wstrzykują w te trzy minuty naprawdę ekstremalne elementy."
+      "text": "elementy."
     },
     {
-      "start": 4934.32,
-      "end": 4941.74,
-      "text": "Kocham też black metal i death metal, dużo tego słucham, no ale to bardziej amorficzna muzyka, skonstruowana niemal jak klasyka."
+      "start": 4934,
+      "end": 4934.16,
+      "text": "Kocham też black"
     },
     {
-      "start": 4942.4,
-      "end": 4944.18,
-      "text": "Nie na zasadzie zwrotek i refrenów."
+      "start": 4934.16,
+      "end": 4935.52,
+      "text": "metal i death metal,"
     },
     {
-      "start": 4944.6,
-      "end": 4948.6,
-      "text": "Chyba nie jestem wystarczająco dobrym kompozytorem, by takie rzeczy tworzyć."
+      "start": 4935.52,
+      "end": 4936.85,
+      "text": "dużo tego słucham,"
     },
     {
-      "start": 4949.04,
-      "end": 4951.98,
-      "text": "Mój mózg radzi sobie ze zwrotkami i refrenami."
+      "start": 4936.85,
+      "end": 4937.83,
+      "text": "ale to bardziej"
     },
     {
-      "start": 4952.62,
+      "start": 4937.83,
+      "end": 4939.15,
+      "text": "amorficzna muzyka,"
+    },
+    {
+      "start": 4939.15,
+      "end": 4940.44,
+      "text": "skonstruowana niemal"
+    },
+    {
+      "start": 4940.44,
+      "end": 4941.76,
+      "text": "jak klasyka."
+    },
+    {
+      "start": 4942.42,
+      "end": 4943.31,
+      "text": "Nie na zasadzie zwrotek"
+    },
+    {
+      "start": 4943.31,
+      "end": 4944.48,
+      "text": "i refrenów. Chyba"
+    },
+    {
+      "start": 4944.48,
+      "end": 4945.82,
+      "text": "nie jestem wystarczająco"
+    },
+    {
+      "start": 4945.82,
+      "end": 4947.08,
+      "text": "dobrym kompozytorem,"
+    },
+    {
+      "start": 4947.08,
+      "end": 4947.87,
+      "text": "by takie rzeczy"
+    },
+    {
+      "start": 4947.87,
+      "end": 4948.58,
+      "text": "tworzyć."
+    },
+    {
+      "start": 4949.2,
+      "end": 4950.12,
+      "text": "Mój mózg radzi"
+    },
+    {
+      "start": 4950.12,
+      "end": 4951.08,
+      "text": "sobie ze zwrotkami"
+    },
+    {
+      "start": 4951.08,
+      "end": 4952.55,
+      "text": "i refrenami. Łatwiej"
+    },
+    {
+      "start": 4952.55,
+      "end": 4953.71,
+      "text": "jest pamiętać na"
+    },
+    {
+      "start": 4953.71,
       "end": 4954.5,
-      "text": "Łatwiej jest pamiętać na scenie."
+      "text": "scenie."
     },
     {
-      "start": 4955.38,
+      "start": 4955.36,
       "end": 4956.76,
       "text": "Czasem to fajne układanki."
     },
     {
-      "start": 4957.46,
+      "start": 4956.76,
+      "end": 4958.14,
+      "text": "Na przykład Shame z"
+    },
+    {
+      "start": 4958.14,
+      "end": 4959.51,
+      "text": "naszej nowej płyty"
+    },
+    {
+      "start": 4959.51,
+      "end": 4960.54,
+      "text": "zaczyna się od"
+    },
+    {
+      "start": 4960.54,
+      "end": 4962.3,
+      "text": "indie rocka, a kończy"
+    },
+    {
+      "start": 4962.3,
+      "end": 4963.62,
+      "text": "niemal death metalowym"
+    },
+    {
+      "start": 4963.62,
       "end": 4964.14,
-      "text": "Na przykład Shame z naszej nowej płyty zaczyna się od indie rocka, a kończy niemal death metalowym tremolo."
+      "text": "tremolo."
     },
     {
-      "start": 4965.22,
+      "start": 4965.18,
+      "end": 4965.54,
+      "text": "Sprawdzamy, czy tak"
+    },
+    {
+      "start": 4965.54,
+      "end": 4966.59,
+      "text": "skrajne rzeczy da"
+    },
+    {
+      "start": 4966.59,
       "end": 4967.68,
-      "text": "Sprawdzamy, czy tak skrajne rzeczy da się połączyć."
+      "text": "się połączyć."
     },
     {
-      "start": 4968.62,
-      "end": 4970.5,
-      "text": "Poza tym stroimy się jak metalowcy."
+      "start": 4968.6,
+      "end": 4968.96,
+      "text": "Poza tym stroimy"
     },
     {
-      "start": 4971.04,
+      "start": 4968.96,
+      "end": 4970.67,
+      "text": "się jak metalowcy."
+    },
+    {
+      "start": 4970.67,
       "end": 4971.5,
       "text": "Drop A."
     },
     {
       "start": 4972.26,
-      "end": 4978.44,
-      "text": "Możemy grać zwykłą indie rockową piosenkę, ale przez obniżony strój gitar będzie to brzmiało bardzo ciężko."
+      "end": 4972.86,
+      "text": "Możemy grać zwykłą"
     },
     {
-      "start": 4979.12,
+      "start": 4972.86,
+      "end": 4974.62,
+      "text": "indie rockową piosenkę,"
+    },
+    {
+      "start": 4974.62,
+      "end": 4975.84,
+      "text": "ale przez obniżony"
+    },
+    {
+      "start": 4975.84,
+      "end": 4977.05,
+      "text": "strój gitar będzie"
+    },
+    {
+      "start": 4977.05,
+      "end": 4977.88,
+      "text": "to brzmiało bardzo"
+    },
+    {
+      "start": 4977.88,
+      "end": 4978.44,
+      "text": "ciężko."
+    },
+    {
+      "start": 4979.14,
       "end": 4980.06,
       "text": "Taka nasza sztuczka."
     },
     {
       "start": 4980.9,
+      "end": 4981.98,
+      "text": "Możemy grać co chcemy,"
+    },
+    {
+      "start": 4981.98,
+      "end": 4983.13,
+      "text": "ale z tym niskim"
+    },
+    {
+      "start": 4983.13,
+      "end": 4984.64,
+      "text": "strojem i elektronicznym"
+    },
+    {
+      "start": 4984.64,
+      "end": 4985.66,
+      "text": "brzmieniem bębnów"
+    },
+    {
+      "start": 4985.66,
+      "end": 4987.26,
+      "text": "to zawsze będzie brzmiało"
+    },
+    {
+      "start": 4987.26,
       "end": 4987.9,
-      "text": "Możemy grać co chcemy, ale z tym niskim strojem i elektronicznym brzmieniem bębnów to zawsze będzie brzmiało jak my."
+      "text": "jak my."
     },
     {
       "start": 4992.74,
+      "end": 4994.64,
+      "text": "Shame i sprawdźmy,"
+    },
+    {
+      "start": 4994.64,
+      "end": 4996.48,
+      "text": "jak ten indie rock"
+    },
+    {
+      "start": 4996.48,
+      "end": 4997.85,
+      "text": "mutuje w death"
+    },
+    {
+      "start": 4997.85,
       "end": 4998.78,
-      "text": "Posłuchajmy zatem Shame i sprawdźmy, jak ten indie rock mutuje w death metal."
+      "text": "metal."
     },
     {
       "start": 4998.78,
-      "end": 5000.96,
+      "end": 4999.84,
       "text": "Muzyka"
     },
     {
-      "start": 5221.49,
+      "start": 5222.27,
+      "end": 5223.25,
+      "text": "Jest w muzyce Chet"
+    },
+    {
+      "start": 5223.25,
+      "end": 5224.77,
+      "text": "Pile coś specyficznego,"
+    },
+    {
+      "start": 5224.77,
+      "end": 5225.5,
+      "text": "jedynego w swoim"
+    },
+    {
+      "start": 5225.5,
       "end": 5226.05,
-      "text": "Jest w muzyce Chet Pile coś specyficznego, jedynego w swoim rodzaju."
+      "text": "rodzaju."
     },
     {
       "start": 5226.73,
+      "end": 5227.47,
+      "text": "Być może związanego"
+    },
+    {
+      "start": 5227.47,
+      "end": 5228.49,
+      "text": "z miejscem, z"
+    },
+    {
+      "start": 5228.49,
+      "end": 5230.26,
+      "text": "którego pochodzi zespół"
+    },
+    {
+      "start": 5230.26,
       "end": 5231.37,
-      "text": "Być może związanego z miejscem, z którego pochodzi zespół z Oklahomą."
+      "text": "z Oklahomą."
     },
     {
-      "start": 5232.21,
-      "end": 5236.03,
-      "text": "W jakimś sensie ich piosenki przywodzą mi na myśl muzykę country"
+      "start": 5232.25,
+      "end": 5232.71,
+      "text": "W jakimś sensie ich"
     },
     {
-      "start": 5236.03,
+      "start": 5232.71,
+      "end": 5234.15,
+      "text": "piosenki przywodzą"
+    },
+    {
+      "start": 5234.15,
+      "end": 5235.34,
+      "text": "mi na myśl muzykę"
+    },
+    {
+      "start": 5235.34,
+      "end": 5236.01,
+      "text": "country"
+    },
+    {
+      "start": 5236.01,
+      "end": 5237.04,
+      "text": "i niekoniecznie"
+    },
+    {
+      "start": 5237.04,
+      "end": 5238.08,
+      "text": "wielkie gwiazdy"
+    },
+    {
+      "start": 5238.08,
       "end": 5239.11,
-      "text": "i niekoniecznie wielkie gwiazdy country popu,"
+      "text": "country popu,"
     },
     {
       "start": 5240.07,
+      "end": 5241.43,
+      "text": "ale raczej te radiostacje,"
+    },
+    {
+      "start": 5241.43,
+      "end": 5244.03,
+      "text": "których słucha prowincjonalna"
+    },
+    {
+      "start": 5244.03,
       "end": 5244.97,
-      "text": "ale raczej te radiostacje, których słucha prowincjonalna Ameryka,"
+      "text": "Ameryka,"
     },
     {
       "start": 5245.43,
-      "end": 5248.83,
-      "text": "choć przecież to zupełnie inne dźwięki."
+      "end": 5246.44,
+      "text": "choć przecież to"
     },
     {
-      "start": 5249.41,
+      "start": 5246.44,
+      "end": 5248.83,
+      "text": "zupełnie inne dźwięki."
+    },
+    {
+      "start": 5249.45,
+      "end": 5250.89,
+      "text": "Podzieliłem się tą"
+    },
+    {
+      "start": 5250.89,
+      "end": 5252.24,
+      "text": "myślą z Lutherem i"
+    },
+    {
+      "start": 5252.24,
       "end": 5252.83,
-      "text": "Podzieliłem się tą myślą z Lutherem i Stinnem"
+      "text": "Stinem"
     },
     {
       "start": 5252.83,
-      "end": 5255.93,
-      "text": "i o dziwo jej nie wyśmiali. Wręcz przeciwnie."
+      "end": 5253.78,
+      "text": "i o dziwo jej nie"
     },
     {
-      "start": 5263.25,
+      "start": 5253.78,
+      "end": 5254.88,
+      "text": "wyśmiali, wręcz"
+    },
+    {
+      "start": 5254.88,
+      "end": 5255.93,
+      "text": "przeciwnie."
+    },
+    {
+      "start": 5265.07,
+      "end": 5266.01,
+      "text": "ważne jest snucie"
+    },
+    {
+      "start": 5266.01,
       "end": 5270.19,
-      "text": "W muzyce country ważne jest snucie opowieści."
+      "text": "opowieści."
     },
     {
       "start": 5270.95,
+      "end": 5272.15,
+      "text": "Reagan, nasz wokalista,"
+    },
+    {
+      "start": 5272.15,
+      "end": 5273.53,
+      "text": "jest w tym naprawdę"
+    },
+    {
+      "start": 5273.53,
       "end": 5274.27,
-      "text": "Reagan, nasz wokalista, jest w tym naprawdę dobry."
+      "text": "dobry."
     },
     {
       "start": 5275.17,
-      "end": 5277.97,
-      "text": "Pod tym względem Amerykana jest częścią naszego stylu."
+      "end": 5275.32,
+      "text": "Pod tym względem"
     },
     {
-      "start": 5278.11,
-      "end": 5281.53,
-      "text": "Do tego właśnie skończyliśmy nagrywać wspólną płytę"
+      "start": 5275.32,
+      "end": 5276.29,
+      "text": "Amerykania jest"
     },
     {
-      "start": 5281.53,
-      "end": 5287.03,
-      "text": "z Haydenem Perigot. To typowo amerykańskie, prymitywne granie na gitarze,"
+      "start": 5276.29,
+      "end": 5278.01,
+      "text": "częścią naszego stylu."
+    },
+    {
+      "start": 5278.01,
+      "end": 5279.91,
+      "text": "Do tego właśnie skończyliśmy"
+    },
+    {
+      "start": 5279.91,
+      "end": 5281.39,
+      "text": "nagrywać wspólną płytę"
+    },
+    {
+      "start": 5281.39,
+      "end": 5282.77,
+      "text": "z Haydenem Perigo."
+    },
+    {
+      "start": 5282.77,
+      "end": 5284.82,
+      "text": "To typowo amerykańskie,"
+    },
+    {
+      "start": 5284.82,
+      "end": 5286.07,
+      "text": "prymitywne granie"
+    },
+    {
+      "start": 5286.07,
+      "end": 5287.05,
+      "text": "na gitarze,"
     },
     {
       "start": 5287.55,
+      "end": 5287.93,
+      "text": "które ma w sobie"
+    },
+    {
+      "start": 5287.93,
+      "end": 5289.1,
+      "text": "posmak prawdziwego"
+    },
+    {
+      "start": 5289.1,
       "end": 5289.83,
-      "text": "które ma w sobie posmak prawdziwego zachodu."
+      "text": "zachodu."
     },
     {
-      "start": 5292.83,
-      "end": 5296.95,
-      "text": "Niedługo wydamy więc płytę najbliższą country w naszej karierze."
+      "start": 5293.09,
+      "end": 5293.58,
+      "text": "więc płytę najbliższą"
     },
     {
-      "start": 5296.95,
-      "end": 5302.33,
-      "text": "To wszystko musi się przesączać do naszej muzyki, bo jesteśmy skąd jesteśmy."
+      "start": 5293.58,
+      "end": 5295.22,
+      "text": "country w naszej"
     },
     {
-      "start": 5303.37,
-      "end": 5307.25,
-      "text": "Ray ma bardzo mocny akcent, a jego głos dobrze słychać."
+      "start": 5295.22,
+      "end": 5296.59,
+      "text": "karierze."
     },
     {
-      "start": 5307.81,
+      "start": 5297.61,
+      "end": 5297.76,
+      "text": "To wszystko musi"
+    },
+    {
+      "start": 5297.76,
+      "end": 5298.96,
+      "text": "się przesączać do"
+    },
+    {
+      "start": 5298.96,
+      "end": 5300.17,
+      "text": "naszej muzyki,"
+    },
+    {
+      "start": 5300.87,
+      "end": 5301.36,
+      "text": "bo jesteśmy skąd"
+    },
+    {
+      "start": 5301.36,
+      "end": 5302.31,
+      "text": "jesteśmy."
+    },
+    {
+      "start": 5303.35,
+      "end": 5304.05,
+      "text": "Ray ma bardzo mocny"
+    },
+    {
+      "start": 5304.05,
+      "end": 5304.87,
+      "text": "akcent,"
+    },
+    {
+      "start": 5305.41,
+      "end": 5306.41,
+      "text": "a jego głos dobrze"
+    },
+    {
+      "start": 5306.41,
+      "end": 5307.11,
+      "text": "słychać."
+    },
+    {
+      "start": 5307.79,
+      "end": 5308.54,
+      "text": "Ma to w sobie pewne"
+    },
+    {
+      "start": 5308.54,
+      "end": 5310.03,
+      "text": "cechy muzyki folkowej,"
+    },
+    {
+      "start": 5310.57,
+      "end": 5311.97,
+      "text": "nawet jeśli stylistyka"
+    },
+    {
+      "start": 5311.97,
+      "end": 5313.12,
+      "text": "jest tak odległa od"
+    },
+    {
+      "start": 5313.12,
       "end": 5313.75,
-      "text": "Ma to w sobie pewne cechy muzyki folkowej, nawet jeśli stylistyka jest tak odległa od folku."
+      "text": "folku."
     },
     {
       "start": 5314.47,
-      "end": 5315.65,
+      "end": 5315.63,
       "text": "Mamy to w swoim DNA."
     },
     {
-      "start": 5316.61,
+      "start": 5316.63,
+      "end": 5317.2,
+      "text": "Zresztą Ray przez"
+    },
+    {
+      "start": 5317.2,
+      "end": 5319.23,
+      "text": "20 lat nagrywał akustyczne"
+    },
+    {
+      "start": 5319.23,
+      "end": 5320.05,
+      "text": "płyty folkowe,"
+    },
+    {
+      "start": 5320.13,
+      "end": 5320.93,
+      "text": "zanim założyliśmy"
+    },
+    {
+      "start": 5320.93,
       "end": 5321.53,
-      "text": "Zresztą Ray przez 20 lat nagrywał akustyczne płyty folkowe, zanim założyliśmy chat pile,"
+      "text": "chat pile,"
     },
     {
       "start": 5322.15,
+      "end": 5322.88,
+      "text": "więc to doświadczenie"
+    },
+    {
+      "start": 5322.88,
       "end": 5324.41,
-      "text": "więc to doświadczenie też wniósł do zespołu."
+      "text": "też wniósł do zespołu."
     },
     {
-      "start": 5325.21,
-      "end": 5327.17,
-      "text": "Jego teksty i wokale mają ten vibe."
+      "start": 5325.23,
+      "end": 5325.93,
+      "text": "Jego teksty i wokale"
     },
     {
-      "start": 5332.89,
-      "end": 5335.79,
-      "text": "Cool World to płyta o przemocy."
+      "start": 5325.93,
+      "end": 5327.15,
+      "text": "mają ten vibe."
     },
     {
-      "start": 5336.61,
-      "end": 5340.29,
-      "text": "I niestety o braku nadziei na ucieczkę od niej."
+      "start": 5327.15,
+      "end": 5327.69,
+      "text": "Zobaczcie."
     },
     {
-      "start": 5351.01,
-      "end": 5355.17,
-      "text": "Żyjemy w czasach zdominowanych przez politykę, która jest mroczna"
+      "start": 5332.99,
+      "end": 5334.83,
+      "text": "Cool World to płyta"
     },
     {
-      "start": 5355.17,
+      "start": 5334.83,
+      "end": 5336.78,
+      "text": "o przemocy i niestety"
+    },
+    {
+      "start": 5336.78,
+      "end": 5338.43,
+      "text": "o braku nadziei na"
+    },
+    {
+      "start": 5338.43,
+      "end": 5340.31,
+      "text": "ucieczkę od niej."
+    },
+    {
+      "start": 5350.93,
+      "end": 5353.66,
+      "text": "przez politykę,"
+    },
+    {
+      "start": 5353.66,
+      "end": 5355.24,
+      "text": "która jest mroczna"
+    },
+    {
+      "start": 5355.24,
+      "end": 5356.4,
+      "text": "i nie niesie z sobą"
+    },
+    {
+      "start": 5356.4,
       "end": 5358.05,
-      "text": "i nie niesie z sobą zbyt wiele nadziei."
+      "text": "zbyt wiele nadziei."
     },
     {
-      "start": 5358.73,
+      "start": 5358.65,
+      "end": 5359.15,
+      "text": "Szczególnie w"
+    },
+    {
+      "start": 5359.15,
+      "end": 5359.82,
+      "text": "naszym kraju, choć"
+    },
+    {
+      "start": 5359.82,
+      "end": 5360.91,
+      "text": "wszędzie dzieje się"
+    },
+    {
+      "start": 5360.91,
       "end": 5361.35,
-      "text": "Szczególnie w naszym kraju, choć wszędzie dzieje się źle."
+      "text": "źle."
     },
     {
       "start": 5362.01,
+      "end": 5362.9,
+      "text": "Świat osuwa się w"
+    },
+    {
+      "start": 5362.9,
       "end": 5363.59,
-      "text": "Świat osuwa się w faszyzm."
+      "text": "faszyzm."
     },
     {
       "start": 5364.61,
+      "end": 5364.67,
+      "text": "A jeśli to nas nie"
+    },
+    {
+      "start": 5364.67,
+      "end": 5365.74,
+      "text": "dopadnie, już na"
+    },
+    {
+      "start": 5365.74,
+      "end": 5367.17,
+      "text": "nas czyhają globalne"
+    },
+    {
+      "start": 5367.17,
       "end": 5368.93,
-      "text": "A jeśli to nas nie dopadnie, już na nas czyhają globalne zmiany klimatyczne."
+      "text": "zmiany klimatyczne."
     },
     {
       "start": 5369.91,
-      "end": 5373.01,
-      "text": "W jakimś sensie jesteśmy z tym pogodzeni, bo to część życia,"
+      "end": 5370.41,
+      "text": "W jakimś sensie"
     },
     {
-      "start": 5373.49,
+      "start": 5370.41,
+      "end": 5371.75,
+      "text": "jesteśmy z tym pogodzeni,"
+    },
+    {
+      "start": 5371.75,
+      "end": 5373,
+      "text": "bo to część życia,"
+    },
+    {
+      "start": 5373,
+      "end": 5374.22,
+      "text": "świadomość, że nic"
+    },
+    {
+      "start": 5374.22,
       "end": 5375.41,
-      "text": "świadomość, że nic nie jest trwałe."
+      "text": "nie jest trwałe."
     },
     {
       "start": 5375.99,
-      "end": 5377.53,
-      "text": "Musisz to zaakceptować."
+      "end": 5377.25,
+      "text": "Musisz to zaakceptować,"
+    },
+    {
+      "start": 5377.25,
+      "end": 5378.53,
+      "text": "co nie znaczy, że"
     },
     {
       "start": 5378.53,
-      "end": 5380.81,
-      "text": "Co nie znaczy, że nie poddajesz się instynktowi"
+      "end": 5379.81,
+      "text": "nie poddajesz się"
     },
     {
-      "start": 5380.81,
+      "start": 5379.81,
+      "end": 5380.99,
+      "text": "instynktowi i nie"
+    },
+    {
+      "start": 5380.99,
+      "end": 5381.83,
+      "text": "czujesz przerażenia"
+    },
+    {
+      "start": 5381.83,
+      "end": 5382.71,
+      "text": "tym wszystkim, co"
+    },
+    {
+      "start": 5382.71,
+      "end": 5384.04,
+      "text": "zagraża tobie i twojej"
+    },
+    {
+      "start": 5384.04,
       "end": 5384.87,
-      "text": "i nie czujesz przerażenia tym wszystkim, co zagraża tobie i twojej rodzinie."
+      "text": "rodzinie."
     },
     {
       "start": 5386.79,
-      "end": 5389.65,
-      "text": "Dla mnie Cool World jest płytą pełną gniewu."
+      "end": 5387.29,
+      "text": "Dla mnie Cool World"
     },
     {
-      "start": 5390.33,
+      "start": 5387.29,
+      "end": 5389.67,
+      "text": "jest płytą pełną gniewu."
+    },
+    {
+      "start": 5390.29,
+      "end": 5391.34,
+      "text": "Czasem ludzie mówią,"
+    },
+    {
+      "start": 5391.34,
       "end": 5392.77,
-      "text": "Czasem ludzie mówią, że jesteśmy nihilistami."
+      "text": "że jesteśmy nihilistami."
     },
     {
       "start": 5393.31,
@@ -1751,440 +6172,1219 @@
     },
     {
       "start": 5394.67,
-      "end": 5396.37,
-      "text": "Wkurza nas to, że świat jest, jaki jest."
+      "end": 5395.17,
+      "text": "Wkurza nas to, że"
+    },
+    {
+      "start": 5395.17,
+      "end": 5395.75,
+      "text": "świat jest, jaki"
+    },
+    {
+      "start": 5395.75,
+      "end": 5396.39,
+      "text": "jest."
     },
     {
       "start": 5396.51,
-      "end": 5398.81,
-      "text": "Nie mówimy, olać to, wszystko jedno."
+      "end": 5397.6,
+      "text": "Nie mówimy, olać to,"
+    },
+    {
+      "start": 5397.6,
+      "end": 5398.83,
+      "text": "wszystko jedno."
     },
     {
       "start": 5399.85,
+      "end": 5399.87,
+      "text": "To wszystko"
+    },
+    {
+      "start": 5399.87,
       "end": 5401.53,
-      "text": "To wszystko naprawdę ma znaczenie."
+      "text": "naprawdę ma znaczenie."
     },
     {
       "start": 5402.35,
-      "end": 5404.67,
-      "text": "Kiedy siedzisz w domu i oglądasz na Instagramie,"
+      "end": 5402.45,
+      "text": "Kiedy siedzisz w"
     },
     {
-      "start": 5404.75,
-      "end": 5406.69,
-      "text": "jak czołgi rozjeżdżają dzieci w gazie,"
+      "start": 5402.45,
+      "end": 5403.44,
+      "text": "domu i oglądasz na"
     },
     {
-      "start": 5407.11,
-      "end": 5408.27,
-      "text": "jak masz nie czuć gniewu."
+      "start": 5403.44,
+      "end": 5404.89,
+      "text": "Instagramie, jak czołgi"
     },
     {
-      "start": 5409.07,
-      "end": 5411.49,
-      "text": "My trzej, mam na myśli instrumentalistów,"
+      "start": 5404.89,
+      "end": 5406,
+      "text": "rozjeżdżają dzieci"
     },
     {
-      "start": 5411.57,
+      "start": 5406,
+      "end": 5407.29,
+      "text": "w gazie, jak masz"
+    },
+    {
+      "start": 5407.29,
+      "end": 5408.19,
+      "text": "nie czuć gniewu?"
+    },
+    {
+      "start": 5409.03,
+      "end": 5410.71,
+      "text": "My Trzej, mam na myśli"
+    },
+    {
+      "start": 5410.71,
+      "end": 5411.56,
+      "text": "instrumentalistów,"
+    },
+    {
+      "start": 5411.56,
+      "end": 5412.88,
+      "text": "Chad Pyle, nie piszemy"
+    },
+    {
+      "start": 5412.88,
       "end": 5413.69,
-      "text": "Chad Pyle, nie piszemy tekstów."
+      "text": "tekstów."
     },
     {
       "start": 5414.17,
-      "end": 5417.51,
-      "text": "Reagan pisze wszystko sam, ale ze wszystkim się zgadzamy."
+      "end": 5414.67,
+      "text": "Reagan pisze"
+    },
+    {
+      "start": 5414.67,
+      "end": 5415.66,
+      "text": "wszystko sam, ale"
+    },
+    {
+      "start": 5415.66,
+      "end": 5417.53,
+      "text": "ze wszystkim się zgadzamy."
     },
     {
       "start": 5418.31,
-      "end": 5419.55,
-      "text": "Nie musimy mu niczego podpowiadać,"
+      "end": 5418.81,
+      "text": "Nie musimy mu niczego"
     },
     {
-      "start": 5420.49,
+      "start": 5418.81,
+      "end": 5419.99,
+      "text": "podpowiadać, bo te"
+    },
+    {
+      "start": 5419.99,
+      "end": 5421.04,
+      "text": "teksty rezonują z"
+    },
+    {
+      "start": 5421.04,
       "end": 5422.39,
-      "text": "bo te teksty rezonują z tym, co czujemy."
+      "text": "tym, co czujemy."
     },
     {
       "start": 5423.55,
-      "end": 5425.27,
-      "text": "Poprzednią płytę, czyli God's Country,"
+      "end": 5424.48,
+      "text": "Poprzednią płytę,"
     },
     {
-      "start": 5426.03,
+      "start": 5424.48,
+      "end": 5425.55,
+      "text": "czyli God's Country,"
+    },
+    {
+      "start": 5425.55,
+      "end": 5426.22,
+      "text": "tworzyliśmy w"
+    },
+    {
+      "start": 5426.22,
+      "end": 5427.16,
+      "text": "czasie COVID-u, w"
+    },
+    {
+      "start": 5427.16,
       "end": 5427.99,
-      "text": "tworzyliśmy w czasie COVID-u, w lockdownie."
+      "text": "lockdownie."
     },
     {
       "start": 5428.83,
+      "end": 5429.33,
+      "text": "Mieliśmy kontakt"
+    },
+    {
+      "start": 5429.33,
       "end": 5430.55,
-      "text": "Mieliśmy kontakt tylko ze sobą."
+      "text": "tylko ze sobą."
     },
     {
-      "start": 5431.39,
-      "end": 5433.41,
-      "text": "Dlatego powstał album pełen niepokoju."
+      "start": 5431.37,
+      "end": 5431.87,
+      "text": "Dlatego powstał"
     },
     {
-      "start": 5434.05,
-      "end": 5435.65,
-      "text": "Rzecz o popadaniu w szaleństwo."
+      "start": 5431.87,
+      "end": 5433.23,
+      "text": "album pełen niepokoju,"
     },
     {
-      "start": 5436.47,
-      "end": 5439.49,
-      "text": "Na Cool World emocją, która dominuje, jest gniew."
+      "start": 5433.23,
+      "end": 5434.47,
+      "text": "rzecz o popadaniu w"
     },
     {
-      "start": 5447.49,
-      "end": 5450.05,
-      "text": "Ciekaw jestem, jak na takie zespoły jak Chad Pyle,"
+      "start": 5434.47,
+      "end": 5435.63,
+      "text": "szaleństwo."
     },
     {
-      "start": 5450.67,
-      "end": 5452.67,
-      "text": "zaangażowane, gniewne, odważne,"
+      "start": 5436.45,
+      "end": 5437.18,
+      "text": "Na Cool World emocją,"
     },
     {
-      "start": 5453.15,
+      "start": 5437.18,
+      "end": 5438.45,
+      "text": "która dominuje,"
+    },
+    {
+      "start": 5438.45,
+      "end": 5439.47,
+      "text": "jest gniew."
+    },
+    {
+      "start": 5447.47,
+      "end": 5448.73,
+      "text": "Ciekaw jestem, jak"
+    },
+    {
+      "start": 5448.73,
+      "end": 5449.7,
+      "text": "na takie zespoły"
+    },
+    {
+      "start": 5449.7,
+      "end": 5451.65,
+      "text": "jak Chad Pyle, zaangażowane,"
+    },
+    {
+      "start": 5451.65,
+      "end": 5452.99,
+      "text": "gniewne, odważne,"
+    },
+    {
+      "start": 5452.99,
+      "end": 5454.03,
+      "text": "A wpłynie obecna"
+    },
+    {
+      "start": 5454.03,
+      "end": 5455.45,
+      "text": "sytuacja polityczna"
+    },
+    {
+      "start": 5455.45,
       "end": 5456.67,
-      "text": "a wpłynie obecna sytuacja polityczna w Ameryce."
+      "text": "w Ameryce."
     },
     {
-      "start": 5457.43,
-      "end": 5459.23,
-      "text": "Są tacy, co twierdzą, że im gorzej,"
+      "start": 5457.37,
+      "end": 5458.2,
+      "text": "Są tacy, co twierdzą,"
     },
     {
-      "start": 5459.33,
+      "start": 5458.2,
+      "end": 5459.49,
+      "text": "że im gorzej, tym"
+    },
+    {
+      "start": 5459.49,
       "end": 5461.01,
-      "text": "tym lepiej dla sztuki."
+      "text": "lepiej dla sztuki."
     },
     {
       "start": 5461.47,
-      "end": 5463.85,
-      "text": "Zapytałem więc moich rozmówców,"
+      "end": 5462.74,
+      "text": "Zapytałem więc moich"
     },
     {
-      "start": 5463.97,
-      "end": 5467.27,
-      "text": "jak oceniają rządy Donalda Trumpa i jego ludzi."
+      "start": 5462.74,
+      "end": 5464.75,
+      "text": "rozmówców, jak oceniają"
     },
     {
-      "start": 5467.27,
+      "start": 5464.75,
+      "end": 5466.19,
+      "text": "rządy Donalda Trumpa"
+    },
+    {
+      "start": 5466.19,
+      "end": 5467.29,
+      "text": "i jego ludzi."
+    },
+    {
+      "start": 5482.99,
       "end": 5486.81,
       "text": "Trudno powiedzieć."
     },
     {
-      "start": 5486.95,
-      "end": 5488.43,
-      "text": "Wszystko zmienia się z dnia na dzień."
+      "start": 5486.81,
+      "end": 5487.52,
+      "text": "Wszystko zmienia"
+    },
+    {
+      "start": 5487.52,
+      "end": 5488.45,
+      "text": "się z dnia na dzień."
     },
     {
       "start": 5489.11,
-      "end": 5490.55,
+      "end": 5490.37,
       "text": "Trump jest tak niestabilny,"
     },
     {
-      "start": 5490.55,
-      "end": 5493.73,
-      "text": "że coś zrobi, a następnego dnia zmieni zdanie."
+      "start": 5490.37,
+      "end": 5491.36,
+      "text": "że coś zrobi, a"
     },
     {
-      "start": 5494.29,
-      "end": 5495.57,
-      "text": "To wszystko jest sprawdzaniem,"
+      "start": 5491.36,
+      "end": 5492.91,
+      "text": "następnego dnia zmieni"
     },
     {
-      "start": 5495.67,
+      "start": 5492.91,
+      "end": 5493.71,
+      "text": "zdanie."
+    },
+    {
+      "start": 5493.83,
+      "end": 5494.65,
+      "text": "To wszystko jest"
+    },
+    {
+      "start": 5494.65,
+      "end": 5495.72,
+      "text": "sprawdzaniem, co"
+    },
+    {
+      "start": 5495.72,
       "end": 5497.13,
-      "text": "co może im ujść na słucho,"
+      "text": "może im ujść na słucho,"
     },
     {
-      "start": 5497.17,
-      "end": 5499.71,
-      "text": "czy mogą ignorować sąd najwyższy itd."
+      "start": 5497.13,
+      "end": 5498.34,
+      "text": "czy mogą ignorować"
     },
     {
-      "start": 5500.65,
-      "end": 5502.31,
-      "text": "Wszystko dzieje się tak szybko."
+      "start": 5498.34,
+      "end": 5499.75,
+      "text": "sąd najwyższy itd."
     },
     {
-      "start": 5503.05,
+      "start": 5500.67,
+      "end": 5501.25,
+      "text": "Wszystko dzieje się"
+    },
+    {
+      "start": 5501.25,
+      "end": 5502.98,
+      "text": "tak szybko. Amerykanie"
+    },
+    {
+      "start": 5502.98,
+      "end": 5503.89,
+      "text": "tego nie znają,"
+    },
+    {
+      "start": 5503.89,
       "end": 5505.53,
-      "text": "Amerykanie tego nie znają, takiej destabilizacji."
+      "text": "takiej destabilizacji."
     },
     {
       "start": 5506.61,
-      "end": 5508.29,
-      "text": "Byłem w liceum, kiedy rządził Bush,"
+      "end": 5506.74,
+      "text": "Byłem w liceum,"
     },
     {
-      "start": 5508.65,
-      "end": 5509.97,
+      "start": 5506.74,
+      "end": 5508.15,
+      "text": "kiedy rządził Bush,"
+    },
+    {
+      "start": 5508.15,
+      "end": 5509.99,
       "text": "ale to było coś innego."
     },
     {
       "start": 5510.83,
-      "end": 5511.79,
+      "end": 5511.77,
       "text": "Bush był równie zły,"
     },
     {
-      "start": 5511.91,
+      "start": 5511.77,
+      "end": 5512.57,
+      "text": "ale przynajmniej"
+    },
+    {
+      "start": 5512.57,
       "end": 5514.01,
-      "text": "ale przynajmniej było to zło przewidywalne."
+      "text": "było to zło przewidywalne."
     },
     {
       "start": 5514.81,
-      "end": 5517.09,
-      "text": "Teraz mamy chaotyczne i głupie rządy ludzi,"
+      "end": 5515.53,
+      "text": "Teraz mamy chaotyczne"
     },
     {
-      "start": 5517.75,
+      "start": 5515.53,
+      "end": 5516.49,
+      "text": "i głupie rządy"
+    },
+    {
+      "start": 5516.49,
+      "end": 5517.84,
+      "text": "ludzi, którzy chcą"
+    },
+    {
+      "start": 5517.84,
       "end": 5519.17,
-      "text": "którzy chcą zniszczyć państwo,"
+      "text": "zniszczyć państwo,"
     },
     {
-      "start": 5519.17,
-      "end": 5523.01,
-      "text": "aby móc sprywatyzować wszystko i na tym zarabiać."
+      "start": 5519.85,
+      "end": 5520.77,
+      "text": "aby móc sprywatyzować"
+    },
+    {
+      "start": 5520.77,
+      "end": 5521.97,
+      "text": "wszystko i na tym"
+    },
+    {
+      "start": 5521.97,
+      "end": 5522.99,
+      "text": "zarabiać."
     },
     {
       "start": 5523.65,
-      "end": 5524.45,
-      "text": "Taki jest cel."
+      "end": 5524.87,
+      "text": "Taki jest cel. Pozbyć"
     },
     {
-      "start": 5525.27,
-      "end": 5526.97,
-      "text": "Pozbyć się Departamentu Edukacji"
+      "start": 5524.87,
+      "end": 5525.96,
+      "text": "się Departamentu"
     },
     {
-      "start": 5526.97,
-      "end": 5527.71,
-      "text": "i tym podobnych,"
+      "start": 5525.96,
+      "end": 5526.83,
+      "text": "Edukacji i tym"
     },
     {
-      "start": 5528.15,
+      "start": 5526.83,
       "end": 5529.19,
-      "text": "zdestabilizować."
+      "text": "podobnych, zdestabilizować."
     },
     {
       "start": 5530.25,
-      "end": 5531.73,
+      "end": 5530.82,
       "text": "Osłabiają giełdę,"
     },
     {
-      "start": 5531.81,
-      "end": 5533.97,
-      "text": "żeby kupować tanie i później sprzedawać."
+      "start": 5530.82,
+      "end": 5532.01,
+      "text": "żeby kupować tanie"
     },
     {
-      "start": 5534.49,
+      "start": 5532.01,
+      "end": 5533.97,
+      "text": "i później sprzedawać."
+    },
+    {
+      "start": 5534.51,
       "end": 5535.53,
       "text": "To takie bezczelne."
     },
     {
-      "start": 5536.27,
-      "end": 5538.19,
-      "text": "Nie mieliśmy chyba tak bezczelnej władzy"
+      "start": 5535.53,
+      "end": 5536.69,
+      "text": "Nie mieliśmy chyba"
     },
     {
-      "start": 5538.19,
+      "start": 5536.69,
+      "end": 5538.06,
+      "text": "tak bezczelnej władzy"
+    },
+    {
+      "start": 5538.06,
+      "end": 5539.02,
+      "text": "od czasów Andrew"
+    },
+    {
+      "start": 5539.02,
       "end": 5539.59,
-      "text": "od czasów Andrew Jacksona,"
+      "text": "Jacksona,"
     },
     {
-      "start": 5540.03,
-      "end": 5541.41,
-      "text": "który też walczył z sądami."
+      "start": 5539.67,
+      "end": 5540.72,
+      "text": "który też walczył z"
     },
     {
-      "start": 5542.13,
-      "end": 5543.39,
-      "text": "Tak doszło do szlaku West,"
+      "start": 5540.72,
+      "end": 5541.43,
+      "text": "sondami."
     },
     {
-      "start": 5543.93,
+      "start": 5542.11,
+      "end": 5542.85,
+      "text": "Tak doszło do szlaku"
+    },
+    {
+      "start": 5542.85,
+      "end": 5544.23,
+      "text": "West, do deportacji"
+    },
+    {
+      "start": 5544.23,
+      "end": 5545.38,
+      "text": "rdzennych Amerykanów"
+    },
+    {
+      "start": 5545.38,
       "end": 5546.31,
-      "text": "do deportacji rdzennych Amerykanów do Oklahoma."
+      "text": "do Oklahoma."
     },
     {
-      "start": 5546.31,
-      "end": 5549.83,
-      "text": "Mam jednak w sobie odrobinę optymizmu."
+      "start": 5547.53,
+      "end": 5547.8,
+      "text": "Mam jednak w sobie"
+    },
+    {
+      "start": 5547.8,
+      "end": 5549.81,
+      "text": "odrobinę optymizmu."
     },
     {
       "start": 5550.65,
+      "end": 5551.23,
+      "text": "Bywało już przecież"
+    },
+    {
+      "start": 5551.23,
       "end": 5552.25,
-      "text": "Bywało już przecież równie źle."
+      "text": "równie źle."
     },
     {
       "start": 5552.97,
-      "end": 5555.37,
-      "text": "Mieliśmy w Ameryce tak zwany pozłacany wiek"
+      "end": 5553.56,
+      "text": "Mieliśmy w Ameryce"
     },
     {
-      "start": 5555.37,
+      "start": 5553.56,
+      "end": 5554.96,
+      "text": "tak zwany pozłacany"
+    },
+    {
+      "start": 5554.96,
+      "end": 5556,
+      "text": "wiek i to nie było"
+    },
+    {
+      "start": 5556,
       "end": 5556.71,
-      "text": "i to nie było nic dobrego,"
+      "text": "nic dobrego,"
     },
     {
-      "start": 5557.37,
-      "end": 5558.41,
-      "text": "ale przynajmniej wiemy,"
+      "start": 5557.35,
+      "end": 5557.63,
+      "text": "ale przynajmniej"
     },
     {
-      "start": 5558.51,
+      "start": 5557.63,
+      "end": 5558.65,
+      "text": "wiemy, że jesteśmy"
+    },
+    {
+      "start": 5558.65,
       "end": 5559.99,
-      "text": "że jesteśmy w stanie z tego wyjść."
+      "text": "w stanie z tego wyjść."
     },
     {
-      "start": 5560.91,
-      "end": 5561.71,
+      "start": 5559.99,
+      "end": 5561.49,
       "text": "Mam więc nadzieję,"
     },
     {
-      "start": 5561.89,
-      "end": 5564.27,
-      "text": "że jest światełko na końcu tunelu."
+      "start": 5561.49,
+      "end": 5562.77,
+      "text": "że jest światełko"
+    },
+    {
+      "start": 5562.77,
+      "end": 5564.29,
+      "text": "na końcu tunelu."
     },
     {
       "start": 5564.91,
-      "end": 5565.53,
+      "end": 5565.55,
       "text": "Ale kto wie."
     },
     {
-      "start": 5569.53,
-      "end": 5572.61,
-      "text": "ale, kto znam."
+      "start": 5565.93,
+      "end": 5566.85,
+      "text": "My hope is that"
     },
     {
-      "start": 5751.08,
-      "end": 5761.92,
-      "text": "Długo mógłbym opowiadać o tegorocznym Roadburn, jedna audycja to za mało, by przekazać tyle wrażeń i opowieści, by puścić te wszystkie piosenki, które chciałbym wam puścić."
+      "start": 5566.85,
+      "end": 5568.05,
+      "text": "there is some light"
     },
     {
-      "start": 5762.72,
-      "end": 5768.24,
-      "text": "Był Bunuel, a więc dowód na to, że Eugene Robinson ma życie po Oxbow."
+      "start": 5568.05,
+      "end": 5569,
+      "text": "at the end of the"
     },
     {
-      "start": 5768.24,
-      "end": 5784.98,
-      "text": "Był Steve Fontille, powrócił do domu, tym razem ze swoją twórczością solową, która trochę brzmi jak Neurosis, ale bez kłów i pazurów, a także z projektem Harvest Man, który trochę brzmi jak David Gilmour."
+      "start": 5569,
+      "end": 5570.07,
+      "text": "tunnel, but I mean,"
     },
     {
-      "start": 5785.98,
-      "end": 5799,
-      "text": "Mam jednak nadzieję, że Neurosis się reaktywuje, że powstanie, że powróci, w jakim składzie to już im pozostawiam, byle tylko wrócił na scenę."
+      "start": 5570.07,
+      "end": 5570.59,
+      "text": "who knows?"
     },
     {
-      "start": 5799.12,
-      "end": 5802.1,
-      "text": "Bardzo, bardzo was potrzebujemy, na Roadburn najbardziej."
+      "start": 5751.29,
+      "end": 5752.56,
+      "text": "Długo mógłbym opowiadać"
     },
     {
-      "start": 5802.3,
-      "end": 5823.08,
-      "text": "Był Michael Girard i Christophe Honda, więc kawałek strzęp, mutacja Swans i oczywiście Michael był wściekły, zarówno na publiczność, jak i na Christophe'a, którego rugał w trakcie koncertu, co nie pomagało atmosferze tego występu, ale muzyce oczywiście pomagało."
+      "start": 5752.56,
+      "end": 5754.01,
+      "text": "o tegorocznym Roadburn,"
     },
     {
-      "start": 5823.08,
-      "end": 5846.88,
-      "text": "Był zespół Violent Magic Orchestra, technochłosta z black metalem, fantastycznymi wizualizacjami, coś co absolutnie pierze mózg i jeżeli ktoś potrzebuje takiego prania, suszenia, wyrzymania i jeszcze wirowania,"
+      "start": 5754.01,
+      "end": 5755.91,
+      "text": "jedna audycja to za"
     },
     {
-      "start": 5846.88,
-      "end": 5853,
-      "text": "to Violent Magic Orchestra jest absolutnie obecnie numerem jeden na tej scenie."
+      "start": 5755.91,
+      "end": 5757.33,
+      "text": "mało, by przekazać"
     },
     {
-      "start": 5853.14,
-      "end": 5857.26,
-      "text": "Taki Igor na przykład, czy Perturbator mogą się chować."
+      "start": 5757.33,
+      "end": 5758.76,
+      "text": "tyle wrażeń i opowieści,"
     },
     {
-      "start": 5857.7,
-      "end": 5861.38,
-      "text": "Był Thou, fantastyczne koncerty, był uniform, doskonały."
+      "start": 5758.76,
+      "end": 5759.33,
+      "text": "by puścić te"
     },
     {
-      "start": 5861.86,
-      "end": 5868.78,
-      "text": "Dot Heimsgaard zaprezentował bardzo bombastyczną wersję swojej muzyki."
+      "start": 5759.33,
+      "end": 5760.4,
+      "text": "wszystkie piosenki,"
     },
     {
-      "start": 5868.78,
-      "end": 5875.66,
-      "text": "Był Big Brave, był bardzo rzadko widywany w Europie Envy i tak dalej, i tak dalej."
+      "start": 5760.4,
+      "end": 5761.33,
+      "text": "które chciałbym wam"
     },
     {
-      "start": 5876.22,
-      "end": 5883.48,
-      "text": "Największe wrażenie na mnie jednak zrobił chyba, i dość nieoczekiwanie, amerykański zespół Sumac."
+      "start": 5761.33,
+      "end": 5761.93,
+      "text": "puścić."
     },
     {
-      "start": 5884.5,
-      "end": 5891.62,
-      "text": "Lubię bardzo z płyt, ale nie spodziewałem się, że aż tak doskonale mogą zabrzmieć na koncertach,"
+      "start": 5762.73,
+      "end": 5763.33,
+      "text": "Był Bunewell, a"
     },
     {
-      "start": 5891.62,
-      "end": 5899.72,
-      "text": "przy czym ten koncert z Moormather, z którą niedawno nagrali płyty, był tylko połowicznie udany."
+      "start": 5763.33,
+      "end": 5764.84,
+      "text": "więc dowód na to,"
     },
     {
-      "start": 5900.52,
-      "end": 5908.84,
-      "text": "Samo połączenie tych świetnych artystów wydawało się doskonałym pomysłem i być może sprawdzi się w wersji studyjnej,"
+      "start": 5764.84,
+      "end": 5766.45,
+      "text": "że Eugene Robinson"
     },
     {
-      "start": 5908.9,
-      "end": 5913.18,
-      "text": "mówię sprawdzi się, bo wsłuchanie się w album The Film jeszcze przede mną,"
+      "start": 5766.45,
+      "end": 5768.25,
+      "text": "ma życie po Oxbow."
     },
     {
-      "start": 5913.88,
-      "end": 5920.78,
-      "text": "ale na żywo miałem wrażenie, że zespół ogranicza wokalistkę, a ona krępuje zespół."
+      "start": 5768.93,
+      "end": 5770.02,
+      "text": "Był Steve Fonteel,"
     },
     {
-      "start": 5920.78,
-      "end": 5928.34,
-      "text": "Za to sumak sam, absolutne zniszczenie, zupełnie nowy poziom ciężaru i zarazem feelingu,"
+      "start": 5770.02,
+      "end": 5771.69,
+      "text": "powrócił do domu,"
     },
     {
-      "start": 5928.72,
-      "end": 5932.92,
-      "text": "nowy wymiar metalu, czy jakkolwiek to się nazywa."
+      "start": 5771.69,
+      "end": 5773.27,
+      "text": "tym razem ze swoją"
     },
     {
-      "start": 5933.04,
-      "end": 5937.18,
-      "text": "Ale dobrze, dobrze, już kończę, już się dzisiaj dość nagadałem."
+      "start": 5773.27,
+      "end": 5775.23,
+      "text": "twórczością solową,"
     },
     {
-      "start": 5938.1,
-      "end": 5941.72,
-      "text": "Posłuchajmy muzyki, a ja się pożegnam."
+      "start": 5775.23,
+      "end": 5776.9,
+      "text": "która trochę brzmi"
     },
     {
-      "start": 5942.2,
-      "end": 5943.98,
+      "start": 5776.9,
+      "end": 5778.57,
+      "text": "jak Neurosis, ale"
+    },
+    {
+      "start": 5778.57,
+      "end": 5780.57,
+      "text": "bez kłów i pazurów."
+    },
+    {
+      "start": 5780.57,
+      "end": 5781.69,
+      "text": "A także z projektem"
+    },
+    {
+      "start": 5781.69,
+      "end": 5782.88,
+      "text": "Harvest Man, który"
+    },
+    {
+      "start": 5782.88,
+      "end": 5783.86,
+      "text": "trochę brzmi jak"
+    },
+    {
+      "start": 5783.86,
+      "end": 5784.99,
+      "text": "David Gilmour."
+    },
+    {
+      "start": 5786.19,
+      "end": 5787.33,
+      "text": "Mam jednak nadzieję,"
+    },
+    {
+      "start": 5787.33,
+      "end": 5790.43,
+      "text": "że Neurosis się reaktywuje,"
+    },
+    {
+      "start": 5790.43,
+      "end": 5792.23,
+      "text": "że powstanie, że"
+    },
+    {
+      "start": 5792.23,
+      "end": 5793.61,
+      "text": "powróci."
+    },
+    {
+      "start": 5793.95,
+      "end": 5795.05,
+      "text": "W jakim składzie to"
+    },
+    {
+      "start": 5795.05,
+      "end": 5796.67,
+      "text": "już im pozostawiam,"
+    },
+    {
+      "start": 5796.67,
+      "end": 5798.02,
+      "text": "byle tylko wrócił"
+    },
+    {
+      "start": 5798.02,
+      "end": 5799.36,
+      "text": "na scenę. Bardzo,"
+    },
+    {
+      "start": 5799.36,
+      "end": 5800.42,
+      "text": "bardzo was potrzebujemy,"
+    },
+    {
+      "start": 5800.42,
+      "end": 5800.94,
+      "text": "na Roadburn"
+    },
+    {
+      "start": 5800.94,
+      "end": 5801.57,
+      "text": "najbardziej."
+    },
+    {
+      "start": 5802.23,
+      "end": 5803.73,
+      "text": "Był Michael Giray i"
+    },
+    {
+      "start": 5803.73,
+      "end": 5805.34,
+      "text": "Christophe Honda,"
+    },
+    {
+      "start": 5805.34,
+      "end": 5807.31,
+      "text": "więc kawałek, strzęp,"
+    },
+    {
+      "start": 5807.31,
+      "end": 5808.71,
+      "text": "mutacja, słońs i"
+    },
+    {
+      "start": 5808.71,
+      "end": 5810.14,
+      "text": "oczywiście Michael"
+    },
+    {
+      "start": 5810.14,
+      "end": 5811.37,
+      "text": "był wściekły."
+    },
+    {
+      "start": 5811.45,
+      "end": 5813.27,
+      "text": "Zarówno na publiczność,"
+    },
+    {
+      "start": 5813.27,
+      "end": 5814.82,
+      "text": "jak i na Christopha,"
+    },
+    {
+      "start": 5814.82,
+      "end": 5816.54,
+      "text": "którego rugał w trakcie"
+    },
+    {
+      "start": 5816.54,
+      "end": 5818.14,
+      "text": "koncertu, co nie"
+    },
+    {
+      "start": 5818.14,
+      "end": 5820.06,
+      "text": "pomagało atmosferze"
+    },
+    {
+      "start": 5820.06,
+      "end": 5821.7,
+      "text": "tego występu, ale"
+    },
+    {
+      "start": 5821.7,
+      "end": 5822.5,
+      "text": "muzyce oczywiście"
+    },
+    {
+      "start": 5822.5,
+      "end": 5823.07,
+      "text": "pomagało."
+    },
+    {
+      "start": 5823.57,
+      "end": 5825.06,
+      "text": "Taki już jest ten"
+    },
+    {
+      "start": 5825.06,
+      "end": 5826.17,
+      "text": "artysta."
+    },
+    {
+      "start": 5826.79,
+      "end": 5828.02,
+      "text": "Był zespół Violent"
+    },
+    {
+      "start": 5828.02,
+      "end": 5830.07,
+      "text": "Magic Orchestra."
+    },
+    {
+      "start": 5830.63,
+      "end": 5831.12,
+      "text": "Technochłosta z"
+    },
+    {
+      "start": 5831.12,
+      "end": 5833.33,
+      "text": "black metalem, fantastycznymi"
+    },
+    {
+      "start": 5833.33,
+      "end": 5834.67,
+      "text": "wizualizacjami."
+    },
+    {
+      "start": 5835.49,
+      "end": 5837.54,
+      "text": "No coś, co absolutnie"
+    },
+    {
+      "start": 5837.54,
+      "end": 5838.68,
+      "text": "pierze mózg i"
+    },
+    {
+      "start": 5838.68,
+      "end": 5840.82,
+      "text": "jeżeli ktoś potrzebuje"
+    },
+    {
+      "start": 5840.82,
+      "end": 5843.53,
+      "text": "takiego prania, suszenia,"
+    },
+    {
+      "start": 5843.53,
+      "end": 5844.79,
+      "text": "wyrzymania i"
+    },
+    {
+      "start": 5844.79,
+      "end": 5846.87,
+      "text": "jeszcze wirowania,"
+    },
+    {
+      "start": 5846.87,
+      "end": 5848.07,
+      "text": "to Violent Magic"
+    },
+    {
+      "start": 5848.07,
+      "end": 5849.19,
+      "text": "Orchestra jest"
+    },
+    {
+      "start": 5849.19,
+      "end": 5850.66,
+      "text": "absolutnie obecnie"
+    },
+    {
+      "start": 5850.66,
+      "end": 5851.86,
+      "text": "numerem jeden na"
+    },
+    {
+      "start": 5851.86,
+      "end": 5852.99,
+      "text": "tej scenie."
+    },
+    {
+      "start": 5853.13,
+      "end": 5853.83,
+      "text": "Taki Igor na"
+    },
+    {
+      "start": 5853.83,
+      "end": 5855.85,
+      "text": "przykład, czy Perturbator"
+    },
+    {
+      "start": 5855.85,
+      "end": 5857.25,
+      "text": "mogą się chować."
+    },
+    {
+      "start": 5857.25,
+      "end": 5858.83,
+      "text": "Był Thou, fantastyczne"
+    },
+    {
+      "start": 5858.83,
+      "end": 5859.74,
+      "text": "koncerty, był"
+    },
+    {
+      "start": 5859.74,
+      "end": 5861.39,
+      "text": "uniform, doskonały."
+    },
+    {
+      "start": 5861.87,
+      "end": 5864.3,
+      "text": "Dot Heimsgaard zaprezentował"
+    },
+    {
+      "start": 5864.3,
+      "end": 5866.33,
+      "text": "bardzo bombastyczną"
+    },
+    {
+      "start": 5866.33,
+      "end": 5868.79,
+      "text": "wersję swojej muzyki."
+    },
+    {
+      "start": 5868.93,
+      "end": 5870.07,
+      "text": "Był Big Brave, był"
+    },
+    {
+      "start": 5870.07,
+      "end": 5871.29,
+      "text": "bardzo..."
+    },
+    {
+      "start": 5871.29,
+      "end": 5872.49,
+      "text": "Rzadko widywany w"
+    },
+    {
+      "start": 5872.49,
+      "end": 5873.73,
+      "text": "Europie Envy i tak"
+    },
+    {
+      "start": 5873.73,
+      "end": 5875.67,
+      "text": "dalej, i tak dalej."
+    },
+    {
+      "start": 5876.19,
+      "end": 5877.04,
+      "text": "Największe wrażenie"
+    },
+    {
+      "start": 5877.04,
+      "end": 5878,
+      "text": "na mnie jednak"
+    },
+    {
+      "start": 5878,
+      "end": 5879.42,
+      "text": "zrobił chyba i dość"
+    },
+    {
+      "start": 5879.42,
+      "end": 5882.12,
+      "text": "nieoczekiwanie amerykański"
+    },
+    {
+      "start": 5882.12,
+      "end": 5883.49,
+      "text": "zespół Sumac."
+    },
+    {
+      "start": 5884.41,
+      "end": 5885.19,
+      "text": "Lubię bardzo z płyt,"
+    },
+    {
+      "start": 5885.19,
+      "end": 5886.87,
+      "text": "ale nie spodziewałem"
+    },
+    {
+      "start": 5886.87,
+      "end": 5888.9,
+      "text": "się, że aż tak doskonale"
+    },
+    {
+      "start": 5888.9,
+      "end": 5890.25,
+      "text": "mogą zabrzmieć na"
+    },
+    {
+      "start": 5890.25,
+      "end": 5891.63,
+      "text": "koncertach."
+    },
+    {
+      "start": 5891.69,
+      "end": 5893.35,
+      "text": "Przy czym ten koncert"
+    },
+    {
+      "start": 5893.35,
+      "end": 5894.58,
+      "text": "z Moor Mother, z"
+    },
+    {
+      "start": 5894.58,
+      "end": 5896.48,
+      "text": "którą niedawno nagrali"
+    },
+    {
+      "start": 5896.48,
+      "end": 5898.81,
+      "text": "płyty, był tylko połowicznie"
+    },
+    {
+      "start": 5898.81,
+      "end": 5899.71,
+      "text": "udany."
+    },
+    {
+      "start": 5899.71,
+      "end": 5900.97,
+      "text": "Samo połączenie"
+    },
+    {
+      "start": 5900.97,
+      "end": 5902.83,
+      "text": "tych świetnych artystów"
+    },
+    {
+      "start": 5902.83,
+      "end": 5904.75,
+      "text": "wydawało się doskonałym"
+    },
+    {
+      "start": 5904.75,
+      "end": 5906.18,
+      "text": "pomysłem i być może"
+    },
+    {
+      "start": 5906.18,
+      "end": 5907.71,
+      "text": "sprawdzi się w wersji"
+    },
+    {
+      "start": 5907.71,
+      "end": 5908.85,
+      "text": "studyjnej."
+    },
+    {
+      "start": 5908.97,
+      "end": 5910.06,
+      "text": "Mówię sprawdzi się,"
+    },
+    {
+      "start": 5910.06,
+      "end": 5911.07,
+      "text": "bo wsłuchanie się w"
+    },
+    {
+      "start": 5911.07,
+      "end": 5911.87,
+      "text": "album The Film"
+    },
+    {
+      "start": 5911.87,
+      "end": 5913.17,
+      "text": "jeszcze przede mną,"
+    },
+    {
+      "start": 5913.17,
+      "end": 5914.52,
+      "text": "ale na żywo miałem"
+    },
+    {
+      "start": 5914.52,
+      "end": 5916.25,
+      "text": "wrażenie, że zespół"
+    },
+    {
+      "start": 5916.25,
+      "end": 5918.47,
+      "text": "ogranicza wokalistkę,"
+    },
+    {
+      "start": 5918.47,
+      "end": 5920.77,
+      "text": "a ona krępuje zespół."
+    },
+    {
+      "start": 5920.77,
+      "end": 5922.05,
+      "text": "Za to sumak sam,"
+    },
+    {
+      "start": 5922.05,
+      "end": 5924.28,
+      "text": "absolutne zniszczenie,"
+    },
+    {
+      "start": 5924.28,
+      "end": 5925.75,
+      "text": "zupełnie nowy poziom"
+    },
+    {
+      "start": 5925.75,
+      "end": 5927.13,
+      "text": "ciężaru i zarazem"
+    },
+    {
+      "start": 5927.13,
+      "end": 5929.18,
+      "text": "feelingu, nowy wymiar"
+    },
+    {
+      "start": 5929.18,
+      "end": 5931.34,
+      "text": "metalu, czy jakkolwiek"
+    },
+    {
+      "start": 5931.34,
+      "end": 5932.91,
+      "text": "to się nazywa."
+    },
+    {
+      "start": 5933.03,
+      "end": 5934.26,
+      "text": "Ale dobrze, dobrze,"
+    },
+    {
+      "start": 5934.26,
+      "end": 5935.47,
+      "text": "już kończę, już się"
+    },
+    {
+      "start": 5935.47,
+      "end": 5937.17,
+      "text": "dzisiaj dość nagadałem."
+    },
+    {
+      "start": 5938.11,
+      "end": 5939.19,
+      "text": "Posłuchajmy muzyki,"
+    },
+    {
+      "start": 5939.19,
+      "end": 5940.91,
+      "text": "a ja się pożegnam."
+    },
+    {
+      "start": 5942.19,
+      "end": 5943.97,
       "text": "Do usłyszenia za tydzień."
-    },
-    {
-      "start": 5943.98,
-      "end": 5945.44,
-      "text": "Muzyka"
     }
   ],
   "stats": {
-    "windowCount": 14,
-    "transcribedAudioSec": 2308.66,
-    "segmentCount": 420,
-    "characterCount": 26933
-  },
-  "sourceId": "2025-05-07-festiwal-roadburn-2025-w-tilburgu"
+    "windowCount": 37,
+    "transcribedAudioSec": 2100.24,
+    "segmentCount": 1436,
+    "characterCount": 25482
+  }
 }
