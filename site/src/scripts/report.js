@@ -11,8 +11,7 @@ const SECRET = 'w2pQ7tKcN3vB8mJx5sLd1RfY6gH0aZ4eU9iO3bX7';
 
 const QUEUE_KEY = 'ciezko:zgloszenia';
 const DRAFT_KEY = 'ciezko:szkic';
-const REJECTED = 'dziś już dużo zgłoszeń o tym fragmencie — spróbuj później';
-const DRAFT_DELAY = 800;
+const REJECTED = 'limit zgłoszeń dla tego fragmentu na dziś wyczerpany — spróbuj później';
 const TOAST_DURATION = 4500;
 
 const TYPES = {
@@ -198,7 +197,7 @@ const ensureBubble = () => {
     <div class="report-bubble__chips" role="group" aria-label="Rodzaj błędu"></div>
     <label class="visually-hidden" for="report-bubble-text">Co jeszcze warto wiedzieć?</label>
     <textarea id="report-bubble-text" class="report-bubble__text" rows="2" placeholder="Możesz dopisać szczegóły…"></textarea>
-    <div class="report-bubble__actions" hidden>
+    <div class="report-bubble__actions">
       <button type="button" class="report-send" disabled>Wyślij</button>
     </div>
     <p class="report-bubble__status" role="status" aria-live="polite"></p>
@@ -214,7 +213,6 @@ const ensureBubble = () => {
     if (!chip || !session) return;
     const type = chip.dataset.reportType ?? 'inne';
     selectChip(session, type);
-    clearTimeout(session.timer);
     // „Inne” bez zdania nie mówi nic — dopiero tekst robi z niego zgłoszenie.
     if (type === 'inne' && text.value.trim() === '') {
       setStatus(session, 'Dopisz zdanie opisu, wtedy wyślemy.');
@@ -227,39 +225,17 @@ const ensureBubble = () => {
   text.addEventListener('input', () => {
     const session = state.session;
     if (!session) return;
-    clearTimeout(session.timer);
-
-    if (session.mode === 'episode' || session.mode === 'unknown-track') {
-      if (session.mode === 'episode') {
-        saveDraft(session.element, text.value);
-      }
-      updateSendState(session);
-      return;
-    }
-
-    const type = session.type ?? 'inne';
-    session.timer = setTimeout(() => {
-      if (state.session !== session) return;
-      if (type === 'inne' && text.value.trim() === '') return;
-      // Wolny tekst bez wybranego chipa to rodzaj „Inne” — niech zaznaczenie to pokaże.
-      if (session.type === null) selectChip(session, 'inne');
-      submit(session, type);
-    }, DRAFT_DELAY);
+    if (session.mode === 'episode') saveDraft(session.element, text.value);
+    updateSendState(session);
   });
 
-  bubble.querySelector('.report-send').addEventListener('click', () => {
-    const session = state.session;
-    if (session?.mode === 'unknown-track') submit(session, 'nierozpoznany');
-    else sendEpisode(session);
-  });
+  bubble.querySelector('.report-send').addEventListener('click', () => sendCurrent(state.session));
 
   text.addEventListener('keydown', (event) => {
     if (event.key !== 'Enter' || !(event.metaKey || event.ctrlKey)) return;
-    const session = state.session;
-    if (!session || !['episode', 'unknown-track'].includes(session.mode)) return;
+    if (!state.session) return;
     event.preventDefault();
-    if (session.mode === 'unknown-track') submit(session, 'nierozpoznany');
-    else sendEpisode(session);
+    sendCurrent(state.session);
   });
 
   document.body.append(bubble);
@@ -333,7 +309,6 @@ const openBubble = (link) => {
     attempted: false,
     signalled: false,
     sending: false,
-    timer: 0,
   };
   state.session = session;
   bubble.dataset.reportMode = session.mode;
@@ -355,7 +330,6 @@ const openBubble = (link) => {
     ? 'Podaj wykonawcę, tytuł lub album…'
     : 'Możesz dopisać szczegóły…';
   renderChips(bubble, session.element, session.mode);
-  bubble.querySelector('.report-bubble__actions').hidden = !['episode', 'unknown-track'].includes(session.mode);
   bubbleText().value = session.mode === 'episode' ? readDraft(session.element) : '';
   updateSendState(session);
   bubble.querySelector('.report-bubble__status').textContent = '';
@@ -392,7 +366,6 @@ const sendSignal = (session, text) => {
 const closeBubble = ({ focus = true, signal = true } = {}) => {
   const { bubble, session } = state;
   if (!bubble || bubble.hidden || !session) return;
-  clearTimeout(session.timer);
   // Nic nie wysłano i nic nie wybrano: zostaje po cichu zgłoszony sam fakt kliknięcia,
   // a wpisany tekst (jeśli zdążył powstać) jedzie razem z nim, zamiast przepaść.
   if (signal && !session.attempted && !session.signalled && wantsSignal(session)) {
@@ -405,6 +378,7 @@ const closeBubble = ({ focus = true, signal = true } = {}) => {
 };
 
 const submit = (session, type) => {
+  if (session.sending) return;
   if (session.mode === 'unknown-track' && !bubbleText().value.trim()) return;
   const report = {
     element: session.element,
@@ -415,15 +389,15 @@ const submit = (session, type) => {
   };
   const seq = ++session.seq;
   session.attempted = true;
-  if (session.mode === 'unknown-track') {
-    session.sending = true;
-    updateSendState(session);
-  }
+  session.sending = true;
+  updateSendState(session);
   setStatus(session, 'zapisywanie…');
 
   attempt(report)
     .then(() => {
       if (seq !== session.seq) return;
+      session.sending = false;
+      updateSendState(session);
       setStatus(session, 'zapisano');
       if (session.saved) return;
       session.saved = true;
@@ -432,13 +406,11 @@ const submit = (session, type) => {
     })
     .catch((error) => {
       if (seq !== session.seq) return;
+      session.sending = false;
+      updateSendState(session);
       // Limit na jeden element nie mija po odświeżeniu — kolejka tylko by go powtarzała.
       if (isRejected(error)) {
         setStatus(session, REJECTED);
-        if (session.mode === 'unknown-track') {
-          session.sending = false;
-          updateSendState(session);
-        }
         return;
       }
       enqueue(report);
@@ -446,11 +418,21 @@ const submit = (session, type) => {
         session,
         navigator.onLine ? 'spróbujemy później' : 'zapisane lokalnie, wyślemy później'
       );
-      if (session.mode === 'unknown-track') {
-        session.sending = false;
-        updateSendState(session);
-      }
     });
+};
+
+const submitFragment = (session) => {
+  if (bubbleText().value.trim() === '') return;
+  // Wolny tekst bez wybranego chipa to rodzaj „Inne” — niech zaznaczenie to pokaże.
+  if (session.type === null) selectChip(session, 'inne');
+  submit(session, session.type ?? 'inne');
+};
+
+const sendCurrent = (session) => {
+  if (!session) return;
+  if (session.mode === 'unknown-track') submit(session, 'nierozpoznany');
+  else if (session.mode === 'episode') sendEpisode(session);
+  else submitFragment(session);
 };
 
 /** Cała audycja: jedno zgłoszenie z wpisanego tekstu, bez podpowiedzi i bez autozapisu. */
