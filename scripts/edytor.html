@@ -3106,6 +3106,8 @@
 
       const ADD_MARKER_GUARD = 0.5;
       const TODO_TOPIC_LABEL = '#TODO - wygeneruj opis znacznika';
+      const TODO_TRACK_ARTIST = '#TODO - wykonawca';
+      const TODO_TRACK_TITLE = '#TODO - tytuł';
       const TODO_TRACK_TITLE = '#TODO - rozpoznaj piosenkę';
 
       const noteStatus = (text) => {
@@ -3156,7 +3158,7 @@
         const durationSec = Math.max(0, Math.min(requestedDuration, wave.duration - start));
         // Ręcznie dodany utwór z definicji jest nierozpoznany: flaga mówi o tym
         // stronie, a puste pola dają „wykonawca/tytuł nierozpoznany” zamiast #TODO.
-        const track = { artist: '', title: '', album: '', start, durationSec, unrecognized: true };
+        const track = { artist: TODO_TRACK_ARTIST, title: TODO_TRACK_TITLE, album: '', start, durationSec, unrecognized: true };
         pushUndo();
         state.addTracks.push(track);
         state.addTracks.sort((left, right) => Number(left.start) - Number(right.start));
@@ -4253,14 +4255,14 @@
       $('add-track').addEventListener('click', () => {
         pushUndo();
         markDirty();
-        state.addTracks.push({ artist: '', title: '', album: '', start: 0, durationSec: 0 });
+        state.addTracks.push({ artist: TODO_TRACK_ARTIST, title: TODO_TRACK_TITLE, album: '', start: 0, durationSec: 0, unrecognized: true });
         renderAdded();
       });
 
       $('add-topic').addEventListener('click', () => {
         pushUndo();
         markDirty();
-        state.addTopics.push({ label: '', start: 0 });
+        state.addTopics.push({ label: TODO_TOPIC_LABEL, start: 0 });
         renderAdded();
       });
 

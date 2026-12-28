@@ -28,7 +28,10 @@ creditsy i strony `/tagi/<id>/` widzą jedną osobę. Klucz to dosłowna etykiet
 łączenie robimy tutaj, nie przez podmianę w `data/episodes`. `npm run check` wypisuje
 kandydatów: osoby, których krótsza etykieta jest całym słowem w dłuższej.
 
-## Edytor online
+## Edytor online (deprecated)
+
+**Przestarzały — nie rozwijać.** „Edytor" w poleceniach oznacza wyłącznie lokalny
+`scripts/edytor.mjs` + `scripts/edytor.html` (`npm run edytor`, port 4330).
 
 Edytor w `editor/` to osobny projekt Pages (`ciezko-edytor`) bez backendu: czyta
 `raw.githubusercontent.com`, a pisze do `main` jednym commitem `fix(dane): …` przez Git Data
