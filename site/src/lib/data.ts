@@ -11,6 +11,7 @@ import {
   episodeSchema,
   overrideSchema,
   peopleSchema,
+  settingsSchema,
   titlesSchema,
   transcriptSchema,
   type Aliases,
@@ -19,6 +20,7 @@ import {
   type CatalogEpisode,
   type Episode,
   type Person,
+  type Settings,
   type TitleOverride,
   type Transcript,
 } from './schema';
@@ -113,6 +115,19 @@ export async function getPeople(): Promise<Record<string, Person>> {
     peopleCache = {};
   }
   return peopleCache;
+}
+
+let settingsCache: Settings | undefined;
+
+export async function getSettings(): Promise<Settings> {
+  if (settingsCache) return settingsCache;
+  try {
+    settingsCache = await load(join(DATA_DIR, 'settings.json'), settingsSchema);
+  } catch (error) {
+    if (!(error as Error).message.startsWith('brak pliku danych')) throw error;
+    settingsCache = { version: 1, reporting: true };
+  }
+  return settingsCache;
 }
 
 export async function getTitles(): Promise<Record<string, TitleOverride>> {

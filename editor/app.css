@@ -680,6 +680,20 @@ dialog::backdrop {
   color: var(--muted);
 }
 
+.settings-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.settings-toggle input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--ok);
+}
+
 .tags-actions {
   position: sticky;
   bottom: 0;

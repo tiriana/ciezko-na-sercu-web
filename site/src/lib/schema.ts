@@ -222,3 +222,11 @@ export const peopleSchema = z.object({
 });
 
 export type Person = z.infer<typeof peopleSchema>['people'][string];
+
+// Ustawienia strony zmieniane z edytora online. Brak pliku oznacza wartości domyślne.
+export const settingsSchema = z.object({
+  version: z.literal(1),
+  reporting: z.boolean().default(true),
+});
+
+export type Settings = z.infer<typeof settingsSchema>;
