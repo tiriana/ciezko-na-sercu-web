@@ -20,6 +20,12 @@
   </div>
 
   <div class="audio-bar__transport">
+    <button class="audio-bar__nav" type="button" data-jump-episode="-1" aria-label="Poprzednia audycja" title="Poprzednia audycja">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6Z"/><path d="M20 5v14L9 12Z"/></svg>
+    </button>
+    <button class="audio-bar__nav" type="button" data-jump-marker="-1" aria-label="Poprzedni znacznik" title="Poprzedni znacznik">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15 6 9 12l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="12" r="1.6"/></svg>
+    </button>
     <button class="audio-bar__skip" type="button" data-skip="-10" aria-label="Cofnij 10 sekund">
       <span aria-hidden="true">−10</span>
     </button>
@@ -38,6 +44,12 @@
 
     <button class="audio-bar__skip" type="button" data-skip="10" aria-label="Przewiń 10 sekund">
       <span aria-hidden="true">+10</span>
+    </button>
+    <button class="audio-bar__nav" type="button" data-jump-marker="1" aria-label="Następny znacznik" title="Następny znacznik">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5" cy="12" r="1.6"/></svg>
+    </button>
+    <button class="audio-bar__nav" type="button" data-jump-episode="1" aria-label="Następna audycja" title="Następna audycja">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 5h2v14h-2Z"/><path d="M4 5v14l11-7Z"/></svg>
     </button>
   </div>
 

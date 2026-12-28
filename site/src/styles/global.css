@@ -2728,6 +2728,29 @@ main {
   }
 }
 
+.audio-bar__nav {
+  display: none;
+  place-items: center;
+  width: 40px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.audio-bar__nav svg {
+  width: 22px;
+  height: 22px;
+}
+
+.audio-bar__nav:disabled {
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
 .audio-bar__extras {
   display: flex;
   flex: 0 0 auto;
@@ -2893,7 +2916,7 @@ main {
     grid-template-areas:
       'meta close'
       'timeline timeline'
-      'transport jump';
+      'transport transport';
     gap: 6px 12px;
     padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
   }
@@ -2920,7 +2943,9 @@ main {
     grid-area: close;
     width: 44px;
     height: 44px;
-    margin: -6px -10px 0 0;
+    margin: -6px -12px 0 0;
+    align-self: start;
+    justify-self: end;
   }
 
   .audio-bar__timeline {
@@ -2948,13 +2973,18 @@ main {
 
   .audio-bar__transport {
     grid-area: transport;
-    gap: 6px;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  .audio-bar__nav {
+    display: inline-grid;
   }
 
   .audio-bar__skip {
-    min-width: 48px;
+    min-width: 40px;
     height: 48px;
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .audio-bar__toggle {
@@ -2964,23 +2994,7 @@ main {
   }
 
   .audio-bar__jump {
-    grid-area: jump;
-  }
-
-  .audio-bar__jump-toggle {
-    min-height: 48px;
-    padding: 0 14px;
-    font-size: 13px;
-  }
-
-  .audio-bar__jump-menu {
-    right: 0;
-    left: auto;
-  }
-
-  .audio-bar__jump-group button {
-    min-height: 48px;
-    font-size: 14px;
+    display: none;
   }
 }
 
