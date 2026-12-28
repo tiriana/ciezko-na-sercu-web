@@ -1,3 +1,13 @@
+## [1.91.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.90.0...v1.91.0) (2026-12-28)
+
+### Features
+
+* wygodny player na telefonie ([#133](https://github.com/tiriana/ciezko-na-sercu-web/issues/133)) ([a0f94a5](https://github.com/tiriana/ciezko-na-sercu-web/commit/a0f94a5da7c315ccf08510b4a44536998bdb27b2))
+
+### Bug Fixes
+
+* tagi i czasy wejść (52193288157) ([e3814bf](https://github.com/tiriana/ciezko-na-sercu-web/commit/e3814bf04cf2afcc3bef15e43b2ad31db783f7a6))
+
 ## [1.90.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.89.1...v1.90.0) (2026-12-28)
 
 ### Features
