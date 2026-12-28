@@ -1,3 +1,9 @@
+## [1.92.2](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.92.1...v1.92.2) (2026-12-28)
+
+### Bug Fixes
+
+* **fonty:** Anton ze swap zamiast optional ([0dad999](https://github.com/tiriana/ciezko-na-sercu-web/commit/0dad999a2eefe3352ef7fbc03f920fd98fe071e3))
+
 ## [1.92.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.92.0...v1.92.1) (2026-12-28)
 
 ### Bug Fixes
