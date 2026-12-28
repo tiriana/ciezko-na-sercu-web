@@ -1,3 +1,18 @@
+## [1.93.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.92.2...v1.93.0) (2026-12-28)
+
+### Features
+
+* **edytor:** słabe znaczniki utworów z przerw w dźwięku na żądanie i deeplink znacznika ([d8a5ccb](https://github.com/tiriana/ciezko-na-sercu-web/commit/d8a5ccb2b743beb1e394d252b6ac655eb2b50853))
+* **edytor:** zamiana słabego znacznika na utwór ([7b5f610](https://github.com/tiriana/ciezko-na-sercu-web/commit/7b5f610bce3aa81e3199b76a163943fed6c1ebc4))
+* **playlist:** add Polish Radio playlist fetching and integration ([43f6ce4](https://github.com/tiriana/ciezko-na-sercu-web/commit/43f6ce45c602704f3bb87e2c884698fb6f705ac0))
+
+### Bug Fixes
+
+* **dane:** pomiar długości najnowszych odcinków i skala w edytorze ([3fd2962](https://github.com/tiriana/ciezko-na-sercu-web/commit/3fd29625802244119f0814c12f60be39b1c95dc7))
+* **dane:** ręczne poprawki odcinka 4979c412, alias Obscene Extreme i stan ok ([5eace46](https://github.com/tiriana/ciezko-na-sercu-web/commit/5eace46f839a0e8dbdab17d75323729efc5c1da9))
+* naprawa utworów i wejść bez opisu (4979c412-1662-4421-b637-6d2af2c65688, 52367305566) ([b5bfcea](https://github.com/tiriana/ciezko-na-sercu-web/commit/b5bfcea6511c410526f422b4668bc6b216e28f5f))
+* transkrypcja i przeliczone czasy tematów (52293401150) ([4e01d2d](https://github.com/tiriana/ciezko-na-sercu-web/commit/4e01d2d1df66fde72a5fea64f2404f7ec5558020))
+
 ## [1.92.2](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.92.1...v1.92.2) (2026-12-28)
 
 ### Bug Fixes
