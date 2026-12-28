@@ -8,6 +8,7 @@ import FragmentProgress from '../../../components/FragmentProgress.astro';
 import TrackPlayIcon from '../../../components/TrackPlayIcon.astro';
 import EpisodePlay from '../../../components/EpisodePlay.astro';
 import { getCatalog, getDuplicates, getEntries, getEpisodeFiles, getSettings, getTranscripts } from '../../../lib/data';
+import { buildProgram, spanEnd, type GroupBlock } from '../../../lib/program';
 import { transcriptParagraphs } from '../../../lib/transcript';
 import { tagId } from '../../../lib/tags';
 import {
@@ -77,10 +78,6 @@ const paragraphs = transcriptParagraphs(transcripts.get(entry.id));
 // jeszcze ani utworów, ani wejść. Tabela z samym nagłówkiem nic by nie mówiła.
 const unprocessed = !episode || (episode.tracks.length === 0 && episode.topics.length === 0);
 
-// Tematy i cytaty mają tylko start, więc koniec wyprowadzamy: początek następnej pozycji
-// w tej samej sekcji, a dla ostatniej — 30 s, żeby nie świeciła do końca audycji.
-const SPAN_TAIL_SEC = 30;
-
 // Pełne wyjaśnienie w atrybucie title: na stronie wystarczy jedno zdanie, ale treść
 // musi być dostępna bez rozwijania czegokolwiek.
 const AUDIO_NOTE =
@@ -90,44 +87,20 @@ const AUDIO_NOTE =
   'muzyki. Strona jest nieoficjalnym indeksem, tworzonym dla słuchaczy audycji. ' +
   'Jeśli jesteś uprawnionym i nie życzysz sobie odsyłacza, napisz na adres redakcji — usunę go.';
 
-const spanEnd = (items: { start: number }[], index: number, durationSec: number | null) => {
-  const next = items[index + 1];
-  const end = next ? next.start : (items[index] as { start: number }).start + SPAN_TAIL_SEC;
-  return durationSec ? Math.min(end, durationSec) : end;
-};
-
-// Początek utworu zawsze kończy wejście, nawet jeśli zapisany koniec mówi inaczej —
-// inaczej wejście „przeciąga się” przez cały blok muzyczny do następnego wątku.
-// Własny (wcześniejszy) koniec z poprawek zostaje, bo bywa świadomym cięciem.
-const programStarts = [
-  ...(episode?.tracks ?? []).map((track) => track.start),
-  ...(episode?.topics ?? []).map((topic) => topic.start),
-].sort((left, right) => left - right);
-
-// Długość liczymy zawsze do następnego znacznika — nie z zapisanego `end` ani
-// `durationSec`, bo te bywają nieaktualne po przesunięciu sąsiada. Ostatnia pozycja
-// nie ma następnika, więc tam dopiero sięgamy po zapisane granice.
-const nextStartOf = (start: number) => programStarts.find((candidate) => candidate > start + 0.001) ?? null;
-
-const topicSpans = (episode?.topics ?? []).map((topic, index) => {
-  const nextStart = nextStartOf(topic.start);
-  const derived = spanEnd(episode?.topics ?? [], index, episode?.durationSec ?? null);
-  const fallback = topic.end ?? derived;
-  const end = nextStart ?? (episode?.durationSec ? Math.min(fallback, episode.durationSec) : fallback);
-  return { ...topic, end: Math.max(end, topic.start) };
-});
+// Tematy i cytaty mają tylko start, więc koniec wyprowadzamy: początek następnej pozycji
+// w tej samej sekcji, a dla ostatniej — 30 s, żeby nie świeciła do końca audycji.
 const quoteSpans = (episode?.quotes ?? []).map((quote, index) => ({
   ...quote,
   end: spanEnd(episode?.quotes ?? [], index, episode?.durationSec ?? null),
 }));
 
-// Program to jedna os czasu: wejścia i utwory przeplatają się tak, jak leciały w audycji.
-type TopicSpan = (typeof topicSpans)[number];
+const { topicSpans, blocks, markers } = buildProgram(episode);
+const markersSrc = entry.audioUrl ? `/odcinki/${entry.id.slice(0, 8)}/markers.json` : undefined;
 
 // Tag trafia w wejście, gdy jego wzmianka wypada w tym fragmencie albo gdy etykieta
 // jest wprost w opisie wątku. Tagi utworów mają `at` równy startowi utworu, więc nie
 // podpowiadają wejść po czasie — tylko po nazwie.
-const topicTagIds = (topic: TopicSpan): string[] =>
+const topicTagIds = (topic: (typeof topicSpans)[number]): string[] =>
   (episode?.tags ?? [])
     .filter((tag) => {
       const byTime = tag.source !== 'tracks' && tag.at != null && tag.at >= topic.start - 2 && tag.at <= topic.end + 2;
@@ -135,58 +108,6 @@ const topicTagIds = (topic: TopicSpan): string[] =>
       return byTime || byLabel;
     })
     .map((tag) => tag.id);
-type TrackItem = NonNullable<typeof episode>['tracks'][number];
-
-interface TrackBlock {
-  kind: 'track';
-  index: number;
-  start: number;
-  end: number;
-  track: TrackItem;
-}
-
-interface GroupBlock {
-  kind: 'group';
-  start: number;
-  end: number;
-  topics: TopicSpan[];
-}
-
-const items: (TrackBlock | (TopicSpan & { kind: 'topic' }))[] = [
-  ...(episode?.tracks ?? []).map((track, index) => ({
-    kind: 'track' as const,
-    index: index + 1,
-    start: track.start,
-    end: nextStartOf(track.start) ?? track.end ?? track.start + track.durationSec,
-    track,
-  })),
-  ...topicSpans.map((topic) => ({ kind: 'topic' as const, ...topic })),
-].sort((left, right) => left.start - right.start || (left.kind === 'track' ? -1 : 1));
-
-// Kolejne wejścia bez utworu pomiędzy nimi to dla słuchacza jeden fragment programu:
-// dostają jeden play, a wątki zostają klikalne osobno.
-const GROUP_MAX_GAP_SEC = 60;
-
-const blocks: (TrackBlock | GroupBlock | (TopicSpan & { kind: 'topic' }))[] = [];
-for (const item of items) {
-  const previous = blocks[blocks.length - 1];
-  const isTopicRun = item.kind === 'topic' && (previous?.kind === 'topic' || previous?.kind === 'group');
-  const gap = isTopicRun ? item.start - (previous as TopicSpan & { kind: 'topic' }).end : Infinity;
-
-  if (item.kind === 'topic' && previous?.kind === 'group' && gap <= GROUP_MAX_GAP_SEC) {
-    previous.topics.push(item);
-    previous.end = Math.max(previous.end, item.end);
-    continue;
-  }
-
-  if (item.kind === 'topic' && previous?.kind === 'topic' && gap <= GROUP_MAX_GAP_SEC) {
-    blocks.pop();
-    blocks.push({ kind: 'group', start: previous.start, end: Math.max(previous.end, item.end), topics: [previous, item] });
-    continue;
-  }
-
-  blocks.push(item);
-}
 
 // Adres podaje fragment (`?f=`), więc każdy odtwarzalny wiersz dostaje stabilny
 // identyfikator z tytułu; powtórki na tej samej stronie rozróżnia przyrostek.
@@ -282,6 +203,7 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
             src={entry.audioUrl}
             slug={entry.slug}
             title={episodeTitle}
+            markersSrc={markersSrc}
             class="ep-head__play"
           />
         )}
@@ -329,7 +251,7 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
               <script
                 type="application/json"
                 id="audio-data"
-                set:html={JSON.stringify({ src: entry.audioUrl, title: episodeTitle, slug: entry.slug, path: episodePath(entry) })}
+                set:html={JSON.stringify({ src: entry.audioUrl, title: episodeTitle, slug: entry.slug, path: episodePath(entry), markers })}
               />
             )}
             {entry.audioUrl && (
@@ -349,6 +271,7 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
                       data-audio-src={entry.audioUrl}
                       data-audio-slug={entry.slug}
                       data-audio-title={episodeTitle}
+                      data-audio-markers-src={markersSrc}
                       data-label="Cała audycja"
                       data-stop-label="Zatrzymaj audycję"
                       aria-label="Cała audycja"
@@ -640,6 +563,7 @@ const description = episode?.summary ?? `Odcinek ${catalog.program.name} z ${for
                 data-audio-src={entry.audioUrl}
                 data-audio-slug={entry.slug}
                 data-audio-title={episodeTitle}
+                data-audio-markers-src={markersSrc}
                 data-label="Cała audycja"
                 data-stop-label="Zatrzymaj audycję"
                 aria-label="Cała audycja"
