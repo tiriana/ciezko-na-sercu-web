@@ -1,3 +1,14 @@
+## [1.100.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.99.0...v1.100.0) (2026-12-29)
+
+### Features
+
+* **data:** add new reviewed entries ([32bb5d5](https://github.com/tiriana/ciezko-na-sercu-web/commit/32bb5d587881580e4eebda01e25b6c66d2c21a9b))
+
+### Bug Fixes
+
+* **settings:** disable reporting by default ([27f601a](https://github.com/tiriana/ciezko-na-sercu-web/commit/27f601ad2bbf8cbc46a947818c90553cf7bfbbcc))
+* tagi i czasy wejść (52539548025) ([da4d4f9](https://github.com/tiriana/ciezko-na-sercu-web/commit/da4d4f9bb02345cbb9fe2416ef7df41d1bacbb49))
+
 ## [1.99.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.98.2...v1.99.0) (2026-12-29)
 
 ### Features
