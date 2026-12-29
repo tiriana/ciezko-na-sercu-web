@@ -45,6 +45,7 @@ export function sanitizeEpisode(episode: Episode): void {
   }));
 
   const merged: Episode['tracks'] = [];
+  const topicStarts = episode.topics.map((topic) => topic.start);
   const namedTrack = (track: Episode['tracks'][number]) => {
     const artist = normalizeText(track.artist ?? '');
     const title = normalizeText(track.title ?? '');
@@ -52,8 +53,12 @@ export function sanitizeEpisode(episode: Episode): void {
   };
   for (const track of episode.tracks) {
     const previous = merged.at(-1);
+    const separatedByTopic =
+      previous &&
+      topicStarts.some((start) => start > previous.start + 0.001 && start < track.start - 0.001);
     const sameTrack =
       previous &&
+      !separatedByTopic &&
       namedTrack(previous) &&
       namedTrack(track) &&
       normalizeText(previous.artist ?? '') === normalizeText(track.artist ?? '') &&

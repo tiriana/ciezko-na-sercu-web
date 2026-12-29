@@ -3,7 +3,7 @@ import { test } from 'node:test';
 
 import { sanitizeEpisode } from './merge.ts';
 
-const episode = (tracks) => ({ tags: [], tracks, topics: [] });
+const episode = (tracks, topics = []) => ({ tags: [], tracks, topics });
 const track = (artist, title, start, extra = {}) => ({
   artist,
   title,
@@ -36,6 +36,20 @@ test('ten sam utwór przedzielony innym znacznikiem nie jest scalany', () => {
   ]);
   sanitizeEpisode(data);
   assert.equal(data.tracks.length, 3);
+});
+
+test('ten sam utwór przedzielony wejściem nie jest scalany', () => {
+  const data = episode(
+    [
+      track('Ciśnienie', 'Rawa', 2123, { end: 2640.93 }),
+      track('Ciśnienie', 'Rawa', 2648, { end: 2734.76 }),
+    ],
+    [{ start: 2646.33, end: 2648, label: 'Rozmowa z zespołem' }]
+  );
+  sanitizeEpisode(data);
+  assert.equal(data.tracks.length, 2);
+  assert.equal(data.tracks[0].end, 2640.93);
+  assert.equal(data.tracks[1].start, 2648);
 });
 
 test('placeholdery #TODO i puste pola nie są scalane', () => {

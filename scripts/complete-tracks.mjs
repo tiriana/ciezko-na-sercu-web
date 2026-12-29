@@ -7,7 +7,8 @@
  *   node scripts/complete-tracks.mjs <id|slug>... [--write]
  *
  * Domyślnie tylko raportuje; `--write` zapisuje zmiany w data/episodes,
- * data/overrides i data/artifacts. Odcinki z co najmniej jednym „ok” są pomijane.
+ * data/overrides i data/artifacts. Domyślnie odcinki z co najmniej jednym „ok” są pomijane;
+ * `--include-partial` dopuszcza częściowo oznaczone, a `--all-not-ok` wybiera wszystkie poza pełnym „ok”.
  */
 import { execFile } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
@@ -19,6 +20,7 @@ import { promisify } from 'node:util';
 import { applyOverrides, normalize } from '../lib/overrides.mjs';
 import { frozenEpisodes } from './frozen.mjs';
 import { lookupAlbum } from './lib/album-lookup.mjs';
+import { reviewKeyOf } from './lib/markers.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
 import { mediaDurationOf, timelineFor } from './lib/timeline.mjs';
@@ -32,9 +34,11 @@ const AUDIO_CACHE = '.cache/audio';
 const args = process.argv.slice(2);
 const write = args.includes('--write');
 const json = args.includes('--json');
+const allNotOk = args.includes('--all-not-ok');
+const includePartial = args.includes('--include-partial');
 const wanted = args.filter((arg) => !arg.startsWith('--')).flatMap((arg) => arg.split(',').map((v) => v.trim()).filter(Boolean));
-if (wanted.length === 0) {
-  console.error('Użycie: node scripts/complete-tracks.mjs <id|slug>... [--write] [--json]');
+if (wanted.length === 0 && !allNotOk) {
+  console.error('Użycie: node scripts/complete-tracks.mjs <id|slug>... [--write] [--json] [--all-not-ok --include-partial]');
   process.exit(1);
 }
 
@@ -91,12 +95,31 @@ const playlistNameMatches = (song, track) => {
 };
 
 const catalog = readJson(path.join(root, 'data/catalog.json'), { episodes: [] });
+const reviewed = readJson(path.join(root, 'data/reviewed.json'), { episodes: {} });
 const byKey = new Map();
 for (const entry of catalog.episodes ?? []) {
   byKey.set(entry.id, entry);
   for (const slug of entry.slugs ?? [entry.slug]) byKey.set(slug, entry);
 }
-const targets = wanted.map((key) => byKey.get(key));
+const marksFor = (id) => reviewed.episodes?.[id] ?? {};
+const isTrackOk = (track, marks) => marks[reviewKeyOf('track', track)] === true;
+const isFullyOk = (entry) => {
+  const episode = readJson(path.join(root, 'data/episodes', `${entry.id}.json`), null);
+  if (!episode) return false;
+  const override = readJson(path.join(root, 'data/overrides', `${entry.id}.json`), null) ?? {};
+  const effective = applyOverrides(episode, override);
+  const markers = [
+    ...(effective?.tracks ?? []).map((track) => reviewKeyOf('track', track)),
+    ...(override.addTracks ?? []).map((track) => reviewKeyOf('track', track)),
+    ...(effective?.topics ?? []).map((topic) => reviewKeyOf('topic', topic)),
+    ...(override.addTopics ?? []).map((topic) => reviewKeyOf('topic', topic)),
+  ];
+  const marks = marksFor(entry.id);
+  return markers.length > 0 && markers.every((key) => marks[key] === true);
+};
+const targets = allNotOk
+  ? (catalog.episodes ?? []).filter((entry) => !isFullyOk(entry))
+  : wanted.map((key) => byKey.get(key));
 if (targets.some((entry) => !entry)) {
   console.error(`Nieznany odcinek: ${wanted.filter((key, index) => !targets[index]).join(', ')}`);
   process.exit(1);
@@ -181,10 +204,15 @@ const trackEnd = (track, starts, duration) => {
 let failures = 0;
 for (const entry of targets) {
   const id = entry.id;
-  if (frozen.has(id)) {
-    console.log(`${entry.date} ${entry.id.slice(0, 8)}: pominięte — odcinek ma znaczniki „ok”`);
+  if (isFullyOk(entry)) {
+    console.log(`${entry.date} ${entry.id.slice(0, 8)}: pominięte — wszystkie znaczniki mają „ok”`);
     continue;
   }
+  if (frozen.has(id) && !includePartial) {
+    console.log(`${entry.date} ${entry.id.slice(0, 8)}: pominięte — odcinek ma znaczniki „ok” (użyj --include-partial)`);
+    continue;
+  }
+  const marks = marksFor(id);
   const episodePath = path.join(root, 'data/episodes', `${id}.json`);
   const overridePath = path.join(root, 'data/overrides', `${id}.json`);
   const episode = readJson(episodePath, null);
@@ -293,8 +321,10 @@ for (const entry of targets) {
   const candidates = [
     ...episode.tracks
       .map((track, index) => ({ track, source: 'episode', effective: effectiveBase.get(index) }))
-      .filter((item) => item.effective && isTodo(item.effective)),
-    ...override.addTracks.map((track) => ({ track, source: 'override', effective: track })).filter((item) => isTodo(item.effective)),
+      .filter((item) => item.effective && isTodo(item.effective) && !isTrackOk(item.effective, marks)),
+    ...override.addTracks
+      .map((track) => ({ track, source: 'override', effective: track }))
+      .filter((item) => isTodo(item.effective) && !isTrackOk(item.effective, marks)),
   ];
   console.log(`  utwory #TODO do sprawdzenia: ${candidates.length}`);
 
@@ -365,7 +395,7 @@ for (const entry of targets) {
   const removeEpisode = new Set();
   const removeOverride = new Set();
   for (const item of candidates) {
-    if (!isTodo(item.track) || lookupErrors.has(item.track)) continue;
+    if (!isTodo(item.track) || lookupErrors.has(item.track) || isTrackOk(item.track, marks)) continue;
     const label = `${item.track.artist ?? ''} — ${item.track.title ?? ''}`.trim();
     console.log(`  usuń nierozpoznany ${Number(item.track.start).toFixed(2)}  ${label}`);
     if (item.source === 'episode') removeEpisode.add(item.track);
@@ -436,7 +466,7 @@ for (const entry of targets) {
   const albumCache = new Map();
   let albumsAdded = 0;
   for (const track of [...episode.tracks, ...override.addTracks]) {
-    if (String(track.album ?? '').trim() || isTodo(track)) continue;
+    if (String(track.album ?? '').trim() || isTodo(track) || isTrackOk(track, marks)) continue;
     const key = `${clean(track.artist)}|${clean(track.title)}`;
     let found = albumCache.get(key);
     if (found === undefined) {
@@ -458,12 +488,23 @@ for (const entry of targets) {
     ...episode.tracks.map((track) => ({ track, source: 'episode' })),
     ...override.addTracks.map((track) => ({ track, source: 'override' })),
   ].sort((left, right) => Number(left.track.start) - Number(right.track.start));
+  const effectiveTopics = [
+    ...(applyOverrides(episode, override).topics ?? []).map((topic) => Number(topic.start)),
+    ...(override.addTopics ?? []).map((topic) => Number(topic.start)),
+  ].filter(Number.isFinite);
   const kept = [];
   const dedupeEpisode = new Set();
   const dedupeOverride = new Set();
   for (const item of entries) {
     const previous = kept.at(-1)?.track;
-    if (previous && sameNamedTrack(previous, item.track)) {
+    const separatedByTopic =
+      previous &&
+      effectiveTopics.some((start) => start > Number(previous.start) + 0.001 && start < Number(item.track.start) - 0.001);
+    if (previous && !separatedByTopic && sameNamedTrack(previous, item.track)) {
+      if (isTrackOk(item.track, marks)) {
+        kept.push(item);
+        continue;
+      }
       if (item.track.end !== undefined) previous.end = item.track.end;
       previous.durationSec = (previous.durationSec ?? 0) + (item.track.durationSec ?? 0);
       console.log(`  dedup: ${Number(item.track.start).toFixed(2)} ${item.track.artist} — ${item.track.title}`);
