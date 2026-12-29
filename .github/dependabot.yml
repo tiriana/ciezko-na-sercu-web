@@ -10,6 +10,11 @@ updates:
       npm-minor-patch:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+    ignore:
+      - dependency-name: "@semantic-release/git"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "conventional-changelog-conventionalcommits"
+        update-types: ["version-update:semver-major"]
     cooldown:
       default-days: 7
     commit-message:
