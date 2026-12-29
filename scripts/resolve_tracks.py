@@ -21,7 +21,6 @@ import json
 import math
 import re
 import subprocess
-import urllib.parse
 import urllib.request
 import wave
 from pathlib import Path
@@ -77,57 +76,28 @@ def chroma(data: np.ndarray) -> np.ndarray:
     return result / np.where(norm > 1e-6, norm, 1)
 
 
-def fetch_json(url: str):
-    with urllib.request.urlopen(url, timeout=30) as response:
-        return json.load(response)
-
-
-def deezer_tracks(query: str) -> list[dict]:
+def find_tracks(artist: str, album: str = "", title: str = "") -> list[dict]:
+    """Kandydaci z podglądami z Deezera i iTunes; album dociąga łańcuch `scripts/lib/song-search.mjs`."""
+    body = json.dumps({"op": "tracks", "artist": artist, "album": album, "title": title}).encode()
     try:
-        albums = fetch_json(f"https://api.deezer.com/search/album?q={urllib.parse.quote(query)}")
-    except Exception:
-        return []
-    if not albums.get("data"):
-        return []
-    album_id = albums["data"][0]["id"]
-    album = fetch_json(f"https://api.deezer.com/album/{album_id}")
-    tracks = []
-    for track in album.get("tracks", {}).get("data", []):
-        try:
-            full = fetch_json(f"https://api.deezer.com/track/{track['id']}")
-        except Exception:
-            continue
-        tracks.append({
-            "artist": (album.get("artist") or {}).get("name"),
-            "album": album.get("title"),
-            "title": full.get("title") or track.get("title"),
-            "duration": full.get("duration") or track.get("duration") or 0,
-            "preview": full.get("preview"),
-        })
-    return tracks
-
-
-def deezer_track_search(artist: str, title: str = "", limit: int = 25) -> list[dict]:
-    """Szuka pojedynczych utworów, gdy nie znamy albumu — wykonawca plus tytuł, jeśli jest."""
-    query = " ".join(part for part in (artist, title) if part)
-    if not query:
-        return []
-    try:
-        payload = fetch_json(
-            f"https://api.deezer.com/search/track?q={urllib.parse.quote(query)}&limit={limit}"
+        finished = subprocess.run(
+            ["node", str(ROOT / "scripts" / "song-search.mjs")],
+            input=body,
+            capture_output=True,
+            timeout=180,
         )
-    except Exception:
+    except Exception as error:
+        print(f"    wyszukiwanie: {error}")
         return []
-    tracks = []
-    for item in payload.get("data", [])[:limit]:
-        tracks.append({
-            "artist": (item.get("artist") or {}).get("name"),
-            "album": (item.get("album") or {}).get("title"),
-            "title": item.get("title"),
-            "duration": item.get("duration") or 0,
-            "preview": item.get("preview"),
-        })
-    return tracks
+    if finished.returncode != 0:
+        lines = [line for line in finished.stderr.decode(errors="replace").splitlines() if line.strip()]
+        print(f"    wyszukiwanie: {lines[-1] if lines else 'nieznany błąd'}")
+        return []
+    try:
+        payload = json.loads(finished.stdout)
+    except json.JSONDecodeError:
+        return []
+    return payload if isinstance(payload, list) else []
 
 
 def preview_pcm(url: str) -> np.ndarray:
@@ -307,14 +277,9 @@ def resolve_episode(episode_id: str, write: bool, min_score: float, retry_misses
             return MISS if definitive else None
         print(f"    kontekst: {candidate['artist']} | {candidate['album']} | {candidate['title']}")
 
-        query = " ".join(part for part in (candidate["artist"], candidate["album"]) if part)
-        found = deezer_tracks(query)
+        found = find_tracks(candidate["artist"], candidate["album"], candidate["title"])
         if not found:
-            found = deezer_track_search(candidate["artist"], candidate["title"])
-            if found:
-                print(f"    bez albumu — szukam po utworach ({len(found)})")
-        if not found:
-            print("    brak albumu i utworów w Deezerze — zapamiętuję")
+            print("    brak podglądów w Deezerze i iTunes — zapamiętuję")
             return MISS
 
         if audio is None:

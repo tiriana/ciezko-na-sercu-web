@@ -1,6 +1,6 @@
 {
   "name": "ciezko-na-sercu-web",
-  "version": "1.99.0",
+  "version": "1.101.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -51,7 +51,7 @@
     "test:weak-topics": "node --test scripts/lib/weak-topics.test.mjs",
     "test:backfill": "node --test scripts/lib/backfill/backfill.test.mjs",
     "test:labels": "node --test scripts/lib/topic-labels.test.mjs",
-    "test:albums": "node --test scripts/lib/album-lookup.test.mjs"
+    "test:songs": "node --test scripts/lib/song-search.test.mjs"
   },
   "dependencies": {
     "astro": "^7.4.11",
