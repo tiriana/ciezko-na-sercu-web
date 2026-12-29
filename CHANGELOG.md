@@ -1,3 +1,18 @@
+## [1.99.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.98.2...v1.99.0) (2026-12-29)
+
+### Features
+
+* **edytor:** usuwanie znaczników z listy ([bc8f407](https://github.com/tiriana/ciezko-na-sercu-web/commit/bc8f407549094770667573d3780641bcf6d555cd))
+
+### Bug Fixes
+
+* **enrich:** etykiety wejść z własnych fragmentów transkryptu ([075e681](https://github.com/tiriana/ciezko-na-sercu-web/commit/075e681c89c009ede16c76984d4d73cf5f51f563))
+* naprawa utworów i wejść bez opisu (2cf55d57-cc18-438a-b033-6da918812fce, 52519058284) ([88ced75](https://github.com/tiriana/ciezko-na-sercu-web/commit/88ced757fb3b053c7a96bdfc5ee712533d23e010))
+* rozpoznane utwory Shazamem (52521917841) ([c55e6da](https://github.com/tiriana/ciezko-na-sercu-web/commit/c55e6da21c15a3b5ca57448821a50735f7ba5a2d))
+* streszczenia i nazwy wejść (52522177302) ([bc194ec](https://github.com/tiriana/ciezko-na-sercu-web/commit/bc194ec18923fa1539a02cf9ca0c0d1bb6ad5a2b))
+* tagi i czasy wejść (52519058284) ([fd52085](https://github.com/tiriana/ciezko-na-sercu-web/commit/fd520850eb9b8a71bee3609a919a130b97d777be))
+* transkrypcja i przeliczone czasy tematów (52519054409) ([fa1f735](https://github.com/tiriana/ciezko-na-sercu-web/commit/fa1f735695187e0addb8ab8ef5722055a686c84f))
+
 ## [1.98.2](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.98.1...v1.98.2) (2026-12-29)
 
 ### Bug Fixes
