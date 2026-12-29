@@ -147,7 +147,7 @@
       th { color: var(--muted); font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
       tbody tr.is-selected { background: #e9f5ee; box-shadow: inset 3px 0 var(--ok); }
       .marker-list { list-style: none; margin: 8px 0 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; }
-      .marker-list-item { display: grid; grid-template-columns: 72px 62px 1fr auto auto; gap: 10px; align-items: center; padding: 6px 10px; border-bottom: 1px solid var(--line); font-size: 13px; }
+      .marker-list-item { display: grid; grid-template-columns: 72px 62px 1fr auto auto auto; gap: 10px; align-items: center; padding: 6px 10px; border-bottom: 1px solid var(--line); font-size: 13px; }
       .marker-list-item:last-child { border-bottom: 0; }
       .marker-list-item.is-selected { background: #e9f5ee; box-shadow: inset 3px 0 var(--ok); }
       .marker-list-item.is-dimmed { opacity: .35; }
@@ -156,6 +156,8 @@
       .marker-list-length { color: var(--muted); font-variant-numeric: tabular-nums; }
       .marker-list-ok { color: var(--muted); font-size: 11.5px; }
       .marker-list-item.is-reviewed .marker-list-ok { color: var(--ok); font-weight: 600; }
+      .marker-list-remove { padding: 2px 7px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); color: var(--muted); font: inherit; font-size: 11.5px; cursor: pointer; }
+      .marker-list-remove:hover, .marker-list-remove:focus-visible { border-color: #b3102c; color: #b3102c; }
       td input[type="text"] { width: 100%; border: 1px solid transparent; background: none; padding: 3px 4px; font: inherit; border-radius: 4px; }
       td input[type="text"]:focus { border-color: var(--accent); outline: none; background: #fff; }
       td input[type="number"] { width: 84px; padding: 3px 5px; border: 1px solid var(--line); border-radius: 4px; font: inherit; font-variant-numeric: tabular-nums; }
@@ -1035,7 +1037,7 @@
 
           <h3>Znaczniki</h3>
           <ol class="marker-list" id="marker-list"></ol>
-          <p class="hint-line">Lista tylko do odczytu — edycja przez menu kontekstowe znacznika.</p>
+          <p class="hint-line">Usuń znacznik przyciskiem „usuń” na liście; edycja przez menu kontekstowe znacznika.</p>
 
           <div class="restore" id="restore"></div>
 
@@ -2552,7 +2554,17 @@
           const status = document.createElement('span');
           status.className = 'marker-list-ok';
           status.textContent = marker.reviewed ? '✓ ok' : 'bez ok';
-          row.append(time, kind, text, length, status);
+          const remove = document.createElement('button');
+          remove.type = 'button';
+          remove.className = 'marker-list-remove';
+          remove.textContent = 'usuń';
+          remove.title = 'Usuń znacznik';
+          remove.setAttribute('aria-label', `Usuń znacznik ${marker.name}, ${fmtPrecise(marker.time)}`);
+          remove.addEventListener('click', (event) => {
+            event.stopPropagation();
+            deleteMarker(marker);
+          });
+          row.append(time, kind, text, length, status, remove);
           body.append(row);
         }
         applyMarkerFilter();
