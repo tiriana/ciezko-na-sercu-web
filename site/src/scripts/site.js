@@ -222,6 +222,7 @@ const setupBar = () => {
     delete audio.dataset.slug;
     audio.dataset.closed = '1';
     setNowPlaying('');
+    loadMarkers({ markers: [] });
     bar.hidden = true;
   });
 
@@ -277,32 +278,38 @@ const setNowPlaying = (label) => {
 };
 
 // ——— Znaczniki na szynie postępu ———
-// Bierzemy je z wierszy programu, które strona odcinka już wyrenderowała; lista odcinków
-// takich wierszy nie ma, więc start z listy nie rysuje żadnych znaczników.
+// Należą do audycji w playerze, nie do bieżącej strony: start z listy odcinków nie ma
+// wierszy programu, więc dane przychodzą z payloadu odcinka albo z jego `markers.json`.
 
 const markersHost = bar?.querySelector('[data-markers]');
 let markerSpecs = [];
+let markersRequest = 0;
 
-const readMarkers = () => {
-  markerSpecs = [];
-  if (!markersHost || !pageMatchesAudio()) return;
-  for (const row of document.querySelectorAll('[data-span-start]')) {
-    const kind = row.dataset.kind;
-    if (kind !== 'track' && kind !== 'topic') continue;
-    const time = Number(row.dataset.spanStart);
-    if (!Number.isFinite(time)) continue;
-    const cell = row.children[1];
-    // Etykieta wejścia siedzi w drugiej komórce razem z trójkątem i linkiem
-    // „Zgłoś”, więc bierzemy z klonu tylko tekst bez tych dwóch rzeczy.
-    const clone = cell?.cloneNode(true);
-    clone?.querySelectorAll('.tracks__entry-kind, [data-report-link]').forEach((node) => node.remove());
-    const label =
-      row.dataset.trackLabel?.trim() ||
-      clone?.querySelector('.tracks__entry-label')?.textContent?.trim() ||
-      clone?.textContent?.replace(/\s+/g, ' ').trim() ||
-      '';
-    markerSpecs.push({ time, kind, label });
+const applyMarkers = (markers) => {
+  markerSpecs = Array.isArray(markers)
+    ? markers
+        .filter((marker) => marker && Number.isFinite(Number(marker.time)) && (marker.kind === 'track' || marker.kind === 'topic'))
+        .map((marker) => ({ time: Number(marker.time), kind: marker.kind, label: String(marker.label ?? '') }))
+    : [];
+  renderMarkers();
+  syncJumpControls();
+};
+
+const loadMarkers = (payload) => {
+  const request = ++markersRequest;
+  if (Array.isArray(payload.markers)) {
+    applyMarkers(payload.markers);
+    return;
   }
+  applyMarkers([]);
+  if (!payload.markersSrc || !payload.slug) return;
+  fetch(payload.markersSrc)
+    .then((response) => (response.ok ? response.json() : []))
+    .then((markers) => {
+      if (request !== markersRequest || audio?.dataset.slug !== payload.slug) return;
+      applyMarkers(markers);
+    })
+    .catch(() => {});
 };
 
 const renderMarkers = () => {
@@ -409,13 +416,16 @@ const switchToPageEpisode = () => {
   } catch {
     return;
   }
-  if (!payload.src || audio.dataset.src === payload.src) return;
-  delete audio.dataset.closed;
-  audio.dataset.src = payload.src;
-  audio.dataset.slug = payload.slug ?? '';
-  audio.src = payload.src;
-  audio.load();
-  setNowPlaying('');
+  if (!payload.src) return;
+  if (audio.dataset.src !== payload.src) {
+    delete audio.dataset.closed;
+    audio.dataset.src = payload.src;
+    audio.dataset.slug = payload.slug ?? '';
+    audio.src = payload.src;
+    audio.load();
+    setNowPlaying('');
+    loadMarkers(payload);
+  }
   const bar = document.querySelector('[data-audio-bar]');
   if (bar) bar.hidden = false;
   const title = bar?.querySelector('[data-audio-title]');
@@ -450,6 +460,7 @@ const loadEpisode = (payload) => {
     audio.src = payload.src;
     audio.load();
     audio.currentTime = 0;
+    loadMarkers(payload);
   }
   bar.hidden = false;
   const title = bar.querySelector('[data-audio-title]');
@@ -486,6 +497,7 @@ const payloadOf = (element) => ({
   src: element.dataset.audioSrc ?? '',
   slug: element.dataset.audioSlug ?? '',
   title: element.dataset.audioTitle ?? '',
+  markersSrc: element.dataset.audioMarkersSrc ?? '',
 });
 
 const readAudioEpisodes = () => {
@@ -510,11 +522,9 @@ const readAudioEpisodes = () => {
   if (entries.length > 0) audioEpisodes = entries;
 };
 
-const pageMarkerStarts = () => {
-  if (!document.querySelector('#audio-data')) return [];
-  const starts = spans
-    .filter((span) => span.kind === 'track' || span.kind === 'topic')
-    .map((span) => span.start)
+const markerStarts = () => {
+  const starts = markerSpecs
+    .map((marker) => marker.time)
     .filter(Number.isFinite)
     .sort((left, right) => left - right);
   return starts.filter((start, index) => index === 0 || start - starts[index - 1] > 0.05);
@@ -541,17 +551,12 @@ const setJumpState = (buttons, enabled, label, reason = label) => {
 
 const syncJumpControls = () => {
   if (!bar) return;
-  const current = pageMatchesAudio() && Number.isFinite(audio?.currentTime) ? audio.currentTime : 0;
-  const starts = pageMarkerStarts();
+  const current = Number.isFinite(audio?.currentTime) ? audio.currentTime : 0;
+  const starts = markerStarts();
   const previousMarker = previousMarkerStart(starts, current);
   const nextMarker = nextMarkerStart(starts, current);
   const markerUnavailable = starts.length === 0;
-  const episodePage = Boolean(document.querySelector('.programme'));
-  const markerReason = !episodePage
-    ? 'Znaczniki dostępne na stronie odcinka'
-    : document.querySelector('[data-span-start]')
-      ? 'Skoki wymagają nagrania dostępnego na stronie odcinka'
-      : 'W tym odcinku nie ma znaczników programu';
+  const markerReason = 'W tym odcinku nie ma znaczników programu';
   setJumpState(
     bar.querySelectorAll('[data-jump-marker="-1"]'),
     !markerUnavailable && previousMarker !== null,
@@ -591,37 +596,14 @@ const closeJumpMenu = (restoreFocus = false) => {
 };
 
 const jumpToMarker = (direction) => {
-  if (!audio) return;
-  const starts = pageMarkerStarts();
-  const current = pageMatchesAudio() && Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+  if (!audio?.dataset.src) return;
+  const starts = markerStarts();
+  const current = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
   const target = direction < 0 ? previousMarkerStart(starts, current) : nextMarkerStart(starts, current);
   if (target === null) return;
-
-  const data = document.querySelector('#audio-data');
-  let page;
-  try {
-    page = JSON.parse(data?.textContent ?? '{}');
-  } catch {
-    return;
-  }
-  if (!page.src || !page.slug) return;
-
-  const resume = !audio.paused;
-  if (!pageMatchesAudio()) {
-    const changed = loadEpisode({ src: page.src, slug: page.slug, title: page.title ?? '' });
-    const seek = () => {
-      audio.currentTime = Math.min(target, Number.isFinite(audio.duration) ? audio.duration : target);
-      if (resume) audio.play().catch(() => {});
-      syncProgress();
-      syncSpans();
-    };
-    if (changed || audio.readyState < 1) audio.addEventListener('loadedmetadata', seek, { once: true });
-    else seek();
-  } else {
-    audio.currentTime = Math.min(target, Number.isFinite(audio.duration) ? audio.duration : target);
-    syncProgress();
-    syncSpans();
-  }
+  audio.currentTime = Math.min(target, Number.isFinite(audio.duration) ? audio.duration : target);
+  syncProgress();
+  syncSpans();
   syncJumpControls();
 };
 
@@ -719,6 +701,7 @@ const applyEpisodeAudio = () => {
     audio.currentTime = 0;
     setNowPlaying('');
   }
+  loadMarkers(payload);
 };
 
 // Pasek zwija się do zera razem z paddingiem i marginesem — bez tego po usunięciu
@@ -987,7 +970,6 @@ const initPage = () => {
     applyTimeLink();
   }
   applyEntriesLink();
-  readMarkers();
   renderMarkers();
   syncSpans();
   syncPlayers();

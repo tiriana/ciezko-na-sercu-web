@@ -1,3 +1,19 @@
+## [1.94.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.94.0...v1.94.1) (2026-12-29)
+
+### Bug Fixes
+
+* znaczniki player-a przy starcie z listy odcinków ([#138](https://github.com/tiriana/ciezko-na-sercu-web/issues/138)) ([b031e26](https://github.com/tiriana/ciezko-na-sercu-web/commit/b031e260a19a80af49aee5afc711765e998fa00b))
+
+## [1.94.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.93.0...v1.94.0) (2026-12-28)
+
+### Features
+
+* complete-tracks, weak-markers CLI i porządki w lokalnym edytorze ([ffb6d0c](https://github.com/tiriana/ciezko-na-sercu-web/commit/ffb6d0c9cd2ecfbbca6c743da57166b7305ca8fe))
+
+### Bug Fixes
+
+* **dane:** opisy trzech wejść w odcinku 4979c412 ([c22eec6](https://github.com/tiriana/ciezko-na-sercu-web/commit/c22eec68b1f36fb34bcb8dd752c905c41dbcbf48))
+
 ## [1.93.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.92.2...v1.93.0) (2026-12-28)
 
 ### Features
