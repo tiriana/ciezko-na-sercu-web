@@ -1,3 +1,10 @@
+## [1.98.2](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.98.1...v1.98.2) (2026-12-29)
+
+### Bug Fixes
+
+* streszczenia i nazwy wejść (52462918364) ([f1a0eb2](https://github.com/tiriana/ciezko-na-sercu-web/commit/f1a0eb215a6a8c103949e04a51671288d62032ab))
+* tagi i czasy wejść (52443458500) ([1be8137](https://github.com/tiriana/ciezko-na-sercu-web/commit/1be813704f89e1892864c49e2fba36c3a9cc49a0))
+
 ## [1.98.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.98.0...v1.98.1) (2026-12-29)
 
 ### Bug Fixes
