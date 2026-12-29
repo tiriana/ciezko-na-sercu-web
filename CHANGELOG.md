@@ -1,3 +1,36 @@
+## [1.96.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.96.0...v1.96.1) (2026-12-29)
+
+### Bug Fixes
+
+* naprawa utworów i wejść bez opisu (0e85679d-b341-4aab-b026-4625b2747b74, 52430678973) ([7b57bdc](https://github.com/tiriana/ciezko-na-sercu-web/commit/7b57bdc0a9aaa204cf2562804088d70904443024))
+* naprawa utworów i wejść bez opisu (1494df45-d4ad-437e-81a9-3fd956d25071, 52430678973) ([ba80ac6](https://github.com/tiriana/ciezko-na-sercu-web/commit/ba80ac6e428011c1dbe5967822f67c2d01598878))
+* naprawa utworów i wejść bez opisu (1bbe0d8e-a4fc-42a3-8c92-b71f98d6b76c, 52430678973) ([9f93fe7](https://github.com/tiriana/ciezko-na-sercu-web/commit/9f93fe768cea43a2a9f63bd1455f9c87569fdec7))
+* naprawa utworów i wejść bez opisu (21cfd15d-e6bb-49d8-a00e-c0f854d0fdc2, 52430678973) ([fd4f96c](https://github.com/tiriana/ciezko-na-sercu-web/commit/fd4f96c341f6bbc9b4d151263de6fe0dba8f2aaa))
+* naprawa utworów i wejść bez opisu (23962e70-9a64-4ca9-b498-7d856f1a8007, 52430678973) ([8c84ffc](https://github.com/tiriana/ciezko-na-sercu-web/commit/8c84ffc9e9b5158c43eccd27d8347b7c52f40c4c))
+* naprawa utworów i wejść bez opisu (2b122f0a-8d64-4be5-8810-c648bd2744b0, 52430678973) ([960749a](https://github.com/tiriana/ciezko-na-sercu-web/commit/960749a1f4ca1a413c37fd7e248fb92af8d98b59))
+* naprawa utworów i wejść bez opisu (2b9b3177-c9fd-488e-b2ad-6e736fc52b27, 52430678973) ([409e661](https://github.com/tiriana/ciezko-na-sercu-web/commit/409e6614a1763dc45d1977177933f5c21a70f689))
+* naprawa utworów i wejść bez opisu (306f9236-f409-44ab-944f-3137436eed08, 52430678973) ([737b01f](https://github.com/tiriana/ciezko-na-sercu-web/commit/737b01f36ef6364b178c3e6d0975349a33dca7c0))
+* naprawa utworów i wejść bez opisu (3a309423-9d2b-429e-829b-92b7d784735d, 52430678973) ([223fdfd](https://github.com/tiriana/ciezko-na-sercu-web/commit/223fdfd667beee2abc3d56a76ac400fe53b828db))
+* naprawa utworów i wejść bez opisu (3b974001-08e3-4611-a73a-e5369bd7025c, 52430678973) ([b180306](https://github.com/tiriana/ciezko-na-sercu-web/commit/b18030619e0e8fb10942b082d27c405251d2ad63))
+* naprawa utworów i wejść bez opisu (549725b2-fa86-4ec9-91f3-99dd1e8be7eb, 52430678973) ([d5fd474](https://github.com/tiriana/ciezko-na-sercu-web/commit/d5fd474d5b2a5467207c6def6ec367c0525513e1))
+* naprawa utworów i wejść bez opisu (6ad7c4bd-535e-447f-a5b6-fc0b07ee2c83, 52430678973) ([b901192](https://github.com/tiriana/ciezko-na-sercu-web/commit/b90119266c0894a294819842ae448e6ad9355ba5))
+* naprawa utworów i wejść bez opisu (6b15af60-cace-4372-8f98-cc419719611d, 52430678973) ([f54dac2](https://github.com/tiriana/ciezko-na-sercu-web/commit/f54dac26a8d6829f371e764f4160ac287086ba53))
+* naprawa utworów i wejść bez opisu (8c25a2d1-b492-40f4-8cb7-20c77cd09647, 52430678973) ([5a83611](https://github.com/tiriana/ciezko-na-sercu-web/commit/5a836112e218978dec472fa0679140382f60af9c))
+* naprawa utworów i wejść bez opisu (8fe73396-bfe9-4342-a9ab-5566196ac131, 52430678973) ([739d9cb](https://github.com/tiriana/ciezko-na-sercu-web/commit/739d9cb3062dd303a11b98e483ddb1100e5bf1ca))
+* naprawa utworów i wejść bez opisu (946395de-48b4-4f7e-abc5-8e0c31abfe00, 52430678973) ([52c4e29](https://github.com/tiriana/ciezko-na-sercu-web/commit/52c4e294cd739d1e523ec24226199dc3a55f50d3))
+* naprawa utworów i wejść bez opisu (98fdf291-a637-4c35-ad7c-cd8b38dc92ec, 52430678973) ([854c3ce](https://github.com/tiriana/ciezko-na-sercu-web/commit/854c3ce91d8396249c041b5f171257a94aaad71f))
+* naprawa utworów i wejść bez opisu (a4672fcc-020a-433e-8d92-8d9da183de31, 52430678973) ([a1d527a](https://github.com/tiriana/ciezko-na-sercu-web/commit/a1d527a3020634ab6711b910bafab3e2462378b4))
+* naprawa utworów i wejść bez opisu (a5441921-c317-442c-b324-26df34497676, 52430678973) ([9e0bec3](https://github.com/tiriana/ciezko-na-sercu-web/commit/9e0bec364d76ba74d8b0dad6e2b04ff25f312549))
+* naprawa utworów i wejść bez opisu (a7350192-1d4e-406b-82f4-d4b811d5725e, 52430678973) ([8f88729](https://github.com/tiriana/ciezko-na-sercu-web/commit/8f8872905dfa3d5780fd9e2523a2cd95c212ed0f))
+* naprawa utworów i wejść bez opisu (a8dcad3c-9586-46e7-90f3-b1dbbb3bfe0b, 52430678973) ([6fe468c](https://github.com/tiriana/ciezko-na-sercu-web/commit/6fe468c00702ee50ba9c543c613674f5d21d7d49))
+* naprawa utworów i wejść bez opisu (abd6c6c3-8b70-4b29-b0f6-39a289733834, 52430678973) ([9703eeb](https://github.com/tiriana/ciezko-na-sercu-web/commit/9703eeb8e16f2ac7d3e62f87e20bfd5a7ff52ace))
+* naprawa utworów i wejść bez opisu (b8e5be1b-6b99-4530-bd5d-83da623345d3, 52430678973) ([5a37dfb](https://github.com/tiriana/ciezko-na-sercu-web/commit/5a37dfbf7db269a591f58460fcdbd9ca889e0eae))
+* naprawa utworów i wejść bez opisu (bac7fc57-7b66-40f3-b398-cd1e3ed20bda, 52430678973) ([d192d97](https://github.com/tiriana/ciezko-na-sercu-web/commit/d192d979ef81df7974c817d2c6b9abac20745cb3))
+* naprawa utworów i wejść bez opisu (bb15e994-e32d-462c-b08e-abd2d5d2f0c7, 52430678973) ([f4f2e01](https://github.com/tiriana/ciezko-na-sercu-web/commit/f4f2e01cb796c3c047ad9a4cade4f8f2b039016d))
+* naprawa utworów i wejść bez opisu (c1f69944-7eda-4555-b407-26473451deac, 52430678973) ([0a84d84](https://github.com/tiriana/ciezko-na-sercu-web/commit/0a84d84ad418f53931ddba2e1a89c7b285dbc66f))
+* naprawa utworów i wejść bez opisu (d3174957-8735-4867-8db6-77288aaaf8d5, 52430678973) ([6fc0a5c](https://github.com/tiriana/ciezko-na-sercu-web/commit/6fc0a5ca07e499c29495750ece777ac9639a9399))
+* naprawa utworów i wejść bez opisu (df5e28d0-103e-4f36-a6f8-459220d2a529, 52430678973) ([e79705f](https://github.com/tiriana/ciezko-na-sercu-web/commit/e79705fb0ea01611d95127881d8a521296d869a2))
+
 ## [1.96.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.95.0...v1.96.0) (2026-12-29)
 
 ### Features
