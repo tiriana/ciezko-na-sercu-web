@@ -1,3 +1,13 @@
+## [1.98.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.97.0...v1.98.0) (2026-12-29)
+
+### Features
+
+* **edytor:** deeplink pozycji i zoomu waveformu ([dac139a](https://github.com/tiriana/ciezko-na-sercu-web/commit/dac139ad670b2be483fbab5577d78e68559b162e))
+
+### Bug Fixes
+
+* naprawa utworów i wejść bez opisu (3a309423-9d2b-429e-829b-92b7d784735d, 52436062035) ([eeb2f3b](https://github.com/tiriana/ciezko-na-sercu-web/commit/eeb2f3b5f1a1b8fe30abd940024a47ef2e0dc37a))
+
 ## [1.97.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.96.1...v1.97.0) (2026-12-29)
 
 ### Features
