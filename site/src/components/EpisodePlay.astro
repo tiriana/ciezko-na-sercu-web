@@ -10,11 +10,12 @@ interface Props {
   src: string;
   slug: string;
   title: string;
+  markersSrc?: string;
   label?: string;
   class?: string;
 }
 
-const { src, slug, title, label = 'Odtwórz audycję', class: className } = Astro.props;
+const { src, slug, title, markersSrc, label = 'Odtwórz audycję', class: className } = Astro.props;
 const stopLabel = 'Zatrzymaj audycję';
 ---
 
@@ -25,6 +26,7 @@ const stopLabel = 'Zatrzymaj audycję';
   data-audio-src={src}
   data-audio-slug={slug}
   data-audio-title={title}
+  data-audio-markers-src={markersSrc}
   data-label={label}
   data-stop-label={stopLabel}
   aria-label={label}
