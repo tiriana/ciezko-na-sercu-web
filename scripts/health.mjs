@@ -59,7 +59,7 @@ const gaps = {
   spans: open.filter((row) => !row.spans),
   transcribe: open.filter((row) => row.spans && !row.whisper),
   identify: open.filter((row) => row.whisper && row.tracks === 0),
-  enrich: open.filter((row) => row.whisper && row.tracks > 0 && (!row.summary || row.topics === 0 || row.unnamed > 0 || row.tags === 0)),
+  backfill: open.filter((row) => row.whisper && row.tracks > 0 && (!row.summary || row.topics === 0 || row.unnamed > 0 || row.tags === 0)),
   voiceprint: open.filter((row) => !row.voiceprint),
   intro: open.filter((row) => row.hasEpisode && !row.intro && row.date >= introWindowStart()),
 };
@@ -72,7 +72,7 @@ const jobs = [
   ['spans.yml', (list) => ['-f', `episodes=${ids(list)}`], gaps.spans],
   ['transcribe.yml', (list) => ['-f', `episodes=${ids(list)}`, '-f', 'label=uzupełnienie'], gaps.transcribe],
   ['identify.yml', (list) => ['-f', `episodes=${ids(list)}`, '-f', 'limit=0'], gaps.identify],
-  ['nightly.yml', (list) => ['-f', 'stage=enrich', '-f', `episodes=${ids(list)}`], gaps.enrich],
+  ['nightly.yml', (list) => ['-f', 'stage=backfill', '-f', `episodes=${ids(list)}`], gaps.backfill],
   ['nightly.yml', () => ['-f', 'stage=intro'], gaps.intro],
   ['nightly.yml', (list) => ['-f', 'stage=voiceprint', '-f', `episodes=${ids(list)}`, '-f', 'apply=true'], gaps.voiceprint],
 ];
@@ -139,7 +139,7 @@ if (summary) {
     `- Bloki mowy: ${rows.length - gaps.spans.length}/${rows.length}`,
     `- Whisper: ${rows.filter((row) => row.whisper).length}/${rows.length}`,
     `- Utwory: ${rows.length - gaps.identify.length}/${rows.length}`,
-    `- Streszczenia: ${rows.length - gaps.enrich.length}/${rows.length}`,
+    `- Uzupełnianie: ${rows.length - gaps.backfill.length}/${rows.length}`,
     `- Profil głosu: ${rows.length - gaps.voiceprint.length}/${rows.length}`,
     `- Deploy: ${deployStale ? 'zaległy' : 'aktualny'}`,
     '',

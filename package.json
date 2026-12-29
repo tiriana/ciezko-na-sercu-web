@@ -30,8 +30,8 @@
     "identify": "node scripts/identify-tracks.mjs",
     "identify:apply": "node scripts/identify-tracks.mjs --write",
     "pipeline": "dot -Tsvg docs/pipeline.dot -o docs/pipeline.svg && dot -Tpng -Gdpi=200 docs/pipeline.dot -o docs/pipeline.png && dot -Tpdf docs/pipeline.dot -o docs/pipeline.pdf",
-    "enrich": "node scripts/enrich-episode.mjs",
-    "enrich:apply": "node scripts/enrich-episode.mjs --write",
+    "backfill": "node scripts/backfill.mjs",
+    "backfill:apply": "node scripts/backfill.mjs --write",
     "align": "node scripts/align-topics.mjs",
     "llm:models": "node scripts/llm.mjs --models --all",
     "test:llm": "node --test scripts/lib/llm.test.mjs",
@@ -48,11 +48,9 @@
     "resolve": "${SPANS_PYTHON:-python3} scripts/resolve_tracks.py",
     "playlist": "node scripts/playlist-tracks.mjs",
     "test:merge": "node --test site/src/lib/merge.test.mjs",
-    "weak-markers": "node scripts/weak-markers.mjs",
-    "weak-topics": "node scripts/weak-topics.mjs",
     "test:weak-topics": "node --test scripts/lib/weak-topics.test.mjs",
+    "test:backfill": "node --test scripts/lib/backfill/backfill.test.mjs",
     "test:labels": "node --test scripts/lib/topic-labels.test.mjs",
-    "complete-tracks": "node scripts/complete-tracks.mjs",
     "test:albums": "node --test scripts/lib/album-lookup.test.mjs"
   },
   "dependencies": {

@@ -139,9 +139,9 @@ jobs:
           EPISODES: ${{ inputs.episodes }}
         run: |
           if [ -n "$EPISODES" ]; then
-            gh workflow run nightly.yml --ref main -f stage=enrich -f episodes="$EPISODES"
+            gh workflow run nightly.yml --ref main -f stage=backfill -f episodes="$EPISODES"
           else
-            gh workflow run nightly.yml --ref main -f stage=enrich
+            gh workflow run nightly.yml --ref main -f stage=backfill
           fi
 
       - name: Deploy po aktualizacji danych

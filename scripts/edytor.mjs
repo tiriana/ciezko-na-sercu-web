@@ -31,7 +31,7 @@ import {
 } from '../lib/overrides.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
 import { mediaDurationOf, scaleOf, timelineFor } from './lib/timeline.mjs';
-import { findWeakMarkers } from './lib/weak-markers.mjs';
+import { findWeakTracks } from './lib/weak-tracks.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -372,12 +372,12 @@ const handleRequest = async (req, res) => {
       return json(res, 200, { ok: true, markers });
     }
 
-    if (url.pathname === '/api/weak-markers' && req.method === 'POST') {
+    if (url.pathname === '/api/weak-tracks' && req.method === 'POST') {
       const payload = JSON.parse(await readBody(req));
       const id = String(payload.id ?? '');
       const entry = (await loadCatalog()).episodes.find((item) => item.id === id);
       if (!entry) return json(res, 404, { error: 'nie ma takiego odcinka' });
-      const file = join(DATA, 'artifacts', id, 'weak-markers.json');
+      const file = join(DATA, 'artifacts', id, 'weak-tracks.json');
       const current = (await readJson(file, { markers: [] })).markers ?? [];
       let markers;
       if (payload.remove !== undefined) {
@@ -389,7 +389,7 @@ const handleRequest = async (req, res) => {
         const episode = await readJson(join(DATA, 'episodes', `${id}.json`), null);
         const scale = await scaleForEpisode(episode, id, entry);
         const starts = (payload.starts ?? []).map(Number).filter(Number.isFinite);
-        markers = findWeakMarkers({
+        markers = findWeakTracks({
           peaks,
           speech: (spans.spans ?? []).map((span) => ({ start: span.start * scale, end: span.end * scale })),
           starts,
@@ -621,7 +621,7 @@ const handleRequest = async (req, res) => {
         previousTitles: entry.previousTitles ?? [],
         title: titles.titles?.[id]?.title ?? '',
         hasEpisode: episodes.has(id),
-        weakMarkers: (await readJson(join(DATA, 'artifacts', id, 'weak-markers.json'), { markers: [] })).markers ?? [],
+        weakTracks: (await readJson(join(DATA, 'artifacts', id, 'weak-tracks.json'), { markers: [] })).markers ?? [],
         weakTopics: (await readJson(join(DATA, 'artifacts', id, 'weak-topics.json'), { markers: [] })).markers ?? [],
         tracks: applyOverrides(episodes.get(id), overrides.get(id))?.tracks ?? [],
         topics: applyOverrides(episodes.get(id), overrides.get(id))?.topics ?? [],

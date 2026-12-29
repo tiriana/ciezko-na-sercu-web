@@ -2091,7 +2091,7 @@
         audio.play();
       };
 
-      let weakMarkers = [];
+      let weakTracks = [];
       let weakTopics = [];
 
       const openEpisode = async (id, { deferAutoSelection = false } = {}) => {
@@ -2146,7 +2146,7 @@
         state.addTopics = (data.addTopics ?? []).map((topic) => ({ ...topic }));
         state.hiddenTracks = (data.raw?.tracks ?? []).filter((fix) => fix.hide);
         state.hiddenTopics = (data.raw?.topics ?? []).filter((fix) => fix.hide);
-        weakMarkers = (data.weakMarkers ?? []).map((item) => ({ ...item }));
+        weakTracks = (data.weakTracks ?? []).map((item) => ({ ...item }));
         weakTopics = (data.weakTopics ?? []).map((item) => ({ ...item }));
 
         $('empty').hidden = true;
@@ -2571,7 +2571,7 @@
       };
 
       const collectWeak = () => [
-        ...weakMarkers.map((item) => ({
+        ...weakTracks.map((item) => ({
           kind: 'weak',
           object: item,
           time: Number(item.start),
@@ -4364,7 +4364,7 @@
       const postWeak = async (body) => {
         const id = state.episode?.id;
         if (!id) return;
-        const response = await fetch('/api/weak-markers', {
+        const response = await fetch('/api/weak-tracks', {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify({ id, ...body }),
@@ -4372,7 +4372,7 @@
         const data = await response.json().catch(() => ({}));
         if (!response.ok) return noteStatus(data.error ?? `serwer odpowiedział ${response.status}`);
         if (state.episode?.id !== id) return;
-        weakMarkers = data.markers;
+        weakTracks = data.markers;
         buildMarkers();
         return data.markers;
       };

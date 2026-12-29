@@ -2,7 +2,7 @@
 /**
  * Skraca etykiety wejść do jednego głównego tematu.
  *
- * `enrich-episode.mjs` uzupełnia tylko brakujące i `#TODO` — ten skrypt bierze
+ * `backfill.mjs` uzupełnia tylko brakujące i `#TODO` — ten skrypt bierze
  * wszystkie wejścia odcinka (po scaleniu z poprawkami edytora) i przepisuje każdą
  * etykietę na krótką. Wynik trafia do `data/episodes/<id>.json` jako pełna lista
  * wejść, a `override.topics`/`addTopics` zostają wyczyszczone — inaczej łańcuch

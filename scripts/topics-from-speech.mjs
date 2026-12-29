@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Wejścia ("tematy") z bloków mowy: bez transkryptu i bez analizy mówców.
 // Między utworami zawsze jest mowa prowadzącego, więc bierzemy każdą lukę w muzyce
-// i wycinamy z niej bloki mowy; etykiety dorabia później `enrich` z transkryptu.
+// i wycinamy z niej bloki mowy; etykiety dorabia później `backfill` z transkryptu.
 //
 // Użycie:
 //   node scripts/topics-from-speech.mjs --episode <uuid> --spans speech-spans.json [--write] [--min 20]

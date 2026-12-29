@@ -1,11 +1,11 @@
-name: repair
+name: backfill
 
-# Po każdym pushu do maina (i na żądanie) dokańcza to, czego automaty nie
-# ustaliły: utwory bez tytułu albo z samym wykonawcą oraz wejścia z `#TODO`.
-# Kolejność ma znaczenie — najpierw utwory, bo enrich bierze ich nazwy do opisu.
+# Po każdym pushu do maina (i na żądanie) uzupełnia braki odcinka: słabe utwory
+# i wejścia, playlistę Radia, kontekst, Shazama, albumy, etykiety, streszczenie,
+# tytuł i kredyty, a na końcu porządki. Jeden odcinek na node macierzy.
 #
-# `plan` liczy listę odcinków (gdy pusta, `repair` w ogóle nie startuje),
-# a `repair` idzie macierzą — jeden node na odcinek, bo odcinki są od siebie
+# `plan` liczy listę odcinków (gdy pusta, `backfill` w ogóle nie startuje),
+# a `backfill` idzie macierzą — jeden node na odcinek, bo odcinki są od siebie
 # niezależne: każdy pisze tylko swoje pliki i tylko one trafiają do commita.
 
 on:
@@ -19,17 +19,17 @@ on:
         required: false
         type: string
 
-run-name: "naprawa braków: ${{ inputs.episodes || 'po pushu' }}"
+run-name: "uzupełnianie braków: ${{ inputs.episodes || 'po pushu' }}"
 
 permissions:
   contents: write
   actions: write
 
 concurrency:
-  # Przebieg naprawy to kilka minut pracy modeli i chromy — nowy push nie może go
+  # Przebieg uzupełniania to kilka minut pracy modeli i chromy — nowy push nie może go
   # anulować w połowie. Kolejny przebieg zaczeka i zacznie od świeżych danych,
   # więc zwykle znajdzie już tylko resztę.
-  group: repair
+  group: backfill
   cancel-in-progress: false
 
 jobs:
@@ -53,7 +53,7 @@ jobs:
           if [ -n "$EPISODES" ]; then
             printf '%s' "$EPISODES" | tr ',' '\n' | sed 's/^[[:space:]]*//; s/[[:space:]]*$//' | sed '/^$/d' > ids.txt
           else
-            node scripts/needs-repair.mjs > ids.txt
+            node scripts/backfill.mjs --pending --list > ids.txt
           fi
           count=$(grep -c . ids.txt || true)
           echo "count=$count" >> "$GITHUB_OUTPUT"
@@ -64,10 +64,10 @@ jobs:
           else
             echo "matrix=$(jq -R -s -c 'split("\n") | map(select(length > 0)) | map({id: .}) | {episode: .}' ids.txt)" >> "$GITHUB_OUTPUT"
           fi
-          echo "Odcinków do naprawy: $count"
+          echo "Odcinków do uzupełnienia: $count"
           sed 's/^/  /' ids.txt
 
-  repair:
+  backfill:
     needs: plan
     if: needs.plan.outputs.count != '0'
     runs-on: ubuntu-26.04
@@ -95,8 +95,7 @@ jobs:
       - run: pip install --quiet numpy
       - run: npm ci
 
-      # `--retry-misses` tu nie chcemy: przebieg ma pomijać to, co już raz się nie udało.
-      - name: Rozpoznaj utwory z kontekstu
+      - name: Uzupełnij odcinek
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -104,36 +103,27 @@ jobs:
           CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          python3 scripts/resolve_tracks.py --episode "$ID" --write 2>&1 | tee resolve.log
+          node scripts/backfill.mjs "$ID" --write 2>&1 | tee backfill.log
           {
-            echo "### Rozpoznane utwory: $ID"
+            echo "### Uzupełnienie: $ID"
             echo ""
             echo '```'
-            tail -60 resolve.log
+            tail -60 backfill.log
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Opisz wejścia
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: node scripts/enrich-episode.mjs --episodes "$ID" --write
 
       - run: npm run check
 
       - name: Commit
         run: |
-          bash scripts/push-data.sh "fix: naprawa utworów i wejść bez opisu ($ID, ${GITHUB_RUN_ID})" \
-            data/episodes data/overrides data/reviewed.json data/titles.json data/artifacts
+          bash scripts/push-data.sh "fix: uzupełnianie odcinka ($ID, ${GITHUB_RUN_ID})" \
+            data/episodes data/overrides data/reviewed.json data/titles.json data/artifacts data/peaks
 
   # Tagi i kolejność wejść: import z taggera bywa zlepiony („A & B”, skład koncertu),
   # a stare odcinki mają wejścia w złej kolejności. Oba kroki są idempotentne;
   # bez zmian push-data.sh nie robi commita, więc nie ma pętli.
   tidy:
-    needs: [plan, repair]
+    needs: [plan, backfill]
     if: always() && !cancelled()
     runs-on: ubuntu-26.04
     timeout-minutes: 10
@@ -161,7 +151,7 @@ jobs:
   # Macierz i porządkowanie commitują kilka razy w jednym przebiegu; publikacja
   # idzie raz, na końcu, żeby nie budować strony po każdym commicie.
   deploy:
-    needs: [plan, repair, tidy]
+    needs: [plan, backfill, tidy]
     if: always() && !cancelled()
     runs-on: ubuntu-26.04
     timeout-minutes: 10
