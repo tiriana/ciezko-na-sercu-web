@@ -1,3 +1,9 @@
+## [1.98.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.98.0...v1.98.1) (2026-12-29)
+
+### Bug Fixes
+
+* naprawa utworów i wejść bez opisu (a6ea5c6a-e759-4cc8-8733-a697b0b1bbc5, 52442911874) ([9e97bfd](https://github.com/tiriana/ciezko-na-sercu-web/commit/9e97bfdbf77adc0021e1c56aa3976e270172eaf2))
+
 ## [1.98.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.97.0...v1.98.0) (2026-12-29)
 
 ### Features
