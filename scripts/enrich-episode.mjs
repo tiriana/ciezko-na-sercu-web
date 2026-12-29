@@ -18,6 +18,7 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 
 import { isTechnicalTitle } from '../site/src/lib/titles.ts';
 import { askJson, describeCandidates } from './lib/llm.mjs';
+import { generateTopicLabels, looksRaw, needsLabel, normalizeLabel } from './lib/topic-labels.mjs';
 import { scaleOf } from './lib/timeline.mjs';
 import { hasSpeechNear } from './lib/weak-topics.mjs';
 import { frozenEpisodes } from './frozen.mjs';
@@ -25,8 +26,6 @@ import { frozenEpisodes } from './frozen.mjs';
 const CHUNK_CHARS = 9000;
 const SUMMARY_MIN = 120;
 const SUMMARY_MAX = 1200;
-// Etykieta ma być zwięzła; 70 znaków to górna granica z zapasem na nazwy własne.
-const LABEL_MAX = 70;
 
 const args = new Map();
 for (let index = 2; index < process.argv.length; index += 1) {
@@ -51,8 +50,6 @@ const wanted = String(args.get('episodes') ?? '')
 
 const readJson = async (path) => JSON.parse(await readFile(path, 'utf8'));
 const round = (value) => Math.round(value * 100) / 100;
-// Ten sam klucz znacznika „ok”, którego używa edytor: NFC, bez spacji na brzegach, małe litery.
-const normalizeLabel = (value) => String(value ?? '').normalize('NFC').trim().toLowerCase();
 
 // `--model groq:openai/gpt-oss-120b,openrouter` tylko zawęża losowanie z modułu
 // (przydatne przy diagnozie); bez tego flagi wchodzą wszyscy dostawcy z kluczem.
@@ -74,32 +71,6 @@ for (const episode of catalog.episodes) {
 const stamp = (seconds) => {
   const total = Math.max(0, Math.round(seconds));
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
-};
-
-// Bezpieczny sygnał to brak etykiety albo znacznik `#TODO`. Nazwy redakcyjne
-// w danych bywają pełnymi zdaniami, więc zgadywanie po interpunkcji nadpisywało
-// dobre opisy — surowy tekst z transkryptu ruszamy tylko z `--relabel-raw`.
-const needsLabel = (label) => {
-  const text = String(label ?? '').trim();
-  return !text || /#TODO/i.test(text) || /^Wejście \d+$/.test(text);
-};
-
-// Surowy tekst z transkryptu poznajemy po długości: nazwa redakcyjna ma 4–10 słów,
-// a zdanie z audycji potrafi mieć 80–90 znaków i ucięte zakończenie.
-const looksRaw = (label) => {
-  const text = String(label ?? '').trim();
-  if (text.length > 70) return true;
-  return /[.!?…]$/.test(text) && text.split(/\s+/).length > 14;
-};
-
-// Model potrafi oddać ogólnik albo powtórzyć własne placeholdery — takie nazwy
-// są gorsze niż surowy tekst, więc ich nie przyjmujemy.
-const usableLabel = (label) => {
-  const text = String(label ?? '').trim();
-  if (!text || text.length > LABEL_MAX) return false;
-  if (/brak tytułu|\(brak|#TODO/i.test(text)) return false;
-  const words = text.split(/\s+/).length;
-  return words >= 2 && words <= 8;
 };
 
 // Darmowe tiery liczą tokeny na minutę, a pełny transkrypt bywa większy niż cały
@@ -165,72 +136,18 @@ const finalPrompt = (episode, notes, topics, needsTitle = false) => {
     '',
     'Zadania:',
     '1. "summary": 3–5 zdań streszczenia odcinka po polsku — o czym była audycja, jakie płyty i zespoły, co je łączy. Bez wstępów typu „w tym odcinku".',
-    '2. "labels": dla każdego wejścia zwięzła nazwa redakcyjna (2–6 słów, maks. 60 znaków): wskaż jeden najważniejszy temat i krótko go opisz. Nie wyliczaj płyt, zespołów ani dodatków — szczegóły są w streszczeniu. Oddaj numer startu wejścia w polu "start".',
     ...(needsTitle
-      ? ['3. "title": tytuł odcinka na stronę (4–8 słów), oddający główny temat — bez cudzysłowów, bez daty i godziny, bez „Ciężko na sercu”.']
+      ? ['2. "title": tytuł odcinka na stronę (4–8 słów), oddający główny temat — bez cudzysłowów, bez daty i godziny, bez „Ciężko na sercu”.']
       : []),
     '',
     'Zasady:',
     '- Wykonawców, tytuły i albumy bierz wyłącznie z listy utworów i notatek; nie zgaduj ani nie poprawiaj pisowni nazw własnych.',
-    '- Etykieta ma czytać się jak zapowiedź, nie jak spis treści: bez łańcuchów „X / Y / Z” i bez wyliczania wszystkich wymienionych tytułów.',
     '- Jeśli czegoś nie ma w materiale, pomiń to zamiast domyślać się.',
     '',
     needsTitle
-      ? 'Odpowiedz wyłącznie JSON-em: {"summary": "...", "labels": [{"start": 223, "label": "..."}], "title": "..."}'
-      : 'Odpowiedz wyłącznie JSON-em: {"summary": "...", "labels": [{"start": 223, "label": "..."}]}',
+      ? 'Odpowiedz wyłącznie JSON-em: {"summary": "...", "title": "..."}'
+      : 'Odpowiedz wyłącznie JSON-em: {"summary": "..."}',
   ].join('\n');
-};
-
-// Etykieta dla jednego wejścia: model zbiorczy odpowiada tylko za te, które
-// dostał z opisem, więc miejsca z `#TODO` pytamy osobno, z transkryptem wokół.
-// `#TODO` z edytora dopisuje się do gotowego opisu, gdy redakcja chce go poprawić —
-// w takim wypadku model dostaje szkic, a nie puste miejsce.
-const draftLabel = (label) =>
-  String(label ?? '')
-    .replace(/#TODO[^\n]*/gi, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-
-const labelPrompt = (episode, topic, context) => {
-  const draft = needsLabel(topic.label) ? draftLabel(topic.label) : '';
-  return [
-    `Audycja „Ciężko na sercu" (Trójka) z ${episode.date}.`,
-    '',
-    `FRAGMENT TRANSKRYPTU WOKÓŁ WEJŚCIA ZACZYNAJĄCEGO SIĘ O ${stamp(topic.start)}:`,
-    context,
-    ...(draft
-      ? [
-          '',
-          'OBECNY OPIS (szkic do poprawy):',
-          draft,
-          '',
-          'Zadanie: skróć i uporządkuj ten opis — usuń znacznik #TODO, zostaw jeden najważniejszy temat',
-          'w 2–6 słowach (maks. 60 znaków) i nie dodawaj faktów, których nie ma w szkicu.',
-          'Nazwy własne zostaw dokładnie tak, jak są zapisane; nie wyliczaj wszystkiego, co wymienia szkic.',
-        ]
-      : [
-          '',
-          'Zadanie: nazwij to wejście po polsku (2–6 słów, maks. 60 znaków) — wskaż jeden najważniejszy',
-          'temat wypowiedzi prowadzącego. Nie wyliczaj wymienionych płyt i zespołów.',
-        ]),
-    'Bez wstępów, bez cudzysłowów, bez powtarzania numeru czasu.',
-    '',
-    'Odpowiedz wyłącznie JSON-em: {"label": "..."}',
-  ].join('\n');
-};
-
-const topicContext = (transcript, start, end) =>
-  (transcript.segments ?? [])
-    .filter((segment) => segment.end >= start - 30 && segment.start <= end + 30)
-    .map((segment) => `[${stamp(segment.start)}] ${String(segment.text ?? '').trim()}`)
-    .join('\n');
-
-const askLabel = async (episode, transcript, topic) => {
-  const context = topicContext(transcript, topic.start, topic.end ?? topic.start + 120);
-  if (!context) return null;
-  const answer = await askLabelText(labelPrompt(episode, topic, context));
-  const label = String(answer.data?.label ?? '').trim();
-  return usableLabel(label) ? label : null;
 };
 
 // Kredyty bierzemy z tych fragmentów, w których pada przedstawienie się, wydawca,
@@ -261,8 +178,7 @@ const creditsPrompt = (episode, transcript) => {
 // Model pytamy przez moduł: on wybiera kandydata, mierzy czas i zapisuje karencję
 // po 429. Tutaj zostaje tylko limit tokenów właściwy dla zadania.
 const askNotes = (prompt) => askJson(prompt, { models: model, maxTokens: 300, temperature: 0.2 });
-const askLabels = (prompt) => askJson(prompt, { models: model, maxTokens: 2000, temperature: 0.2 });
-const askLabelText = (prompt) => askJson(prompt, { models: model, maxTokens: 200, temperature: 0.2 });
+const askOverview = (prompt) => askJson(prompt, { models: model, maxTokens: 2000, temperature: 0.2 });
 const askCredits = (prompt) => askJson(prompt, { models: model, maxTokens: 800, temperature: 0.2 });
 
 const selected = [];
@@ -318,11 +234,11 @@ for (const entry of selected) {
   const labelFixes = (override?.topics ?? []).filter((fix) => fix.newLabel !== undefined);
   const currentLabel = (topic, kind) => (kind === 'newLabel' ? topic.newLabel : topic.label);
   const needsSummary = force || !episode.summary;
-  const relabel = [
+  const relabel = (frozen.has(entry.id) ? [] : [
     ...topics.map((topic) => ({ topic, kind: 'episode' })),
     ...addedTopics.map((topic) => ({ topic, kind: 'added' })),
     ...labelFixes.map((topic) => ({ topic, kind: 'newLabel' })),
-  ].filter(({ topic, kind }) => {
+  ]).filter(({ topic, kind }) => {
     const text = currentLabel(topic, kind);
     // Wejścia dopisane automatem to surowe zdania z transkryptu — zawsze dostają nazwę.
     if (kind === 'added') return needsLabel(text) || looksRaw(text);
@@ -363,8 +279,8 @@ for (const entry of selected) {
         };
 
   // Notatki z całego transkryptu i odpowiedź zbiorcza służą streszczeniu i tytułowi.
-  // Etykiety wejść pytamy punktowo (własnym kontekstem), więc naprawa samych `#TODO`
-  // nie płaci za map-reduce całej audycji.
+  // Etykiety wejść pytamy osobno, z ich własnych fragmentów transkryptu, żeby nie
+  // powstawały ogólniki z notatek całej audycji.
   const needsWholePicture = needsSummary || needsTitle;
   const notes = [];
   if (needsWholePicture) {
@@ -383,7 +299,7 @@ for (const entry of selected) {
   let answer = {};
   if (needsWholePicture) {
     try {
-      answer = (await askLabels(finalPrompt(entry, notes, promptTopics, needsTitle))).data ?? {};
+      answer = (await askOverview(finalPrompt(entry, notes, promptTopics, needsTitle))).data ?? {};
     } catch (error) {
       console.error(`— ${entry.slug}: ${error.message}`);
       continue;
@@ -396,29 +312,64 @@ for (const entry of selected) {
   if (usableSummary && needsSummary) console.log(`   streszczenie: ${summary}`);
   else if (needsSummary) console.log(`   streszczenie odrzucone (${summary.length} znaków)`);
 
-  const labels = new Map();
-  for (const item of answer.labels ?? []) {
-    const start = Number(item.start);
-    const label = String(item.label ?? '').trim();
-    if (!Number.isFinite(start) || !usableLabel(label)) continue;
-    labels.set(round(start), label);
+  const relabelSet = new Set(relabel.map((item) => item.topic));
+  const allCurrentLabels = [
+    ...topics.map((topic) => topic.label),
+    ...addedTopics.map((topic) => topic.label),
+    ...labelFixes.map((topic) => topic.newLabel),
+  ].filter((label) => String(label ?? '').trim());
+  const labelCounts = new Map();
+  for (const label of allCurrentLabels) {
+    const key = normalizeLabel(label);
+    const entry = labelCounts.get(key);
+    if (entry) entry.count += 1;
+    else labelCounts.set(key, { label, count: 1 });
   }
+  const takenLabels = [
+    ...topics.filter((topic) => !relabelSet.has(topic)).map((topic) => topic.label),
+    ...addedTopics.filter((topic) => !relabelSet.has(topic)).map((topic) => topic.label),
+    ...labelFixes.filter((topic) => !relabelSet.has(topic)).map((topic) => topic.newLabel),
+    ...[...labelCounts.values()].filter((entry) => entry.count > 1).map((entry) => entry.label),
+  ];
+
+  const labelTasks = relabel.map(({ topic, kind }, index) => ({
+    key: `${kind}:${index}`,
+    topic,
+    current: currentLabel(topic, kind),
+  }));
+  const generated = labelTasks.length > 0
+    ? await generateTopicLabels({
+        episode: entry,
+        transcript,
+        tasks: labelTasks,
+        usedLabels: takenLabels,
+        models: model,
+        log: (line) => console.log(`   etykieta ${line}`),
+      })
+    : { labels: new Map(), failures: new Map() };
+  const usedGenerated = new Set(
+    [...takenLabels, ...[...generated.labels.values()].map((item) => item.label)].map(normalizeLabel)
+  );
+  let fallbackSeq = 0;
+  const fallbackLabel = () => {
+    let label;
+    do {
+      fallbackSeq += 1;
+      label = `Wejście ${fallbackSeq}`;
+    } while (usedGenerated.has(normalizeLabel(label)));
+    usedGenerated.add(normalizeLabel(label));
+    return label;
+  };
 
   const changed = [];
   const reviewedMoves = [];
   let episodeLabelChanged = false;
   let overrideLabelChanged = false;
-  for (const { topic, kind } of relabel) {
+  for (const [index, { topic, kind }] of relabel.entries()) {
     const current = currentLabel(topic, kind);
-    // Poprawka z `newLabel` ma szkic w treści, więc pytamy celowo — model zbiorczy
-    // dostałby tylko czystą wersję z odcinka i zwróciłby ją bez zmian.
-    let label = kind === 'newLabel' ? null : labels.get(round(topic.start));
-    if (!label) {
-      try {
-        label = await askLabel(entry, transcript, { ...topic, label: current });
-      } catch (error) {
-        console.error(`   etykieta ${topic.start}: ${error.message}`);
-      }
+    let label = generated.labels.get(`${kind}:${index}`)?.label ?? null;
+    if (!label && kind !== 'newLabel' && needsLabel(current)) {
+      label = fallbackLabel();
     }
     if (!label || label === current) continue;
     changed.push(`${topic.start}: ${label}`);
@@ -444,6 +395,7 @@ for (const entry of selected) {
   const weakRemaining = [];
   let weakChanged = false;
   if (weakPending) {
+    const weakTasks = [];
     for (const candidate of weakCandidates) {
       const start = Number(candidate.start);
       if (!Number.isFinite(start)) continue;
@@ -452,12 +404,26 @@ for (const entry of selected) {
         weakChanged = true;
         continue;
       }
-      let label = null;
-      try {
-        label = await askLabel(entry, transcript, { start, label: '' });
-      } catch (error) {
-        console.error(`   słabe wejście ${start}: ${error.message}`);
-      }
+      weakTasks.push({ key: `weak:${start}`, topic: { start, end: candidate.end }, current: '', candidate });
+    }
+    const weakLabels = weakTasks.length > 0
+      ? await generateTopicLabels({
+          episode: entry,
+          transcript,
+          tasks: weakTasks,
+          usedLabels: [
+            ...allCurrentLabels,
+            ...(episode.topics ?? []).map((topic) => topic.label),
+            ...(override?.addTopics ?? []).map((topic) => topic.label),
+            ...[...generated.labels.values()].map((item) => item.label),
+          ],
+          models: model,
+          log: (line) => console.log(`   etykieta ${line}`),
+        })
+      : { labels: new Map(), failures: new Map() };
+    for (const { key, candidate } of weakTasks) {
+      const start = Number(candidate.start);
+      const label = weakLabels.labels.get(key)?.label ?? null;
       if (!label) {
         weakRemaining.push(candidate);
         continue;

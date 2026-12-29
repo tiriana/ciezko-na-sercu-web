@@ -8,19 +8,17 @@
  * wejść, a `override.topics`/`addTopics` zostają wyczyszczone — inaczej łańcuch
  * starych `newLabel` nadpisywałby nowe nazwy przy każdym odczycie.
  *
- * Etykietę skracamy z jej własnej treści, a nie z transkryptu: w starych odcinkach
- * czasy wejść bywają przesunięte i kontekst wokół znacznika mówi o poprzedniej płycie.
+ * Etykietę opieramy na fragmencie transkryptu przypisanym do wejścia. Przy starych,
+ * przesuniętych odcinkach użyj `--retime`, żeby najpierw przeliczyć wejścia z bloków mowy.
  *
  *   node scripts/relabel-topics.mjs --episodes <id|slug,...> [--retime] [--limit N] [--model ...] [--pause ms] [--write]
  */
 import { readFile, writeFile } from 'node:fs/promises';
 
 import { mergeEpisode } from '../site/src/lib/merge.ts';
-import { askJson } from './lib/llm.mjs';
+import { frozenEpisodes } from './frozen.mjs';
+import { generateTopicLabels, normalizeLabel } from './lib/topic-labels.mjs';
 import { timelineFor, toPlayer } from './lib/timeline.mjs';
-
-const LABEL_MAX = 60;
-const LABEL_WORDS = 8;
 
 const args = new Map();
 for (let index = 2; index < process.argv.length; index += 1) {
@@ -50,30 +48,6 @@ const readJson = async (path) => JSON.parse(await readFile(path, 'utf8'));
 
 // Klucz znacznika „ok” jest ten sam co w edytorze: NFC, bez spacji, małe litery.
 const reviewKey = (label) => `p:${String(label ?? '').normalize('NFC').trim().toLowerCase()}`;
-
-// Nazwa ma się mieścić w jednym wierszu spisu treści: jeden temat, bez wyliczanek.
-const usable = (label) => {
-  const text = String(label ?? '').trim();
-  if (!text || text.length > LABEL_MAX) return false;
-  if (/\s\/\s|#/.test(text) || /#TODO/i.test(text)) return false;
-  if (/brak tytułu|\(brak/i.test(text)) return false;
-  const words = text.split(/\s+/).length;
-  return words >= 1 && words <= LABEL_WORDS;
-};
-
-const labelPrompt = (label, context = '') =>
-  [
-    label ? `Obecna etykieta wejścia audycji: „${label}”.` : 'Fragment audycji bez etykiety.',
-    '',
-    ...(context ? ['TRANSKRYPT FRAGMENTU:', context, ''] : []),
-    'Zadanie: napisz krótką etykietę o jednym głównym temacie: 2–6 słów, maks. 60 znaków.',
-    'Zostaw nazwę wykonawcy lub zespołu i dopisz, czego dotyczy (nowa płyta, singiel, debiut, koncert) — nie kończ na samym gatunku.',
-    'Usuń tytuły albumów i utworów, daty, liczby i wyliczenia; jeśli etykieta wymienia kilka tematów rozdzielonych „ / ”, zostaw tylko pierwszy.',
-    'Nie zmieniaj znaczenia nazw gatunków: „grind/death metal” zostaje bez zmian.',
-    'Bez cudzysłowów, bez numeru czasu, bez wstępów.',
-    '',
-    'Odpowiedz wyłącznie JSON-em: {"label": "..."}',
-  ].join('\n');
 
 // Blok mowy to ciąg segmentów bez pauzy dłuższej niż kilka sekund — w audycji
 // jeden blok to zwykle zapowiedź jednej płyty (czasem z dokończeniem po utworze).
@@ -137,12 +111,18 @@ const types = names.types ?? {};
 
 let processed = 0;
 let updated = 0;
+const frozen = frozenEpisodes();
 
 for (const key of wanted) {
   if (limit > 0 && processed >= limit) break;
   const id = await episodeId(key, catalog);
   const episodePath = `data/episodes/${id}.json`;
   const overridePath = `data/overrides/${id}.json`;
+
+  if (frozen.has(id)) {
+    console.error(`— ${id.slice(0, 8)}: odcinek ma znaczniki ok, pomijam`);
+    continue;
+  }
 
   if (await readFile(`data/artifacts/${id}/manual.json`).then(() => true).catch(() => false)) {
     console.error(`— ${id.slice(0, 8)}: odcinek zmigrowany do artefaktów, etykiety należą do edytora — pomijam`);
@@ -152,14 +132,23 @@ for (const key of wanted) {
   const episode = await readJson(episodePath);
   const override = await readJson(overridePath).catch(() => null);
   const merged = mergeEpisode(structuredClone(episode), { override, aliases, types });
-  const transcript = retime ? await readJson(`data/transcripts/${id}.json`).catch(() => null) : null;
-  if (retime && !transcript) {
+  const rawTranscript = await readJson(`data/transcripts/${id}.json`).catch(() => null);
+  if (!rawTranscript) {
     console.error(`— ${id.slice(0, 8)}: brak transkryptu`);
     continue;
   }
-  const topics = retime
-    ? speechBlocks(transcript, await scaleFor(episode, catalog.episodes.find((entry) => entry.id === id)))
-    : (merged.topics ?? []);
+  const scale = await scaleFor(episode, catalog.episodes.find((entry) => entry.id === id));
+  const transcript = scale === 1
+    ? rawTranscript
+    : {
+        ...rawTranscript,
+        segments: (rawTranscript.segments ?? []).map((segment) => ({
+          ...segment,
+          start: segment.start * scale,
+          end: segment.end * scale,
+        })),
+      };
+  const topics = retime ? speechBlocks(rawTranscript, scale) : (merged.topics ?? []);
   if (topics.length === 0) {
     console.log(`— ${id.slice(0, 8)}: brak wejść`);
     continue;
@@ -167,34 +156,41 @@ for (const key of wanted) {
 
   processed += 1;
   console.log(`${write ? '+' : '·'} ${id.slice(0, 8)} — ${topics.length} wejść`);
+  const labelCounts = new Map();
+  for (const topic of topics) {
+    const key = normalizeLabel(topic.label);
+    if (!key) continue;
+    labelCounts.set(key, (labelCounts.get(key) ?? 0) + 1);
+  }
+  const duplicated = new Set([...labelCounts].filter(([, count]) => count > 1).map(([key]) => key));
+  const duplicatedLabels = topics
+    .filter((topic) => duplicated.has(normalizeLabel(topic.label)))
+    .map((topic) => topic.label);
+  const generated = await generateTopicLabels({
+    episode,
+    transcript,
+    tasks: topics.map((topic, index) => ({ key: String(index), topic, current: topic.label ?? '' })),
+    usedLabels: duplicatedLabels,
+    models: model,
+    pauseMs: pause,
+    log: (line) => console.log(`   etykieta ${line}`),
+  });
   const labelled = [];
   let failed = 0;
-  for (const topic of topics) {
-    try {
-      const context = retime ? topic.text.slice(0, 900) : '';
-      const answer = await askJson(labelPrompt(topic.label ?? '', context), {
-        models: model,
-        maxTokens: 60,
-        temperature: 0.1,
-      });
-      const label = String(answer.data?.label ?? '').trim();
-      if (!usable(label)) {
-        console.log(`   ${topic.start}: odrzucone „${label.slice(0, 70)}”`);
-        failed += 1;
-        continue;
-      }
-      if (label === topic.label) continue;
-      if (retime) {
-        console.log(`   ${topic.start}: «${topic.text.slice(0, 60)}…»\n      → ${label}`);
-      } else {
-        console.log(`   ${topic.start}: ${topic.label}\n      → ${label}`);
-      }
-      labelled.push({ topic, label });
-    } catch (error) {
-      console.error(`   ${topic.start}: ${error.message}`);
+  for (const [index, topic] of topics.entries()) {
+    const label = generated.labels.get(String(index))?.label ?? null;
+    if (!label) {
+      console.error(`   ${topic.start}: brak etykiety`);
       failed += 1;
+      continue;
     }
-    if (pause > 0) await new Promise((resolve) => setTimeout(resolve, pause));
+    if (label === topic.label) continue;
+    if (retime) {
+      console.log(`   ${topic.start}: «${topic.text.slice(0, 60)}…»\n      → ${label}`);
+    } else {
+      console.log(`   ${topic.start}: ${topic.label}\n      → ${label}`);
+    }
+    labelled.push({ topic, label });
   }
 
   // Nowa siatka wejść musi być kompletna: brak etykiety zostawiłby puste wejście.
