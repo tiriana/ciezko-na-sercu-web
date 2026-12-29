@@ -2774,30 +2774,90 @@
         else clearMarkerSelection();
       };
 
-      // Granice przesuwania początku: nie wchodzimy w poprzednika i nie przeskakujemy
-      // następnego początku, bo to on wyznacza koniec tego fragmentu.
+      // Znacznik można przeciągnąć także za sąsiedni znacznik (np. utwór z lewej na
+      // prawą stronę wejścia). Blokujemy tylko kolizję w odległości MIN_FRAGMENT.
       const startBounds = (marker) => {
         const ownEnd = marker.kind === 'start' ? trackEnd(marker.object) : topicEnd(marker.object);
         const previous = precedingFragment(marker, marker.time);
         const following = followingFragment(marker, marker.time);
-        const low = previous ? Number(previous.start) + MIN_FRAGMENT : 0;
-        const high = Math.max(
-          low,
-          Math.min(
-            wave.duration,
-            ownEnd === null ? wave.duration : ownEnd - MIN_FRAGMENT,
-            following ? Number(following.start) - MIN_FRAGMENT : wave.duration
-          )
-        );
-        return { low, high, previous, following, ownEnd };
+        const high = Math.max(0, wave.duration || 0);
+        return { low: 0, high, previous, following, ownEnd };
+      };
+
+      const avoidMarkerCollision = (marker, requested) => {
+        let next = clampNumber(requested, 0, Math.max(0, wave.duration || 0));
+        const old = marker.time;
+        const others = fragments()
+          .filter((fragment) => fragment.object !== marker.object && Number.isFinite(fragment.start))
+          .map((fragment) => fragment.start);
+        for (let pass = 0; pass < others.length + 2; pass += 1) {
+          let changed = false;
+          for (const other of others) {
+            if (Math.abs(next - other) >= MIN_FRAGMENT) continue;
+            const crossing =
+              next > other ||
+              (next === other && old < other) ||
+              (next > old && old >= other - MIN_FRAGMENT);
+            next = clampNumber(crossing ? other + MIN_FRAGMENT : other - MIN_FRAGMENT, 0, Math.max(0, wave.duration || 0));
+            changed = true;
+          }
+          if (!changed) break;
+        }
+        return Math.round(next * 100) / 100;
+      };
+
+      const markerAdjacency = () => {
+        const ordered = fragments()
+          .filter((fragment) => Number.isFinite(fragment.start))
+          .sort((left, right) => left.start - right.start);
+        const map = new Map();
+        ordered.forEach((fragment, index) => {
+          const next = ordered[index + 1];
+          map.set(fragment.object, next ? next.start : null);
+        });
+        return map;
+      };
+
+      const syncEndsAfterMove = (before, marker) => {
+        const after = markerAdjacency();
+        for (const [object, nextStart] of after) {
+          const oldNext = before.get(object);
+          const start = Number(object.start);
+          if (nextStart === null) {
+            if (oldNext !== null && oldNext !== undefined) {
+              if (state.tracks.includes(object) || state.addTracks.includes(object)) {
+                const duration = Number(object.durationSec);
+                object.end = duration > 0 ? Math.round((start + duration) * 100) / 100 : Number(object.end) > start ? object.end : wave.duration;
+              } else if (!(Number(object.end) > start)) {
+                object.end = wave.duration;
+              }
+            }
+            continue;
+          }
+          if (oldNext !== nextStart) object.end = nextStart;
+        }
+        const start = Number(marker.object.start);
+        const nextAfter = after.get(marker.object);
+        if (nextAfter === null) {
+          if (marker.kind === 'start') {
+            const duration = Number(marker.object.durationSec);
+            if (duration > 0) marker.object.end = Math.round((start + duration) * 100) / 100;
+            else if (!(Number(marker.object.end) > start)) marker.object.end = wave.duration;
+          } else if (!(Number(marker.object.end) > start)) {
+            marker.object.end = wave.duration;
+          }
+        } else if (!(Number(marker.object.end) > start)) {
+          marker.object.end = nextAfter;
+        }
       };
 
       const moveStart = (marker, requested, dragging = false) => {
         const old = marker.time;
-        const { low, high, previous } = startBounds(marker);
         // 10 ms: poniżej tego i tak nie ma sensu, bo ramka MP3 ma ~26 ms.
-        const next = clampNumber(Math.round(requested * 100) / 100, low, high);
+        const rounded = Math.round(requested * 100) / 100;
+        const next = avoidMarkerCollision(marker, rounded);
         if (next === old) return;
+        const before = markerAdjacency();
         resetJumpChain();
         markDirty();
         // Przeciągnięcie to jeden krok cofania, dlatego zrzut robimy tylko przy pierwszym ruchu.
@@ -2809,8 +2869,7 @@
         marker.object.start = next;
         // Zrzut cofania jest już zrobiony, więc Ctrl+Z przywróci i czas, i „ok”.
         clearReviewedOnMove(marker.reviewKey);
-        // Koniec poprzedniego fragmentu to ten początek — bez tolerancji i bez przerw.
-        if (previous) setFragmentEnd(previous, next);
+        syncEndsAfterMove(before, marker);
       };
 
       const placeMarker = (node, marker) => {
@@ -3401,10 +3460,7 @@
         const start = Number(startRaw.replace(',', '.'));
         if (startRaw.trim() === '' || !Number.isFinite(start)) return fail('start', 'Start musi być liczbą.');
         if (start < bounds.low - 0.001 || start > bounds.high + 0.001) {
-          return fail(
-            'start',
-            `Start musi mieścić się w ${bounds.low.toFixed(2)}–${bounds.high.toFixed(2)} s (sąsiednie znaczniki i koniec fragmentu).`
-          );
+          return fail('start', `Start musi mieścić się w ${bounds.low.toFixed(2)}–${bounds.high.toFixed(2)} s.`);
         }
         values.start = clampNumber(snapSeconds(start), bounds.low, bounds.high);
 
@@ -3642,7 +3698,6 @@
 
       const applyShazamResult = (marker, data, start) => {
         const object = marker.object;
-        const bounds = startBounds(marker);
         pushUndo();
         if (data.artist?.trim()) object.artist = data.artist.trim();
         if (data.title?.trim()) object.title = data.title.trim();
@@ -3652,11 +3707,11 @@
         const nextStart = Number(data.start);
         if (Number.isFinite(nextStart)) {
           const candidate = Math.round(nextStart * 100) / 100;
-          if (candidate >= bounds.low && candidate <= bounds.high && Math.abs(candidate - start) <= 30) {
-            clearReviewedOnMove(marker.reviewKey);
-            object.start = candidate;
-            if (bounds.previous) setFragmentEnd(bounds.previous, candidate);
-            moved = true;
+          if (candidate >= 0 && candidate <= Math.max(0, wave.duration || 0) && Math.abs(candidate - start) <= 30) {
+            wave.undoTaken = true;
+            moveStart(marker, candidate, true);
+            wave.undoTaken = false;
+            moved = marker.time !== start;
           }
         }
         markDirty();

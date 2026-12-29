@@ -11,7 +11,7 @@
  * Etykietę opieramy na fragmencie transkryptu przypisanym do wejścia. Przy starych,
  * przesuniętych odcinkach użyj `--retime`, żeby najpierw przeliczyć wejścia z bloków mowy.
  *
- *   node scripts/relabel-topics.mjs --episodes <id|slug,...> [--retime] [--limit N] [--model ...] [--pause ms] [--write]
+ *   node scripts/relabel-topics.mjs --episodes <id|slug,...> [--retime] [--force] [--limit N] [--model ...] [--pause ms] [--write]
  */
 import { readFile, writeFile } from 'node:fs/promises';
 
@@ -38,6 +38,7 @@ const pause = Number.parseInt(args.get('pause') ?? '0', 10) || 0;
 // `--retime` liczy wejścia od nowa z bloków mowy transkryptu — dla odcinków,
 // w których stare czasy rozjechały się z nagraniem, a etykiety mówią o czym innym.
 const retime = args.has('retime');
+const force = args.has('force');
 const model = args.get('model') ?? process.env.ENRICH_MODELS ?? '';
 const wanted = String(args.get('episodes') ?? '')
   .split(/[\s,]+/)
@@ -119,7 +120,7 @@ for (const key of wanted) {
   const episodePath = `data/episodes/${id}.json`;
   const overridePath = `data/overrides/${id}.json`;
 
-  if (frozen.has(id)) {
+  if (frozen.has(id) && !force) {
     console.error(`— ${id.slice(0, 8)}: odcinek ma znaczniki ok, pomijam`);
     continue;
   }

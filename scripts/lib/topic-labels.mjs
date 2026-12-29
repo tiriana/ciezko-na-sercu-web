@@ -2,7 +2,8 @@ import { askJson } from './llm.mjs';
 
 export const LABEL_MAX = 70;
 const LABEL_WORDS = 8;
-const BATCH_CHARS = 10000;
+// Darmowy tier Groqa liczy 8000 tokenów/min — większa paczka od razu kończy się 429.
+const BATCH_CHARS = 3200;
 const SPAN_CHARS = 1400;
 const round = (value) => Math.round(value * 100) / 100;
 const stamp = (seconds) => {
