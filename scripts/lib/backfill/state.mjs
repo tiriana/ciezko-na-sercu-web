@@ -35,7 +35,9 @@ export const createState = async ({ root, entry, opts, frozen }) => {
   const reviewed = await readJson(path.join(root, 'data/reviewed.json'), { episodes: {} });
   const weakTopicsPath = path.join(root, 'data/artifacts', id, 'weak-topics.json');
   const weakTracksPath = path.join(root, 'data/artifacts', id, 'weak-tracks.json');
-  const weakTopics = (await readJson(weakTopicsPath, { markers: [] })).markers ?? [];
+  const weakTopicsDoc = await readJson(weakTopicsPath, { version: 1, markers: [], dismissed: [] });
+  const weakTopics = weakTopicsDoc.markers ?? [];
+  const weakTopicsDismissed = Array.isArray(weakTopicsDoc.dismissed) ? weakTopicsDoc.dismissed : [];
   const weakTracks = (await readJson(weakTracksPath, { markers: [] })).markers ?? [];
   return {
     root,
@@ -58,6 +60,7 @@ export const createState = async ({ root, entry, opts, frozen }) => {
     weakTracksPath,
     playlistPath: path.join(root, 'data/artifacts', id, 'playlist.json'),
     artifacts: { weakTopics, weakTracks, playlist: null },
+    weakTopicsDismissed,
     artifactDirty: { weakTopics: false, weakTracks: false, playlist: false },
     weakSearched: false,
     weakTrackCount: 0,
@@ -116,10 +119,20 @@ const saveEpisodeAndOverride = async (state, saved) => {
   }
 };
 
+const artifactValue = (state, key) => {
+  if (key === 'playlist') return state.artifacts.playlist;
+  if (key === 'weakTopics') {
+    return { version: 1, markers: state.artifacts.weakTopics, dismissed: state.weakTopicsDismissed ?? [] };
+  }
+  return { version: 1, markers: state.artifacts[key] };
+};
+
 const saveArtifact = async (state, key, file) => {
   if (!state.artifactDirty[key]) return false;
   if (key === 'playlist' && !state.artifacts.playlist) return false;
-  await writeJson(file, key === 'playlist' ? state.artifacts.playlist : { version: 1, markers: state.artifacts[key] });
+  const value = artifactValue(state, key);
+  if (!value) return false;
+  await writeJson(file, value);
   state.artifactDirty[key] = false;
   return true;
 };

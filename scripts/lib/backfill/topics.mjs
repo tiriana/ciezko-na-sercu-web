@@ -1,8 +1,7 @@
 import { generateTopicLabels, needsLabel, normalizeLabel } from '../topic-labels.mjs';
-import { hasSpeechNear } from '../weak-topics.mjs';
-import { round } from './io.mjs';
 import { collectRelabel, currentLabel } from './topic-work.mjs';
 import { transcriptFor } from './transcript-state.mjs';
+import { processWeakTopics } from './weak-topic-work.mjs';
 
 const buildTakenLabels = (state, relabel) => {
   const { episode, override } = state;
@@ -79,59 +78,6 @@ const relabelTopics = async (state, transcript, relabel, allCurrentLabels, taken
   return { generated, allCurrentLabels };
 };
 
-const processWeakTopics = async (state, transcript, weakCandidates, generated, allCurrentLabels) => {
-  const { episode, override } = state;
-  const weakRemaining = [];
-  let weakChanged = false;
-  const weakTasks = [];
-  for (const candidate of weakCandidates) {
-    const start = Number(candidate.start);
-    if (!Number.isFinite(start)) continue;
-    if (!hasSpeechNear(transcript, start, 20)) {
-      console.log(`   odrzucono słabe wejście ${start}: brak mowy w transkrypcie`);
-      weakChanged = true;
-      continue;
-    }
-    weakTasks.push({ key: `weak:${start}`, topic: { start, end: candidate.end }, current: '', candidate });
-  }
-  const weakLabels = weakTasks.length > 0
-    ? await generateTopicLabels({
-        episode: state.entry,
-        transcript,
-        tasks: weakTasks,
-        usedLabels: [
-          ...allCurrentLabels,
-          ...(episode.topics ?? []).map((topic) => topic.label),
-          ...(override.addTopics ?? []).map((topic) => topic.label),
-          ...[...generated.labels.values()].map((item) => item.label),
-        ],
-        models: state.opts.model,
-        log: (line) => console.log(`   etykieta ${line}`),
-      })
-    : { labels: new Map(), failures: new Map() };
-  for (const { key, candidate } of weakTasks) {
-    const start = Number(candidate.start);
-    const label = weakLabels.labels.get(key)?.label ?? null;
-    if (!label) {
-      weakRemaining.push(candidate);
-      continue;
-    }
-    console.log(`   + wejście ${start}: ${label}`);
-    weakChanged = true;
-    const existing = [...(episode.topics ?? []), ...(override.addTopics ?? [])].some(
-      (topic) => Math.abs(Number(topic.start) - start) <= 0.5
-    );
-    if (existing) continue;
-    override.addTopics = [...(override.addTopics ?? []), { start: round(start), label }].sort(
-      (left, right) => Number(left.start) - Number(right.start)
-    );
-  }
-  if (weakChanged) {
-    state.artifacts.weakTopics = weakRemaining;
-    state.artifactDirty.weakTopics = true;
-  }
-};
-
 export const runTopics = async (state) => {
   const relabel = collectRelabel({
     episode: state.episode,
@@ -146,5 +92,7 @@ export const runTopics = async (state) => {
   if (!transcript) return;
   const { allCurrentLabels, takenLabels } = buildTakenLabels(state, relabel);
   const { generated } = await relabelTopics(state, transcript, relabel, allCurrentLabels, takenLabels);
-  if (weakPending) await processWeakTopics(state, transcript, weakCandidates, generated, allCurrentLabels);
+  if (weakPending) {
+    await processWeakTopics({ state, transcript, weakCandidates, generated, allCurrentLabels });
+  }
 };

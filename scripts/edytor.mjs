@@ -32,6 +32,7 @@ import {
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
 import { mediaDurationOf, scaleOf, timelineFor } from './lib/timeline.mjs';
 import { findWeakTracks } from './lib/weak-tracks.mjs';
+import { addDismissedRange } from './lib/weak-topics.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -365,11 +366,14 @@ const handleRequest = async (req, res) => {
       if (!entry) return json(res, 404, { error: 'nie ma takiego odcinka' });
       if (payload.remove === undefined) return json(res, 400, { error: 'brak znacznika do usunięcia' });
       const file = join(DATA, 'artifacts', id, 'weak-topics.json');
-      const current = (await readJson(file, { markers: [] })).markers ?? [];
+      const doc = await readJson(file, { version: 1, markers: [], dismissed: [] });
+      const current = doc.markers ?? [];
+      const removed = current.find((item) => Math.abs(Number(item.start) - Number(payload.remove)) <= 0.006);
       const markers = current.filter((item) => Math.abs(Number(item.start) - Number(payload.remove)) > 0.006);
+      const dismissed = removed ? addDismissedRange(doc.dismissed ?? [], removed) : (doc.dismissed ?? []);
       await mkdir(dirname(file), { recursive: true });
-      await writeJson(file, { version: 1, markers });
-      return json(res, 200, { ok: true, markers });
+      await writeJson(file, { version: 1, markers, dismissed });
+      return json(res, 200, { ok: true, markers, dismissed });
     }
 
     if (url.pathname === '/api/weak-tracks' && req.method === 'POST') {

@@ -1,6 +1,8 @@
-import { applyOverrides } from '../../../lib/overrides.mjs';
-import { findWeakTopics } from '../weak-topics.mjs';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+
 import { findWeakTracks } from '../weak-tracks.mjs';
+import { weakTopicCandidates } from '../weak-topics.mjs';
 import { round } from './io.mjs';
 import { ensurePeaks, loadSpans, playerScale } from './media.mjs';
 import { effectiveStarts, TODO_ARTIST, TODO_TITLE } from './tracks.mjs';
@@ -51,14 +53,19 @@ const detectWeakTracks = async (state) => {
 
 const detectWeakTopics = async (state) => {
   if (state.frozen) return;
+  if (!existsSync(path.join(state.root, 'data/transcripts', `${state.id}.json`))) {
+    console.log('  słabe wejścia: pominięte — brak transkryptu');
+    return;
+  }
   const spans = await loadSpans(state);
   const scale = await playerScale(state);
-  const effective = applyOverrides(state.episode, state.override);
-  const markers = findWeakTopics({
-    tracks: [...(effective?.tracks ?? []), ...(state.override.addTracks ?? [])],
-    topics: [...(effective?.topics ?? []), ...(state.override.addTopics ?? [])],
-    speech: (spans?.spans ?? []).map((span) => ({ start: span.start * scale, end: span.end * scale })),
+  const markers = weakTopicCandidates({
+    episode: state.episode,
+    override: state.override,
+    spans,
+    scale,
     minGapSec: state.opts.minGapSec,
+    dismissed: state.weakTopicsDismissed ?? [],
   });
   const previous = state.artifacts.weakTopics ?? [];
   state.artifacts.weakTopics = markers;

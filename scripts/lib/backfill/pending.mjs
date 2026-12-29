@@ -1,8 +1,11 @@
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 
 import { applyOverrides } from '../../../lib/overrides.mjs';
 import { isTechnicalTitle } from '../../../site/src/lib/titles.ts';
 import { reviewKeyOf } from '../markers.mjs';
+import { scaleOf } from '../timeline.mjs';
+import { weakTopicCandidates } from '../weak-topics.mjs';
 import { isTopicGap, isTrackGap } from './gap.mjs';
 import { readJson } from './io.mjs';
 import { normalizeOverride } from './state.mjs';
@@ -43,9 +46,26 @@ const hasBrokenTopic = (episode, override) => {
   return topics.some((topic) => isTopicGap(topic));
 };
 
-const artifactHasMarkers = async (root, id, file) => {
-  const doc = await readJson(path.join(root, 'data/artifacts', id, file), { markers: [] });
-  return (doc.markers ?? []).length > 0;
+const readArtifact = async (root, id, file) => {
+  const doc = await readJson(path.join(root, 'data/artifacts', id, file), { markers: [], dismissed: [] });
+  return { markers: doc.markers ?? [], dismissed: doc.dismissed ?? [] };
+};
+
+const detectWeakTopics = async ({ root, entry, episode, override, peaksIndex, opts }) => {
+  if (!existsSync(path.join(root, 'data/transcripts', `${entry.id}.json`))) return false;
+  const spans = await readJson(path.join(root, 'data/artifacts', entry.id, 'speech-spans.json'), null);
+  const weakDoc = await readArtifact(root, entry.id, 'weak-topics.json');
+  const scale = scaleOf({ episode, peaksInfo: peaksIndex.episodes?.[entry.id], spans });
+  return (
+    weakTopicCandidates({
+      episode,
+      override,
+      spans,
+      scale,
+      minGapSec: opts.minGapSec ?? 120,
+      dismissed: weakDoc.dismissed,
+    }).length > 0
+  );
 };
 
 const loadEpisode = async (root, id) => {
@@ -67,6 +87,7 @@ const loadTitles = async (root) => {
 
 export const pendingTargets = async ({ root, catalog, frozen, opts }) => {
   const titles = await loadTitles(root);
+  const peaksIndex = await readJson(path.join(root, 'data/peaks/index.json'), { episodes: {} });
   const selected = [];
   for (const entry of catalog.episodes ?? []) {
     if (frozen.has(entry.id) && !opts.includePartial) continue;
@@ -77,8 +98,9 @@ export const pendingTargets = async ({ root, catalog, frozen, opts }) => {
       selected.push(entry);
       continue;
     }
-    const artifact = (await artifactHasMarkers(root, entry.id, 'weak-topics.json')) ||
-      (await artifactHasMarkers(root, entry.id, 'weak-tracks.json'));
+    const weakTopics = await readArtifact(root, entry.id, 'weak-topics.json');
+    const weakTracks = await readArtifact(root, entry.id, 'weak-tracks.json');
+    const artifact = weakTopics.markers.length > 0 || weakTracks.markers.length > 0;
     const relabel = collectRelabel({ episode, override, relabelRaw: Boolean(opts.relabelRaw), frozen: frozen.has(entry.id) });
     const work =
       hasBrokenTrack(episode, override) ||
@@ -87,7 +109,9 @@ export const pendingTargets = async ({ root, catalog, frozen, opts }) => {
       !(episode.credits ?? []).length ||
       (!titles[entry.id] && isTechnicalTitle(entry.title)) ||
       relabel.length > 0;
-    if (artifact || work) selected.push(entry);
+    const weakWork =
+      !frozen.has(entry.id) && (await detectWeakTopics({ root, entry, episode, override, peaksIndex, opts }));
+    if (artifact || work || weakWork) selected.push(entry);
   }
   return selected;
 };
