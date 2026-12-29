@@ -61,10 +61,12 @@ const nearestSpeechStart = (time, speech, maxDistanceSec) => {
 };
 
 const findTopicSnap = (time, options) => {
-  const { speech, peaks, perSec, threshold, skipBeforeSec, minTopicDeltaSec, topicBackSec, topicForwardSec, topicSpeechSearchSec, topicSpeechLeadSec } = options;
+  const { speech, speechBlocks, peaks, perSec, threshold, skipBeforeSec, minTopicDeltaSec, topicBackSec, topicForwardSec, topicSpeechSearchSec, topicSpeechLeadSec } = options;
   if (time < skipBeforeSec) return null;
   const inside = speech.find((span) => span.start <= time && span.end >= time);
-  const speechStart = inside ? inside.start : nearestSpeechStart(time, speech, topicSpeechSearchSec);
+  const block = speechBlocks.find((span) => span.start <= time && span.end >= time);
+  const useBlock = block && time - block.start <= Math.min(topicSpeechSearchSec, 14);
+  const speechStart = useBlock ? block.start : inside ? inside.start : nearestSpeechStart(time, speech, topicSpeechSearchSec);
   if (speechStart !== null) {
     const candidate = round(speechStart + topicSpeechLeadSec);
     return Math.abs(candidate - time) >= minTopicDeltaSec ? candidate : null;
@@ -89,15 +91,20 @@ const musicAfterAnnouncement = (time, previous, { markerStarts, speechLeadSec, a
 };
 
 const findTrackSnap = (time, options) => {
-  const { speech, peaks, perSec, threshold, skipBeforeSec, minTrackDeltaSec, speechLeadSec, trackBackSec } = options;
+  const { speech, speechBlocks, peaks, perSec, threshold, skipBeforeSec, minTrackDeltaSec, speechLeadSec, trackBackSec, transcriptEnds, transcriptGuardSec, transcriptBlocks, markerStarts, maxForwardSec = 30 } = options;
   if (time < skipBeforeSec) return null;
-  const inside = speech.find((span) => span.start <= time && span.end >= time);
+  const inside =
+    speechBlocks?.find((span) => span.start <= time && span.end >= time) ??
+    speech.find((span) => span.start <= time && span.end >= time) ??
+    (transcriptBlocks?.length ? transcriptBlocks.find((block) => block.start <= time && block.end >= time) : null);
   if (inside) {
-    // Długi blok mowy pod znacznikiem to najpewniej prowadzący w intrze, nie spóźniony start.
-    if (inside.end - time > 3) return null;
     const candidate = round(inside.end + speechLeadSec);
-    return candidate - time >= minTrackDeltaSec ? candidate : null;
+    if (candidate - time < minTrackDeltaSec) return null;
+    const next = markerStarts.filter((start) => start > time + 0.01).sort((left, right) => left - right)[0];
+    if (next !== undefined && candidate >= next) return null;
+    return candidate;
   }
+  if (transcriptEnds?.some((end) => Math.abs(end - time) <= transcriptGuardSec)) return null;
   const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
   if (peaks[frame] < threshold) return null;
   const previous = speech.filter((span) => span.end <= time).sort((left, right) => right.end - left.end)[0];
@@ -111,6 +118,7 @@ export function snapMarkers({
   tracks = [],
   topics = [],
   speech = [],
+  transcript = [],
   peaks,
   perSec,
   scale = 1,
@@ -121,20 +129,46 @@ export function snapMarkers({
   minTopicDeltaSec = 0.3,
   minTrackDeltaSec = 0.5,
   speechLeadSec = 0.15,
+  speechBlockGapSec = 1.5,
   topicBackSec = 8,
   topicForwardSec = 0.5,
   topicSpeechSearchSec = 30,
   topicSpeechLeadSec = -0.25,
   trackBackSec = 10,
   announcementGapSec = 25,
+  transcriptGuardSec = 0.4,
 }) {
   if (!peaks?.length || !(perSec > 0)) return [];
   const threshold = activityThreshold(peaks);
   const scaledSpeech = speech
     .map((span) => ({ start: round(span.start * scale), end: round(span.end * scale) }))
     .sort((left, right) => left.start - right.start);
+  const speechBlocks = [];
+  for (const span of scaledSpeech) {
+    const last = speechBlocks.at(-1);
+    if (last && span.start - last.end <= speechBlockGapSec) last.end = Math.max(last.end, span.end);
+    else speechBlocks.push({ ...span });
+  }
+  const scaledTranscript = transcript
+    .map((segment) => ({ start: round(segment.start * scale), end: round(segment.end * scale) }))
+    .filter((segment) => Number.isFinite(segment.start) && Number.isFinite(segment.end))
+    .sort((left, right) => left.start - right.start);
+  const durations = scaledTranscript.map((segment) => segment.end - segment.start).sort((left, right) => left - right);
+  const wordLevel = durations.length > 0 && durations[Math.floor(durations.length / 2)] <= 2.5;
+  const transcriptBlocks = [];
+  if (wordLevel) {
+    for (const segment of scaledTranscript) {
+      const last = transcriptBlocks.at(-1);
+      if (last && segment.start - last.end <= 0.75) last.end = Math.max(last.end, segment.end);
+      else transcriptBlocks.push({ ...segment });
+    }
+  }
   const options = {
     speech: scaledSpeech,
+    speechBlocks,
+    transcriptEnds: wordLevel ? scaledTranscript.map((segment) => segment.end) : [],
+    transcriptBlocks,
+    transcriptGuardSec,
     peaks,
     perSec,
     threshold,

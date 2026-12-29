@@ -8,6 +8,8 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 
+import { scaleOf } from './lib/timeline.mjs';
+
 const args = new Map();
 for (let index = 2; index < process.argv.length; index += 1) {
   const token = process.argv[index];
@@ -40,11 +42,9 @@ const spans = JSON.parse(await readFile(spansPath, 'utf8'));
 
 // Wejścia i utwory muszą być w jednej skali: dane trzymamy w czasie odtwarzacza,
 // a VAD liczy czas dekodowanego audio.
+const peaksIndex = await readFile('data/peaks/index.json', 'utf8').then(JSON.parse).catch(() => ({ episodes: {} }));
 const scale =
-  Number(args.get('scale')) ||
-  (episode.audioDurationSec > 0 && episode.durationSec > 0
-    ? episode.durationSec / episode.audioDurationSec
-    : 1);
+  Number(args.get('scale')) || scaleOf({ episode, peaksInfo: peaksIndex.episodes?.[id], spans });
 const duration = episode.durationSec ?? (spans.durationSec ? spans.durationSec * scale : 0);
 if (!duration) {
   console.error('Nieznana długość nagrania.');

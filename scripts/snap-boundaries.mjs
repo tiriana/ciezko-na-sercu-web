@@ -12,6 +12,8 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 
+import { scaleOf } from './lib/timeline.mjs';
+
 const round2 = (value) => Math.round(value * 100) / 100;
 
 export function snapBoundaries(tracks, topics, segments, options = {}) {
@@ -118,6 +120,13 @@ const frozen = frozenEpisodes(root);
 const skippedFrozen = targets.filter((entry) => frozen.has(entry.id));
 const writable = targets.filter((entry) => !frozen.has(entry.id));
 
+const peaksIndex = (() => {
+  try {
+    return readJson(path.join(root, 'data/peaks/index.json'));
+  } catch {
+    return { episodes: {} };
+  }
+})();
 const rows = [];
 const allCorrections = [];
 const allSkipped = [];
@@ -140,7 +149,17 @@ for (const entry of writable) {
   }
   if (!episode.tracks?.length || !transcript.segments?.length) continue;
 
-  const result = snapBoundaries(episode.tracks, episode.topics ?? [], transcript.segments);
+  let spansArtifact = null;
+  try {
+    spansArtifact = readJson(path.join(root, 'data/artifacts', entry.id, 'speech-spans.json'));
+  } catch {}
+  const scale = scaleOf({ episode, peaksInfo: peaksIndex.episodes?.[entry.id], spans: spansArtifact });
+  const segments = (transcript.segments ?? []).map((segment) => ({
+    ...segment,
+    start: segment.start * scale,
+    end: segment.end * scale,
+  }));
+  const result = snapBoundaries(episode.tracks, episode.topics ?? [], segments);
   totalTooLarge += result.tooLarge;
   totalUnresolved += result.unresolved;
   if (result.fixed + result.tooLarge + result.unresolved === 0) continue;

@@ -12,6 +12,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 
 import { applyOverrides } from '../lib/overrides.mjs';
+import { scaleOf } from './lib/timeline.mjs';
 import { findWeakMarkers } from './lib/weak-markers.mjs';
 
 const readJson = (file, fallback = null) => {
@@ -45,7 +46,7 @@ if (targets.some((entry) => !entry)) {
   process.exit(1);
 }
 
-const effectiveStarts = (id) => {
+const loadEpisodeStarts = (id) => {
   const episode = readJson(path.join(root, 'data/episodes', `${id}.json`), null);
   if (!episode) return null;
   const override = readJson(path.join(root, 'data/overrides', `${id}.json`), {});
@@ -56,7 +57,7 @@ const effectiveStarts = (id) => {
     ...(override.addTracks ?? []).map((track) => Number(track.start)),
     ...(override.addTopics ?? []).map((topic) => Number(topic.start)),
   ];
-  return [...new Set(starts.filter(Number.isFinite))];
+  return { episode, starts: [...new Set(starts.filter(Number.isFinite))] };
 };
 
 const peaksIndex = readJson(path.join(root, 'data/peaks/index.json'), { episodes: {} });
@@ -76,16 +77,17 @@ for (const entry of targets) {
     failures += 1;
     continue;
   }
-  const starts = effectiveStarts(id);
-  if (!starts) {
+  const loaded = loadEpisodeStarts(id);
+  if (!loaded) {
     console.error(`${entry.date} ${entry.id.slice(0, 8)}: brak opracowania odcinka`);
     failures += 1;
     continue;
   }
+  const scale = scaleOf({ episode: loaded.episode, peaksInfo, spans });
   const markers = findWeakMarkers({
     peaks: readFileSync(peaksPath),
-    speech: spans.spans ?? [],
-    starts,
+    speech: (spans.spans ?? []).map((span) => ({ start: span.start * scale, end: span.end * scale })),
+    starts: loaded.starts,
     perSec: peaksInfo.perSec,
   });
   if (write) {

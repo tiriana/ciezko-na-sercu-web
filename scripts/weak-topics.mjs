@@ -13,6 +13,7 @@ import path from 'node:path';
 
 import { applyOverrides } from '../lib/overrides.mjs';
 import { frozenEpisodes } from './frozen.mjs';
+import { scaleOf } from './lib/timeline.mjs';
 import { findWeakTopics } from './lib/weak-topics.mjs';
 
 const readJson = (file, fallback = null) => {
@@ -55,6 +56,7 @@ if (targets.some((entry) => !entry)) {
 }
 
 const frozen = frozenEpisodes(root);
+const peaksIndex = readJson(path.join(root, 'data/peaks/index.json'), { episodes: {} });
 let failures = 0;
 for (const entry of targets) {
   const id = entry.id;
@@ -71,7 +73,7 @@ for (const entry of targets) {
   const override = readJson(path.join(root, 'data/overrides', `${id}.json`), {});
   const effective = applyOverrides(episode, override);
   const spans = readJson(path.join(root, 'data/artifacts', id, 'speech-spans.json'), null);
-  const scale = episode.audioDurationSec > 0 && episode.durationSec > 0 ? episode.durationSec / episode.audioDurationSec : 1;
+  const scale = scaleOf({ episode, peaksInfo: peaksIndex.episodes?.[id], spans });
   const speech = (spans?.spans ?? []).map((span) => ({ start: span.start * scale, end: span.end * scale }));
   const markers = findWeakTopics({
     tracks: [...(effective?.tracks ?? []), ...(override.addTracks ?? [])],

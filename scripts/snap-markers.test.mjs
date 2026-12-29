@@ -36,6 +36,20 @@ test('wejście w mowie cofa się do początku bloku mowy', () => {
   assert.equal(moves[0].to, 2.95);
 });
 
+
+test('wejście w pauzie wewnątrz mowy cofa się do początku całej wypowiedzi', () => {
+  const moves = snap({
+    topics: [{ start: 4.5, label: 'Temat', _baseIndex: 0 }],
+    speech: [
+      { start: 3, end: 4 },
+      { start: 4.3, end: 5 },
+      { start: 5.2, end: 9 },
+    ],
+  });
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 2.75);
+});
+
 test('początek utworu w końcówce mowy przechodzi za jej koniec', () => {
   const moves = snap({
     tracks: [{ start: 6.5, artist: 'Zespół', title: 'Utwór', _index: 0 }],
@@ -45,12 +59,25 @@ test('początek utworu w końcówce mowy przechodzi za jej koniec', () => {
   assert.equal(moves[0].to, 7.15);
 });
 
-test('początek utworu głęboko w długiej mowie zostaje nietknięty', () => {
+test('początek utworu w długiej mowie przechodzi za jej koniec', () => {
   const moves = snap({
     tracks: [{ start: 4, artist: 'Zespół', title: 'Utwór', _index: 0 }],
     speech: [{ start: 3, end: 10 }],
   });
-  assert.deepEqual(moves, []);
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 10.15);
+});
+
+test('pauza w mowie nie zostawia znacznika utworu między słowami', () => {
+  const moves = snap({
+    tracks: [{ start: 5.2, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+    speech: [
+      { start: 3, end: 5 },
+      { start: 5.4, end: 9.5 },
+    ],
+  });
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 9.65);
 });
 
 test('czas mowy przeliczany jest skalą odtwarzacza', () => {
@@ -72,6 +99,23 @@ test('znaczniki z „ok” i zmienione ręcznie są pomijane', () => {
     []
   );
   assert.deepEqual(snap({ tracks: [track], topics: [topic], speech, protectedTracks: new Set([0]), protectedTopics: new Set([0]) }), []);
+});
+
+test('krótki segment transkryptu przedłuża mowę, gdy VAD zgubił koniec zdania', () => {
+  const moves = snapMarkers({
+    peaks: peaks(400, [[120, 400]]),
+    perSec: PER_SEC,
+    skipBeforeSec: 0,
+    tracks: [{ start: 6.5, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+    speech: [{ start: 3, end: 5 }],
+    transcript: [
+      { start: 3, end: 4.5 },
+      { start: 5.5, end: 6.4 },
+      { start: 6.4, end: 7.9 },
+    ],
+  }).filter((move) => move.kind === 'track');
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 8.05);
 });
 
 test('utwór po zapowiedzi na cichym wstępie zaczyna się zaraz po ostatnim słowie', () => {
@@ -96,6 +140,13 @@ test('mowa sprzed poprzedniego znacznika nie przesuwa utworu', () => {
     speech: [{ start: 0.5, end: 2.5 }],
   });
   assert.deepEqual(moves, []);
+});
+
+test('skala odtwarzacza wynika z peaks i speech-spans, a bez nich z odcinka', async () => {
+  const { scaleOf } = await import('./lib/timeline.mjs');
+  assert.equal(scaleOf({ peaksInfo: { durationSec: 997.707 }, spans: { durationSec: 1000 } }), 997.707 / 1000);
+  assert.equal(scaleOf({ episode: { durationSec: 900, audioDurationSec: 1000 } }), 0.9);
+  assert.equal(scaleOf({}), 1);
 });
 
 test('--write bez odcinków kończy się błędem', () => {

@@ -116,8 +116,16 @@ export function snapTopics(topics, segments, durationSec, options = {}) {
 }
 
 import { frozenEpisodes } from './frozen.mjs';
+import { scaleOf } from './lib/timeline.mjs';
 
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
+const tryJson = (file) => {
+  try {
+    return readJson(file);
+  } catch {
+    return null;
+  }
+};
 const root = process.cwd();
 const catalog = readJson(path.join(root, 'data/catalog.json'));
 const byKey = new Map();
@@ -217,9 +225,17 @@ for (const entry of targets.filter((item) => !frozen.has(item.id))) {
   }
   if (!episode.topics?.length || !transcript.segments?.length) continue;
 
+  const peaksInfo = tryJson(path.join(root, 'data/peaks/index.json'))?.episodes?.[entry.id];
+  const spansArtifact = tryJson(path.join(root, 'data/artifacts', entry.id, 'speech-spans.json'));
+  const scale = scaleOf({ episode, peaksInfo, spans: spansArtifact });
+  const scaledSegments = (transcript.segments ?? []).map((segment) => ({
+    ...segment,
+    start: segment.start * scale,
+    end: segment.end * scale,
+  }));
   const durationSec = Math.max(
     episode.durationSec ?? 0,
-    transcript.windows?.reduce((max, window) => Math.max(max, window.end ?? 0), 0) ?? 0
+    scaledSegments.reduce((max, segment) => Math.max(max, segment.end ?? 0), 0)
   );
   // Transkrypt gęsty nie odcina muzyki, więc segment może zaczynać się w środku
   // utworu. Temat nie może tam trafić — inaczej nachodzi na blok muzyczny.
@@ -228,7 +244,7 @@ for (const entry of targets.filter((item) => !frozen.has(item.id))) {
     end: track.end ?? track.start + (track.durationSec ?? 0),
   }));
   const insideTrack = (time) => trackSpans.some((span) => time >= span.start - 1 && time < span.end - 1);
-  const segments = (transcript.segments ?? []).filter((segment) => !insideTrack(segment.start));
+  const segments = scaledSegments.filter((segment) => !insideTrack(segment.start));
 
   const input = episode.topics.map((topic) => ({ time: topic.start, topic: topic.label }));
   // `--sort-only` zostawia etykiety tam, gdzie stoją: sortowanie i przycinanie

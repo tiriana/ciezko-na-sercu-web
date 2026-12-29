@@ -18,6 +18,7 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 
 import { isTechnicalTitle } from '../site/src/lib/titles.ts';
 import { askJson, describeCandidates } from './lib/llm.mjs';
+import { scaleOf } from './lib/timeline.mjs';
 import { hasSpeechNear } from './lib/weak-topics.mjs';
 import { frozenEpisodes } from './frozen.mjs';
 
@@ -341,11 +342,25 @@ for (const entry of selected) {
   const weakPending = weakCandidates.length > 0 && !frozen.has(entry.id);
   if (!needsSummary && relabel.length === 0 && !needsCredits && !needsTitle && !weakPending) continue;
 
-  const transcript = await readJson(`data/transcripts/${entry.id}.json`).catch(() => null);
-  if (!transcript) {
+  const rawTranscript = await readJson(`data/transcripts/${entry.id}.json`).catch(() => null);
+  if (!rawTranscript) {
     console.log(`— ${entry.slug}: brak transkryptu`);
     continue;
   }
+  const peaksInfo = (await readJson('data/peaks/index.json').catch(() => null))?.episodes?.[entry.id];
+  const spansArtifact = await readJson(`data/artifacts/${entry.id}/speech-spans.json`).catch(() => null);
+  const scale = scaleOf({ episode, peaksInfo, spans: spansArtifact });
+  const transcript =
+    scale === 1
+      ? rawTranscript
+      : {
+          ...rawTranscript,
+          segments: (rawTranscript.segments ?? []).map((segment) => ({
+            ...segment,
+            start: segment.start * scale,
+            end: segment.end * scale,
+          })),
+        };
 
   // Notatki z całego transkryptu i odpowiedź zbiorcza służą streszczeniu i tytułowi.
   // Etykiety wejść pytamy punktowo (własnym kontekstem), więc naprawa samych `#TODO`
@@ -470,7 +485,6 @@ for (const entry of selected) {
   let credits = null;
   if (needsCredits) {
     try {
-      const transcript = await readJson(`data/transcripts/${entry.id}.json`).catch(() => null);
       if (transcript?.segments?.length) {
         const response = (await askCredits(creditsPrompt(episode, transcript))).data ?? {};
         const seen = new Set();

@@ -13,6 +13,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 import { askJson } from './lib/llm.mjs';
+import { scaleOf } from './lib/timeline.mjs';
 
 const args = new Map();
 for (let index = 2; index < process.argv.length; index += 1) {
@@ -147,11 +148,18 @@ for (const key of wanted) {
 
   const episodePath = `data/episodes/${id}.json`;
   const episode = await readJson(episodePath);
-  const transcript = await readJson(`data/transcripts/${id}.json`).catch(() => null);
-  if (!transcript?.segments?.length) {
+  const rawTranscript = await readJson(`data/transcripts/${id}.json`).catch(() => null);
+  if (!rawTranscript?.segments?.length) {
     console.error(`— ${id.slice(0, 8)}: brak transkryptu`);
     continue;
   }
+  const peaksInfo = (await readJson('data/peaks/index.json').catch(() => null))?.episodes?.[id];
+  const spansArtifact = await readJson(`data/artifacts/${id}/speech-spans.json`).catch(() => null);
+  const scale = scaleOf({ episode, peaksInfo, spans: spansArtifact });
+  const transcript = {
+    ...rawTranscript,
+    segments: rawTranscript.segments.map((segment) => ({ ...segment, start: segment.start * scale, end: segment.end * scale })),
+  };
   const topics = episode.topics ?? [];
   // Whisper transkrybuje też muzykę (halucynacje), więc bloki liczymy tylko
   // z segmentów poza blokami utworów — tak samo robi snap-topics.

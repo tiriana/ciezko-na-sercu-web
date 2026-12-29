@@ -105,6 +105,7 @@ for (const entry of targets) {
   const peaksPath = path.join(root, 'data/peaks', `${entry.id}.bin`);
   const episode = readJson(episodePath);
   const spans = readJson(spansPath);
+  const transcript = readJson(path.join(root, 'data/transcripts', `${entry.id}.json`));
   const peaksInfo = peaksIndex.episodes?.[entry.id];
   if (!episode || !spans?.spans?.length || !peaksInfo || !existsSync(peaksPath)) {
     skippedData += 1;
@@ -125,6 +126,7 @@ for (const entry of targets) {
     tracks,
     topics,
     speech: spans.spans,
+    transcript: transcript?.segments ?? [],
     peaks,
     perSec: peaksInfo.perSec,
     scale,

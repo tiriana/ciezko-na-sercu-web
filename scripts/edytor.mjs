@@ -30,7 +30,7 @@ import {
   validateSavePayload,
 } from '../lib/overrides.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
-import { mediaDurationOf, timelineFor } from './lib/timeline.mjs';
+import { mediaDurationOf, scaleOf, timelineFor } from './lib/timeline.mjs';
 import { findWeakMarkers } from './lib/weak-markers.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 
@@ -286,6 +286,12 @@ const ensureAudio = async (id, audioUrl) => {
   return job;
 };
 
+const scaleForEpisode = async (episode, id, entry) => {
+  const known = scaleOf({ episode });
+  if (episode?.durationSec > 0 && episode?.audioDurationSec > 0) return known;
+  return (await timelineFor(entry.audioUrl, id)).scale || 1;
+};
+
 const recognizeWithShazam = async (episode, id, entry, start, end) => {
   let scale = episode?.durationSec > 0 && episode?.audioDurationSec > 0
     ? episode.durationSec / episode.audioDurationSec
@@ -380,8 +386,15 @@ const handleRequest = async (req, res) => {
         const spans = await readJson(join(DATA, 'artifacts', id, 'speech-spans.json'), null);
         if (!spans) return json(res, 409, { error: 'brak bloków mowy tego odcinka — bez nich nie odróżnię muzyki od rozmowy' });
         const peaks = await loadPeaks(id, entry.audioUrl);
+        const episode = await readJson(join(DATA, 'episodes', `${id}.json`), null);
+        const scale = await scaleForEpisode(episode, id, entry);
         const starts = (payload.starts ?? []).map(Number).filter(Number.isFinite);
-        markers = findWeakMarkers({ peaks, speech: spans.spans ?? [], starts });
+        markers = findWeakMarkers({
+          peaks,
+          speech: (spans.spans ?? []).map((span) => ({ start: span.start * scale, end: span.end * scale })),
+          starts,
+          perSec: PEAKS_PER_SEC,
+        });
       }
       await mkdir(dirname(file), { recursive: true });
       await writeJson(file, { version: 1, markers });
@@ -496,12 +509,14 @@ const handleRequest = async (req, res) => {
           return json(res, 502, { error: `API Radia: ${error.message}` });
         }
       }
+      const episode = await readJson(join(DATA, 'episodes', `${id}.json`), null);
+      const scale = await scaleForEpisode(episode, id, entry);
       const candidates = (playlist.songs ?? []).filter(
         (song) => Number.isFinite(song.offsetSec) && (song.artist || song.title)
       );
       let best = null;
       for (const song of candidates) {
-        const diff = Math.abs(song.offsetSec - start);
+        const diff = Math.abs(song.offsetSec * scale - start);
         if (!best || diff < best.diff) best = { song, diff };
       }
       if (!best || best.diff > 90) return json(res, 200, { found: false });

@@ -23,7 +23,7 @@ import { lookupAlbum } from './lib/album-lookup.mjs';
 import { reviewKeyOf } from './lib/markers.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';
-import { mediaDurationOf, timelineFor } from './lib/timeline.mjs';
+import { mediaDurationOf, scaleOf } from './lib/timeline.mjs';
 import { findWeakMarkers } from './lib/weak-markers.mjs';
 
 const run = promisify(execFile);
@@ -152,11 +152,11 @@ const fetchPlaylist = async (date) => {
   return { version: 1, date, showStart: show.Start, source: api, songs };
 };
 
-const matchRadio = (songs, start) => {
+const matchRadio = (songs, start, scale = 1) => {
   let best = null;
   for (const song of songs) {
     if (!Number.isFinite(song.offsetSec) || (!song.artist && !song.title)) continue;
-    const diff = Math.abs(song.offsetSec - start);
+    const diff = Math.abs(song.offsetSec * scale - start);
     if (!best || diff < best.diff) best = { song, diff };
   }
   return best && best.diff <= 90 ? best : null;
@@ -267,6 +267,11 @@ for (const entry of targets) {
       console.log(`  waveform: błąd liczenia — ${error.message}`);
     }
   }
+  const playerScale = scaleOf({
+    episode: { ...episode, durationSec: Number(episode.durationSec) || peaksDuration },
+    peaksInfo: peaksBuffer && peaksDuration ? { durationSec: peaksDuration } : peaksInfo,
+    spans,
+  });
   let weak = [];
   let weakSearched = false;
   if (!spans || !peaksBuffer) {
@@ -274,7 +279,7 @@ for (const entry of targets) {
   } else {
     weak = findWeakMarkers({
       peaks: peaksBuffer,
-      speech: spans.spans ?? [],
+      speech: (spans.spans ?? []).map((span) => ({ start: span.start * playerScale, end: span.end * playerScale })),
       starts: effectiveStarts(episode, override),
       perSec: peaksPerSec,
     });
@@ -332,7 +337,7 @@ for (const entry of targets) {
   const remaining = [];
   for (const item of candidates) {
     const start = Number(item.track.start);
-    const radio = matchRadio(songs, start);
+    const radio = matchRadio(songs, start, playerScale);
     if (radio) {
       const song = radio.song;
       if (song.artist?.trim()) item.track.artist = song.artist.trim();
@@ -356,11 +361,7 @@ for (const entry of targets) {
     console.log(`  Shazam: pominięty — brak audioUrl (${stillTodo.length} utworów)`);
   } else if (stillTodo.length > 0) {
     let audio = null;
-    let scale = 1;
     try {
-      let storedScale = episode.durationSec > 0 && episode.audioDurationSec > 0 ? episode.durationSec / episode.audioDurationSec : null;
-      if (!storedScale) storedScale = (await timelineFor(entry.audioUrl, id)).scale || 1;
-      scale = storedScale;
       audio = await ensureAudio(id, entry.audioUrl);
     } catch (error) {
       for (const item of stillTodo) lookupErrors.add(item.track);
@@ -373,7 +374,7 @@ for (const entry of targets) {
         const start = Number(track.start);
         const end = trackEnd(track, startsNow, duration);
         try {
-          const result = await recognizeMarkerWithShazam({ audioFile: audio, start, end, scale });
+          const result = await recognizeMarkerWithShazam({ audioFile: audio, start, end, scale: playerScale });
           if (result.found && result.title?.trim()) {
             if (result.artist?.trim()) track.artist = result.artist.trim();
             track.title = result.title.trim();
@@ -418,7 +419,7 @@ for (const entry of targets) {
       let best = null;
       for (const item of unmatchedTracks) {
         if (!playlistNameMatches(song, item.track)) continue;
-        const diff = Math.abs(Number(item.track.start) - song.offsetSec);
+        const diff = Math.abs(Number(item.track.start) - song.offsetSec * playerScale);
         if (!best || diff < best.diff) best = { item, diff };
       }
       if (best) unmatchedTracks.delete(best.item);
@@ -427,7 +428,7 @@ for (const entry of targets) {
     const timePairs = [];
     for (const song of unmatchedSongs) {
       for (const item of unmatchedTracks) {
-        const diff = Math.abs(Number(item.track.start) - song.offsetSec);
+        const diff = Math.abs(Number(item.track.start) - song.offsetSec * playerScale);
         if (diff <= 90) timePairs.push({ song, item, diff });
       }
     }
@@ -441,9 +442,9 @@ for (const entry of targets) {
     const missingSongs = unmatchedSongs.filter((song) => !matchedByTime.has(song));
     if (missingSongs.length > 0) {
       const startsNow = effectiveStarts(episode, override).sort((a, b) => a - b);
-      const newStarts = [...startsNow, ...missingSongs.map((song) => song.offsetSec)];
+      const newStarts = [...startsNow, ...missingSongs.map((song) => round(song.offsetSec * playerScale))];
       for (const song of missingSongs) {
-        const start = Number(song.offsetSec);
+        const start = round(Number(song.offsetSec) * playerScale);
         const next = newStarts.filter((value) => value > start + 0.001).sort((a, b) => a - b)[0];
         const requested = next ? next - start : 180;
         const durationSec = Math.max(0, Math.min(requested, duration ? duration - start : requested));

@@ -74,6 +74,7 @@ for (const entry of catalog.episodes ?? []) {
   const baseByKey = new Map(baseMarkers.map((marker) => [marker.key, marker]));
 
   const spans = readJson(path.join(root, 'data/artifacts', entry.id, 'speech-spans.json'));
+  const transcript = readJson(path.join(root, 'data/transcripts', `${entry.id}.json`));
   const peaksPath = path.join(root, 'data/peaks', `${entry.id}.bin`);
   const peaksInfo = peaksIndex.episodes?.[entry.id];
   const peaks = existsSync(peaksPath) ? readFileSync(peaksPath) : null;
@@ -86,6 +87,7 @@ for (const entry of catalog.episodes ?? []) {
       tracks: (episode.tracks ?? []).map((track, index) => ({ ...track, _index: index })),
       topics: (episode.topics ?? []).map((topic, index) => ({ ...topic, _baseIndex: index })),
       speech: spans.spans,
+      transcript: transcript?.segments ?? [],
       peaks,
       perSec: peaksInfo.perSec,
       scale,

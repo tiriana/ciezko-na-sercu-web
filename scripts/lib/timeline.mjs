@@ -72,3 +72,14 @@ export const timelineFor = async (audioUrl, id) => {
 
 /** Czas z dekodowanego audio → czas odtwarzacza. */
 export const toPlayer = (seconds, scale) => (scale > 0 ? round(seconds * scale) : round(seconds));
+
+/** Skala odtwarzacza z gotowych artefaktów: peaks i speech-spans są w różnych osiach. */
+export const scaleOf = ({ episode, peaksInfo, spans } = {}) => {
+  const peaksDur = Number(peaksInfo?.durationSec);
+  const spansDur = Number(spans?.durationSec);
+  if (peaksDur > 0 && spansDur > 0) return peaksDur / spansDur;
+  const mediaDur = Number(episode?.durationSec);
+  const realDur = Number(episode?.audioDurationSec);
+  if (mediaDur > 0 && realDur > 0) return mediaDur / realDur;
+  return 1;
+};
