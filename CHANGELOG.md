@@ -1,3 +1,13 @@
+## [1.97.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.96.1...v1.97.0) (2026-12-29)
+
+### Features
+
+* słabe znaczniki wejścia z luk między utworami ([1aa7dff](https://github.com/tiriana/ciezko-na-sercu-web/commit/1aa7dff3430625006b71990905ae1a275b2073cc))
+
+### Bug Fixes
+
+* naprawa utworów i wejść bez opisu (a5441921-c317-442c-b324-26df34497676, 52436062035) ([09139d9](https://github.com/tiriana/ciezko-na-sercu-web/commit/09139d953e537ba9aadc3b834b23ffe330f634d9))
+
 ## [1.96.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.96.0...v1.96.1) (2026-12-29)
 
 ### Bug Fixes
