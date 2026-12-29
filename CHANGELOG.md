@@ -1,3 +1,9 @@
+## [1.101.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.100.0...v1.101.0) (2026-12-29)
+
+### Features
+
+* wspólne wyszukiwanie danych o utworach (Deezer, iTunes, MusicBrainz, Discogs) ([1fe2571](https://github.com/tiriana/ciezko-na-sercu-web/commit/1fe2571713830183362a73b6c8e1f7993b7b5ff1))
+
 ## [1.100.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.99.0...v1.100.0) (2026-12-29)
 
 ### Features
