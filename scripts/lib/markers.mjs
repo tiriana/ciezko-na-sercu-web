@@ -51,9 +51,24 @@ const onsetAfter = (time, peaks, perSec, threshold, maxForwardSec) => {
   return null;
 };
 
+const nearestSpeechStart = (time, speech, maxDistanceSec) => {
+  let best = null;
+  for (const span of speech) {
+    if (Math.abs(span.start - time) > maxDistanceSec) continue;
+    if (best === null || Math.abs(span.start - time) < Math.abs(best - time)) best = span.start;
+  }
+  return best;
+};
+
 const findTopicSnap = (time, options) => {
-  const { peaks, perSec, threshold, skipBeforeSec, minTopicDeltaSec, topicBackSec, topicForwardSec } = options;
+  const { speech, peaks, perSec, threshold, skipBeforeSec, minTopicDeltaSec, topicBackSec, topicForwardSec, topicSpeechSearchSec, topicSpeechLeadSec } = options;
   if (time < skipBeforeSec) return null;
+  const inside = speech.find((span) => span.start <= time && span.end >= time);
+  const speechStart = inside ? inside.start : nearestSpeechStart(time, speech, topicSpeechSearchSec);
+  if (speechStart !== null) {
+    const candidate = round(speechStart + topicSpeechLeadSec);
+    return Math.abs(candidate - time) >= minTopicDeltaSec ? candidate : null;
+  }
   const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
   if (peaks[frame] >= threshold) {
     const candidate = onsetBefore(time, peaks, perSec, threshold, topicBackSec, 3);
@@ -105,9 +120,11 @@ export function snapMarkers({
   skipBeforeSec = 30,
   minTopicDeltaSec = 0.3,
   minTrackDeltaSec = 0.5,
-  speechLeadSec = 0.3,
+  speechLeadSec = 0.15,
   topicBackSec = 8,
   topicForwardSec = 0.5,
+  topicSpeechSearchSec = 30,
+  topicSpeechLeadSec = -0.25,
   trackBackSec = 10,
   announcementGapSec = 25,
 }) {
@@ -127,6 +144,8 @@ export function snapMarkers({
     speechLeadSec,
     topicBackSec,
     topicForwardSec,
+    topicSpeechSearchSec,
+    topicSpeechLeadSec,
     trackBackSec,
     announcementGapSec,
     markerStarts: [...tracks.map((track) => track.start), ...topics.map((topic) => topic.start)].sort((left, right) => left - right),

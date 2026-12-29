@@ -27,13 +27,22 @@ test('wejście w ciszy przed mową zostaje, gdy następny dźwięk jest daleko',
   assert.deepEqual(moves, []);
 });
 
+test('wejście w mowie cofa się do początku bloku mowy', () => {
+  const moves = snap({
+    topics: [{ start: 4, label: 'Temat', _baseIndex: 0 }],
+    speech: [{ start: 3.2, end: 10 }],
+  });
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 2.95);
+});
+
 test('początek utworu w końcówce mowy przechodzi za jej koniec', () => {
   const moves = snap({
     tracks: [{ start: 6.5, artist: 'Zespół', title: 'Utwór', _index: 0 }],
     speech: [{ start: 3, end: 7 }],
   });
   assert.equal(moves.length, 1);
-  assert.equal(moves[0].to, 7.3);
+  assert.equal(moves[0].to, 7.15);
 });
 
 test('początek utworu głęboko w długiej mowie zostaje nietknięty', () => {
@@ -51,7 +60,7 @@ test('czas mowy przeliczany jest skalą odtwarzacza', () => {
     scale: 0.5,
   });
   assert.equal(moves.length, 1);
-  assert.equal(moves[0].to, 250.3);
+  assert.equal(moves[0].to, 250.15);
 });
 
 test('znaczniki z „ok” i zmienione ręcznie są pomijane', () => {
@@ -75,7 +84,7 @@ test('utwór po zapowiedzi na cichym wstępie zaczyna się zaraz po ostatnim sł
     speech: [{ start: 2, end: 12 }],
   }).filter((move) => move.kind === 'track');
   assert.equal(moves.length, 1);
-  assert.equal(moves[0].to, 12.3);
+  assert.equal(moves[0].to, 12.15);
 });
 
 test('mowa sprzed poprzedniego znacznika nie przesuwa utworu', () => {
