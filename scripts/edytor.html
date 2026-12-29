@@ -2094,7 +2094,11 @@
 
       const openEpisode = async (id, { deferAutoSelection = false } = {}) => {
         const urlNow = new URL(location.href);
-        const wantedMarker = urlNow.searchParams.get('id') === id ? urlNow.searchParams.get('m') : null;
+        const sameEpisodeUrl = urlNow.searchParams.get('id') === id;
+        const wantedMarker = sameEpisodeUrl ? urlNow.searchParams.get('m') : null;
+        const wantedWindow = sameEpisodeUrl ? readWaveWindow(urlNow.searchParams) : null;
+        clearTimeout(waveUrlTimer);
+        waveUrlTimer = 0;
         cancelAutoSave();
         pendingAutoSelection = null;
         pendingDraft = null;
@@ -2118,7 +2122,12 @@
         state.episode = data;
         const link = new URL(location.href);
         link.searchParams.set('id', data.id);
+        if (urlNow.searchParams.get('id') !== data.id) {
+          link.searchParams.delete('start');
+          link.searchParams.delete('span');
+        }
         history.replaceState(null, '', link);
+        if (wantedWindow && !wave.restoreWindow) wave.restoreWindow = wantedWindow;
         reviewed = new Set();
         undoStack.length = 0;
         editBurst.key = null;
@@ -2177,12 +2186,13 @@
         pendingAutoSelection = async () => {
           const [loaded] = await Promise.all([reviewedReady, waveReady]);
           if (!loaded || state.episode?.id !== data.id || wave.id !== data.id || !wave.peaks) return;
+          const keepWindow = wave.restoredWindow;
           const wanted = Number(wantedMarker);
           const target = wantedMarker === null
             ? null
             : [...markerNodes.values()].map((entry) => entry.marker).find((marker) => Math.abs(marker.time - wanted) < 0.006);
-          if (target) selectMarker(target);
-          else selectFirstUnreviewed();
+          if (target) selectMarker(target, { center: !keepWindow });
+          else selectFirstUnreviewed({ center: !keepWindow });
         };
         if (!deferAutoSelection) void pendingAutoSelection();
         offerDraft(data.id);
@@ -2211,6 +2221,41 @@
         pan: null,
         undoTaken: false,
         restoreWindow: null,
+        restoredWindow: false,
+      };
+
+      const WAVE_WINDOW_DEBOUNCE_MS = 300;
+      let waveUrlTimer = 0;
+
+      const readWaveWindow = (params) => {
+        const startParam = params.get('start');
+        const spanParam = params.get('span');
+        if (startParam === null && spanParam === null) return null;
+        const start = Number(startParam);
+        const span = Number(spanParam);
+        if (startParam === null || spanParam === null || !Number.isFinite(start) || !Number.isFinite(span)) return null;
+        if (start < 0 || span <= 0) return null;
+        return { start, span };
+      };
+
+      const syncWaveWindowUrl = () => {
+        waveUrlTimer = 0;
+        if (!wave.peaks || !(wave.duration > 0)) return;
+        const link = new URL(location.href);
+        const full = wave.start <= 0.005 && Math.abs(wave.span - wave.duration) <= 0.005;
+        if (full) {
+          link.searchParams.delete('start');
+          link.searchParams.delete('span');
+        } else {
+          link.searchParams.set('start', wave.start.toFixed(2));
+          link.searchParams.set('span', wave.span.toFixed(2));
+        }
+        if (link.href !== location.href) history.replaceState(null, '', link);
+      };
+
+      const queueWaveWindowUrl = () => {
+        clearTimeout(waveUrlTimer);
+        waveUrlTimer = setTimeout(syncWaveWindowUrl, WAVE_WINDOW_DEBOUNCE_MS);
       };
 
       const clampNumber = (value, low, high) => Math.min(high, Math.max(low, value));
@@ -2697,23 +2742,23 @@
         syncMarkerSelection();
       };
 
-      const selectMarker = (marker) => {
+      const selectMarker = (marker, { center = true } = {}) => {
         if (!marker || !wave.peaks || !(wave.span > 0)) return;
         selectedMarkerKey = marker.key;
         selectedObjectKey = objectKey(marker.object);
-        setWindow(marker.time - wave.span / 2, wave.span);
+        if (center) setWindow(marker.time - wave.span / 2, wave.span);
         syncMarkerSelection();
         // Wiersz tabeli zostaje podświetlony, ale strona się nie przewija: przy pracy
         // na osi waveform musi zostać w miejscu, a tabela bywa daleko poniżej.
       };
 
-      const selectFirstUnreviewed = () => {
+      const selectFirstUnreviewed = (options) => {
         const markers = collectMarkers().sort((left, right) => left.time - right.time);
         const next =
           markers.find((marker) => marker.kind === 'start' && !marker.reviewed) ??
           markers.find((marker) => marker.kind === 'topic' && !marker.reviewed) ??
           null;
-        if (next) selectMarker(next);
+        if (next) selectMarker(next, options);
         else clearMarkerSelection();
       };
 
@@ -3986,6 +4031,7 @@
         wave.start = clampNumber(start, 0, Math.max(0, wave.duration - wave.span));
         renderWave();
         syncPlayhead();
+        queueWaveWindowUrl();
       };
 
       const zoomWave = (factor) => {
@@ -4054,12 +4100,15 @@
       };
 
       const showWaveError = (reason) => {
+        clearTimeout(waveUrlTimer);
+        waveUrlTimer = 0;
         setWaveStatus('');
         setWaveTools(false);
         wave.peaks = null;
         wave.duration = 0;
         wave.span = 0;
         wave.restoreWindow = null;
+        wave.restoredWindow = false;
         $('wave-markers').textContent = '';
         $('wave-playhead').hidden = true;
         $('wave-fallback-reason').textContent = reason;
@@ -4071,11 +4120,14 @@
 
       const openWave = async (id, refresh = false) => {
         const token = (wave.token += 1);
+        clearTimeout(waveUrlTimer);
+        waveUrlTimer = 0;
         wave.id = id;
         wave.peaks = null;
         wave.duration = 0;
         wave.span = 0;
         wave.start = 0;
+        wave.restoredWindow = false;
         clearMarkers();
         $('wave-playhead').hidden = true;
         $('wave-fallback').hidden = true;
@@ -4111,6 +4163,7 @@
           const saved = wave.restoreWindow;
           wave.restoreWindow = null;
           setWindow(saved.start, saved.span);
+          wave.restoredWindow = true;
         }
       };
 
