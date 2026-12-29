@@ -20,7 +20,8 @@ import { applyOverrides, normalize } from '../lib/overrides.mjs';
 import { frozenEpisodes } from './frozen.mjs';
 import { lookupAlbum } from './lib/album-lookup.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
-import { timelineFor } from './lib/timeline.mjs';
+import { peaksFromAudio, resample } from './lib/peaks.mjs';
+import { mediaDurationOf, timelineFor } from './lib/timeline.mjs';
 import { findWeakMarkers } from './lib/weak-markers.mjs';
 
 const run = promisify(execFile);
@@ -212,22 +213,48 @@ for (const entry of targets) {
   const spans = readJson(path.join(root, 'data/artifacts', id, 'speech-spans.json'), null);
   const peaksInfo = peaksIndex.episodes?.[id];
   const peaksPath = path.join(root, 'data/peaks', `${id}.bin`);
+  let peaksBuffer = peaksInfo && existsSync(peaksPath) ? readFileSync(peaksPath) : null;
+  let peaksPerSec = peaksInfo?.perSec ?? 20;
+  let peaksDuration = peaksInfo?.durationSec ?? null;
+  if (!peaksBuffer && entry.audioUrl) {
+    try {
+      console.log('  waveform: brak — liczę z audio…');
+      const raw = await peaksFromAudio(entry.audioUrl, { perSec: 20 });
+      const mediaDuration = await mediaDurationOf(entry.audioUrl);
+      const generated = resample(raw, mediaDuration > 0 ? mediaDuration / (raw.length / 20) : 1);
+      peaksBuffer = generated;
+      peaksPerSec = 20;
+      peaksDuration = Math.round((mediaDuration > 0 ? mediaDuration : generated.length / 20) * 100) / 100;
+      if (write) {
+        mkdirSync(path.join(root, 'data/peaks'), { recursive: true });
+        writeFileSync(peaksPath, generated);
+        const nextIndex = readJson(path.join(root, 'data/peaks/index.json'), { version: 1, perSec: 20, episodes: {} });
+        nextIndex.version = 1;
+        nextIndex.perSec = 20;
+        nextIndex.episodes = { ...(nextIndex.episodes ?? {}), [id]: { audioUrl: entry.audioUrl, perSec: 20, durationSec: peaksDuration, slots: generated.length } };
+        writeJson(path.join(root, 'data/peaks/index.json'), nextIndex);
+      }
+      console.log(`  waveform: policzony (${generated.length} słupków)`);
+    } catch (error) {
+      console.log(`  waveform: błąd liczenia — ${error.message}`);
+    }
+  }
   let weak = [];
   let weakSearched = false;
-  if (!spans || !peaksInfo || !existsSync(peaksPath)) {
+  if (!spans || !peaksBuffer) {
     console.log('  słabe znaczniki: pominięte — brak bloków mowy albo waveformu');
   } else {
     weak = findWeakMarkers({
-      peaks: readFileSync(peaksPath),
+      peaks: peaksBuffer,
       speech: spans.spans ?? [],
       starts: effectiveStarts(episode, override),
-      perSec: peaksInfo.perSec,
+      perSec: peaksPerSec,
     });
     weakSearched = true;
     console.log(`  słabe znaczniki: ${weak.length}`);
   }
 
-  const duration = Number(episode.durationSec) || Number(peaksInfo?.durationSec) || null;
+  const duration = Number(episode.durationSec) || Number(peaksDuration) || null;
   const knownStarts = effectiveStarts(episode, override).sort((a, b) => a - b);
   const weakStarts = weak.map((marker) => marker.start);
   const allStarts = [...knownStarts, ...weakStarts];
