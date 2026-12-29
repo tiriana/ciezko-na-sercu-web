@@ -2,6 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
 import { weakTopicCandidates } from '../weak-topics.mjs';
+import { findWeakTracks } from '../weak-tracks.mjs';
+import { parseArgs } from './cli.mjs';
 import { isGap, isTopicGap, isTrackGap } from './gap.mjs';
 import { collectRelabel } from './topic-work.mjs';
 import { applyWeakResults, prepareWeakTasks } from './weak-topic-work.mjs';
@@ -58,6 +60,25 @@ test('słabe wejście dostaje wpis z końcem luki, remove zapisuje odrzucenie, b
     weakTopicCandidates({ episode, override: {}, dismissed: state.weakTopicsDismissed }),
     []
   );
+});
+
+test('odrzucony słaby utwór nie wraca przy kolejnym wykrywaniu', () => {
+  const peaks = new Array(300).fill(100);
+  for (let index = 100; index < 200; index += 1) peaks[index] = 10;
+  const found = findWeakTracks({ peaks, speech: [], starts: [], perSec: 100 });
+  assert.equal(found.length, 1);
+  assert.equal(found[0].from, 1);
+  assert.equal(found[0].start, 2);
+  assert.deepEqual(
+    findWeakTracks({ peaks, speech: [], starts: [], perSec: 100, dismissed: [{ from: 0.5, to: 2.5 }] }),
+    []
+  );
+});
+
+test('--force z --pending wymaga wyboru odcinków albo limitu', () => {
+  assert.throws(() => parseArgs(['--pending', '--force']), /--episodes albo --limit/);
+  assert.deepEqual(parseArgs(['--pending', '--force', '--limit', '3']).limit, 3);
+  assert.deepEqual(parseArgs(['--pending', '--force', 'abc']).wanted, ['abc']);
 });
 
 test('brak mowy w transkrypcie odrzuca lukę na stałe', () => {

@@ -84,5 +84,8 @@ export const parseArgs = (argv) => {
   opts.only = [...new Set(opts.only)];
   const unknown = opts.only.filter((name) => !STAGES.includes(name));
   if (unknown.length > 0) throw new Error(`Nieznany etap: ${unknown.join(', ')} (dostępne: ${STAGES.join(', ')})`);
+  if (opts.pending && opts.force && opts.wanted.length === 0 && opts.limit === 0) {
+    throw new Error('--force z --pending wymaga --episodes albo --limit');
+  }
   return opts;
 };

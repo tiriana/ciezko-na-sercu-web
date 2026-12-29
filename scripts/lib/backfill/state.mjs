@@ -38,7 +38,9 @@ export const createState = async ({ root, entry, opts, frozen }) => {
   const weakTopicsDoc = await readJson(weakTopicsPath, { version: 1, markers: [], dismissed: [] });
   const weakTopics = weakTopicsDoc.markers ?? [];
   const weakTopicsDismissed = Array.isArray(weakTopicsDoc.dismissed) ? weakTopicsDoc.dismissed : [];
-  const weakTracks = (await readJson(weakTracksPath, { markers: [] })).markers ?? [];
+  const weakTracksDoc = await readJson(weakTracksPath, { version: 1, markers: [], dismissed: [] });
+  const weakTracks = weakTracksDoc.markers ?? [];
+  const weakTracksDismissed = Array.isArray(weakTracksDoc.dismissed) ? weakTracksDoc.dismissed : [];
   return {
     root,
     entry,
@@ -61,6 +63,7 @@ export const createState = async ({ root, entry, opts, frozen }) => {
     playlistPath: path.join(root, 'data/artifacts', id, 'playlist.json'),
     artifacts: { weakTopics, weakTracks, playlist: null },
     weakTopicsDismissed,
+    weakTracksDismissed,
     artifactDirty: { weakTopics: false, weakTracks: false, playlist: false },
     weakSearched: false,
     weakTrackCount: 0,
@@ -123,6 +126,9 @@ const artifactValue = (state, key) => {
   if (key === 'playlist') return state.artifacts.playlist;
   if (key === 'weakTopics') {
     return { version: 1, markers: state.artifacts.weakTopics, dismissed: state.weakTopicsDismissed ?? [] };
+  }
+  if (key === 'weakTracks') {
+    return { version: 1, markers: state.artifacts.weakTracks, dismissed: state.weakTracksDismissed ?? [] };
   }
   return { version: 1, markers: state.artifacts[key] };
 };

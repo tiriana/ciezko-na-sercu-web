@@ -226,6 +226,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DISCOGS_CONSUMER_KEY: ${{ secrets.DISCOGS_CONSUMER_KEY }}
+          DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
           EPISODES: ${{ inputs.episodes }}
           LIMIT: ${{ inputs.limit }}
           ENRICH_MODELS: ${{ inputs.model }}

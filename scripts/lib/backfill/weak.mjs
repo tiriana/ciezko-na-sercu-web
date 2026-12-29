@@ -41,6 +41,7 @@ const detectWeakTracks = async (state) => {
     speech: (spans.spans ?? []).map((span) => ({ start: span.start * scale, end: span.end * scale })),
     starts: effectiveStarts(state.episode, state.override),
     perSec: state.peaksPerSec,
+    dismissed: state.weakTracksDismissed ?? [],
   });
   state.weakSearched = true;
   state.weakTrackCount = weak.length;

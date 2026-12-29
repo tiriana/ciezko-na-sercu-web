@@ -1,4 +1,4 @@
-import { lookupAlbum } from '../album-lookup.mjs';
+import { lookupAlbum } from '../song-search.mjs';
 import { isTrackGap } from './gap.mjs';
 import { clean, isTrackOk } from './tracks.mjs';
 

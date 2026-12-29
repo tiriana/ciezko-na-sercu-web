@@ -71,6 +71,7 @@ test('odrzucona luka jest pomijana, a dopisanie zakresu jest idempotentne', () =
   const once = addDismissedRange([], { from: 300, to: 600 });
   assert.deepEqual(once, [{ from: 300, to: 600 }]);
   assert.deepEqual(addDismissedRange(once, { from: 300, to: 600 }), once);
+  assert.deepEqual(addDismissedRange([], { start: 2, from: 1, silence: 1 }), [{ from: 1, to: 2 }]);
 });
 
 test('kandydaci liczą się z efektywnych danych, skali i ukrytych wejść', () => {

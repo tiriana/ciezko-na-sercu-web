@@ -99,8 +99,7 @@ export const pendingTargets = async ({ root, catalog, frozen, opts }) => {
       continue;
     }
     const weakTopics = await readArtifact(root, entry.id, 'weak-topics.json');
-    const weakTracks = await readArtifact(root, entry.id, 'weak-tracks.json');
-    const artifact = weakTopics.markers.length > 0 || weakTracks.markers.length > 0;
+    const artifact = weakTopics.markers.length > 0;
     const relabel = collectRelabel({ episode, override, relabelRaw: Boolean(opts.relabelRaw), frozen: frozen.has(entry.id) });
     const work =
       hasBrokenTrack(episode, override) ||

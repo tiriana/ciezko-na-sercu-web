@@ -1,4 +1,7 @@
 import { applyOverrides } from '../../lib/overrides.mjs';
+import { isDismissedGap } from './weak-dismissed.mjs';
+
+export { addDismissedRange, isDismissedGap } from './weak-dismissed.mjs';
 
 export const WEAK_TOPIC_LABEL = '#TODO - sprawdź, czy tu jest mowa';
 
@@ -17,27 +20,6 @@ const trackEnd = (track) => {
   if (Number.isFinite(end) && end > start) return end;
   const duration = Number(track?.durationSec);
   return Number.isFinite(duration) && duration > 0 ? start + duration : null;
-};
-
-const rangeOf = (value) => {
-  const from = Number(value?.from ?? value?.start);
-  const rawTo = Number(value?.to ?? value?.end);
-  if (!Number.isFinite(from)) return null;
-  const to = Number.isFinite(rawTo) && rawTo > from ? rawTo : from + 0.01;
-  return { from, to };
-};
-
-export const isDismissedGap = (dismissed, from, to) =>
-  (dismissed ?? []).some((item) => {
-    const range = rangeOf(item);
-    return range !== null && range.from < to && range.to > from;
-  });
-
-export const addDismissedRange = (dismissed, marker) => {
-  const next = rangeOf(marker);
-  if (!next) return dismissed;
-  if (isDismissedGap(dismissed, next.from, next.to)) return dismissed;
-  return [...(dismissed ?? []), { from: round(next.from), to: round(next.to) }];
 };
 
 export const findWeakTopics = ({ tracks = [], topics = [], speech = [], minGapSec = 120, dismissed = [] } = {}) => {
