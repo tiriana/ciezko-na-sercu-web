@@ -19,7 +19,7 @@ import { promisify } from 'node:util';
 
 import { applyOverrides, normalize } from '../lib/overrides.mjs';
 import { frozenEpisodes } from './frozen.mjs';
-import { lookupAlbum } from './lib/album-lookup.mjs';
+import { lookupAlbum } from './lib/song-search.mjs';
 import { reviewKeyOf } from './lib/markers.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 import { peaksFromAudio, resample } from './lib/peaks.mjs';

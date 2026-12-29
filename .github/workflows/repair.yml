@@ -103,6 +103,8 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DISCOGS_CONSUMER_KEY: ${{ secrets.DISCOGS_CONSUMER_KEY }}
+          DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
         run: |
           python3 scripts/resolve_tracks.py --episode "$ID" --write 2>&1 | tee resolve.log
           {
