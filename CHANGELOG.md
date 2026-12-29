@@ -1,3 +1,9 @@
+## [1.95.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.94.1...v1.95.0) (2026-12-29)
+
+### Features
+
+* łańcuch szukania albumów w complete-tracks ([0126694](https://github.com/tiriana/ciezko-na-sercu-web/commit/0126694fdc1223f7c8faef332b9991cc1eb14ea4))
+
 ## [1.94.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.94.0...v1.94.1) (2026-12-29)
 
 ### Bug Fixes
