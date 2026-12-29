@@ -1,3 +1,9 @@
+## [1.96.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.95.0...v1.96.0) (2026-12-29)
+
+### Features
+
+* complete-tracks z playlistą, albumami i ochroną znaczników ok ([83a9d1d](https://github.com/tiriana/ciezko-na-sercu-web/commit/83a9d1dbc7860403dc6ea93efe3e6f5140b77779))
+
 ## [1.95.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.94.1...v1.95.0) (2026-12-29)
 
 ### Features
