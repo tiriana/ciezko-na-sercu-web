@@ -352,6 +352,20 @@ const handleRequest = async (req, res) => {
       return json(res, 200, { version: 1, id, reviewed: data.episodes?.[id] ?? {} });
     }
 
+    if (url.pathname === '/api/weak-topics' && req.method === 'POST') {
+      const payload = JSON.parse(await readBody(req));
+      const id = String(payload.id ?? '');
+      const entry = (await loadCatalog()).episodes.find((item) => item.id === id);
+      if (!entry) return json(res, 404, { error: 'nie ma takiego odcinka' });
+      if (payload.remove === undefined) return json(res, 400, { error: 'brak znacznika do usunięcia' });
+      const file = join(DATA, 'artifacts', id, 'weak-topics.json');
+      const current = (await readJson(file, { markers: [] })).markers ?? [];
+      const markers = current.filter((item) => Math.abs(Number(item.start) - Number(payload.remove)) > 0.006);
+      await mkdir(dirname(file), { recursive: true });
+      await writeJson(file, { version: 1, markers });
+      return json(res, 200, { ok: true, markers });
+    }
+
     if (url.pathname === '/api/weak-markers' && req.method === 'POST') {
       const payload = JSON.parse(await readBody(req));
       const id = String(payload.id ?? '');
@@ -593,6 +607,7 @@ const handleRequest = async (req, res) => {
         title: titles.titles?.[id]?.title ?? '',
         hasEpisode: episodes.has(id),
         weakMarkers: (await readJson(join(DATA, 'artifacts', id, 'weak-markers.json'), { markers: [] })).markers ?? [],
+        weakTopics: (await readJson(join(DATA, 'artifacts', id, 'weak-topics.json'), { markers: [] })).markers ?? [],
         tracks: applyOverrides(episodes.get(id), overrides.get(id))?.tracks ?? [],
         topics: applyOverrides(episodes.get(id), overrides.get(id))?.topics ?? [],
         original: {

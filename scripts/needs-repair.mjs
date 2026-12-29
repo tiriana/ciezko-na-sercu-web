@@ -9,6 +9,8 @@
  */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 
+import { frozenEpisodes } from './frozen.mjs';
+
 const isBlank = (value) => !String(value ?? '').trim();
 // `#TODO` bywa dopisane na końcu gotowego opisu („… / Azarath – album … #TODO popraw ten opis”),
 // więc szukamy znacznika w całym tekście, nie tylko na początku.
@@ -18,11 +20,17 @@ const args = new Set(process.argv.slice(2));
 const countOnly = args.has('--count');
 
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'));
+const frozen = frozenEpisodes();
+const hasWeakTopics = (id) => {
+  const path = `data/artifacts/${id}/weak-topics.json`;
+  return existsSync(path) && (read(path).markers ?? []).length > 0;
+};
 
 const ids = [...readdirSync('data/episodes').filter((name) => name.endsWith('.json'))]
   .map((name) => name.replace(/\.json$/, ''))
   .sort()
   .filter((id) => {
+    if (!frozen.has(id) && hasWeakTopics(id)) return true;
     const episode = read(`data/episodes/${id}.json`);
     const overridePath = `data/overrides/${id}.json`;
     const override = existsSync(overridePath) ? read(overridePath) : null;

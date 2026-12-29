@@ -18,6 +18,8 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 
 import { isTechnicalTitle } from '../site/src/lib/titles.ts';
 import { askJson, describeCandidates } from './lib/llm.mjs';
+import { hasSpeechNear } from './lib/weak-topics.mjs';
+import { frozenEpisodes } from './frozen.mjs';
 
 const CHUNK_CHARS = 9000;
 const SUMMARY_MIN = 120;
@@ -293,6 +295,7 @@ if (wanted.length > 0) {
 
 let processed = 0;
 let updated = 0;
+const frozen = frozenEpisodes();
 
 for (const entry of selected) {
   if (limit > 0 && processed >= limit) break;
@@ -307,7 +310,7 @@ for (const entry of selected) {
 
   const topics = episode.topics ?? [];
   const overridePath = `data/overrides/${entry.id}.json`;
-  const override = await readJson(overridePath).catch(() => null);
+  let override = await readJson(overridePath).catch(() => null);
   const addedTopics = override?.addTopics ?? [];
   // Edytor zapisuje poprawki jako `newLabel` w `override.topics` — tam `#TODO`
   // dopisuje się na końcu gotowego opisu („… #TODO popraw ten opis”).
@@ -332,7 +335,11 @@ for (const entry of selected) {
   // wtedy proponujemy własny, żeby odcinek nie nazywał się „godz. 00:06”.
   const unofficial = (await readJson('data/titles.json').catch(() => ({ titles: {} }))).titles?.[entry.id];
   const needsTitle = !unofficial && isTechnicalTitle(entry.title);
-  if (!needsSummary && relabel.length === 0 && !needsCredits && !needsTitle) continue;
+  const weakPath = `data/artifacts/${entry.id}/weak-topics.json`;
+  const weakFile = await readJson(weakPath).catch(() => null);
+  const weakCandidates = weakFile?.markers ?? [];
+  const weakPending = weakCandidates.length > 0 && !frozen.has(entry.id);
+  if (!needsSummary && relabel.length === 0 && !needsCredits && !needsTitle && !weakPending) continue;
 
   const transcript = await readJson(`data/transcripts/${entry.id}.json`).catch(() => null);
   if (!transcript) {
@@ -418,6 +425,46 @@ for (const entry of selected) {
     }
   }
   for (const line of changed) console.log(`   ${line}`);
+
+  const weakRemaining = [];
+  let weakChanged = false;
+  if (weakPending) {
+    for (const candidate of weakCandidates) {
+      const start = Number(candidate.start);
+      if (!Number.isFinite(start)) continue;
+      if (!hasSpeechNear(transcript, start, 20)) {
+        console.log(`   odrzucono słabe wejście ${start}: brak mowy w transkrypcie`);
+        weakChanged = true;
+        continue;
+      }
+      let label = null;
+      try {
+        label = await askLabel(entry, transcript, { start, label: '' });
+      } catch (error) {
+        console.error(`   słabe wejście ${start}: ${error.message}`);
+      }
+      if (!label) {
+        weakRemaining.push(candidate);
+        continue;
+      }
+      console.log(`   + wejście ${start}: ${label}`);
+      weakChanged = true;
+      if (!write) continue;
+      const existing = [...(episode.topics ?? []), ...(override?.addTopics ?? [])].some(
+        (topic) => Math.abs(Number(topic.start) - start) <= 0.5
+      );
+      if (existing) continue;
+      if (!override) override = { version: 1, tracks: [], topics: [], addTracks: [], addTopics: [] };
+      override.addTopics = [...(override.addTopics ?? []), { start: round(start), label }].sort(
+        (left, right) => Number(left.start) - Number(right.start)
+      );
+      overrideLabelChanged = true;
+    }
+    if (write && weakChanged) {
+      await writeFile(weakPath, `${JSON.stringify({ version: 1, markers: weakRemaining }, null, 2)}\n`);
+      updated += 1;
+    }
+  }
 
   // Kredyty uzupełniamy tylko w odcinku, który ich nie ma — ręcznej listy nie ruszamy.
   let credits = null;

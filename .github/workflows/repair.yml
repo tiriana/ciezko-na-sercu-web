@@ -127,7 +127,7 @@ jobs:
       - name: Commit
         run: |
           bash scripts/push-data.sh "fix: naprawa utworów i wejść bez opisu ($ID, ${GITHUB_RUN_ID})" \
-            data/episodes data/overrides data/reviewed.json data/titles.json
+            data/episodes data/overrides data/reviewed.json data/titles.json data/artifacts
 
   # Tagi i kolejność wejść: import z taggera bywa zlepiony („A & B”, skład koncertu),
   # a stare odcinki mają wejścia w złej kolejności. Oba kroki są idempotentne;

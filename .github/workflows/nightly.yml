@@ -248,7 +248,7 @@ jobs:
       - name: Commit
         id: commit
         run: |
-          bash scripts/push-data.sh "fix: streszczenia i nazwy wejść (${GITHUB_RUN_ID})" data/episodes data/overrides data/reviewed.json data/titles.json
+          bash scripts/push-data.sh "fix: streszczenia i nazwy wejść (${GITHUB_RUN_ID})" data/episodes data/overrides data/reviewed.json data/titles.json data/artifacts
 
       - name: Stan etapów
         if: always()

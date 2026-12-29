@@ -692,6 +692,9 @@
       .wave-marker.is-weak { color: #b86e00; cursor: pointer; opacity: 0.75; }
       .wave-marker.is-weak .wave-marker-line { background: none; border-left: 1.5px dashed currentColor; width: 0; }
       .wave-marker.is-weak .wave-marker-dot { background: var(--surface); border: 2px solid currentColor; box-sizing: border-box; top: 14px; }
+      .wave-marker.is-weak-topic { color: #b86e00; cursor: pointer; opacity: 0.75; z-index: 1; }
+      .wave-marker.is-weak-topic .wave-marker-line { background: none; border-left: 1.5px dashed currentColor; width: 0; }
+      .wave-marker.is-weak-topic .wave-marker-dot { background: var(--surface); border: 2px solid currentColor; box-sizing: border-box; bottom: 1px; top: auto; width: 10px; height: 10px; margin-left: -5px; }
       /* Nakładające się znaczniki leżą jeden na drugim; o tym, który jest wyżej,
          decyduje kolejność warstw, a najechanie i fokus zawsze wyciągają swój. */
       .wave-marker { z-index: 2; }
@@ -719,6 +722,7 @@
       .wave-quick-ok.is-topic { top: auto; bottom: 22px; }
       .wave-quick-ok.is-reviewed { background: #1f7a4a; color: #fffdfb; }
       .wave-quick-ok.is-weak { border-color: #b86e00; color: #b86e00; }
+      .wave-quick-ok.is-weak-topic { top: auto; bottom: 22px; border-color: #b86e00; color: #b86e00; }
       .wave-quick-ok[hidden] { display: none; }
       .wave-marker-line {
         position: absolute;
@@ -1064,7 +1068,7 @@
     <div class="wave-menu" id="wave-menu" role="menu" aria-label="Akcje waveformu" hidden>
       <button type="button" role="menuitem" id="wave-menu-add">
         <span class="menu-mark menu-mark--topic" aria-hidden="true"></span>
-        <span class="menu-text"><span>Dodaj wejście tutaj</span><small id="wave-menu-time"></small></span>
+        <span class="menu-text"><span id="wave-menu-add-text">Dodaj wejście tutaj</span><small id="wave-menu-time"></small></span>
       </button>
       <button type="button" role="menuitem" id="wave-menu-add-track">
         <span class="menu-mark menu-mark--track" aria-hidden="true"></span>
@@ -2086,6 +2090,7 @@
       };
 
       let weakMarkers = [];
+      let weakTopics = [];
 
       const openEpisode = async (id, { deferAutoSelection = false } = {}) => {
         const urlNow = new URL(location.href);
@@ -2131,6 +2136,7 @@
         state.hiddenTracks = (data.raw?.tracks ?? []).filter((fix) => fix.hide);
         state.hiddenTopics = (data.raw?.topics ?? []).filter((fix) => fix.hide);
         weakMarkers = (data.weakMarkers ?? []).map((item) => ({ ...item }));
+        weakTopics = (data.weakTopics ?? []).map((item) => ({ ...item }));
 
         $('empty').hidden = true;
         $('editor').hidden = false;
@@ -2478,7 +2484,7 @@
         if (!body) return;
         body.textContent = '';
         const markers = collectMarkers()
-          .filter((marker) => marker.kind !== 'weak')
+          .filter((marker) => marker.kind !== 'weak' && marker.kind !== 'weak-topic')
           .sort((left, right) => left.time - right.time || left.priority - right.priority);
         for (const marker of markers) {
           const row = document.createElement('li');
@@ -2507,8 +2513,8 @@
         applyMarkerFilter();
       };
 
-      const collectWeak = () =>
-        weakMarkers.map((item) => ({
+      const collectWeak = () => [
+        ...weakMarkers.map((item) => ({
           kind: 'weak',
           object: item,
           time: Number(item.start),
@@ -2517,7 +2523,21 @@
           reviewKey: null,
           reviewed: false,
           key: `weak:${Number(item.start).toFixed(2)}`,
-        }));
+        })),
+        ...weakTopics.map((item) => {
+          const gap = Number.isFinite(Number(item.gap)) ? Number(item.gap) : Number(item.to) - Number(item.from);
+          return {
+            kind: 'weak-topic',
+            object: item,
+            time: Number(item.start),
+            priority: 3,
+            name: `Słaby znacznik wejścia (luka ${Number.isFinite(gap) ? Math.round(gap) : '?'} s)`,
+            reviewKey: null,
+            reviewed: false,
+            key: `weak-topic:${Number(item.start).toFixed(2)}`,
+          };
+        }),
+      ];
 
       const updateCounts = () => {
         const node = $('wave-count');
@@ -2606,7 +2626,9 @@
       const MIN_FRAGMENT = 1;
 
       const markerHint = (marker) => {
-        if (marker.kind === 'weak') return `${marker.name}, ${fmtPrecise(marker.time)} — do sprawdzenia`;
+        if (marker.kind === 'weak' || marker.kind === 'weak-topic') {
+          return `${marker.name}, ${fmtPrecise(marker.time)} — do sprawdzenia`;
+        }
         const length = fragmentLength(marker.object, marker.kind === 'start');
         return `${marker.name}, ${fmtPrecise(marker.time)}; długość ${formatFragmentLength(length)} — przeciągnij albo ←/→; Del usuwa; Shift+Enter = ok`;
       };
@@ -2614,17 +2636,20 @@
       const placeQuickOk = () => {
         const button = $('wave-quick-ok');
         const entry = markerNodes.get(selectedMarkerKey);
-        if (!entry || entry.node.hidden || (!entry.marker.reviewKey && entry.marker.kind !== 'weak') || !(wave.span > 0)) {
+        const marker = entry?.marker;
+        const weak = marker?.kind === 'weak' || marker?.kind === 'weak-topic';
+        if (!entry || entry.node.hidden || (!marker.reviewKey && !weak) || !(wave.span > 0)) {
           button.hidden = true;
           return;
         }
-        const { marker } = entry;
         button.hidden = false;
-        button.classList.toggle('is-topic', marker.kind === 'topic');
+        button.classList.toggle('is-topic', marker.kind === 'topic' || marker.kind === 'weak-topic');
         button.classList.toggle('is-reviewed', Boolean(marker.reviewed));
         button.classList.toggle('is-weak', marker.kind === 'weak');
-        button.textContent = marker.kind === 'weak' ? '＋' : '✓';
+        button.classList.toggle('is-weak-topic', marker.kind === 'weak-topic');
+        button.textContent = marker.kind === 'weak' || marker.kind === 'weak-topic' ? '＋' : '✓';
         if (marker.kind === 'weak') button.title = 'Zamień na utwór (Enter)';
+        else if (marker.kind === 'weak-topic') button.title = 'Zamień na wejście (Enter)';
         else button.title = marker.reviewed ? 'Zdejmij ok (Shift+Enter)' : 'Oznacz jako ok (Shift+Enter)';
         button.setAttribute('aria-label', button.title);
         button.style.left = `${((marker.time - wave.start) / wave.span) * stageEl().clientWidth + 12}px`;
@@ -2639,7 +2664,7 @@
           node.textContent = 'Nie wybrano znacznika';
           return;
         }
-        if (marker.kind === 'weak') {
+        if (marker.kind === 'weak' || marker.kind === 'weak-topic') {
           node.textContent = `${marker.name} · ${fmtPrecise(marker.time)} · do sprawdzenia`;
           return;
         }
@@ -3496,14 +3521,17 @@
         menuMarker = marker;
         const previous = marker ? previousSameKind(marker) : null;
         const weak = marker?.kind === 'weak';
-        $('wave-menu-add').hidden = Boolean(marker);
+        const weakTopic = marker?.kind === 'weak-topic';
+        const weakAny = weak || weakTopic;
+        $('wave-menu-add').hidden = Boolean(marker) && !weakTopic;
+        $('wave-menu-add-text').textContent = weakTopic ? 'Zamień na wejście' : 'Dodaj wejście tutaj';
         $('wave-menu-add-track').hidden = Boolean(marker) && !weak;
         $('wave-menu-add-track-text').textContent = weak ? 'Dodaj utwór' : 'Dodaj utwór tutaj';
-        $('wave-menu-ok').hidden = !marker || weak;
-        $('wave-menu-edit').hidden = !marker || weak;
+        $('wave-menu-ok').hidden = !marker || weakAny;
+        $('wave-menu-edit').hidden = !marker || weakAny;
         const unknownTrack = marker?.kind === 'start' && isUnknownTrack(marker.object);
         $('wave-menu-shazam').hidden = !unknownTrack;
-        $('wave-menu-merge').hidden = !previous || weak;
+        $('wave-menu-merge').hidden = !previous || weakAny;
         $('wave-menu-remove').hidden = !marker;
         if (marker) {
           $('wave-menu-edit-mark').textContent = marker.name;
@@ -3513,6 +3541,7 @@
           $('wave-menu-ok-text').textContent = marker.reviewed ? 'Odznacz ok' : 'Oznacz jako ok';
           $('wave-menu-mark').textContent = `${marker.name}, ${fmtPrecise(marker.time)}`;
           $('wave-menu-track-time').textContent = weak ? `${marker.name}, ${fmtPrecise(marker.time)}` : '';
+          if (weakTopic) $('wave-menu-time').textContent = `${marker.name}, ${fmtPrecise(marker.time)}`;
         } else {
           $('wave-menu-time').textContent = fmtPrecise(time);
           $('wave-menu-track-time').textContent = fmtPrecise(time);
@@ -3530,6 +3559,7 @@
         const marker = menuMarker;
         closeMenu();
         if (marker?.kind === 'weak') void postWeak({ remove: marker.time });
+        else if (marker?.kind === 'weak-topic') void postWeakTopic({ remove: marker.time });
         else if (marker) deleteMarker(marker);
       });
 
@@ -3652,8 +3682,10 @@
 
       $('wave-menu-add').addEventListener('click', () => {
         const time = menuTime;
+        const marker = menuMarker;
         closeMenu();
-        addTopicAt(time);
+        if (marker?.kind === 'weak-topic') promoteWeak(marker);
+        else addTopicAt(time);
       });
 
       $('wave-menu-add-track').addEventListener('click', () => {
@@ -3686,8 +3718,15 @@
       closeOnViewportScroll(() => closeMenu());
       closeOnViewportResize(() => closeMenu());
 
+      const removeWeak = (marker) =>
+        marker.kind === 'weak-topic' ? postWeakTopic({ remove: marker.time }) : postWeak({ remove: marker.time });
+
       const promoteWeak = (marker) => {
-        if (addTrackAt(marker.time)) void postWeak({ remove: marker.time });
+        if (marker.kind === 'weak-topic') {
+          if (addTopicAt(marker.time)) void postWeakTopic({ remove: marker.time });
+        } else if (addTrackAt(marker.time)) {
+          void postWeak({ remove: marker.time });
+        }
       };
 
       const bindWeakMarker = (node, marker) => {
@@ -3701,7 +3740,7 @@
           if (event.key !== 'Delete' && event.key !== 'Backspace') return;
           event.preventDefault();
           event.stopPropagation();
-          void postWeak({ remove: marker.time });
+          void removeWeak(marker);
         });
         node.addEventListener('pointerdown', (event) => {
           if (event.button !== 0 || !wave.peaks) return;
@@ -3716,7 +3755,7 @@
       };
 
       const bindMarker = (node, marker) => {
-        if (marker.kind === 'weak') return bindWeakMarker(node, marker);
+        if (marker.kind === 'weak' || marker.kind === 'weak-topic') return bindWeakMarker(node, marker);
         node.addEventListener('pointerdown', (event) => {
           if (event.button !== 0 || !wave.peaks) return;
           event.stopPropagation();
@@ -3844,7 +3883,7 @@
       $('wave-quick-ok').addEventListener('click', (event) => {
         event.stopPropagation();
         const marker = markerNodes.get(selectedMarkerKey)?.marker;
-        if (marker?.kind === 'weak') promoteWeak(marker);
+        if (marker?.kind === 'weak' || marker?.kind === 'weak-topic') promoteWeak(marker);
         else if (marker) toggleReviewed(marker);
       });
 
@@ -4216,6 +4255,22 @@
         weakMarkers = data.markers;
         buildMarkers();
         return data.markers;
+      };
+
+      const postWeakTopic = async (body) => {
+        const id = state.episode?.id;
+        if (!id) return;
+        const response = await fetch('/api/weak-topics', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ id, ...body }),
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok) return noteStatus(data.error ?? `serwer odpowiedział ${response.status}`);
+        if (state.episode?.id !== id) return;
+        weakTopics = data.markers ?? [];
+        buildMarkers();
+        return weakTopics;
       };
 
       stageEl().addEventListener('contextmenu', (event) => {
