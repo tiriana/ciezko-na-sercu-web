@@ -1,3 +1,9 @@
+## [1.94.1](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.94.0...v1.94.1) (2026-12-29)
+
+### Bug Fixes
+
+* znaczniki player-a przy starcie z listy odcinków ([#138](https://github.com/tiriana/ciezko-na-sercu-web/issues/138)) ([b031e26](https://github.com/tiriana/ciezko-na-sercu-web/commit/b031e260a19a80af49aee5afc711765e998fa00b))
+
 ## [1.94.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.93.0...v1.94.0) (2026-12-28)
 
 ### Features
