@@ -18,6 +18,7 @@ import { promisify } from 'node:util';
 
 import { applyOverrides, normalize } from '../lib/overrides.mjs';
 import { frozenEpisodes } from './frozen.mjs';
+import { lookupAlbum } from './lib/album-lookup.mjs';
 import { recognizeMarkerWithShazam } from './lib/shazam-marker.mjs';
 import { timelineFor } from './lib/timeline.mjs';
 import { findWeakMarkers } from './lib/weak-markers.mjs';
@@ -66,6 +67,26 @@ const sameNamedTrack = (left, right) => {
     artist === clean(right?.artist) &&
     title === clean(right?.title)
   );
+};
+
+const searchable = (value) =>
+  String(value ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/ł/g, 'l')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+
+const playlistNameMatches = (song, track) => {
+  const songArtist = searchable(song.artist);
+  const songTitle = searchable(song.title);
+  const trackArtist = searchable(track.artist);
+  const trackTitle = searchable(track.title);
+  if (!songArtist || !songTitle || !trackArtist || !trackTitle) return false;
+  const artistMatch = songArtist === trackArtist || songArtist.includes(trackArtist) || trackArtist.includes(songArtist);
+  const titleMatch = songTitle === trackTitle || songTitle.startsWith(trackTitle) || trackTitle.startsWith(songTitle);
+  return artistMatch && titleMatch;
 };
 
 const catalog = readJson(path.join(root, 'data/catalog.json'), { episodes: [] });
@@ -325,6 +346,86 @@ for (const entry of targets) {
   }
   episode.tracks = episode.tracks.filter((track) => !removeEpisode.has(track));
   override.addTracks = override.addTracks.filter((track) => !removeOverride.has(track));
+
+  if (songs.length > 0 && !playlistError) {
+    const effectiveTracks = [
+      ...(applyOverrides(episode, override).tracks ?? []).map((track) => ({ track, source: 'episode' })),
+      ...override.addTracks.map((track) => ({ track, source: 'override' })),
+    ];
+    const playlistSongs = songs
+      .filter((song) => Number.isFinite(song.offsetSec) && (song.artist || song.title))
+      .sort((left, right) => left.offsetSec - right.offsetSec);
+    const unmatchedTracks = new Set(effectiveTracks);
+    const unmatchedSongs = [];
+    for (const song of playlistSongs) {
+      let best = null;
+      for (const item of unmatchedTracks) {
+        if (!playlistNameMatches(song, item.track)) continue;
+        const diff = Math.abs(Number(item.track.start) - song.offsetSec);
+        if (!best || diff < best.diff) best = { item, diff };
+      }
+      if (best) unmatchedTracks.delete(best.item);
+      else unmatchedSongs.push(song);
+    }
+    const timePairs = [];
+    for (const song of unmatchedSongs) {
+      for (const item of unmatchedTracks) {
+        const diff = Math.abs(Number(item.track.start) - song.offsetSec);
+        if (diff <= 90) timePairs.push({ song, item, diff });
+      }
+    }
+    timePairs.sort((left, right) => left.diff - right.diff);
+    const matchedByTime = new Set();
+    for (const pair of timePairs) {
+      if (matchedByTime.has(pair.song) || !unmatchedTracks.has(pair.item)) continue;
+      matchedByTime.add(pair.song);
+      unmatchedTracks.delete(pair.item);
+    }
+    const missingSongs = unmatchedSongs.filter((song) => !matchedByTime.has(song));
+    if (missingSongs.length > 0) {
+      const startsNow = effectiveStarts(episode, override).sort((a, b) => a - b);
+      const newStarts = [...startsNow, ...missingSongs.map((song) => song.offsetSec)];
+      for (const song of missingSongs) {
+        const start = Number(song.offsetSec);
+        const next = newStarts.filter((value) => value > start + 0.001).sort((a, b) => a - b)[0];
+        const requested = next ? next - start : 180;
+        const durationSec = Math.max(0, Math.min(requested, duration ? duration - start : requested));
+        override.addTracks.push({
+          artist: song.artist?.trim() ?? '',
+          title: song.title?.trim() ?? '',
+          album: song.album?.trim() ?? '',
+          start,
+          durationSec: round(durationSec),
+        });
+        console.log(`  + z playlisty ${start.toFixed(2)}  ${song.artist ?? '?'} — ${song.title ?? '?'}`);
+      }
+      override.addTracks.sort((left, right) => Number(left.start) - Number(right.start));
+    }
+    console.log(`  playlista: ${playlistSongs.length} utworów, brakuje ${missingSongs.length}`);
+  } else if (playlistError) {
+    console.log('  playlista: pominięta — API niedostępne');
+  }
+
+  const albumCache = new Map();
+  let albumsAdded = 0;
+  for (const track of [...episode.tracks, ...override.addTracks]) {
+    if (String(track.album ?? '').trim() || isTodo(track)) continue;
+    const key = `${clean(track.artist)}|${clean(track.title)}`;
+    let found = albumCache.get(key);
+    if (found === undefined) {
+      found = await lookupAlbum({
+        artist: track.artist,
+        title: track.title,
+        onError: (provider, error) => console.log(`  album: błąd ${provider} — ${error.message}`),
+      });
+      albumCache.set(key, found);
+    }
+    if (!found) continue;
+    track.album = found.album;
+    albumsAdded += 1;
+    console.log(`  album: ${track.artist} — ${track.title} → ${found.album} [${found.source}]`);
+  }
+  if (albumsAdded > 0) console.log(`  albumy uzupełnione: ${albumsAdded}`);
 
   const entries = [
     ...episode.tracks.map((track) => ({ track, source: 'episode' })),

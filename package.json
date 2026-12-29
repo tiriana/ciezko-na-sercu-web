@@ -49,7 +49,8 @@
     "playlist": "node scripts/playlist-tracks.mjs",
     "test:merge": "node --test site/src/lib/merge.test.mjs",
     "weak-markers": "node scripts/weak-markers.mjs",
-    "complete-tracks": "node scripts/complete-tracks.mjs"
+    "complete-tracks": "node scripts/complete-tracks.mjs",
+    "test:albums": "node --test scripts/lib/album-lookup.test.mjs"
   },
   "dependencies": {
     "astro": "^7.4.11",
