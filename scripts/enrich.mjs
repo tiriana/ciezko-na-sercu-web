@@ -13,7 +13,6 @@ import { loadCatalog, resolveKeys } from './lib/enrich/io.mjs';
 import { allNotOkTargets, pendingTargets, stateIsFullyOk } from './lib/enrich/pending.mjs';
 import { runPrune } from './lib/enrich/prune.mjs';
 import { runRadio } from './lib/enrich/radio.mjs';
-import { runShazam } from './lib/enrich/shazam.mjs';
 import { createState, flushState, hasChanges } from './lib/enrich/state.mjs';
 import { runSummary } from './lib/enrich/summary.mjs';
 import { runTopics } from './lib/enrich/topics.mjs';
@@ -26,7 +25,7 @@ const STEPS = {
   weak: runWeak,
   radio: runRadio,
   context: runContext,
-  shazam: runShazam,
+  shazam: async (state) => (await import('./lib/enrich/shazam.mjs')).runShazam(state),
   albums: runAlbums,
   topics: runTopics,
   summary: runSummary,
