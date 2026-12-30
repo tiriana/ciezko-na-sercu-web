@@ -14,9 +14,9 @@ digraph pipeline {
   spans      [label="spans\nVAD: bloki mowy (~2 min)", fillcolor="#e6efff"];
   transcribe [label="transcribe\nmacierz: 4–6 jobów\npo ~6 bloków mowy", fillcolor="#e6efff"];
   identify   [label="identify\nShazam: siatka 60 s", fillcolor="#e6efff"];
-  nightly    [label="nightly\n4 joby: transkrypcja,\nprofil głosu, streszczenia,\ntytuły", fillcolor="#e6efff"];
+  nightly    [label="nightly\njoby: transkrypcja,\nprofil głosu, enrich,\ntytuły", fillcolor="#e6efff"];
   voiceprint [label="voiceprint (job)\nprofil głosu", fillcolor="#e6efff"];
-  enrich     [label="enrich (job)\nstreszczenie + wejścia", fillcolor="#e6efff"];
+  enrich   [label="enrich (job)\nuzupełnianie odcinków", fillcolor="#e6efff"];
 
   commit    [label="commit danych\npush-data.sh", fillcolor="#f0f0f0"];
   release   [label="release\nsemantic-release", fillcolor="#eaf5ec"];
@@ -32,11 +32,11 @@ digraph pipeline {
 
   nightly -> transcribe [label="job: zaległości\n(dispatch spans)"];
   nightly -> voiceprint [label="job"];
-  nightly -> enrich     [label="job"];
+  nightly -> enrich   [label="job"];
 
   transcribe -> identify   [label="dispatch"];
   transcribe -> voiceprint [label="dispatch (stage=voiceprint)"];
-  identify   -> enrich     [label="dispatch (stage=enrich)"];
+  identify   -> enrich   [label="dispatch (stage=enrich)"];
 
   refresh -> commit; spans -> commit; transcribe -> commit; identify -> commit;
   voiceprint -> commit; enrich -> commit;

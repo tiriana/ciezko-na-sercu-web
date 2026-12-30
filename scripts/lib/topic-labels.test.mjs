@@ -85,6 +85,64 @@ test('powtórzona etykieta idzie do zapytania naprawczego z listą zakazanych', 
   assert.equal(result.labels.get('b').label, 'Sepultura nowa płyta');
 });
 
+test('słabe wejście można opisać albo odrzucić przez remove, ręcznego nie', async () => {
+  const ask = async () => ({
+    data: {
+      labels: [
+        { start: 10, remove: true },
+        { start: 100, label: 'Sepultura nowa płyta', evidence: 'Sepultura wraca z nową płytą' },
+      ],
+    },
+  });
+  const weakTasks = [
+    { key: 'weak:10', topic: { start: 10, end: 12 }, current: '', removable: true },
+    { key: 'weak:100', topic: { start: 100, end: 105 }, current: '', removable: true },
+  ];
+  const weak = await generateTopicLabels({ episode, transcript, tasks: weakTasks, ask, log: () => {} });
+  assert.equal(weak.removals.has('weak:10'), true);
+  assert.equal(weak.labels.get('weak:100').label, 'Sepultura nowa płyta');
+
+  const manual = await generateTopicLabels({
+    episode,
+    transcript,
+    tasks: [{ key: 'manual', topic: { start: 10, end: 15 }, current: 'Krótki szkic #TODO popraw' }],
+    ask: async () => ({ data: { labels: [{ start: 10, remove: true }] } }),
+    log: () => {},
+  });
+  assert.equal(manual.labels.size, 0);
+  assert.equal(manual.removals.size, 0);
+  assert.match(manual.failures.get('manual'), /nie można usuwać/);
+});
+
+test('paczka ma maksymalnie 5 zadań i okno kończy się na końcu luki', async () => {
+  const segments = [];
+  const tasks = [];
+  for (let index = 0; index < 6; index += 1) {
+    const start = 10 + index * 100;
+    const text = `Temat numer ${index} w audycji`;
+    segments.push({ start, end: start + 5, text });
+    tasks.push({ key: `k${index}`, topic: { start, end: start + 5 }, current: '#TODO', removable: true });
+  }
+  segments.push({ start: 606, end: 610, text: 'Zupełnie inny temat po luce' });
+  const prompts = [];
+  const ask = async (prompt) => {
+    prompts.push(prompt);
+    const labels = [...prompt.matchAll(/start=(\d+(?:\.\d+)?)/g)].map((match) => {
+      const start = Number(match[1]);
+      const index = Math.round((start - 10) / 100);
+      return { start, label: `Temat numer ${index}`, evidence: `Temat numer ${index} w audycji` };
+    });
+    return { data: { labels } };
+  };
+  const result = await generateTopicLabels({ episode, transcript: { segments }, tasks, ask, log: () => {} });
+  assert.equal(prompts.length, 2);
+  assert.equal((prompts[0].match(/WEJŚCIE /g) ?? []).length, 5);
+  assert.equal((prompts[1].match(/WEJŚCIE /g) ?? []).length, 1);
+  assert.equal(result.labels.size, 6);
+  const lastSpan = topicSpan({ segments: [{ start: 600, end: 604, text: 'Pierwszy temat' }, { start: 610, end: 614, text: 'Późniejszy tekst' }] }, { start: 600, end: 604 });
+  assert.equal(lastSpan.text, 'Pierwszy temat');
+});
+
 test('cytat i nazwa własna spoza fragmentu są odrzucane', async () => {
   const calls = [];
   const ask = async (prompt) => {

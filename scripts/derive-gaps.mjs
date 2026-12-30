@@ -6,7 +6,7 @@
  *
  *   node scripts/derive-gaps.mjs [--write] [--fallback]
  *
- * `--fallback` (po enrich) nadaje wejściom bez nazwy „Wejście N”; enrich i repair
+ * `--fallback` (po enrich) nadaje wejściom bez nazwy „Wejście N”; enrich
  * traktują taką nazwę jak brak i próbują ją zastąpić opisem z kontekstu.
  */
 import { execFileSync } from 'node:child_process';
