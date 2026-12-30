@@ -233,6 +233,7 @@ jobs:
           ENRICH_MODELS: ${{ inputs.model }}
           FORCE: ${{ inputs.force }}
         run: |
+          set -euo pipefail
           extra=()
           if [ -n "$EPISODES" ]; then extra+=(--episodes "$EPISODES"); else extra+=(--pending); fi
           if [ "$LIMIT" != "0" ] && [ -n "$LIMIT" ]; then extra+=(--limit "$LIMIT"); fi

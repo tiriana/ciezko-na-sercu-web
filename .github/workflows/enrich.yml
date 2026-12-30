@@ -105,6 +105,7 @@ jobs:
           DISCOGS_CONSUMER_KEY: ${{ secrets.DISCOGS_CONSUMER_KEY }}
           DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
         run: |
+          set -euo pipefail
           node scripts/enrich.mjs "$ID" --write 2>&1 | tee enrich.log
           {
             echo "### Uzupełnienie: $ID"

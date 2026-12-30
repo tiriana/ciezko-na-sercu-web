@@ -7,7 +7,13 @@ const removeUnrecognized = (state) => {
   const removeEpisode = new Set();
   const removeOverride = new Set();
   for (const item of candidates) {
-    if (!isTrackGap(item.track) || state.lookupErrors.has(trackKey(item.track)) || isTrackOk(item.track, state.marks)) continue;
+    if (
+      !isTrackGap(item.track) ||
+      item.track.contextMiss ||
+      state.lookupErrors.has(trackKey(item.track)) ||
+      isTrackOk(item.track, state.marks)
+    )
+      continue;
     const label = `${item.track.artist ?? ''} — ${item.track.title ?? ''}`.trim();
     console.log(`  usuń nierozpoznany ${Number(item.track.start).toFixed(2)}  ${label}`);
     if (item.source === 'episode') removeEpisode.add(item.track);

@@ -18,6 +18,12 @@ export const isDismissedGap = (dismissed, from, to) =>
 export const addDismissedRange = (dismissed, marker) => {
   const next = rangeOf(marker);
   if (!next) return dismissed;
-  if (isDismissedGap(dismissed, next.from, next.to)) return dismissed;
-  return [...(dismissed ?? []), { from: round(next.from), to: round(next.to) }];
+  const ranges = [...(dismissed ?? []).map(rangeOf).filter(Boolean), next].sort((a, b) => a.from - b.from);
+  const merged = [];
+  for (const range of ranges) {
+    const last = merged.at(-1);
+    if (last && range.from <= last.to) last.to = Math.max(last.to, range.to);
+    else merged.push({ ...range });
+  }
+  return merged.map((range) => ({ from: round(range.from), to: round(range.to) }));
 };

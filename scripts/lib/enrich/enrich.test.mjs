@@ -1,10 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
+import { addDismissedRange } from '../weak-dismissed.mjs';
 import { weakTopicCandidates } from '../weak-topics.mjs';
 import { findWeakTracks } from '../weak-tracks.mjs';
 import { parseArgs } from './cli.mjs';
 import { isGap, isTopicGap, isTrackGap } from './gap.mjs';
+import { runPrune } from './prune.mjs';
 import { collectRelabel } from './topic-work.mjs';
 import { applyWeakResults, prepareWeakTasks } from './weak-topic-work.mjs';
 
@@ -79,6 +81,39 @@ test('--force z --pending wymaga wyboru odcinków albo limitu', () => {
   assert.throws(() => parseArgs(['--pending', '--force']), /--episodes albo --limit/);
   assert.deepEqual(parseArgs(['--pending', '--force', '--limit', '3']).limit, 3);
   assert.deepEqual(parseArgs(['--pending', '--force', 'abc']).wanted, ['abc']);
+});
+
+test('odrzucony zakres scala się z nachodzącym zamiast być ignorowany', () => {
+  assert.deepEqual(addDismissedRange([{ from: 300, to: 400 }], { from: 350, to: 500 }), [{ from: 300, to: 500 }]);
+  assert.deepEqual(addDismissedRange([{ from: 300, to: 400 }], { from: 100, to: 250 }), [
+    { from: 100, to: 250 },
+    { from: 300, to: 400 },
+  ]);
+  assert.deepEqual(addDismissedRange([{ from: 100, to: 200 }, { from: 250, to: 300 }], { from: 150, to: 280 }), [
+    { from: 100, to: 300 },
+  ]);
+});
+
+test('prune zachowuje utwory zapamiętane jako contextMiss', async () => {
+  const kept = {
+    start: 10,
+    artist: '#TODO - wykonawca',
+    title: '#TODO - rozpoznaj piosenkę',
+    unrecognized: true,
+    contextMiss: true,
+  };
+  const removed = { start: 100, artist: '#TODO - wykonawca', title: '#TODO - rozpoznaj piosenkę', unrecognized: true };
+  const state = {
+    episode: { tracks: [kept, removed], topics: [] },
+    override: { tracks: [], topics: [], addTracks: [], addTopics: [] },
+    marks: {},
+    lookupErrors: new Set(),
+    weakSearched: false,
+    artifacts: {},
+    artifactDirty: { weakTracks: false },
+  };
+  await runPrune(state);
+  assert.deepEqual(state.episode.tracks, [kept]);
 });
 
 test('brak mowy w transkrypcie odrzuca lukę na stałe', () => {
