@@ -4,9 +4,15 @@ import { scaleOf } from '../timeline.mjs';
 import { readJson } from './io.mjs';
 import { loadSpans } from './media.mjs';
 
+export const getRawTranscript = async (state) => {
+  if (state.rawTranscript !== undefined) return state.rawTranscript;
+  state.rawTranscript = await readJson(path.join(state.root, 'data/transcripts', `${state.id}.json`), null);
+  return state.rawTranscript;
+};
+
 export const getTranscript = async (state) => {
   if (state.transcript !== undefined) return state.transcript;
-  const raw = await readJson(path.join(state.root, 'data/transcripts', `${state.id}.json`), null);
+  const raw = await getRawTranscript(state);
   if (!raw) {
     state.transcript = null;
     return null;

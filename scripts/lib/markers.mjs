@@ -91,14 +91,21 @@ const musicAfterAnnouncement = (time, previous, { markerStarts, speechLeadSec, a
 };
 
 const findTrackSnap = (time, options) => {
-  const { speech, speechBlocks, peaks, perSec, threshold, skipBeforeSec, minTrackDeltaSec, speechLeadSec, trackBackSec, transcriptEnds, transcriptGuardSec, transcriptBlocks, markerStarts, maxForwardSec = 30 } = options;
+  const { speech, speechBlocks, peaks, perSec, threshold, skipBeforeSec, minTrackDeltaSec, speechLeadSec, trackBackSec, transcriptEnds, transcriptGuardSec, transcriptBlocks, markerStarts, maxForwardSec = 30, beforeSpeechSec = 0, trackForwardSec = 0 } = options;
   if (time < skipBeforeSec) return null;
   const inside =
     speechBlocks?.find((span) => span.start <= time && span.end >= time) ??
     speech.find((span) => span.start <= time && span.end >= time) ??
-    (transcriptBlocks?.length ? transcriptBlocks.find((block) => block.start <= time && block.end >= time) : null);
-  if (inside) {
-    const candidate = round(inside.end + speechLeadSec);
+    (transcriptBlocks?.length ? transcriptBlocks.find((span) => span.start <= time && span.end >= time) : null);
+  const upcoming =
+    !inside && beforeSpeechSec > 0
+      ? [...(speechBlocks ?? []), ...(transcriptBlocks ?? [])]
+          .filter((span) => span.start > time && span.start - time <= beforeSpeechSec && span.end > time)
+          .sort((left, right) => left.start - right.start)[0] ?? null
+      : null;
+  const speechTarget = inside ?? upcoming;
+  if (speechTarget) {
+    const candidate = round(speechTarget.end + speechLeadSec);
     if (candidate - time < minTrackDeltaSec) return null;
     const next = markerStarts.filter((start) => start > time + 0.01).sort((left, right) => left - right)[0];
     if (next !== undefined && candidate >= next) return null;
@@ -106,7 +113,14 @@ const findTrackSnap = (time, options) => {
   }
   if (transcriptEnds?.some((end) => Math.abs(end - time) <= transcriptGuardSec)) return null;
   const frame = Math.min(peaks.length - 1, Math.max(0, Math.floor(time * perSec)));
-  if (peaks[frame] < threshold) return null;
+  if (peaks[frame] < threshold) {
+    if (!(trackForwardSec > 0)) return null;
+    const after = onsetAfter(time, peaks, perSec, threshold, trackForwardSec);
+    if (after === null) return null;
+    const next = markerStarts.filter((start) => start > time + 0.01).sort((left, right) => left - right)[0];
+    if (next !== undefined && after >= next) return null;
+    return after - time >= minTrackDeltaSec ? after : null;
+  }
   const previous = speech.filter((span) => span.end <= time).sort((left, right) => right.end - left.end)[0];
   const onset = onsetBefore(time, peaks, perSec, threshold, trackBackSec, 5);
   const candidate = onset ?? musicAfterAnnouncement(time, previous, options);
@@ -135,6 +149,8 @@ export function snapMarkers({
   topicSpeechSearchSec = 30,
   topicSpeechLeadSec = -0.25,
   trackBackSec = 10,
+  trackForwardSec = 0,
+  beforeSpeechSec = 0,
   announcementGapSec = 25,
   transcriptGuardSec = 0.4,
 }) {
@@ -181,6 +197,8 @@ export function snapMarkers({
     topicSpeechSearchSec,
     topicSpeechLeadSec,
     trackBackSec,
+    trackForwardSec,
+    beforeSpeechSec,
     announcementGapSec,
     markerStarts: [...tracks.map((track) => track.start), ...topics.map((topic) => topic.start)].sort((left, right) => left - right),
   };

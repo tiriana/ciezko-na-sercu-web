@@ -1,8 +1,10 @@
 import { applyOverrides } from '../../../lib/overrides.mjs';
+import { snapMarkers } from '../markers.mjs';
 import { round } from './io.mjs';
-import { playerScale } from './media.mjs';
+import { loadSpans, playerScale } from './media.mjs';
 import { loadPlaylist, matchRadio, playlistNameMatches } from './playlist.mjs';
-import { effectiveStarts, trackCandidates, trackKey } from './tracks.mjs';
+import { getRawTranscript } from './transcript-state.mjs';
+import { effectiveStarts, effectiveTracks, trackCandidates, trackKey } from './tracks.mjs';
 
 const matchTodoToRadio = (state, songs, scale, candidates) => {
   const remaining = [];
@@ -39,16 +41,50 @@ export const snapPlaylistStart = (start, topics = []) => {
   return round(Number(nearest.end));
 };
 
-const addMissingPlaylistSongs = (state, songs, scale) => {
+const placeMissingSongs = ({ state, placed, existingTracks, scale, speech, transcript, topics }) => {
+  const snapped = new Map();
+  if (state.peaksBuffer?.length && state.peaksPerSec > 0) {
+    const baseIndex = existingTracks.length;
+    const tracks = [
+      ...existingTracks.map((track, index) => ({ ...track, start: Number(track.start), _index: index })),
+      ...placed.map((item, index) => ({
+        artist: item.song.artist ?? '',
+        title: item.song.title ?? '',
+        start: item.start,
+        _index: baseIndex + index,
+      })),
+    ];
+    const moves = snapMarkers({
+      tracks,
+      topics: [],
+      speech,
+      transcript,
+      peaks: state.peaksBuffer,
+      perSec: state.peaksPerSec,
+      scale,
+      protectedTracks: new Set(existingTracks.map((_, index) => index)),
+      beforeSpeechSec: 15,
+      trackBackSec: 45,
+      trackForwardSec: 45,
+    });
+    for (const move of moves) if (move.kind === 'track') snapped.set(move.baseIndex, move.to);
+  }
+  return placed.map((item, index) => ({
+    ...item,
+    start: snapped.get(existingTracks.length + index) ?? snapPlaylistStart(item.start, topics),
+  }));
+};
+
+const addMissingPlaylistSongs = (state, songs, scale, { speech = [], transcript = [] } = {}) => {
   const { episode, override } = state;
-  const effectiveTracks = [
+  const effectiveTrackItems = [
     ...(applyOverrides(episode, override).tracks ?? []).map((track) => ({ track, source: 'episode' })),
     ...(override.addTracks ?? []).map((track) => ({ track, source: 'override' })),
   ];
   const playlistSongs = songs
     .filter((song) => Number.isFinite(song.offsetSec) && (song.artist || song.title))
     .sort((left, right) => left.offsetSec - right.offsetSec);
-  const unmatchedTracks = new Set(effectiveTracks);
+  const unmatchedTracks = new Set(effectiveTrackItems);
   const unmatchedSongs = [];
   for (const song of playlistSongs) {
     let best = null;
@@ -78,22 +114,32 @@ const addMissingPlaylistSongs = (state, songs, scale) => {
   if (missingSongs.length > 0) {
     const effective = applyOverrides(episode, override);
     const topics = [...(effective?.topics ?? []), ...(override.addTopics ?? [])];
+    const existingTracks = effectiveTracks(episode, override);
     const startsNow = effectiveStarts(episode, override).sort((a, b) => a - b);
     const duration = state.duration;
+    const placed = placeMissingSongs({
+      state,
+      placed: missingSongs.map((song) => ({ song, start: round(Number(song.offsetSec) * scale) })),
+      existingTracks,
+      scale,
+      speech,
+      transcript,
+      topics,
+    });
     const seenStarts = [...startsNow];
-    const placed = [];
-    for (const song of missingSongs) {
-      const rawStart = round(Number(song.offsetSec) * scale);
-      const start = snapPlaylistStart(rawStart, topics);
-      if (seenStarts.some((value) => Math.abs(value - start) <= 0.01)) {
-        console.log(`  pominięto z playlisty ${start.toFixed(2)}  ${song.artist ?? '?'} — ${song.title ?? '?'}: znacznik już tu jest`);
+    const finalPlaced = [];
+    for (const item of placed) {
+      if (seenStarts.some((value) => Math.abs(value - item.start) <= 0.01)) {
+        console.log(
+          `  pominięto z playlisty ${item.start.toFixed(2)}  ${item.song.artist ?? '?'} — ${item.song.title ?? '?'}: znacznik już tu jest`
+        );
         continue;
       }
-      seenStarts.push(start);
-      placed.push({ song, start });
+      seenStarts.push(item.start);
+      finalPlaced.push(item);
     }
     const newStarts = [...seenStarts].sort((a, b) => a - b);
-    for (const { song, start } of placed) {
+    for (const { song, start } of finalPlaced) {
       const next = newStarts.find((value) => value > start + 0.001);
       const requested = next ? next - start : 180;
       const durationSec = Math.max(0, Math.min(requested, duration ? duration - start : requested));
@@ -122,6 +168,12 @@ export const runRadio = async (state) => {
   if (error) {
     for (const item of remaining) state.lookupErrors.add(trackKey(item.track));
   }
-  if (songs.length > 0 && !error) addMissingPlaylistSongs(state, songs, scale);
-  else if (error) console.log('  playlista: pominięta — API niedostępne');
+  if (songs.length > 0 && !error) {
+    const spans = await loadSpans(state);
+    const transcript = await getRawTranscript(state);
+    addMissingPlaylistSongs(state, songs, scale, {
+      speech: spans?.spans ?? [],
+      transcript: transcript?.segments ?? [],
+    });
+  } else if (error) console.log('  playlista: pominięta — API niedostępne');
 };

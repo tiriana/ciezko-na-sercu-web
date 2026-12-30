@@ -80,6 +80,27 @@ test('pauza w mowie nie zostawia znacznika utworu między słowami', () => {
   assert.equal(moves[0].to, 9.65);
 });
 
+test('utwór z playlisty tuż przed blokiem mowy trafia za jej koniec', () => {
+  const move = (beforeSpeechSec) =>
+    snap({
+      tracks: [{ start: 5, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+      speech: [{ start: 7, end: 12 }],
+      beforeSpeechSec,
+    })[0];
+  assert.equal(move(0), undefined);
+  assert.equal(move(15).to, 12.15);
+});
+
+test('utwór z playlisty w ciszy przed dźwiękiem trafia na początek dźwięku', () => {
+  const moves = snap({
+    tracks: [{ start: 2.3, artist: 'Zespół', title: 'Utwór', _index: 0 }],
+    speech: [],
+    trackForwardSec: 20,
+  });
+  assert.equal(moves.length, 1);
+  assert.equal(moves[0].to, 2.95);
+});
+
 test('czas mowy przeliczany jest skalą odtwarzacza', () => {
   const moves = snap({
     tracks: [{ start: 249, artist: 'Zespół', title: 'Utwór', _index: 0 }],
