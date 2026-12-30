@@ -130,4 +130,22 @@ export const allNotOkTargets = async ({ root, catalog }) => {
   return selected;
 };
 
+export const nonFrozenTargets = ({ catalog, frozen }) =>
+  (catalog.episodes ?? [])
+    .filter((entry) => !frozen.has(entry.id))
+    .sort(
+      (left, right) =>
+        String(left.date ?? '').localeCompare(String(right.date ?? '')) || left.id.localeCompare(right.id)
+    );
+
+export const rotationSlice = (entries, size, dayIndex = Math.floor(Date.now() / 86_400_000)) => {
+  const count = Math.max(0, Number(size) || 0);
+  if (count === 0 || entries.length === 0) return [];
+  const start = ((dayIndex * count) % entries.length + entries.length) % entries.length;
+  return Array.from({ length: Math.min(count, entries.length) }, (_, offset) => entries[(start + offset) % entries.length]);
+};
+
+export const rotationTargets = ({ catalog, frozen, size, dayIndex }) =>
+  rotationSlice(nonFrozenTargets({ catalog, frozen }), size, dayIndex);
+
 export const stateIsFullyOk = (state) => isFullyOk({ episode: state.episode, override: state.override, marks: state.marks });

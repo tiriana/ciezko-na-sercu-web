@@ -11,6 +11,8 @@ export const parseArgs = (argv) => {
     write: false,
     pending: false,
     allNotOk: false,
+    allNonFrozen: false,
+    rotate: 0,
     includePartial: false,
     json: false,
     list: false,
@@ -46,6 +48,15 @@ export const parseArgs = (argv) => {
       case 'all-not-ok':
         opts.allNotOk = true;
         break;
+      case 'all-non-frozen':
+        opts.allNonFrozen = true;
+        break;
+      case 'rotate': {
+        const size = Number.parseInt(value(), 10);
+        if (!(size > 0)) throw new Error('--rotate musi być dodatnią liczbą');
+        opts.rotate = size;
+        break;
+      }
       case 'include-partial':
         opts.includePartial = true;
         break;

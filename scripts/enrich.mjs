@@ -3,14 +3,14 @@
  * Uzupełnia odcinek: słabe utwory i wejścia, playlista Radia, kontekst, Shazam,
  * albumy, etykiety wejść, streszczenie, tytuł i kredyty, a na końcu porządki.
  *
- *   node scripts/enrich.mjs <id|slug>... [--pending] [--only etap,etap] [--write]
+ *   node scripts/enrich.mjs <id|slug>... [--pending] [--rotate N] [--only etap,etap] [--write]
  */
 import { frozenEpisodes } from './frozen.mjs';
 import { runAlbums } from './lib/enrich/albums.mjs';
 import { parseArgs, STAGES } from './lib/enrich/cli.mjs';
 import { runContext } from './lib/enrich/context.mjs';
 import { loadCatalog, resolveKeys } from './lib/enrich/io.mjs';
-import { allNotOkTargets, pendingTargets, stateIsFullyOk } from './lib/enrich/pending.mjs';
+import { allNotOkTargets, nonFrozenTargets, pendingTargets, rotationTargets, stateIsFullyOk } from './lib/enrich/pending.mjs';
 import { runPrune } from './lib/enrich/prune.mjs';
 import { runRadio } from './lib/enrich/radio.mjs';
 import { createState, flushState, hasChanges } from './lib/enrich/state.mjs';
@@ -20,7 +20,7 @@ import { runTopics } from './lib/enrich/topics.mjs';
 import { runWeak } from './lib/enrich/weak.mjs';
 
 const USAGE =
-  'Użycie: node scripts/enrich.mjs <id|slug>... [--pending] [--all-not-ok] [--include-partial] [--only etap,etap] [--limit N] [--min 25] [--model ...] [--force] [--relabel-raw] [--write] [--json] [--list]';
+  'Użycie: node scripts/enrich.mjs <id|slug>... [--pending] [--all-not-ok] [--all-non-frozen] [--rotate N] [--include-partial] [--only etap,etap] [--limit N] [--min 25] [--model ...] [--force] [--relabel-raw] [--write] [--json] [--list]';
 
 const STEPS = {
   weak: runWeak,
@@ -36,6 +36,8 @@ const STEPS = {
 const selectTargets = async ({ root, opts, catalog, byKey }) => {
   const frozen = frozenEpisodes(root);
   if (opts.wanted.length > 0) return resolveKeys(catalog, byKey, opts.wanted);
+  if (opts.rotate > 0) return rotationTargets({ catalog, frozen, size: opts.rotate });
+  if (opts.allNonFrozen) return nonFrozenTargets({ catalog, frozen });
   if (opts.pending) return pendingTargets({ root, catalog, frozen, opts });
   return allNotOkTargets({ root, catalog });
 };
@@ -94,7 +96,7 @@ const main = async () => {
     console.error(USAGE);
     process.exit(1);
   }
-  if (opts.wanted.length === 0 && !opts.pending && !opts.allNotOk) {
+  if (opts.wanted.length === 0 && !opts.pending && !opts.allNotOk && !opts.allNonFrozen && opts.rotate === 0) {
     console.error(USAGE);
     process.exit(1);
   }

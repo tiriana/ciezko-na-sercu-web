@@ -16,7 +16,7 @@ on:
     - cron: '0 12 * * *' # transkrypcja zaległości, poza porą publikacji
     - cron: '30 4 * * *' # profil głosu, po transkrypcie środowego odcinka
     - cron: '10 */2 * * *' # tytuły redakcyjne — redakcja nadaje je w dowolnym momencie
-    - cron: '0 6 * * *' # streszczenia i nazwy wejść
+    - cron: '0 6 * * *' # rotacja enrich: 3 nie-frozen odcinki na dobę
     - cron: '30 7 * * *' # braki, których nie domknęły wcześniejsze etapy
     - cron: '20 5 * * *' # intro audycji w nowych odcinkach
   workflow_dispatch:
@@ -60,6 +60,11 @@ on:
         description: 'Streszczenia: zawęź losowanie modeli (puste = wszyscy z kluczem)'
         required: false
         default: ''
+        type: string
+      rotate:
+        description: 'Enrich bez episodes: ile nie-frozen odcinków z rotacji'
+        required: false
+        default: '3'
         type: string
 
 run-name: "nocny bieg${{ inputs.stage && format(' ({0})', inputs.stage) || '' }}"
@@ -232,10 +237,11 @@ jobs:
           LIMIT: ${{ inputs.limit }}
           ENRICH_MODELS: ${{ inputs.model }}
           FORCE: ${{ inputs.force }}
+          ROTATE: ${{ inputs.rotate || '3' }}
         run: |
           set -euo pipefail
           extra=()
-          if [ -n "$EPISODES" ]; then extra+=(--episodes "$EPISODES"); else extra+=(--pending); fi
+          if [ -n "$EPISODES" ]; then extra+=(--episodes "$EPISODES"); else extra+=(--rotate "${ROTATE:-3}"); fi
           if [ "$LIMIT" != "0" ] && [ -n "$LIMIT" ]; then extra+=(--limit "$LIMIT"); fi
           if [ "$FORCE" = "true" ]; then extra+=(--force); fi
           node scripts/enrich.mjs "${extra[@]}" --write | tee enrich.log

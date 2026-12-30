@@ -1,17 +1,14 @@
 name: enrich
 
-# Po każdym pushu do maina (i na żądanie) uzupełnia braki odcinka: słabe utwory
-# i wejścia, playlistę Radia, kontekst, Shazama, albumy, etykiety, streszczenie,
-# tytuł i kredyty, a na końcu porządki. Jeden odcinek na node macierzy.
+# Na żądanie uzupełnia wskazane odcinki: słabe utwory i wejścia, playlistę Radia,
+# kontekst, Shazama, albumy, etykiety, streszczenie, tytuł i kredyty, a na końcu
+# porządki. Automatyczna rotacja 3 nie-frozen odcinków dziennie żyje w nightly.yml.
 #
 # `plan` liczy listę odcinków (gdy pusta, `enrich` w ogóle nie startuje),
 # a `enrich` idzie macierzą — jeden node na odcinek, bo odcinki są od siebie
 # niezależne: każdy pisze tylko swoje pliki i tylko one trafiają do commita.
 
 on:
-  push:
-    branches: [main]
-    paths: ['data/**']
   workflow_dispatch:
     inputs:
       episodes:
@@ -19,7 +16,7 @@ on:
         required: false
         type: string
 
-run-name: "uzupełnianie braków: ${{ inputs.episodes || 'po pushu' }}"
+run-name: "uzupełnianie braków: ${{ inputs.episodes || 'na żądanie' }}"
 
 permissions:
   contents: write

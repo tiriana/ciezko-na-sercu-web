@@ -9,7 +9,7 @@ import { weakTopicCandidates } from '../weak-topics.mjs';
 import { findWeakTracks } from '../weak-tracks.mjs';
 import { parseArgs } from './cli.mjs';
 import { isGap, isTopicGap, isTrackGap } from './gap.mjs';
-import { pendingTargets } from './pending.mjs';
+import { nonFrozenTargets, pendingTargets, rotationSlice } from './pending.mjs';
 import { runPrune } from './prune.mjs';
 import { snapPlaylistStart } from './radio.mjs';
 import { collectRelabel } from './topic-work.mjs';
@@ -98,6 +98,26 @@ test('--force z --pending wymaga wyboru odcinków albo limitu', () => {
   assert.throws(() => parseArgs(['--pending', '--force']), /--episodes albo --limit/);
   assert.deepEqual(parseArgs(['--pending', '--force', '--limit', '3']).limit, 3);
   assert.deepEqual(parseArgs(['--pending', '--force', 'abc']).wanted, ['abc']);
+});
+
+test('rotacja dzienna przechodzi przez wszystkie nie-frozen odcinki', () => {
+  const catalog = {
+    episodes: [
+      { id: 'e', date: '2026-01-05' },
+      { id: 'c', date: '2026-01-03' },
+      { id: 'a', date: '2026-01-01' },
+      { id: 'd', date: '2026-01-04' },
+      { id: 'b', date: '2026-01-02' },
+    ],
+  };
+  const frozen = new Set(['c']);
+  const entries = nonFrozenTargets({ catalog, frozen });
+  assert.deepEqual(entries.map((entry) => entry.id), ['a', 'b', 'd', 'e']);
+  const days = [0, 1, 2, 3].map((day) => rotationSlice(entries, 2, day).map((entry) => entry.id));
+  assert.deepEqual(days, [['a', 'b'], ['d', 'e'], ['a', 'b'], ['d', 'e']]);
+  assert.deepEqual(rotationSlice(entries, 0, 0), []);
+  assert.equal(parseArgs(['--rotate', '3']).rotate, 3);
+  assert.throws(() => parseArgs(['--rotate', '0']), /--rotate/);
 });
 
 test('odrzucony zakres scala się z nachodzącym zamiast być ignorowany', () => {

@@ -72,7 +72,7 @@ const jobs = [
   ['spans.yml', (list) => ['-f', `episodes=${ids(list)}`], gaps.spans],
   ['transcribe.yml', (list) => ['-f', `episodes=${ids(list)}`, '-f', 'label=uzupełnienie'], gaps.transcribe],
   ['identify.yml', (list) => ['-f', `episodes=${ids(list)}`, '-f', 'limit=0'], gaps.identify],
-  ['nightly.yml', (list) => ['-f', 'stage=enrich', '-f', `episodes=${ids(list)}`], gaps.enrich],
+  ['nightly.yml', (list) => ['-f', 'stage=enrich', '-f', `episodes=${ids(list.slice(0, 3))}`], gaps.enrich],
   ['nightly.yml', () => ['-f', 'stage=intro'], gaps.intro],
   ['nightly.yml', (list) => ['-f', 'stage=voiceprint', '-f', `episodes=${ids(list)}`, '-f', 'apply=true'], gaps.voiceprint],
 ];
