@@ -4,9 +4,9 @@
  * (transition:persist), więc dźwięk nie przerywa się przy zmianie strony.
  * Źródło ustawia strona odcinka przez <script id="audio-data">.
  *
- * Układ jak w playerze Polskiego Radia: jedna linia, metadane po lewej, transport
- * i oś czasu w środku, głośność i zamknięcie po prawej. Kontrolki są własne, bo
- * natywne rysują białe tło na białym pasku i zależą od długości tytułu.
+ * Układ jak w playerze mobilnym: tytuł z zamknięciem, oś czasu na całą szerokość,
+ * transport z bezpośrednimi skokami po znacznikach i audycjach. Kontrolki są własne,
+ * bo natywne rysują białe tło na białym pasku i zależą od długości tytułu.
  */
 ---
 
@@ -72,51 +72,23 @@
   </div>
 
   <div class="audio-bar__extras">
-    <div class="audio-bar__jump">
-      <button
-        class="audio-bar__jump-toggle"
-        type="button"
-        data-jump-toggle
-        aria-controls="audio-jump-menu"
-        aria-expanded="false"
-        aria-label="Skocz do…"
-        title="Skocz do znacznika lub innej audycji"
-      >
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-          <path d="M3 4h10M3 8h6M3 12h10" stroke-linecap="round" />
-          <path d="m10 6 3 2-3 2" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-        <span>Skocz do</span>
-      </button>
-      <div class="audio-bar__jump-menu" id="audio-jump-menu" data-jump-menu hidden role="group" aria-label="Dodatkowe skoki">
-        <section class="audio-bar__jump-group" aria-label="Znaczniki programu">
-          <h2>Znaczniki</h2>
-          <button type="button" data-jump-marker="-1" aria-label="Poprzedni znacznik" title="Poprzedni znacznik">
-            <span aria-hidden="true">←</span><span>Poprzedni znacznik</span>
-          </button>
-          <button type="button" data-jump-marker="1" aria-label="Następny znacznik" title="Następny znacznik">
-            <span aria-hidden="true">→</span><span>Następny znacznik</span>
-          </button>
-        </section>
-        <section class="audio-bar__jump-group" aria-label="Audycje w katalogu">
-          <h2>Audycje</h2>
-          <button type="button" data-jump-episode="-1" aria-label="Poprzednia audycja" title="Poprzednia audycja">
-            <span aria-hidden="true">←</span><span>Poprzednia audycja</span>
-          </button>
-          <button type="button" data-jump-episode="1" aria-label="Następna audycja" title="Następna audycja">
-            <span aria-hidden="true">→</span><span>Następna audycja</span>
-          </button>
-        </section>
-      </div>
-    </div>
-    <label class="audio-bar__volume">
-      <span class="visually-hidden">Głośność</span>
-      <svg viewBox="0 0 16 14" aria-hidden="true">
-        <path d="M0 4h3l4-4v14L3 10H0Z" fill="currentColor" />
-        <path d="M9 4a4 4 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="1.5" />
+    <button
+      class="audio-bar__volume"
+      type="button"
+      data-volume-toggle
+      aria-label="Wycisz"
+      title="Wycisz"
+      aria-pressed="false"
+    >
+      <svg class="audio-bar__volume-icon audio-bar__volume-icon--on" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M1 5h3l4-3.5v13L4 11H1Z" fill="currentColor" stroke="none" />
+        <path d="M12 5a4 4 0 0 1 0 6M14.5 3a7 7 0 0 1 0 10" stroke-linecap="round" />
       </svg>
-      <input type="range" min="0" max="1" step="0.01" value="1" data-volume aria-label="Głośność" />
-    </label>
+      <svg class="audio-bar__volume-icon audio-bar__volume-icon--off" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M1 5h3l4-3.5v13L4 11H1Z" fill="currentColor" stroke="none" />
+        <path d="m12 5 4 6M16 5l-4 6" stroke-linecap="round" />
+      </svg>
+    </button>
     <button class="audio-bar__close" type="button" data-audio-close aria-label="Zamknij odtwarzacz">
       <svg viewBox="0 0 12 12" aria-hidden="true">
         <path d="M1 1 11 11M11 1 1 11" fill="none" stroke="currentColor" stroke-width="1.6" />

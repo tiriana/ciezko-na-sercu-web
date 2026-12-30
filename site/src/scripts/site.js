@@ -174,30 +174,12 @@ const setupBar = () => {
   if (!bar || bar.dataset.bound === 'true') return;
   bar.dataset.bound = 'true';
 
-  const jump = bar.querySelector('.audio-bar__jump');
-  const jumpToggle = bar.querySelector('[data-jump-toggle]');
-  const jumpMenu = bar.querySelector('[data-jump-menu]');
-  jumpToggle?.addEventListener('click', () => {
-    if (!jumpMenu) return;
-    const open = jumpMenu.hidden;
-    jumpMenu.hidden = !open;
-    jumpToggle.setAttribute('aria-expanded', String(open));
-    if (open) {
-      syncJumpControls();
-      jumpMenu.querySelector('button:not(:disabled)')?.focus({ preventScroll: true });
-    }
-  });
   bar.addEventListener('click', (event) => {
     const button = event.target instanceof Element ? event.target.closest('[data-jump-marker], [data-jump-episode]') : null;
     if (!button || button.disabled) return;
     if (button.dataset.jumpMarker) jumpToMarker(Number(button.dataset.jumpMarker));
     if (button.dataset.jumpEpisode) jumpToEpisode(Number(button.dataset.jumpEpisode));
-    closeJumpMenu(true);
   });
-  document.addEventListener('pointerdown', (event) => {
-    if (!jumpMenu || jumpMenu.hidden || !(event.target instanceof Node) || jump?.contains(event.target)) return;
-    closeJumpMenu();
-  }, true);
 
   bar.querySelector('[data-play-toggle]')?.addEventListener('click', () => {
     if (!audio) return;
@@ -205,12 +187,20 @@ const setupBar = () => {
     else audio.pause();
   });
 
-  const volume = bar.querySelector('[data-volume]');
+  const volume = bar.querySelector('[data-volume-toggle]');
   if (volume && audio) {
-    volume.addEventListener('input', () => {
-      audio.volume = Number(volume.value);
+    const syncVolume = () => {
+      const muted = Boolean(audio.muted);
+      volume.setAttribute('aria-pressed', String(muted));
+      volume.setAttribute('aria-label', muted ? 'Włącz dźwięk' : 'Wycisz');
+      volume.title = muted ? 'Włącz dźwięk' : 'Wycisz';
+    };
+    volume.addEventListener('click', () => {
+      audio.muted = !audio.muted;
+      syncVolume();
     });
-    audio.volume = Number(volume.value);
+    audio.addEventListener('volumechange', syncVolume);
+    syncVolume();
   }
 
   bar.querySelector('[data-audio-close]')?.addEventListener('click', () => {
@@ -586,15 +576,6 @@ const syncJumpControls = () => {
   );
 };
 
-const closeJumpMenu = (restoreFocus = false) => {
-  const toggle = bar?.querySelector('[data-jump-toggle]');
-  const menu = bar?.querySelector('[data-jump-menu]');
-  if (!toggle || !menu || menu.hidden) return;
-  menu.hidden = true;
-  toggle.setAttribute('aria-expanded', 'false');
-  if (restoreFocus) toggle.focus({ preventScroll: true });
-};
-
 const jumpToMarker = (direction) => {
   if (!audio?.dataset.src) return;
   const starts = markerStarts();
@@ -616,12 +597,6 @@ const jumpToEpisode = (direction) => {
 };
 
 document.addEventListener('keydown', (event) => {
-  const jumpMenu = bar?.querySelector('[data-jump-menu]');
-  if (event.key === 'Escape' && jumpMenu && !jumpMenu.hidden) {
-    event.preventDefault();
-    closeJumpMenu(true);
-    return;
-  }
   if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
   const target = event.target;
   if (
