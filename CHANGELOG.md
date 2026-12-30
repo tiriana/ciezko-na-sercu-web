@@ -1,3 +1,23 @@
+## [1.104.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.103.0...v1.104.0) (2026-12-30)
+
+### Features
+
+* **edytor:** deeplink pozycji kursora waveformu [skip ci] ([68f3704](https://github.com/tiriana/ciezko-na-sercu-web/commit/68f37049bd66ea43866c7f4456057422a9bdc895))
+* **enrich:** normalizuj nazwy do porównania, preferuj Shazama i zapisuj źródło nazwy [skip ci] ([4224d4d](https://github.com/tiriana/ciezko-na-sercu-web/commit/4224d4d602852931c8a31528f7514e64b043b9c0))
+
+### Bug Fixes
+
+* **enrich:** ładuj Shazama dopiero w etapie shazam [skip ci] ([a95c2e0](https://github.com/tiriana/ciezko-na-sercu-web/commit/a95c2e06525e4ac0060c60e5fcb04808dd7dac92))
+* **enrich:** stawiaj playlistowe utwory po snapowaniu peaks i mowy [skip ci] ([e996f84](https://github.com/tiriana/ciezko-na-sercu-web/commit/e996f840a62b1f2754158670b4a272743323f73d))
+* **enrich:** stawiaj utwory z playlisty po wejściach i dawaj LLM sąsiednie utwory [skip ci] ([a9969d3](https://github.com/tiriana/ciezko-na-sercu-web/commit/a9969d30b49d57eaebaee76bf04aad727c8f9e92))
+* **enrich:** wykrywaj wejścia z mowy również poza lukami między utworami ([d39eced](https://github.com/tiriana/ciezko-na-sercu-web/commit/d39eced9bf909ef21166054e0725b4c0326c5133))
+* poprawione znaczniki i etykiety odcinka (8163cb87) [skip ci] ([c730bd4](https://github.com/tiriana/ciezko-na-sercu-web/commit/c730bd498959192186748bf31ba0ea37165e8413))
+* precyzyjniejsze znaczniki utworów odcinka (8163cb87) [skip ci] ([1a692d4](https://github.com/tiriana/ciezko-na-sercu-web/commit/1a692d42ba475acc8fb77e1563a703aa42f565cd))
+* scalony duplikat i źródła nazw w odcinku (8163cb87) [skip ci] ([9cbef7a](https://github.com/tiriana/ciezko-na-sercu-web/commit/9cbef7a2d74fd6e389af036c694bf4a479ce1afc))
+* tagi i czasy wejść (52741985236) ([50620f9](https://github.com/tiriana/ciezko-na-sercu-web/commit/50620f92d2816e0aeb1aad6fe7bfd3ff94ed0942))
+* transkrypcja i przeliczone czasy tematów (52748473620) ([4624c2f](https://github.com/tiriana/ciezko-na-sercu-web/commit/4624c2f935ee861e29bf770f34d6f2c2d85169ec))
+* uzupełnianie odcinka (8163cb87) [skip ci] ([4135ee3](https://github.com/tiriana/ciezko-na-sercu-web/commit/4135ee35c3caaa3389f99e4219382b7038ab7d3a))
+
 ## [1.103.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.102.0...v1.103.0) (2026-12-30)
 
 ### Features
