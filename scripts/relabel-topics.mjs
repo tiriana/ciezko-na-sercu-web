@@ -171,6 +171,7 @@ for (const key of wanted) {
     episode,
     transcript,
     tasks: topics.map((topic, index) => ({ key: String(index), topic, current: topic.label ?? '' })),
+    tracks: merged.tracks ?? [],
     usedLabels: duplicatedLabels,
     models: model,
     pauseMs: pause,

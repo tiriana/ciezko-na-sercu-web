@@ -34,6 +34,11 @@ export const trackCandidates = ({ episode, override, marks }) => {
   ];
 };
 
+export const effectiveTracks = (episode, override) => [
+  ...(applyOverrides(episode, override).tracks ?? []),
+  ...(override.addTracks ?? []),
+];
+
 export const effectiveStarts = (episode, override) => {
   const effective = applyOverrides(episode, override);
   return [

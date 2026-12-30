@@ -143,6 +143,46 @@ test('paczka ma maksymalnie 5 zadań i okno kończy się na końcu luki', async 
   assert.equal(lastSpan.text, 'Pierwszy temat');
 });
 
+test('sąsiednie utwory w promptcie pozwalają poprawić pisownię nazwy własnej', async () => {
+  const neighborTranscript = { segments: [{ start: 10, end: 15, text: 'Kalt Windur gra Ataraxię' }] };
+  const neighborTracks = [
+    { start: 0, artist: 'Mentor', title: 'Be My Butcherette' },
+    { start: 15, artist: 'Kalt Vindur', title: 'Ataraxia', album: 'The Void of Time' },
+  ];
+  const prompts = [];
+  const ask = async (prompt) => {
+    prompts.push(prompt);
+    return {
+      data: {
+        labels: [{ start: 10, label: 'Kalt Vindur nowa płyta', evidence: 'Kalt Windur gra Ataraxię' }],
+      },
+    };
+  };
+  const task = [{ key: 'a', topic: { start: 10, end: 15 }, current: '#TODO' }];
+  const withTracks = await generateTopicLabels({
+    episode,
+    transcript: neighborTranscript,
+    tasks: task,
+    tracks: neighborTracks,
+    ask,
+    log: () => {},
+  });
+  assert.match(prompts[0], /poprzedni: \[0:00\] Mentor — Be My Butcherette/);
+  assert.match(prompts[0], /następny: \[0:15\] Kalt Vindur — Ataraxia \(The Void of Time\)/);
+  assert.equal(withTracks.labels.get('a')?.label, 'Kalt Vindur nowa płyta');
+  assert.equal(withTracks.failures.size, 0);
+
+  const withoutTracks = await generateTopicLabels({
+    episode,
+    transcript: neighborTranscript,
+    tasks: task,
+    ask,
+    log: () => {},
+  });
+  assert.equal(withoutTracks.labels.size, 0);
+  assert.match(withoutTracks.failures.get('a'), /nazwa własna spoza fragmentu/);
+});
+
 test('cytat i nazwa własna spoza fragmentu są odrzucane', async () => {
   const calls = [];
   const ask = async (prompt) => {

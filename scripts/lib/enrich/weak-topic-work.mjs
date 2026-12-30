@@ -1,6 +1,7 @@
 import { generateTopicLabels } from '../topic-labels.mjs';
 import { addDismissedRange, hasSpeechNear } from '../weak-topics.mjs';
 import { round } from './io.mjs';
+import { effectiveTracks } from './tracks.mjs';
 
 export const prepareWeakTasks = ({ weakCandidates = [], transcript, log = () => {} }) => {
   const tasks = [];
@@ -75,6 +76,7 @@ export const processWeakTopics = async ({ state, transcript, weakCandidates, gen
         episode: state.entry,
         transcript,
         tasks,
+        tracks: effectiveTracks(state.episode, state.override),
         usedLabels: [
           ...allCurrentLabels,
           ...(episode.topics ?? []).map((topic) => topic.label),

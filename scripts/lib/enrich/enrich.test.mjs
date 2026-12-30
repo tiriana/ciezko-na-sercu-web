@@ -7,6 +7,7 @@ import { findWeakTracks } from '../weak-tracks.mjs';
 import { parseArgs } from './cli.mjs';
 import { isGap, isTopicGap, isTrackGap } from './gap.mjs';
 import { runPrune } from './prune.mjs';
+import { snapPlaylistStart } from './radio.mjs';
 import { collectRelabel } from './topic-work.mjs';
 import { applyWeakResults, prepareWeakTasks } from './weak-topic-work.mjs';
 
@@ -62,6 +63,18 @@ test('słabe wejście dostaje wpis z końcem luki, remove zapisuje odrzucenie, b
     weakTopicCandidates({ episode, override: {}, dismissed: state.weakTopicsDismissed }),
     []
   );
+});
+
+test('utwór z playlisty nie ucina wejścia ani nie staje tuż przed nim', () => {
+  const topics = [
+    { start: 526.93, end: 573.61 },
+    { start: 4609.59, end: 4663.58 },
+    { start: 5335.57, end: 5360.76 },
+  ];
+  assert.equal(snapPlaylistStart(538.76, topics), 573.61);
+  assert.equal(snapPlaylistStart(4609.41, topics), 4663.58);
+  assert.equal(snapPlaylistStart(5327.76, topics), 5360.76);
+  assert.equal(snapPlaylistStart(900, topics), 900);
 });
 
 test('odrzucony słaby utwór nie wraca przy kolejnym wykrywaniu', () => {

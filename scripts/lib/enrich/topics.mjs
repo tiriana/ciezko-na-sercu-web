@@ -1,5 +1,6 @@
 import { generateTopicLabels, needsLabel, normalizeLabel } from '../topic-labels.mjs';
 import { collectRelabel, currentLabel } from './topic-work.mjs';
+import { effectiveTracks } from './tracks.mjs';
 import { transcriptFor } from './transcript-state.mjs';
 import { processWeakTopics } from './weak-topic-work.mjs';
 
@@ -41,6 +42,7 @@ const relabelTopics = async (state, transcript, relabel, allCurrentLabels, taken
         episode: state.entry,
         transcript,
         tasks: labelTasks,
+        tracks: effectiveTracks(state.episode, state.override),
         usedLabels: takenLabels,
         models: state.opts.model,
         log: (line) => console.log(`   etykieta ${line}`),

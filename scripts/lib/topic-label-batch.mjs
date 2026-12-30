@@ -28,12 +28,24 @@ const grounded = (evidence, spanText) => {
   return quote.length >= 4 && ` ${fold(spanText)} `.includes(` ${quote} `);
 };
 
-const namesGrounded = (label, spanText) => {
-  const haystack = fold(spanText);
+const namesGrounded = (label, spanText, neighbors) => {
+  const neighborText = [neighbors?.previous, neighbors?.next].filter(Boolean).join(' ');
+  const haystack = fold(`${spanText} ${neighborText}`);
   return properNames(label).every((name) => {
     const folded = fold(name);
     return !folded || haystack.includes(folded.length > 5 ? folded.slice(0, 5) : folded);
   });
+};
+
+const neighborBlock = (neighbors) => {
+  const lines = [neighbors?.previous, neighbors?.next].filter(Boolean);
+  if (lines.length === 0) return [];
+  return [
+    '',
+    'SĄSIEDNIE UTWORY (do pisowni nazw):',
+    ...(neighbors?.previous ? [`- poprzedni: ${neighbors.previous}`] : []),
+    ...(neighbors?.next ? [`- następny: ${neighbors.next}`] : []),
+  ];
 };
 
 export const batchPrompt = (episode, batch, forbidden) => {
@@ -44,6 +56,7 @@ export const batchPrompt = (episode, batch, forbidden) => {
         `WEJŚCIE ${index + 1} (start=${item.start.toFixed(2)})${item.removable ? ' — DO SPRAWDZENIA' : ''}`,
         'TRANSKRYPT FRAGMENTU:',
         item.span.context,
+        ...neighborBlock(item.neighbors),
         ...(item.draft
           ? ['', `OBECNY OPIS (szkic do poprawy): ${item.draft}`, 'Skróć ten szkic bez dodawania faktów spoza niego.']
           : []),
@@ -58,7 +71,8 @@ export const batchPrompt = (episode, batch, forbidden) => {
     'Zasady:',
     '- Etykieta po polsku: 2–6 słów, maks. 60 znaków, jeden najważniejszy temat.',
     '- Każda etykieta musi być inna; nie nadawaj tej samej nazwy kilku wejściom.',
-    '- Nie wyliczaj płyt ani zespołów; nazwy własne bierz wyłącznie z danego fragmentu i zostaw ich pisownię.',
+    '- Nie wyliczaj płyt ani zespołów; nazwy własne bierz z danego fragmentu albo z listy sąsiednich utworów i zapisuj je dokładnie tak, jak tam.',
+    '- Jeśli fragment zapowiada lub omawia utwór z listy sąsiednich, wykonawcę, tytuł i album zapisz według tej listy, nawet gdy transkrypt przekręca nazwę.',
     '- Jeśli pada nazwa wykonawcy lub zespołu, zostaw ją i dopisz, czego dotyczy (płyta, koncert, anegdota) — nie kończ na samym gatunku.',
     '- "evidence" to dosłowny, ciągły cytat z TRANSKRYPTU tego wejścia (bez czasu), na którym oparłeś etykietę.',
     ...(hasRemovable
@@ -98,7 +112,7 @@ export const validate = (payload, batch, forbidden) => {
     if (!usableLabel(label)) fail(`nieużywalna etykieta „${label.slice(0, 60)}”`);
     else if (forbidden.has(key)) fail(`powtórzona etykieta „${label}”`);
     else if (!grounded(evidence, item.span.text)) fail('cytat spoza fragmentu');
-    else if (!namesGrounded(label, item.span.text)) fail('nazwa własna spoza fragmentu');
+    else if (!namesGrounded(label, item.span.text, item.neighbors)) fail('nazwa własna spoza fragmentu');
     else {
       forbidden.set(key, label);
       accepted.push({ ...item, label, evidence });

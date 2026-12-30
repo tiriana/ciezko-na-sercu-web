@@ -23,6 +23,25 @@ export const looksRaw = (label) => {
 export const draftLabel = (label) =>
   String(label ?? '').replace(/#TODO[^\n]*/gi, ' ').replace(/\s+/g, ' ').trim();
 
+const trackDescription = (track) => {
+  const name = [track.artist, track.title].filter(Boolean).join(' — ');
+  return `${name}${track.album ? ` (${track.album})` : ''}`;
+};
+
+export const neighborTracks = (tracks, topic) => {
+  const start = Number(topic.start);
+  const sorted = (tracks ?? [])
+    .map((track) => ({ ...track, start: Number(track.start) }))
+    .filter((track) => Number.isFinite(track.start) && (track.artist || track.title))
+    .sort((left, right) => left.start - right.start);
+  const previous = [...sorted].reverse().find((track) => track.start < start - 0.01) ?? null;
+  const next = sorted.find((track) => track.start > start + 0.01) ?? null;
+  return {
+    previous: previous ? `[${stamp(previous.start)}] ${trackDescription(previous)}` : null,
+    next: next ? `[${stamp(next.start)}] ${trackDescription(next)}` : null,
+  };
+};
+
 export const topicSpan = (transcript, topic) => {
   const start = Number(topic.start);
   const end = Number(topic.end);
@@ -64,7 +83,7 @@ const batches = (items) => {
 };
 
 export const generateTopicLabels = async (options) => {
-  const { episode, transcript, tasks, usedLabels = [], models = '', ask = askJson, pauseMs = 0, log = () => {} } = options;
+  const { episode, transcript, tasks, tracks = [], usedLabels = [], models = '', ask = askJson, pauseMs = 0, log = () => {} } = options;
   const forbidden = new Map();
   for (const label of usedLabels) {
     const key = normalizeLabel(label);
@@ -75,6 +94,7 @@ export const generateTopicLabels = async (options) => {
       ...task,
       start: round(Number(task.topic.start)),
       span: topicSpan(transcript, task.topic),
+      neighbors: neighborTracks(tracks, task.topic),
       draft: needsLabel(task.current) ? draftLabel(task.current) : '',
     }))
     .filter((task) => Number.isFinite(task.start) && task.span.text);

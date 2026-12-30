@@ -24,6 +24,21 @@ const matchTodoToRadio = (state, songs, scale, candidates) => {
   return remaining;
 };
 
+const TOPIC_LEAD_SEC = 15;
+
+export const snapPlaylistStart = (start, topics = []) => {
+  const candidates = topics.filter((topic) => {
+    const topicStart = Number(topic.start);
+    const topicEnd = Number(topic.end);
+    return Number.isFinite(topicStart) && Number.isFinite(topicEnd) && topicEnd > start && start >= topicStart - TOPIC_LEAD_SEC;
+  });
+  if (candidates.length === 0) return start;
+  const nearest = candidates.sort(
+    (left, right) => Math.abs(Number(left.start) - start) - Math.abs(Number(right.start) - start)
+  )[0];
+  return round(Number(nearest.end));
+};
+
 const addMissingPlaylistSongs = (state, songs, scale) => {
   const { episode, override } = state;
   const effectiveTracks = [
@@ -61,12 +76,25 @@ const addMissingPlaylistSongs = (state, songs, scale) => {
   }
   const missingSongs = unmatchedSongs.filter((song) => !matchedByTime.has(song));
   if (missingSongs.length > 0) {
+    const effective = applyOverrides(episode, override);
+    const topics = [...(effective?.topics ?? []), ...(override.addTopics ?? [])];
     const startsNow = effectiveStarts(episode, override).sort((a, b) => a - b);
     const duration = state.duration;
-    const newStarts = [...startsNow, ...missingSongs.map((song) => round(song.offsetSec * scale))];
+    const seenStarts = [...startsNow];
+    const placed = [];
     for (const song of missingSongs) {
-      const start = round(Number(song.offsetSec) * scale);
-      const next = newStarts.filter((value) => value > start + 0.001).sort((a, b) => a - b)[0];
+      const rawStart = round(Number(song.offsetSec) * scale);
+      const start = snapPlaylistStart(rawStart, topics);
+      if (seenStarts.some((value) => Math.abs(value - start) <= 0.01)) {
+        console.log(`  pominięto z playlisty ${start.toFixed(2)}  ${song.artist ?? '?'} — ${song.title ?? '?'}: znacznik już tu jest`);
+        continue;
+      }
+      seenStarts.push(start);
+      placed.push({ song, start });
+    }
+    const newStarts = [...seenStarts].sort((a, b) => a - b);
+    for (const { song, start } of placed) {
+      const next = newStarts.find((value) => value > start + 0.001);
       const requested = next ? next - start : 180;
       const durationSec = Math.max(0, Math.min(requested, duration ? duration - start : requested));
       override.addTracks.push({
