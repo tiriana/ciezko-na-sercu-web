@@ -1,3 +1,9 @@
+## [1.103.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.102.0...v1.103.0) (2026-12-30)
+
+### Features
+
+* **enrich:** połącz uzupełnianie odcinków w jeden skrypt enrich ([#148](https://github.com/tiriana/ciezko-na-sercu-web/issues/148)) ([c8d849e](https://github.com/tiriana/ciezko-na-sercu-web/commit/c8d849e353f5a7b491fd9afa0d2b42a1041676a2))
+
 ## [1.102.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.101.0...v1.102.0) (2026-12-30)
 
 ### Features
