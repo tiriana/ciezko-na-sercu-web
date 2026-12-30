@@ -65,7 +65,7 @@ const detectWeakTopics = async (state) => {
     override: state.override,
     spans,
     scale,
-    minGapSec: state.opts.minGapSec,
+    minSpeechSec: state.opts.minSpeechSec,
     dismissed: state.weakTopicsDismissed ?? [],
   });
   const previous = state.artifacts.weakTopics ?? [];

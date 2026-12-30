@@ -19,7 +19,7 @@ import { runTopics } from './lib/enrich/topics.mjs';
 import { runWeak } from './lib/enrich/weak.mjs';
 
 const USAGE =
-  'Użycie: node scripts/enrich.mjs <id|slug>... [--pending] [--all-not-ok] [--include-partial] [--only etap,etap] [--limit N] [--min 120] [--model ...] [--force] [--relabel-raw] [--write] [--json] [--list]';
+  'Użycie: node scripts/enrich.mjs <id|slug>... [--pending] [--all-not-ok] [--include-partial] [--only etap,etap] [--limit N] [--min 25] [--model ...] [--force] [--relabel-raw] [--write] [--json] [--list]';
 
 const STEPS = {
   weak: runWeak,

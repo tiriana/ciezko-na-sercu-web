@@ -62,7 +62,7 @@ const detectWeakTopics = async ({ root, entry, episode, override, peaksIndex, op
       override,
       spans,
       scale,
-      minGapSec: opts.minGapSec ?? 120,
+      minSpeechSec: opts.minSpeechSec ?? 25,
       dismissed: weakDoc.dismissed,
     }).length > 0
   );

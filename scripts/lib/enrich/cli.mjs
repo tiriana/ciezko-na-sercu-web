@@ -17,7 +17,7 @@ export const parseArgs = (argv) => {
     force: false,
     relabelRaw: false,
     limit: 0,
-    minGapSec: 120,
+    minSpeechSec: 25,
     model: process.env.ENRICH_MODELS ?? '',
     only: [],
     wanted: [],
@@ -71,8 +71,8 @@ export const parseArgs = (argv) => {
         opts.limit = Number.parseInt(value(), 10) || 0;
         break;
       case 'min':
-        opts.minGapSec = Number(value());
-        if (!(opts.minGapSec > 0)) throw new Error('--min musi być dodatnią liczbą sekund');
+        opts.minSpeechSec = Number(value());
+        if (!(opts.minSpeechSec > 0)) throw new Error('--min musi być dodatnią liczbą sekund');
         break;
       case 'model':
         opts.model = value();
