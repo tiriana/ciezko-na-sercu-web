@@ -3,6 +3,8 @@
  * Test po publikacji: sprawdza, czy produkcja serwuje ten build, który właśnie powstał.
  * Wersja jest w `<meta name="version">` i w stopce, a każda zbudowana strona (odcinki,
  * tagi, o projekcie, strona główna) musi odpowiadać 200 z tytułem z `site/dist`.
+ * Sprawdza też link z parametrem `?f=` (deeplink fragmentu) i własną stronę 404 —
+ * produkcja ze starym cache odpowiadała na nie pustym błędem Cloudflare.
  *
  * Powód istnienia: dotychczasowy test dymny sprawdzał trzy adresy i przechodził nawet
  * wtedy, gdy większość stron zwracała 404 — świeżo wgrany deployment potrzebuje czasu,
@@ -84,7 +86,46 @@ const pages = files
 console.log(`Sprawdzam ${pages.length} stron na ${BASE} (build ${version}, do ${ROUNDS} podejść)`);
 
 const titles = new Map();
-for (const page of pages) titles.set(page.path, titleOf(await readFile(page.file, 'utf8')));
+let fragmentPage = null;
+for (const page of pages) {
+  const html = await readFile(page.file, 'utf8');
+  titles.set(page.path, titleOf(html));
+  const match = html.match(/data-fragment-id="([^"]+)"/);
+  if (!fragmentPage && match) fragmentPage = { page, id: match[1] };
+}
+
+const notFoundTitle = titleOf(await readFile(join(DIST, '404.html'), 'utf8'));
+
+const checkFragmentLink = async () => {
+  if (!fragmentPage) return 'brak strony z data-fragment-id w buildzie';
+  const path = `${fragmentPage.page.path}?f=${encodeURIComponent(fragmentPage.id)}`;
+  let result;
+  try {
+    result = await get(path);
+  } catch (error) {
+    return `sieć: ${error.message}`;
+  }
+  if (result.status !== 200) return `HTTP ${result.status}`;
+  const actualTitle = titleOf(result.body);
+  const expectedTitle = titles.get(fragmentPage.page.path);
+  if (expectedTitle && actualTitle !== expectedTitle) return `tytuł „${actualTitle}”, oczekiwano „${expectedTitle}”`;
+  if (!result.body.includes(`name="version" content="${version}"`)) return `wersja spoza builda ${version}`;
+  return null;
+};
+
+const checkNotFound = async () => {
+  const path = `/__smoke-404-${process.pid}-${Date.now()}/`;
+  let result;
+  try {
+    result = await get(path);
+  } catch (error) {
+    return `sieć: ${error.message}`;
+  }
+  if (result.status !== 404) return `${path}: HTTP ${result.status}, oczekiwano 404`;
+  const actual = titleOf(result.body);
+  if (notFoundTitle && actual !== notFoundTitle) return `${path}: tytuł „${actual}”, oczekiwano „${notFoundTitle}”`;
+  return null;
+};
 
 const checkPage = async (page) => {
   let result;
@@ -116,6 +157,13 @@ let pending = pages;
 for (let round = 1; round <= ROUNDS; round += 1) {
   failures.clear();
   for (const problem of await checkHome()) failures.set('/', problem);
+  const fragmentProblem = await checkFragmentLink();
+  if (fragmentProblem) {
+    const path = fragmentPage ? `${fragmentPage.page.path}?f=${encodeURIComponent(fragmentPage.id)}` : '?f=';
+    failures.set(path, fragmentProblem);
+  }
+  const notFoundProblem = await checkNotFound();
+  if (notFoundProblem) failures.set('/__smoke-404__', notFoundProblem);
   await crawl([...pending]);
   if (failures.size === 0) {
     console.log(`Produkcja zgodna z buildem ${version} (podejście ${round}).`);
