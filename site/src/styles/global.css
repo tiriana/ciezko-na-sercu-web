@@ -2481,9 +2481,11 @@ main {
     'transport transport';
   align-items: center;
   gap: 6px 16px;
-  padding: 10px max(20px, calc((100% - var(--page)) / 2 + 24px)) calc(10px + env(safe-area-inset-bottom));
+  padding: 10px 20px calc(10px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--line);
   background: var(--surface);
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .audio-bar[hidden] {
@@ -2840,7 +2842,7 @@ main {
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 10px max(20px, calc((100% - var(--page)) / 2 + 24px));
+    padding: 10px 20px;
   }
 
   .audio-bar__meta {

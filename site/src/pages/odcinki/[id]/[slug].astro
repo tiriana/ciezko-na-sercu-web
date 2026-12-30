@@ -33,7 +33,13 @@ export async function getStaticPaths() {
   ]);
   const audioEpisodes = visible
     .filter((item) => item.audioUrl)
-    .map((item) => ({ src: item.audioUrl!, slug: item.slug, path: episodePath(item), title: resolveDisplayTitle(item) }));
+    .map((item) => ({
+      src: item.audioUrl!,
+      slug: item.slug,
+      path: episodePath(item),
+      title: resolveDisplayTitle(item),
+      markersSrc: `/odcinki/${item.id.slice(0, 8)}/markers.json`,
+    }));
   // Katalog jest posortowany od najnowszych, więc „poprzednia" to starsza audycja,
   // a „następna" — nowsza; na krańcach zakresu odpowiedniego linku po prostu nie ma.
   // Sąsiedzi liczą się po widocznych odcinkach, żeby ukryty duplikat nie trafiał do nawigacji.
