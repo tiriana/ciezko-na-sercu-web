@@ -41,7 +41,7 @@ ustawiony po prostu nie wchodzi do losowania.
 npm run llm:models                       # kandydaci w kolejności losowania
 node scripts/llm.mjs --models --all      # także modele na karencji
 echo '{"prompt":"..."}' | node scripts/llm.mjs --json
-ENRICH_MODELS=groq:openai/gpt-oss-120b npm run enrich
+ENRICH_MODELS=groq:openai/gpt-oss-120b npm run enrich -- <uuid>
 ```
 
 `--model`/`ENRICH_MODELS` tylko zawęża listę — nie omija karencji ani losowania.
