@@ -958,6 +958,7 @@
                 <span><i class="dot-ok"></i>ok</span>
               </span>
               <span class="wave-tools">
+                <button type="button" id="wave-start" title="Początek całej audycji" aria-label="Początek całej audycji" disabled>⏮</button>
                 <button type="button" id="wave-prev" title="Poprzedni znacznik" aria-label="Poprzedni znacznik" disabled>‹</button>
                 <button type="button" id="wave-next" title="Następny znacznik" aria-label="Następny znacznik" disabled>›</button>
                 <button
@@ -2102,6 +2103,8 @@
         const wantedWindow = sameEpisodeUrl ? readWaveWindow(urlNow.searchParams) : null;
         clearTimeout(waveUrlTimer);
         waveUrlTimer = 0;
+        clearTimeout(waveCursorUrlTimer);
+        waveCursorUrlTimer = 0;
         cancelAutoSave();
         pendingAutoSelection = null;
         pendingDraft = null;
@@ -2239,6 +2242,7 @@
 
       const WAVE_WINDOW_DEBOUNCE_MS = 300;
       let waveUrlTimer = 0;
+      let waveCursorUrlTimer = 0;
 
       const readWaveWindow = (params) => {
         const startParam = params.get('start');
@@ -2258,7 +2262,7 @@
         return Number.isFinite(time) && time >= 0 ? time : null;
       };
 
-      const syncWaveUrl = () => {
+      const syncWaveWindowUrl = () => {
         waveUrlTimer = 0;
         if (!wave.peaks || !(wave.duration > 0)) return;
         const link = new URL(location.href);
@@ -2270,15 +2274,27 @@
           link.searchParams.set('start', wave.start.toFixed(2));
           link.searchParams.set('span', wave.span.toFixed(2));
         }
+        if (link.href !== location.href) history.replaceState(null, '', link);
+      };
+
+      const queueWaveWindowUrl = () => {
+        clearTimeout(waveUrlTimer);
+        waveUrlTimer = setTimeout(syncWaveWindowUrl, WAVE_WINDOW_DEBOUNCE_MS);
+      };
+
+      const syncWaveCursorUrl = () => {
+        waveCursorUrlTimer = 0;
+        if (!wave.peaks || !(wave.duration > 0)) return;
+        const link = new URL(location.href);
         const time = $('audio').currentTime;
         if (Number.isFinite(time) && time > 0.005) link.searchParams.set('t', time.toFixed(2));
         else link.searchParams.delete('t');
         if (link.href !== location.href) history.replaceState(null, '', link);
       };
 
-      const queueWaveUrl = () => {
-        clearTimeout(waveUrlTimer);
-        waveUrlTimer = setTimeout(syncWaveUrl, WAVE_WINDOW_DEBOUNCE_MS);
+      const queueWaveCursorUrl = () => {
+        if (waveCursorUrlTimer) return;
+        waveCursorUrlTimer = setTimeout(syncWaveCursorUrl, WAVE_WINDOW_DEBOUNCE_MS);
       };
 
       const clampNumber = (value, low, high) => Math.min(high, Math.max(low, value));
@@ -2302,7 +2318,7 @@
       };
 
       const setWaveTools = (enabled) => {
-        for (const id of ['wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-recompute']) $(id).disabled = !enabled;
+        for (const id of ['wave-start', 'wave-in', 'wave-out', 'wave-all', 'wave-prev', 'wave-next', 'wave-prev-unreviewed', 'wave-next-unreviewed', 'wave-recompute']) $(id).disabled = !enabled;
       };
 
       const drawWave = () => {
@@ -4102,7 +4118,7 @@
         node.classList.toggle('is-pinned', pinnedLeft || pinnedRight);
         node.classList.toggle('is-pinned-left', pinnedLeft);
         node.classList.toggle('is-pinned-right', pinnedRight);
-        queueWaveUrl();
+        queueWaveCursorUrl();
       };
 
       const renderWave = () => {
@@ -4120,7 +4136,7 @@
         wave.start = clampNumber(start, 0, Math.max(0, wave.duration - wave.span));
         renderWave();
         syncPlayhead();
-        queueWaveUrl();
+        queueWaveWindowUrl();
       };
 
       const zoomWave = (factor) => {
@@ -4191,6 +4207,8 @@
       const showWaveError = (reason) => {
         clearTimeout(waveUrlTimer);
         waveUrlTimer = 0;
+        clearTimeout(waveCursorUrlTimer);
+        waveCursorUrlTimer = 0;
         setWaveStatus('');
         setWaveTools(false);
         wave.peaks = null;
@@ -4211,6 +4229,8 @@
         const token = (wave.token += 1);
         clearTimeout(waveUrlTimer);
         waveUrlTimer = 0;
+        clearTimeout(waveCursorUrlTimer);
+        waveCursorUrlTimer = 0;
         wave.id = id;
         wave.peaks = null;
         wave.duration = 0;
@@ -4442,6 +4462,11 @@
       // Kółko zmienia okno, więc punkt pod menu przestaje być tym samym miejscem.
       stageEl().addEventListener('wheel', () => closeMenu(), { passive: true });
 
+      $('wave-start').addEventListener('click', () => {
+        if (!wave.peaks) return;
+        seekQuiet(0);
+        setWindow(0, wave.span || wave.duration);
+      });
       $('wave-prev').addEventListener('click', () => jumpToMarker(-1));
       $('wave-next').addEventListener('click', () => jumpToMarker(1));
       $('wave-prev-unreviewed').addEventListener('click', () => jumpToUnreviewed(-1));
