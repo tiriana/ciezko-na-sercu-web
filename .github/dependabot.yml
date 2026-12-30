@@ -20,6 +20,16 @@ updates:
     commit-message:
       prefix: "chore"
       include: scope
+    ignore:
+      # Wymagają Node >=26.13 i @semantic-release/core; remove after upgrading Node in mise.toml.
+      - dependency-name: "semantic-release"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@semantic-release/commit-analyzer"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@semantic-release/npm"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@semantic-release/release-notes-generator"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
