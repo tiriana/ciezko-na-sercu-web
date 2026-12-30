@@ -139,7 +139,7 @@ if (summary) {
     `- Bloki mowy: ${rows.length - gaps.spans.length}/${rows.length}`,
     `- Whisper: ${rows.filter((row) => row.whisper).length}/${rows.length}`,
     `- Utwory: ${rows.length - gaps.identify.length}/${rows.length}`,
-    `- Streszczenia: ${rows.length - gaps.enrich.length}/${rows.length}`,
+    `- Uzupełnianie: ${rows.length - gaps.enrich.length}/${rows.length}`,
     `- Profil głosu: ${rows.length - gaps.voiceprint.length}/${rows.length}`,
     `- Deploy: ${deployStale ? 'zaległy' : 'aktualny'}`,
     '',

@@ -1,3 +1,8 @@
+import { applyOverrides } from '../../lib/overrides.mjs';
+import { isDismissedGap } from './weak-dismissed.mjs';
+
+export { addDismissedRange, isDismissedGap } from './weak-dismissed.mjs';
+
 export const WEAK_TOPIC_LABEL = '#TODO - sprawdź, czy tu jest mowa';
 
 const round = (value) => Math.round(value * 100) / 100;
@@ -17,7 +22,7 @@ const trackEnd = (track) => {
   return Number.isFinite(duration) && duration > 0 ? start + duration : null;
 };
 
-export const findWeakTopics = ({ tracks = [], topics = [], speech = [], minGapSec = 120 } = {}) => {
+export const findWeakTopics = ({ tracks = [], topics = [], speech = [], minGapSec = 120, dismissed = [] } = {}) => {
   const sorted = tracks
     .map((track) => ({ start: Number(track.start), end: trackEnd(track) }))
     .filter((track) => Number.isFinite(track.start) && track.end !== null)
@@ -32,6 +37,7 @@ export const findWeakTopics = ({ tracks = [], topics = [], speech = [], minGapSe
     const to = next.start;
     const gap = to - from;
     if (gap < minGapSec) continue;
+    if (isDismissedGap(dismissed, from, to)) continue;
     const speechStart = speech
       .filter((span) => span.end > from && span.start < to)
       .map((span) => Math.max(from, Number(span.start)))
@@ -46,4 +52,29 @@ export const findWeakTopics = ({ tracks = [], topics = [], speech = [], minGapSe
     });
   }
   return found;
+};
+
+export const weakTopicCandidates = ({
+  episode,
+  override = {},
+  spans = null,
+  scale = 1,
+  minGapSec = 120,
+  dismissed = [],
+} = {}) => {
+  if (!episode) return [];
+  const effective = applyOverrides(
+    { ...episode, tracks: episode.tracks ?? [], topics: episode.topics ?? [] },
+    override
+  );
+  const hiddenTopics = (override.topics ?? [])
+    .filter((fix) => fix.hide)
+    .map((fix) => ({ start: fix.start ?? fix.time }));
+  return findWeakTopics({
+    tracks: [...(effective?.tracks ?? []), ...(override.addTracks ?? [])],
+    topics: [...(effective?.topics ?? []), ...(override.addTopics ?? []), ...hiddenTopics],
+    speech: (spans?.spans ?? []).map((span) => ({ start: span.start * scale, end: span.end * scale })),
+    minGapSec,
+    dismissed,
+  });
 };

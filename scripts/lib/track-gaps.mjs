@@ -22,7 +22,7 @@ export const findTrackGaps = (peaks, { speech, starts, level = 35, minSec = 0.8,
     return !starts.some((start) => start >= from - margin && start <= to + margin);
   });
 
-export const toWeakMarkers = (gaps) =>
+export const toWeakTracks = (gaps) =>
   gaps.map(([from, to]) => ({
     start: Math.round(to * 100) / 100,
     from: Math.round(from * 100) / 100,

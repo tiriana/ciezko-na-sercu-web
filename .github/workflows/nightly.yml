@@ -203,37 +203,43 @@ jobs:
   enrich:
     if: (github.event_name == 'schedule' && github.event.schedule == '0 6 * * *') || (github.event_name == 'workflow_dispatch' && (inputs.stage == 'all' || inputs.stage == 'enrich'))
     runs-on: ubuntu-26.04
-    timeout-minutes: 60
+    timeout-minutes: 120
     concurrency:
       group: data-writers
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
+      - name: Zainstaluj ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - run: pip install --quiet numpy
       - run: npm ci
 
       - name: Wyprowadź wejścia i tagi
         run: node scripts/derive-gaps.mjs --write
 
-      - name: Streszczenia i nazwy wejść
+      - name: Uzupełnij odcinki
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DISCOGS_CONSUMER_KEY: ${{ secrets.DISCOGS_CONSUMER_KEY }}
+          DISCOGS_SECRET: ${{ secrets.DISCOGS_SECRET }}
           EPISODES: ${{ inputs.episodes }}
           LIMIT: ${{ inputs.limit }}
           ENRICH_MODELS: ${{ inputs.model }}
           FORCE: ${{ inputs.force }}
         run: |
           extra=()
-          if [ -n "$EPISODES" ]; then extra+=(--episodes "$EPISODES"); fi
+          if [ -n "$EPISODES" ]; then extra+=(--episodes "$EPISODES"); else extra+=(--pending); fi
           if [ "$LIMIT" != "0" ] && [ -n "$LIMIT" ]; then extra+=(--limit "$LIMIT"); fi
           if [ "$FORCE" = "true" ]; then extra+=(--force); fi
-          node scripts/enrich-episode.mjs "${extra[@]}" --write | tee enrich.log
+          node scripts/enrich.mjs "${extra[@]}" --write | tee enrich.log
           {
-            echo "### Streszczenia i nazwy wejść"
+            echo "### Uzupełnianie odcinków"
             echo ""
             echo '```'
             tail -60 enrich.log
@@ -248,7 +254,7 @@ jobs:
       - name: Commit
         id: commit
         run: |
-          bash scripts/push-data.sh "fix: streszczenia i nazwy wejść (${GITHUB_RUN_ID})" data/episodes data/overrides data/reviewed.json data/titles.json data/artifacts
+          bash scripts/push-data.sh "fix: uzupełnianie odcinków (${GITHUB_RUN_ID})" data/episodes data/overrides data/reviewed.json data/titles.json data/artifacts data/peaks
 
       - name: Stan etapów
         if: always()

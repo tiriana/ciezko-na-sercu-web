@@ -1,16 +1,16 @@
 import { askJson } from './llm.mjs';
+import { batchPrompt, normalizeLabel, SPAN_CHARS, validate } from './topic-label-batch.mjs';
 
-export const LABEL_MAX = 70;
-const LABEL_WORDS = 8;
+export { LABEL_MAX, normalizeLabel, usableLabel } from './topic-label-batch.mjs';
+
 // Darmowy tier Groqa liczy 8000 tokenów/min — większa paczka od razu kończy się 429.
 const BATCH_CHARS = 3200;
-const SPAN_CHARS = 1400;
+const BATCH_ITEMS = 5;
 const round = (value) => Math.round(value * 100) / 100;
 const stamp = (seconds) => {
   const total = Math.max(0, Math.round(seconds));
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
 };
-export const normalizeLabel = (value) => String(value ?? '').normalize('NFC').trim().toLowerCase();
 
 export const needsLabel = (label) => {
   const text = String(label ?? '').trim();
@@ -22,14 +22,7 @@ export const looksRaw = (label) => {
 };
 export const draftLabel = (label) =>
   String(label ?? '').replace(/#TODO[^\n]*/gi, ' ').replace(/\s+/g, ' ').trim();
-export const usableLabel = (label) => {
-  const text = String(label ?? '').trim();
-  if (!text || text.length > LABEL_MAX || /brak tytułu|\(brak|#TODO|\s\/\s/i.test(text)) return false;
-  const words = text.split(/\s+/).length;
-  return words >= 2 && words <= LABEL_WORDS;
-};
-const fold = (value) =>
-  String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
 export const topicSpan = (transcript, topic) => {
   const start = Number(topic.start);
   const end = Number(topic.end);
@@ -51,56 +44,6 @@ export const topicSpan = (transcript, topic) => {
     context: lines.join('\n'),
   };
 };
-const properNames = (label) => {
-  const words = String(label ?? '').match(/[\p{L}\p{N}][\p{L}\p{N}'’.-]*/gu) ?? [];
-  return words.filter((word, index) => {
-    if (!/\p{Lu}/u.test(word)) return false;
-    if (index === 0 && !/^\p{Lu}{2,}$/u.test(word) && !/\p{Lu}/u.test(word.slice(1))) return false;
-    return true;
-  });
-};
-const grounded = (evidence, spanText) => {
-  const quote = fold(evidence);
-  return quote.length >= 4 && ` ${fold(spanText)} `.includes(` ${quote} `);
-};
-const namesGrounded = (label, spanText) => {
-  const haystack = fold(spanText);
-  return properNames(label).every((name) => {
-    const folded = fold(name);
-    return !folded || haystack.includes(folded.length > 5 ? folded.slice(0, 5) : folded);
-  });
-};
-const batchPrompt = (episode, batch, forbidden) => {
-  const blocks = batch
-    .map((item, index) =>
-      [
-        `WEJŚCIE ${index + 1} (start=${item.start.toFixed(2)})`,
-        'TRANSKRYPT FRAGMENTU:',
-        item.span.context,
-        ...(item.draft
-          ? ['', `OBECNY OPIS (szkic do poprawy): ${item.draft}`, 'Skróć ten szkic bez dodawania faktów spoza niego.']
-          : []),
-      ].join('\n')
-    )
-    .join('\n\n');
-  const used = [...forbidden.values()];
-  return [
-    `Audycja „Ciężko na sercu" (Trójka) z ${episode.date}.`,
-    '',
-    'Dla każdego poniższego wejścia nazwij tylko to, o czym mówi JEGO WŁASNY fragment transkryptu.',
-    'Zasady:',
-    '- Etykieta po polsku: 2–6 słów, maks. 60 znaków, jeden najważniejszy temat.',
-    '- Każda etykieta musi być inna; nie nadawaj tej samej nazwy kilku wejściom.',
-    '- Nie wyliczaj płyt ani zespołów; nazwy własne bierz wyłącznie z danego fragmentu i zostaw ich pisownię.',
-    '- Jeśli pada nazwa wykonawcy lub zespołu, zostaw ją i dopisz, czego dotyczy (płyta, koncert, anegdota) — nie kończ na samym gatunku.',
-    '- "evidence" to dosłowny, ciągły cytat z TRANSKRYPTU tego wejścia (bez czasu), na którym oparłeś etykietę.',
-    ...(used.length ? [`- Nie używaj ponownie etykiet: ${used.map((label) => `„${label}”`).join(', ')}.`] : []),
-    '',
-    blocks,
-    '',
-    'Odpowiedz wyłącznie JSON-em: {"labels":[{"start":267.41,"label":"...","evidence":"..."}]}',
-  ].join('\n');
-};
 
 const batches = (items) => {
   const result = [];
@@ -108,7 +51,7 @@ const batches = (items) => {
   let used = 0;
   for (const item of items) {
     const size = item.span.context.length + (item.draft?.length ?? 0) + 220;
-    if (current.length > 0 && used + size > BATCH_CHARS) {
+    if (current.length > 0 && (used + size > BATCH_CHARS || current.length >= BATCH_ITEMS)) {
       result.push(current);
       current = [];
       used = 0;
@@ -120,31 +63,6 @@ const batches = (items) => {
   return result;
 };
 
-const validate = (payload, batch, forbidden) => {
-  const accepted = [];
-  const rejected = [];
-  const items = Array.isArray(payload?.labels) ? payload.labels : [];
-  for (const item of batch) {
-    const fail = (reason) => rejected.push({ ...item, reason });
-    const match = items.find((entry) => Math.abs(Number(entry.start) - item.start) < 0.06);
-    if (!match) {
-      fail('brak odpowiedzi');
-      continue;
-    }
-    const label = String(match.label ?? '').trim();
-    const evidence = String(match.evidence ?? '').replace(/\[\d+:\d+\]/g, ' ').trim();
-    const key = normalizeLabel(label);
-    if (!usableLabel(label)) fail(`nieużywalna etykieta „${label.slice(0, 60)}”`);
-    else if (forbidden.has(key)) fail(`powtórzona etykieta „${label}”`);
-    else if (!grounded(evidence, item.span.text)) fail('cytat spoza fragmentu');
-    else if (!namesGrounded(label, item.span.text)) fail('nazwa własna spoza fragmentu');
-    else {
-      forbidden.set(key, label);
-      accepted.push({ ...item, label, evidence });
-    }
-  }
-  return { accepted, rejected };
-};
 export const generateTopicLabels = async (options) => {
   const { episode, transcript, tasks, usedLabels = [], models = '', ask = askJson, pauseMs = 0, log = () => {} } = options;
   const forbidden = new Map();
@@ -162,6 +80,7 @@ export const generateTopicLabels = async (options) => {
     .filter((task) => Number.isFinite(task.start) && task.span.text);
   const labels = new Map();
   const failures = new Map();
+  const removals = new Set();
   for (let round = 0; round < 2 && pending.length > 0; round += 1) {
     const retry = [];
     let call = 0;
@@ -185,7 +104,13 @@ export const generateTopicLabels = async (options) => {
       }
       const result = validate(payload, batch, forbidden);
       for (const item of result.accepted) {
-        labels.set(item.key, { label: item.label, evidence: item.evidence });
+        if (item.remove) {
+          removals.add(item.key);
+          labels.delete(item.key);
+        } else {
+          labels.set(item.key, { label: item.label, evidence: item.evidence });
+          removals.delete(item.key);
+        }
         failures.delete(item.key);
       }
       for (const item of result.rejected) {
@@ -196,5 +121,5 @@ export const generateTopicLabels = async (options) => {
     }
     pending = retry;
   }
-  return { labels, failures };
+  return { labels, failures, removals };
 };
