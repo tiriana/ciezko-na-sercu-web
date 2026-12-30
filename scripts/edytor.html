@@ -2098,6 +2098,7 @@
         const urlNow = new URL(location.href);
         const sameEpisodeUrl = urlNow.searchParams.get('id') === id;
         const wantedMarker = sameEpisodeUrl ? urlNow.searchParams.get('m') : null;
+        const wantedCursor = sameEpisodeUrl ? readWaveCursor(urlNow.searchParams) : null;
         const wantedWindow = sameEpisodeUrl ? readWaveWindow(urlNow.searchParams) : null;
         clearTimeout(waveUrlTimer);
         waveUrlTimer = 0;
@@ -2127,6 +2128,7 @@
         if (urlNow.searchParams.get('id') !== data.id) {
           link.searchParams.delete('start');
           link.searchParams.delete('span');
+          link.searchParams.delete('t');
         }
         history.replaceState(null, '', link);
         if (wantedWindow && !wave.restoreWindow) wave.restoreWindow = wantedWindow;
@@ -2159,8 +2161,17 @@
         $('previousTitles').textContent = `Poprzednie tytuły: ${(data.previousTitles ?? []).join(' · ')}`;
         const audio = $('audio');
         audio.src = data.audioUrl ?? '';
-        audio.currentTime = 0;
-        $('clock').textContent = '0:00';
+        audio.currentTime = wantedCursor ?? 0;
+        $('clock').textContent = fmt(wantedCursor ?? 0);
+        if (wantedCursor !== null) {
+          audio.addEventListener(
+            'loadedmetadata',
+            () => {
+              if (Math.abs(audio.currentTime - wantedCursor) > 0.5) audio.currentTime = wantedCursor;
+            },
+            { once: true }
+          );
+        }
         // Nagrania Polskiego Radia bywają policzone krócej, niż trwają (ramki bez paddingu),
         // więc dane trzymamy w skali odtwarzacza — plakietka mówi, o ile przesunięto czasy.
         const timeline = $('clock-timeline');
@@ -2240,7 +2251,14 @@
         return { start, span };
       };
 
-      const syncWaveWindowUrl = () => {
+      const readWaveCursor = (params) => {
+        const raw = params.get('t');
+        if (raw === null || raw.trim() === '') return null;
+        const time = Number(raw);
+        return Number.isFinite(time) && time >= 0 ? time : null;
+      };
+
+      const syncWaveUrl = () => {
         waveUrlTimer = 0;
         if (!wave.peaks || !(wave.duration > 0)) return;
         const link = new URL(location.href);
@@ -2252,12 +2270,15 @@
           link.searchParams.set('start', wave.start.toFixed(2));
           link.searchParams.set('span', wave.span.toFixed(2));
         }
+        const time = $('audio').currentTime;
+        if (Number.isFinite(time) && time > 0.005) link.searchParams.set('t', time.toFixed(2));
+        else link.searchParams.delete('t');
         if (link.href !== location.href) history.replaceState(null, '', link);
       };
 
-      const queueWaveWindowUrl = () => {
+      const queueWaveUrl = () => {
         clearTimeout(waveUrlTimer);
-        waveUrlTimer = setTimeout(syncWaveWindowUrl, WAVE_WINDOW_DEBOUNCE_MS);
+        waveUrlTimer = setTimeout(syncWaveUrl, WAVE_WINDOW_DEBOUNCE_MS);
       };
 
       const clampNumber = (value, low, high) => Math.min(high, Math.max(low, value));
@@ -4081,6 +4102,7 @@
         node.classList.toggle('is-pinned', pinnedLeft || pinnedRight);
         node.classList.toggle('is-pinned-left', pinnedLeft);
         node.classList.toggle('is-pinned-right', pinnedRight);
+        queueWaveUrl();
       };
 
       const renderWave = () => {
@@ -4098,7 +4120,7 @@
         wave.start = clampNumber(start, 0, Math.max(0, wave.duration - wave.span));
         renderWave();
         syncPlayhead();
-        queueWaveWindowUrl();
+        queueWaveUrl();
       };
 
       const zoomWave = (factor) => {
