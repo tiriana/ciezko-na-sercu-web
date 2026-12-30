@@ -1,3 +1,18 @@
+## [1.102.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.101.0...v1.102.0) (2026-12-30)
+
+### Features
+
+* bloki mowy (VAD) dla nowych odcinków (52655962368) ([7ae7c83](https://github.com/tiriana/ciezko-na-sercu-web/commit/7ae7c830681cba8d6b603517a4b56b6aa8bd5330))
+
+### Bug Fixes
+
+* intro audycji (52686496850) ([372eff0](https://github.com/tiriana/ciezko-na-sercu-web/commit/372eff0fc19b326fdd06b00649bc9410788c9a77))
+* rozpoznane utwory Shazamem (52658747047) ([1b494ac](https://github.com/tiriana/ciezko-na-sercu-web/commit/1b494acf856ff93ca64128bd0e2234d301ec6942))
+* streszczenia i nazwy wejść (52660265422) ([cabc66e](https://github.com/tiriana/ciezko-na-sercu-web/commit/cabc66e15feab1c1e35c0564169414bbf04a7f91))
+* streszczenia i nazwy wejść (52693181661) ([fdd9804](https://github.com/tiriana/ciezko-na-sercu-web/commit/fdd98049c6925b6e67986ccabef4026a140f9d63))
+* streszczenia i nazwy wejść (52704173127) ([0f6371c](https://github.com/tiriana/ciezko-na-sercu-web/commit/0f6371c186edd3abd2477a5a8b782da10c4846d1))
+* transkrypcja i przeliczone czasy tematów (52656440395) ([b9b22dc](https://github.com/tiriana/ciezko-na-sercu-web/commit/b9b22dc8a9401ad05805aa67b8bab847e482242d))
+
 ## [1.101.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.100.0...v1.101.0) (2026-12-29)
 
 ### Features
