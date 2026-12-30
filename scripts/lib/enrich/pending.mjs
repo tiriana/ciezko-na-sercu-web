@@ -90,17 +90,21 @@ export const pendingTargets = async ({ root, catalog, frozen, opts }) => {
   const peaksIndex = await readJson(path.join(root, 'data/peaks/index.json'), { episodes: {} });
   const selected = [];
   for (const entry of catalog.episodes ?? []) {
-    if (frozen.has(entry.id) && !opts.includePartial) continue;
+    const isFrozen = frozen.has(entry.id);
     const loaded = await loadEpisode(root, entry.id);
     if (!loaded) continue;
     const { episode, override } = loaded;
+    const relabel = collectRelabel({ episode, override, relabelRaw: Boolean(opts.relabelRaw), frozen: isFrozen });
+    if (isFrozen && !opts.includePartial) {
+      if (relabel.length > 0) selected.push(entry);
+      continue;
+    }
     if (opts.force) {
       selected.push(entry);
       continue;
     }
     const weakTopics = await readArtifact(root, entry.id, 'weak-topics.json');
     const artifact = weakTopics.markers.length > 0;
-    const relabel = collectRelabel({ episode, override, relabelRaw: Boolean(opts.relabelRaw), frozen: frozen.has(entry.id) });
     const work =
       hasBrokenTrack(episode, override) ||
       hasBrokenTopic(episode, override) ||

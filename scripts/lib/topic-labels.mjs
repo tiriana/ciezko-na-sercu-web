@@ -12,9 +12,11 @@ const stamp = (seconds) => {
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
 };
 
+export const isTodoLabel = (label) => /#TODO/i.test(String(label ?? ''));
+
 export const needsLabel = (label) => {
   const text = String(label ?? '').trim();
-  return !text || /#TODO/i.test(text) || /^Wejście \d+$/.test(text);
+  return !text || isTodoLabel(text) || /^Wejście \d+$/.test(text);
 };
 export const looksRaw = (label) => {
   const text = String(label ?? '').trim();

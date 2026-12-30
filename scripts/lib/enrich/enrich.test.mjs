@@ -1,11 +1,15 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
 
 import { addDismissedRange } from '../weak-dismissed.mjs';
 import { weakTopicCandidates } from '../weak-topics.mjs';
 import { findWeakTracks } from '../weak-tracks.mjs';
 import { parseArgs } from './cli.mjs';
 import { isGap, isTopicGap, isTrackGap } from './gap.mjs';
+import { pendingTargets } from './pending.mjs';
 import { runPrune } from './prune.mjs';
 import { snapPlaylistStart } from './radio.mjs';
 import { collectRelabel } from './topic-work.mjs';
@@ -187,5 +191,35 @@ test('etap etykiet pomija odcinek z ok i surowe opisy tylko z relabelRaw', () =>
   const raw = 'To jest bardzo długi surowy opis zdania z transkryptu, który kończy się kropką.';
   assert.deepEqual(collectRelabel({ episode: { topics: [{ label: raw }] }, override: {}, relabelRaw: false, frozen: false }), []);
   assert.equal(collectRelabel({ episode: { topics: [{ label: raw }] }, override: {}, relabelRaw: true, frozen: false }).length, 1);
-  assert.deepEqual(collectRelabel({ episode: { topics: [{ label: '#TODO' }] }, override: {}, relabelRaw: false, frozen: true }), []);
+});
+
+test('zamrożony odcinek naprawia tylko #TODO', () => {
+  const todo = collectRelabel({ episode: { topics: [{ start: 10, label: '#TODO' }] }, override: {}, relabelRaw: false, frozen: true });
+  assert.equal(todo.length, 1);
+  assert.deepEqual(collectRelabel({ episode: { topics: [{ label: 'Wejście 4' }] }, override: {}, relabelRaw: false, frozen: true }), []);
+  const raw = 'To jest bardzo długi surowy opis zdania z transkryptu, który kończy się kropką.';
+  assert.deepEqual(collectRelabel({ episode: { topics: [{ label: raw }] }, override: {}, relabelRaw: true, frozen: true }), []);
+});
+
+test('zamrożony odcinek z #TODO trafia do enrich mimo ok', async () => {
+  const root = await mkdtemp(path.join(os.tmpdir(), 'enrich-todo-'));
+  const write = async (file, value) => {
+    const full = path.join(root, file);
+    await mkdir(path.dirname(full), { recursive: true });
+    await writeFile(full, JSON.stringify(value));
+  };
+  try {
+    const id = 'aaaa';
+    await write(`data/episodes/${id}.json`, { topics: [{ start: 10, label: 'Zwykłe wejście' }] });
+    await write(`data/overrides/${id}.json`, { addTopics: [{ start: 50, label: '#TODO - wygeneruj opis znacznika' }] });
+    await write('data/reviewed.json', { episodes: { [id]: { 'p:#todo - wygeneruj opis znacznika': true } } });
+    const catalog = { episodes: [{ id, date: '2026-12-30', title: 'Odcinek', slug: 'odcinek' }] };
+    const frozen = new Set([id]);
+    const opts = parseArgs(['--pending']);
+    assert.deepEqual((await pendingTargets({ root, catalog, frozen, opts })).map((entry) => entry.id), [id]);
+    await write(`data/overrides/${id}.json`, { addTopics: [{ start: 50, label: 'Gotowe wejście' }] });
+    assert.deepEqual(await pendingTargets({ root, catalog, frozen, opts }), []);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
 });

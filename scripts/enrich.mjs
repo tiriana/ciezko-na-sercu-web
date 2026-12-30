@@ -15,6 +15,7 @@ import { runPrune } from './lib/enrich/prune.mjs';
 import { runRadio } from './lib/enrich/radio.mjs';
 import { createState, flushState, hasChanges } from './lib/enrich/state.mjs';
 import { runSummary } from './lib/enrich/summary.mjs';
+import { collectRelabel } from './lib/enrich/topic-work.mjs';
 import { runTopics } from './lib/enrich/topics.mjs';
 import { runWeak } from './lib/enrich/weak.mjs';
 
@@ -45,16 +46,19 @@ const runEpisode = async ({ root, entry, opts, frozen }) => {
     console.error(`${entry.date} ${entry.id.slice(0, 8)}: brak opracowania odcinka`);
     return { missing: true };
   }
-  if (stateIsFullyOk(state)) {
+  const todoRepair =
+    collectRelabel({ episode: state.episode, override: state.override, relabelRaw: Boolean(opts.relabelRaw), frozen: true }).length > 0;
+  if (stateIsFullyOk(state) && !todoRepair) {
     console.log(`${entry.date} ${entry.id.slice(0, 8)}: pominięte — wszystkie znaczniki mają „ok”`);
     return { skipped: true };
   }
-  if (state.frozen && !opts.includePartial) {
+  if (state.frozen && !opts.includePartial && !todoRepair) {
     console.log(`${entry.date} ${entry.id.slice(0, 8)}: pominięte — odcinek ma znaczniki „ok” (użyj --include-partial)`);
     return { skipped: true };
   }
   console.log(`\n${entry.date} ${entry.slug} (${entry.id.slice(0, 8)})`);
-  const steps = opts.only.length > 0 ? STAGES.filter((name) => opts.only.includes(name)) : STAGES;
+  const requested = opts.only.length > 0 ? STAGES.filter((name) => opts.only.includes(name)) : STAGES;
+  const steps = state.frozen && !opts.includePartial ? requested.filter((name) => name === 'topics') : requested;
   let failed = 0;
   for (const name of steps) {
     try {
