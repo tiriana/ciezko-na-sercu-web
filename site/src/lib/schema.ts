@@ -89,6 +89,7 @@ export const episodeSchema = z.object({
       album: z.string().nullable(),
       confidence: z.string().nullable(),
       sources: z.array(z.string()),
+      nameSource: z.string().nullable().optional(),
       links: z.array(z.url()),
       /** Rozpoznanie się nie udało — strona pokazuje to wprost. */
       unrecognized: z.boolean().optional(),
@@ -136,6 +137,8 @@ export const overrideSchema = z.object({
         end: z.number().optional(),
         /** Utwór, którego nie udało się rozpoznać — tytuł zastępczy, flaga dla strony. */
         unrecognized: z.boolean().optional(),
+        sources: z.array(z.string()).optional(),
+        nameSource: z.string().optional(),
       })
     )
     .default([]),

@@ -19,6 +19,8 @@ const matchTodoToRadio = (state, songs, scale, candidates) => {
     if (song.artist?.trim()) item.track.artist = song.artist.trim();
     if (song.title?.trim()) item.track.title = song.title.trim();
     if (song.album?.trim()) item.track.album = song.album.trim();
+    item.track.sources = [...new Set([...(item.track.sources ?? []), 'playlista'])];
+    item.track.nameSource = 'playlista';
     delete item.track.unrecognized;
     delete item.track.contextMiss;
     console.log(`  API Radia: ${start.toFixed(2)} → ${item.track.artist} — ${item.track.title} (start ±${Math.round(radio.diff)} s)`);
@@ -75,6 +77,12 @@ const placeMissingSongs = ({ state, placed, existingTracks, scale, speech, trans
   }));
 };
 
+const markPlaylistSource = (track) => {
+  const sources = Array.isArray(track.sources) ? track.sources : [];
+  if (!sources.includes('playlista')) track.sources = [...sources, 'playlista'];
+  if (!track.nameSource && sources.length === 0) track.nameSource = 'playlista';
+};
+
 const addMissingPlaylistSongs = (state, songs, scale, { speech = [], transcript = [] } = {}) => {
   const { episode, override } = state;
   const effectiveTrackItems = [
@@ -93,8 +101,10 @@ const addMissingPlaylistSongs = (state, songs, scale, { speech = [], transcript 
       const diff = Math.abs(Number(item.track.start) - song.offsetSec * scale);
       if (!best || diff < best.diff) best = { item, diff };
     }
-    if (best) unmatchedTracks.delete(best.item);
-    else unmatchedSongs.push(song);
+    if (best) {
+      markPlaylistSource(best.item.track);
+      unmatchedTracks.delete(best.item);
+    } else unmatchedSongs.push(song);
   }
   const timePairs = [];
   for (const song of unmatchedSongs) {
@@ -107,6 +117,7 @@ const addMissingPlaylistSongs = (state, songs, scale, { speech = [], transcript 
   const matchedByTime = new Set();
   for (const pair of timePairs) {
     if (matchedByTime.has(pair.song) || !unmatchedTracks.has(pair.item)) continue;
+    markPlaylistSource(pair.item.track);
     matchedByTime.add(pair.song);
     unmatchedTracks.delete(pair.item);
   }
@@ -149,6 +160,8 @@ const addMissingPlaylistSongs = (state, songs, scale, { speech = [], transcript 
         album: song.album?.trim() ?? '',
         start,
         durationSec: round(durationSec),
+        sources: ['playlista'],
+        nameSource: 'playlista',
       });
       console.log(`  + z playlisty ${start.toFixed(2)}  ${song.artist ?? '?'} — ${song.title ?? '?'}`);
     }

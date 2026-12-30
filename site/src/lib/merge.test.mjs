@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { sanitizeEpisode } from './merge.ts';
+import { mergeEpisode, sanitizeEpisode } from './merge.ts';
 
 const episode = (tracks, topics = []) => ({ tags: [], tracks, topics });
 const track = (artist, title, start, extra = {}) => ({
@@ -50,6 +50,44 @@ test('ten sam utwór przedzielony wejściem nie jest scalany', () => {
   assert.equal(data.tracks.length, 2);
   assert.equal(data.tracks[0].end, 2640.93);
   assert.equal(data.tracks[1].start, 2648);
+});
+
+test('duplikat z umlautem scala się i wybiera nazwę z Shazama', () => {
+  const data = episode([
+    track('torschlusspanik', 'kot schroedingera', 3533.25, {
+      end: 3558.8,
+      album: 'Melodic Deep House',
+      sources: ['shazam', 'playlista'],
+    }),
+    track('torschlusspanik', 'Kot Schrödingera', 3558.8, {
+      end: 3805.41,
+      durationSec: 246.61,
+      album: 'Kot Schrödingera - Single',
+      sources: ['shazam'],
+    }),
+  ]);
+  sanitizeEpisode(data);
+  assert.equal(data.tracks.length, 1);
+  assert.equal(data.tracks[0].start, 3533.25);
+  assert.equal(data.tracks[0].end, 3805.41);
+  assert.equal(data.tracks[0].title, 'Kot Schrödingera');
+  assert.equal(data.tracks[0].album, 'Kot Schrödingera - Single');
+  assert.equal(data.tracks[0].nameSource, 'shazam');
+  assert.deepEqual(data.tracks[0].sources, ['shazam', 'playlista']);
+});
+
+test('dodany utwór z override zachowuje źródło nazwy', () => {
+  const data = { tags: [], tracks: [], topics: [], credits: [], quotes: [] };
+  mergeEpisode(data, {
+    override: {
+      tracks: [],
+      topics: [],
+      addTracks: [{ artist: 'Hell-Born', title: 'Funeral Of All', start: 573.76, durationSec: 10, sources: ['playlista'], nameSource: 'playlista' }],
+      addTopics: [],
+    },
+  });
+  assert.equal(data.tracks[0].sources[0], 'playlista');
+  assert.equal(data.tracks[0].nameSource, 'playlista');
 });
 
 test('placeholdery #TODO i puste pola nie są scalane', () => {

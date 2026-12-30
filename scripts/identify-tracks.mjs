@@ -358,11 +358,12 @@ try {
           start: startPlayer,
           end: endPlayer,
           durationSec: round(endPlayer - startPlayer),
-          artist: fromPlaylist?.artist ?? song.artist,
-          title: fromPlaylist?.title ?? song.title,
-          album: fromPlaylist?.album ?? song.album,
+          artist: song.artist?.trim() || fromPlaylist?.artist || null,
+          title: song.title?.trim() || fromPlaylist?.title || null,
+          album: song.album?.trim() || fromPlaylist?.album || null,
           confidence: CONFIDENCE,
           sources: fromPlaylist ? ['shazam', 'playlista'] : ['shazam'],
+          nameSource: 'shazam',
           links: [],
         });
       }
@@ -408,11 +409,12 @@ try {
           start: startPlayer,
           end: endPlayer,
           durationSec: round(endPlayer - startPlayer),
-          artist: fromPlaylist?.artist ?? (found.subtitle?.trim() || null),
-          title: fromPlaylist?.title ?? found.title.trim(),
-          album: fromPlaylist?.album ?? metadata(found.sections, 'Album'),
+          artist: found.subtitle?.trim() || fromPlaylist?.artist || null,
+          title: found.title.trim() || fromPlaylist?.title || null,
+          album: metadata(found.sections, 'Album').trim() || fromPlaylist?.album || null,
           confidence: CONFIDENCE,
           sources: fromPlaylist ? ['shazam', 'playlista'] : ['shazam'],
+          nameSource: 'shazam',
           links: [],
         });
       }

@@ -1,4 +1,4 @@
-import { applyOverrides, normalize } from '../../../lib/overrides.mjs';
+import { applyOverrides, normalize, sameTrackName } from '../../../lib/overrides.mjs';
 import { reviewKeyOf } from '../markers.mjs';
 import { isTrackGap } from './gap.mjs';
 
@@ -9,18 +9,7 @@ export const clean = (value) => normalize(value);
 
 export const isTrackOk = (track, marks) => marks[reviewKeyOf('track', track)] === true;
 
-export const sameNamedTrack = (left, right) => {
-  const artist = clean(left?.artist);
-  const title = clean(left?.title);
-  return (
-    artist !== '' &&
-    title !== '' &&
-    !artist.startsWith('#todo') &&
-    !title.startsWith('#todo') &&
-    artist === clean(right?.artist) &&
-    title === clean(right?.title)
-  );
-};
+export const sameNamedTrack = (left, right) => sameTrackName(left, right);
 
 export const trackCandidates = ({ episode, override, marks }) => {
   const effectiveBase = new Map((applyOverrides(episode, override).tracks ?? []).map((track) => [track._index, track]));

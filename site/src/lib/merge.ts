@@ -1,4 +1,5 @@
 import { resolveAlias } from '../../../lib/aliases.mjs';
+import { mergeDuplicateTrack, sameTrackName } from '../../../lib/overrides.mjs';
 import { splitTags, tagId } from './tags.ts';
 import type { Aliases, Episode, TagTypes } from './schema.ts';
 import type { Override } from './schema.ts';
@@ -46,26 +47,13 @@ export function sanitizeEpisode(episode: Episode): void {
 
   const merged: Episode['tracks'] = [];
   const topicStarts = episode.topics.map((topic) => topic.start);
-  const namedTrack = (track: Episode['tracks'][number]) => {
-    const artist = normalizeText(track.artist ?? '');
-    const title = normalizeText(track.title ?? '');
-    return artist !== '' && title !== '' && !artist.startsWith('#todo') && !title.startsWith('#todo');
-  };
   for (const track of episode.tracks) {
     const previous = merged.at(-1);
     const separatedByTopic =
       previous &&
       topicStarts.some((start) => start > previous.start + 0.001 && start < track.start - 0.001);
-    const sameTrack =
-      previous &&
-      !separatedByTopic &&
-      namedTrack(previous) &&
-      namedTrack(track) &&
-      normalizeText(previous.artist ?? '') === normalizeText(track.artist ?? '') &&
-      normalizeText(previous.title ?? '') === normalizeText(track.title ?? '');
-    if (sameTrack) {
-      if (track.end !== undefined) previous.end = track.end;
-      previous.durationSec = (previous.durationSec ?? 0) + (track.durationSec ?? 0);
+    if (previous && !separatedByTopic && sameTrackName(previous, track)) {
+      mergeDuplicateTrack(previous, track);
       continue;
     }
     merged.push(track);
@@ -103,6 +91,10 @@ function applyOverride(episode: Episode, override: Override): void {
     if (fix.newArtist !== undefined) track.artist = fix.newArtist;
     if (fix.newTitle !== undefined) track.title = fix.newTitle;
     if (fix.newAlbum !== undefined) track.album = fix.newAlbum;
+    if (fix.newArtist !== undefined || fix.newTitle !== undefined) {
+      track.nameSource = 'manual';
+      track.sources = [...new Set([...(track.sources ?? []), 'manual'])];
+    }
   }
 
   if (tracks.some((fix) => fix.hide)) {
@@ -147,6 +139,8 @@ function applyOverride(episode: Episode, override: Override): void {
         start: track.start,
         end: track.end ?? (track.durationSec ? track.start + track.durationSec : undefined),
         durationSec: track.durationSec,
+        sources: track.sources ?? [],
+        ...(track.nameSource ? { nameSource: track.nameSource } : {}),
         ...(track.unrecognized ? { unrecognized: true } : {}),
       }))
     );

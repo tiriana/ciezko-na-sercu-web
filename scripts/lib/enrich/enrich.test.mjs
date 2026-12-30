@@ -107,6 +107,44 @@ test('odrzucony zakres scala się z nachodzącym zamiast być ignorowany', () =>
   ]);
 });
 
+test('prune scala duplikat z różną pisownią i wybiera nazwę z Shazama', async () => {
+  const playlist = {
+    start: 3533.25,
+    end: 3558.8,
+    durationSec: 25.55,
+    artist: 'torschlusspanik',
+    title: 'kot schroedingera',
+    album: 'Melodic Deep House',
+    sources: ['shazam', 'playlista'],
+  };
+  const shazam = {
+    start: 3558.8,
+    end: 3805.41,
+    durationSec: 246.61,
+    artist: 'torschlusspanik',
+    title: 'Kot Schrödingera',
+    album: 'Kot Schrödingera - Single',
+    sources: ['shazam'],
+  };
+  const state = {
+    episode: { tracks: [playlist, shazam], topics: [] },
+    override: { tracks: [], topics: [], addTracks: [], addTopics: [] },
+    marks: {},
+    lookupErrors: new Set(),
+    weakSearched: false,
+    artifacts: {},
+    artifactDirty: { weakTracks: false },
+  };
+  await runPrune(state);
+  assert.equal(state.episode.tracks.length, 1);
+  assert.equal(state.episode.tracks[0].start, 3533.25);
+  assert.equal(state.episode.tracks[0].end, 3805.41);
+  assert.equal(state.episode.tracks[0].durationSec, 272.16);
+  assert.equal(state.episode.tracks[0].title, 'Kot Schrödingera');
+  assert.equal(state.episode.tracks[0].nameSource, 'shazam');
+  assert.deepEqual(state.episode.tracks[0].sources, ['shazam', 'playlista']);
+});
+
 test('prune zachowuje utwory zapamiętane jako contextMiss', async () => {
   const kept = {
     start: 10,

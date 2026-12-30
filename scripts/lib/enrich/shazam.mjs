@@ -36,6 +36,8 @@ export const runShazam = async (state) => {
         if (result.artist?.trim()) track.artist = result.artist.trim();
         track.title = result.title.trim();
         if (result.album?.trim()) track.album = result.album.trim();
+        track.sources = [...new Set([...(track.sources ?? []), 'shazam'])];
+        track.nameSource = 'shazam';
         delete track.unrecognized;
         delete track.contextMiss;
         console.log(`  Shazam: ${start.toFixed(2)} → ${track.artist ?? '?'} — ${track.title}`);

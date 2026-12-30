@@ -1,4 +1,4 @@
-import { applyOverrides } from '../../../lib/overrides.mjs';
+import { applyOverrides, mergeDuplicateTrack, nameSourceOf } from '../../../lib/overrides.mjs';
 import { isTrackGap } from './gap.mjs';
 import { isTrackOk, sameNamedTrack, trackCandidates, trackKey } from './tracks.mjs';
 
@@ -37,6 +37,10 @@ const dedupeTracks = (state) => {
   const dedupeOverride = new Set();
   for (const item of entries) {
     const previous = kept.at(-1)?.track;
+    if (!item.track.nameSource) {
+      const source = nameSourceOf(item.track);
+      if (source) item.track.nameSource = source;
+    }
     const separatedByTopic =
       previous &&
       effectiveTopics.some((start) => start > Number(previous.start) + 0.001 && start < Number(item.track.start) - 0.001);
@@ -45,9 +49,9 @@ const dedupeTracks = (state) => {
         kept.push(item);
         continue;
       }
-      if (item.track.end !== undefined) previous.end = item.track.end;
-      previous.durationSec = (previous.durationSec ?? 0) + (item.track.durationSec ?? 0);
-      console.log(`  dedup: ${Number(item.track.start).toFixed(2)} ${item.track.artist} — ${item.track.title}`);
+      const label = `${item.track.artist ?? ''} — ${item.track.title ?? ''}`;
+      mergeDuplicateTrack(previous, item.track);
+      console.log(`  dedup: ${Number(item.track.start).toFixed(2)} ${label} → ${previous.artist ?? ''} — ${previous.title ?? ''}`);
       if (item.source === 'episode') dedupeEpisode.add(item.track);
       else dedupeOverride.add(item.track);
       continue;
