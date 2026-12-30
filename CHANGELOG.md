@@ -1,3 +1,38 @@
+## [1.105.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.104.0...v1.105.0) (2026-12-30)
+
+### Features
+
+* **player:** układ mobilny z bezpośrednimi skokami i większy obszar kliknięcia paska postępu ([1f1681c](https://github.com/tiriana/ciezko-na-sercu-web/commit/1f1681cd5dbdcc1d5d4dcaf37fd457f89525f174))
+
+### Bug Fixes
+
+* **enrich:** naprawiaj etykiety #TODO w zamrożonych odcinkach ([fb9bcc6](https://github.com/tiriana/ciezko-na-sercu-web/commit/fb9bcc6cb9b478b9b61302e3205a7710955951b5)), closes [#TODO](https://github.com/tiriana/ciezko-na-sercu-web/issues/TODO)
+* **player:** pełna szerokość, brak zaznaczania i znaczniki po skoku do audycji ([9a6989d](https://github.com/tiriana/ciezko-na-sercu-web/commit/9a6989dd8639fb1fa37164a8049b5eb9d952649b))
+* uzupełnianie odcinka (05154d98-5f72-4cbd-9c9f-1a6b6bf2a7bb, 52809071941) ([2822bb6](https://github.com/tiriana/ciezko-na-sercu-web/commit/2822bb6e97dc65dbf2130245d490d49015bb005d))
+* uzupełnianie odcinka (05a52888-5746-47f0-a7dc-790c1cdea203, 52809071941) ([8b3a95a](https://github.com/tiriana/ciezko-na-sercu-web/commit/8b3a95aed010054dc8e9d68a5534dff1b9584f7f))
+* uzupełnianie odcinka (1494df45-d4ad-437e-81a9-3fd956d25071, 52809071941) ([412996d](https://github.com/tiriana/ciezko-na-sercu-web/commit/412996dd2f63e9d1f1692ede2e85258603541991))
+* uzupełnianie odcinka (306f9236-f409-44ab-944f-3137436eed08, 52809071941) ([45e5723](https://github.com/tiriana/ciezko-na-sercu-web/commit/45e5723270c5b6622ee891b78a4c54cf2085db61))
+* uzupełnianie odcinka (3453211a-4286-4476-a4df-73285a9c08d5, 52809071941) ([a7228db](https://github.com/tiriana/ciezko-na-sercu-web/commit/a7228db2870a44fbe9c09b63e15a84e29323f376))
+* uzupełnianie odcinka (3a47fc8a-4270-4aae-b65c-bc3a607e5462, 52809071941) ([48b70ad](https://github.com/tiriana/ciezko-na-sercu-web/commit/48b70ad87ebd84bb977c73a22f2c5e73fb2a5429))
+* uzupełnianie odcinka (489e26f5-4196-4436-8c9f-555694f82983, 52809071941) ([abede95](https://github.com/tiriana/ciezko-na-sercu-web/commit/abede95b1aec3f25b2ba687ce4b98a8a2c8f14ba))
+* uzupełnianie odcinka (66636938-8f22-4cb5-8516-f54159c975a7, 52809071941) ([b6f1ea8](https://github.com/tiriana/ciezko-na-sercu-web/commit/b6f1ea8f6dd6423813591eee1a8b9bdfac4851bd))
+* uzupełnianie odcinka (6ad7c4bd-535e-447f-a5b6-fc0b07ee2c83, 52809071941) ([8188dab](https://github.com/tiriana/ciezko-na-sercu-web/commit/8188dab72104481cbf1c899b4a1c5037e0549106))
+* uzupełnianie odcinka (93b46f99-e4a1-499d-8943-f2b69fd42ab2, 52809071941) ([cec9b87](https://github.com/tiriana/ciezko-na-sercu-web/commit/cec9b876c7a52555caa5c4b9c38a0d5042fc67fe))
+* uzupełnianie odcinka (946395de-48b4-4f7e-abc5-8e0c31abfe00, 52809071941) ([6eedd18](https://github.com/tiriana/ciezko-na-sercu-web/commit/6eedd182a4493eefc66080a3a23358e3648835a3))
+* uzupełnianie odcinka (9856e0b6-5223-4f1e-8172-96ddcfc3d199, 52809071941) ([cf64235](https://github.com/tiriana/ciezko-na-sercu-web/commit/cf642356ea4466eaf98fca39193a4c27b851b672))
+* uzupełnianie odcinka (9cc0c1fd-f5e2-476b-bef6-03aff5865243, 52809071941) ([13a1feb](https://github.com/tiriana/ciezko-na-sercu-web/commit/13a1feb2e5387d92f8f803c15a07680b7dea3ab0))
+* uzupełnianie odcinka (a7350192-1d4e-406b-82f4-d4b811d5725e, 52809071941) ([4666c74](https://github.com/tiriana/ciezko-na-sercu-web/commit/4666c74e19c1bcbe1a407ff0332145c53fbe2e0f))
+* uzupełnianie odcinka (abd6c6c3-8b70-4b29-b0f6-39a289733834, 52809071941) ([970000f](https://github.com/tiriana/ciezko-na-sercu-web/commit/970000fe4abdf6f5806f98d044da9c838a4202ec))
+* uzupełnianie odcinka (b82c4f07-165a-491d-80ec-7ea69a7e17f2, 52809071941) ([a68f89d](https://github.com/tiriana/ciezko-na-sercu-web/commit/a68f89ddaf9958aa07e6d1205bd957b7191bd828))
+* uzupełnianie odcinka (c1f69944-7eda-4555-b407-26473451deac, 52809071941) ([e5531ea](https://github.com/tiriana/ciezko-na-sercu-web/commit/e5531ea40fe5c2f496f63ad09cf46c8b5c936a3d))
+* uzupełnianie odcinka (c3bdf6fa-260a-4796-a4c3-e62bacd40ac6, 52809071941) ([d0778d2](https://github.com/tiriana/ciezko-na-sercu-web/commit/d0778d2d62c420cb83ffa76911901f3f9a3d9ad3))
+* uzupełnianie odcinka (cb083283-015c-48a5-a169-5a29240f3784, 52809071941) ([4bc518d](https://github.com/tiriana/ciezko-na-sercu-web/commit/4bc518d649bd94b247e48b218609ccddd0897e2d))
+* uzupełnianie odcinka (d3174957-8735-4867-8db6-77288aaaf8d5, 52809071941) ([63600c7](https://github.com/tiriana/ciezko-na-sercu-web/commit/63600c7e15d84f2abb4f1972a26221e66c2ee75b))
+* uzupełnianie odcinka (def366bd-91ce-4567-8c6e-8177e4e8160b, 52809071941) ([b08c043](https://github.com/tiriana/ciezko-na-sercu-web/commit/b08c043c2c87afc41a58dd6f5ac8326a78e222df))
+* uzupełnianie odcinka (e0d5f01f-798d-4b94-9893-2423ee15272c, 52809071941) ([1ca20e7](https://github.com/tiriana/ciezko-na-sercu-web/commit/1ca20e76d7290536421c1d6185cbb6b8b15b650b))
+* uzupełnianie odcinka (e3cdffb9-d7f4-4bff-aeff-a0ee9b57f492, 52809071941) ([315c83b](https://github.com/tiriana/ciezko-na-sercu-web/commit/315c83b7ea3aad560407b9aeb434c58f965b5554))
+* uzupełnianie odcinka (fb087c45-dee7-4698-a1fa-d980bdf8922d, 52809071941) ([3e85b35](https://github.com/tiriana/ciezko-na-sercu-web/commit/3e85b357af394946d068e0226a6a3cbfbbba8de7))
+
 ## [1.104.0](https://github.com/tiriana/ciezko-na-sercu-web/compare/v1.103.0...v1.104.0) (2026-12-30)
 
 ### Features
