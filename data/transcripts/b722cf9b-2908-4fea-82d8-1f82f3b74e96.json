@@ -4,642 +4,2967 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 273077953,
-  "fileMtimeMs": 1789151369667.6104,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 0.040000000000000036,
-      "end": 14.91
+      "start": 0.99,
+      "end": 5.49
     },
     {
       "index": 1,
-      "start": 116.77,
-      "end": 224.48
+      "start": 10.49,
+      "end": 12.55
     },
     {
       "index": 2,
-      "start": 470.12,
-      "end": 515.45
+      "start": 117.63,
+      "end": 223.01
     },
     {
       "index": 3,
-      "start": 668.42,
-      "end": 731.07
+      "start": 471.84,
+      "end": 513.92
     },
     {
       "index": 4,
-      "start": 1592.8,
-      "end": 1670.2
+      "start": 669.28,
+      "end": 729.52
     },
     {
       "index": 5,
-      "start": 1992.39,
-      "end": 2064.32
+      "start": 1593.79,
+      "end": 1668.33
     },
     {
       "index": 6,
-      "start": 2418.12,
-      "end": 2491.26
+      "start": 1993.72,
+      "end": 2062.7
     },
     {
       "index": 7,
-      "start": 2895.17,
-      "end": 2987.42
+      "start": 2420.03,
+      "end": 2489.63
     },
     {
       "index": 8,
-      "start": 3606.44,
-      "end": 3662.17
+      "start": 2896.09,
+      "end": 2985.99
     },
     {
       "index": 9,
-      "start": 4025.03,
-      "end": 4084.48
+      "start": 3607.42,
+      "end": 3660.64
     },
     {
       "index": 10,
-      "start": 4597.09,
-      "end": 4659.74
+      "start": 4026.62,
+      "end": 4082.8
     },
     {
       "index": 11,
-      "start": 4914.92,
-      "end": 4943.26
+      "start": 4598.17,
+      "end": 4658.85
     },
     {
       "index": 12,
-      "start": 5174.15,
-      "end": 5234.75
+      "start": 4665.53,
+      "end": 4673.23
     },
     {
       "index": 13,
-      "start": 5353.12,
-      "end": 5424.51
+      "start": 4708,
+      "end": 4742.22
     },
     {
       "index": 14,
-      "start": 5708.13,
-      "end": 5804.48
+      "start": 4915.55,
+      "end": 4941.55
     },
     {
       "index": 15,
-      "start": 6018.4,
-      "end": 6064.76
+      "start": 5175.1,
+      "end": 5225.4
     },
     {
       "index": 16,
-      "start": 6484.16,
-      "end": 6513.66
+      "start": 5354.04,
+      "end": 5422.96
+    },
+    {
+      "index": 17,
+      "start": 5708.96,
+      "end": 5798.9
+    },
+    {
+      "index": 18,
+      "start": 6019.74,
+      "end": 6063.14
+    },
+    {
+      "index": 19,
+      "start": 6484.7,
+      "end": 6511.7
     }
   ],
   "segments": [
     {
-      "start": 0.04,
-      "end": 6.4,
-      "text": "Trójka. Program Trzeci Polskiego Radia."
+      "start": 0.99,
+      "end": 3.67,
+      "text": "Trójka. Program Trzeci"
     },
     {
-      "start": 10.4,
-      "end": 14.92,
+      "start": 3.67,
+      "end": 5.49,
+      "text": "Polskiego Radia."
+    },
+    {
+      "start": 10.49,
+      "end": 12.55,
       "text": "Ciężko na sercu."
     },
     {
-      "start": 117.43,
-      "end": 125.95,
-      "text": "Dobry wieczór Państwu. Kłania się nisko Jarek Szubrycht w imieniu własnym oraz Mariusza Owczarka, wydawcy audycji."
+      "start": 117.63,
+      "end": 119.26,
+      "text": "Dobry wieczór Państwu."
     },
     {
-      "start": 126.53,
-      "end": 134.65,
-      "text": "Przygotowaliśmy dla Was kolejną odsłonę Ciężko na sercu, którą rozpoczął z przytupem zespół Iron Maiden,"
+      "start": 119.26,
+      "end": 120.56,
+      "text": "Kłania się nisko Jarek"
+    },
+    {
+      "start": 120.56,
+      "end": 121.95,
+      "text": "Szubrycht w imieniu"
+    },
+    {
+      "start": 121.95,
+      "end": 123.62,
+      "text": "własnym oraz Mariusza"
+    },
+    {
+      "start": 123.62,
+      "end": 125.07,
+      "text": "Owczarka, wydawcy"
+    },
+    {
+      "start": 125.07,
+      "end": 125.95,
+      "text": "audycji."
+    },
+    {
+      "start": 126.51,
+      "end": 127.65,
+      "text": "Przygotowaliśmy dla"
+    },
+    {
+      "start": 127.65,
+      "end": 129.25,
+      "text": "Was kolejną odsłonę"
+    },
+    {
+      "start": 129.25,
+      "end": 130.66,
+      "text": "Ciężko na sercu,"
+    },
+    {
+      "start": 130.66,
+      "end": 132.08,
+      "text": "którą rozpoczął z"
+    },
+    {
+      "start": 132.08,
+      "end": 133.75,
+      "text": "przytupem zespół"
+    },
+    {
+      "start": 133.75,
+      "end": 134.63,
+      "text": "Iron Maiden,"
     },
     {
       "start": 135.13,
+      "end": 137.03,
+      "text": "instrumentalnym utworem"
+    },
+    {
+      "start": 137.03,
+      "end": 138.3,
+      "text": "The Ides of March,"
+    },
+    {
+      "start": 138.3,
+      "end": 139.88,
+      "text": "otwierającym album"
+    },
+    {
+      "start": 139.88,
       "end": 140.95,
-      "text": "instrumentalnym utworem The Ides of March, otwierającym album Killers."
+      "text": "Killers."
     },
     {
-      "start": 141.13,
-      "end": 148.63,
-      "text": "Kiedy w grudniu przygotowywałem dla Państwa audycję, której przewodnim tematem była zima,"
+      "start": 140.95,
+      "end": 142.17,
+      "text": "Kiedy w grudniu"
     },
     {
-      "start": 149.25,
+      "start": 142.17,
+      "end": 143.87,
+      "text": "przygotowywałem dla"
+    },
+    {
+      "start": 143.87,
+      "end": 145.38,
+      "text": "Państwa audycję,"
+    },
+    {
+      "start": 145.38,
+      "end": 146.89,
+      "text": "której przewodnim"
+    },
+    {
+      "start": 146.89,
+      "end": 148.65,
+      "text": "tematem była zima,"
+    },
+    {
+      "start": 148.65,
+      "end": 151.11,
+      "text": "kolega rzucił mi wyzwanie."
+    },
+    {
+      "start": 151.27,
+      "end": 152.81,
+      "text": "Ciekawe, czy i o wiośnie"
+    },
+    {
+      "start": 152.81,
+      "end": 153.99,
+      "text": "uda Ci się zrobić"
+    },
+    {
+      "start": 153.99,
+      "end": 155.47,
+      "text": "dwugodzinną audycję"
+    },
+    {
+      "start": 155.47,
       "end": 157.41,
-      "text": "kolega rzucił mi wyzwanie. Ciekawe, czy i o wiośnie uda Ci się zrobić dwugodzinną audycję z metalem i okolicami."
+      "text": "z metalem i okolicami."
     },
     {
       "start": 158.09,
+      "end": 159.5,
+      "text": "No zobaczymy, czy"
+    },
+    {
+      "start": 159.5,
       "end": 160.67,
-      "text": "No zobaczymy, czy się uda."
+      "text": "się uda."
     },
     {
-      "start": 161.23,
+      "start": 161.07,
+      "end": 162.54,
+      "text": "Idy marcowe, które"
+    },
+    {
+      "start": 162.54,
+      "end": 163.88,
+      "text": "swoją drogą już za"
+    },
+    {
+      "start": 163.88,
+      "end": 165.38,
+      "text": "nami, bo przypadają"
+    },
+    {
+      "start": 165.38,
+      "end": 167.3,
+      "text": "na 15 dzień marca,"
+    },
+    {
+      "start": 167.3,
+      "end": 169.17,
+      "text": "często powracają w"
+    },
+    {
+      "start": 169.17,
+      "end": 171.26,
+      "text": "tekstach metalowych"
+    },
+    {
+      "start": 171.26,
       "end": 172.49,
-      "text": "Idy marcowe, które swoją drogą już za nami, bo przypadają na 15 dzień marca, często powracają w tekstach metalowych zespołów,"
+      "text": "zespołów,"
     },
     {
-      "start": 172.91,
+      "start": 173.07,
+      "end": 174.52,
+      "text": "bo tego właśnie dnia"
+    },
+    {
+      "start": 174.52,
+      "end": 176.32,
+      "text": "Brutus wbił sztylet"
+    },
+    {
+      "start": 176.32,
+      "end": 177.74,
+      "text": "w miękkie ciało"
+    },
+    {
+      "start": 177.74,
+      "end": 179.55,
+      "text": "Juliusza Cezara,"
+    },
+    {
+      "start": 179.55,
       "end": 182.01,
-      "text": "bo tego właśnie dnia Brutus wbił sztylet w miękkie ciało Juliusza Cezara, swojego protektora."
+      "text": "swojego protektora."
     },
     {
       "start": 182.01,
+      "end": 184.02,
+      "text": "Czyn ten dramatyczny"
+    },
+    {
+      "start": 184.02,
+      "end": 185.28,
+      "text": "i drastyczny od"
+    },
+    {
+      "start": 185.28,
+      "end": 186.66,
+      "text": "starożytności"
+    },
+    {
+      "start": 186.66,
+      "end": 188.67,
+      "text": "inspiruje artystów,"
+    },
+    {
+      "start": 188.67,
+      "end": 190.06,
+      "text": "metalowców nie"
+    },
+    {
+      "start": 190.06,
       "end": 190.97,
-      "text": "Czyn ten dramatyczny i drastyczny od starożytności inspiruje artystów, metalowców nie tylko,"
+      "text": "tylko,"
     },
     {
       "start": 191.09,
+      "end": 192.09,
+      "text": "no ale trudno się"
+    },
+    {
+      "start": 192.09,
+      "end": 193.9,
+      "text": "dziwić, że metalowców,"
+    },
+    {
+      "start": 193.9,
+      "end": 195.05,
+      "text": "skoro mamy tu do"
+    },
+    {
+      "start": 195.05,
+      "end": 196.43,
+      "text": "czynienia z przelewem"
+    },
+    {
+      "start": 196.43,
       "end": 197.09,
-      "text": "no ale trudno się dziwić, że metalowców, skoro mamy tu do czynienia z przelewem krwi."
+      "text": "krwi."
     },
     {
       "start": 198.09,
+      "end": 199.01,
+      "text": "Maiden już za nami,"
+    },
+    {
+      "start": 199.01,
+      "end": 200.17,
+      "text": "ale kolejnym"
+    },
+    {
+      "start": 200.17,
+      "end": 202.26,
+      "text": "przykładem jest Dimmu"
+    },
+    {
+      "start": 202.26,
       "end": 204.19,
-      "text": "Maiden już za nami, ale kolejnym przykładem jest Dimmu Borgir i ich Renewal,"
+      "text": "Borgir i ich Renewal"
     },
     {
       "start": 204.19,
-      "end": 208.99,
-      "text": "z wydanej w 2010 roku płyty Abraha Dabra."
+      "end": 206.24,
+      "text": "z wydanej w 2010"
     },
     {
-      "start": 209.51,
+      "start": 206.24,
+      "end": 208.05,
+      "text": "roku płyty Abra Had"
+    },
+    {
+      "start": 208.05,
+      "end": 208.97,
+      "text": "Abra."
+    },
+    {
+      "start": 208.97,
+      "end": 211,
+      "text": "Swoją drogą Renewal"
+    },
+    {
+      "start": 211,
+      "end": 213.64,
+      "text": "właśnie, czyli odnowienie"
+    },
+    {
+      "start": 213.64,
+      "end": 215.45,
+      "text": "tytułu utworu też"
+    },
+    {
+      "start": 215.45,
+      "end": 217.69,
+      "text": "ma w sobie tę wiosenną"
+    },
+    {
+      "start": 217.69,
       "end": 218.41,
-      "text": "Swoją drogą Renewal właśnie, czyli odnowienie, tytuł utworu też ma w sobie tę wiosenną aurę,"
+      "text": "aurę,"
     },
     {
       "start": 218.55,
-      "end": 222.43,
-      "text": "kiedy cały świat wymyśla się na nowo."
+      "end": 220.92,
+      "text": "kiedy cały świat wymyśla"
     },
     {
-      "start": 471.12,
+      "start": 220.92,
+      "end": 222.41,
+      "text": "się na nowo."
+    },
+    {
+      "start": 222.41,
+      "end": 223.01,
+      "text": "Muzyka"
+    },
+    {
+      "start": 471.84,
+      "end": 474.68,
+      "text": "Uczestniczył w zaszlachtowaniu"
+    },
+    {
+      "start": 474.68,
+      "end": 476.43,
+      "text": "Juliusza Cezara w"
+    },
+    {
+      "start": 476.43,
+      "end": 477.93,
+      "text": "marcu, więc nie"
+    },
+    {
+      "start": 477.93,
+      "end": 478.89,
+      "text": "mogę nie puścić"
+    },
+    {
+      "start": 478.89,
+      "end": 480.49,
+      "text": "teraz piosenki zespołu"
+    },
+    {
+      "start": 480.49,
+      "end": 482.56,
+      "text": "Brutus zatytułowanej"
+    },
+    {
+      "start": 482.56,
       "end": 483.24,
-      "text": "Brutus uczestniczył w zaszlachtowaniu Juliusza Cezara w marcu, więc nie mogę nie puścić teraz piosenki zespołu Brutus zatytułowanej Marzec."
+      "text": "Marzec."
     },
     {
-      "start": 483.82,
+      "start": 483.8,
+      "end": 484.91,
+      "text": "Belgijska grupa już"
+    },
+    {
+      "start": 484.91,
+      "end": 486.4,
+      "text": "gościła wciężko na"
+    },
+    {
+      "start": 486.4,
+      "end": 487.55,
+      "text": "sercu i pewnie"
+    },
+    {
+      "start": 487.55,
+      "end": 489.9,
+      "text": "jeszcze nie raz zagości,"
+    },
+    {
+      "start": 489.9,
+      "end": 491.9,
+      "text": "bo ten ich rozedrgany,"
+    },
+    {
+      "start": 491.9,
+      "end": 494.52,
+      "text": "emocjonalny post-hardcore,"
+    },
+    {
+      "start": 494.52,
+      "end": 496.47,
+      "text": "post-metal bardzo"
+    },
+    {
+      "start": 496.47,
       "end": 498.08,
-      "text": "Belgijska grupa już gościła wciężko na sercu i pewnie jeszcze nie raz zagości, bo ten ich rozedrgany, emocjonalny post-hardcore, post-metal bardzo mi się podoba."
+      "text": "mi się podoba."
     },
     {
       "start": 498.08,
+      "end": 499.43,
+      "text": "A piosenka March"
+    },
+    {
+      "start": 499.43,
+      "end": 501.27,
+      "text": "jest o tym, że podmiot"
+    },
+    {
+      "start": 501.27,
+      "end": 502.82,
+      "text": "liryczny zrobiłby"
+    },
+    {
+      "start": 502.82,
+      "end": 504.19,
+      "text": "wszystko dla tej"
+    },
+    {
+      "start": 504.19,
+      "end": 505.84,
+      "text": "drugiej osoby, ale"
+    },
+    {
+      "start": 505.84,
+      "end": 507.47,
+      "text": "w zamian spotykają"
+    },
+    {
+      "start": 507.47,
       "end": 509.42,
-      "text": "A piosenka March jest o tym, że podmiot liryczny zrobiłby wszystko dla tej drugiej osoby, ale w zamian spotykają go tylko kłamstwa."
+      "text": "go tylko kłamstwa."
     },
     {
       "start": 510.06,
-      "end": 513.34,
-      "text": "Temat aktualny niestety nie tylko wiosną."
+      "end": 511.78,
+      "text": "Temat aktualny niestety"
     },
     {
-      "start": 669.36,
-      "end": 692.36,
-      "text": "Zespół Winter Sun trafił na listę rezerwową audycji zimowej i aż mi głupio, że tylko na rezerwowej się zmieścił, bo nie dość, że w nazwie mają słońce zimowe, to jeszcze w repertuarze zatrzęsienie piosenek opiewających właśnie najchłodniejszą i najciemniejszą spór roku."
+      "start": 511.78,
+      "end": 513.32,
+      "text": "nie tylko wiosną."
     },
     {
-      "start": 692.36,
+      "start": 513.32,
+      "end": 513.92,
+      "text": "Muzyka"
+    },
+    {
+      "start": 669.28,
+      "end": 670.77,
+      "text": "Zespół Wintersun"
+    },
+    {
+      "start": 670.77,
+      "end": 673,
+      "text": "trafił na listę rezerwową"
+    },
+    {
+      "start": 673,
+      "end": 675.13,
+      "text": "audycji zimowej i"
+    },
+    {
+      "start": 675.13,
+      "end": 677.28,
+      "text": "aż mi głupio, że"
+    },
+    {
+      "start": 677.28,
+      "end": 678.79,
+      "text": "tylko na rezerwowej"
+    },
+    {
+      "start": 678.79,
+      "end": 680.19,
+      "text": "się zmieścił, bo"
+    },
+    {
+      "start": 680.19,
+      "end": 681.92,
+      "text": "nie dość, że w nazwie"
+    },
+    {
+      "start": 681.92,
+      "end": 683.72,
+      "text": "mają słońce zimowe,"
+    },
+    {
+      "start": 683.72,
+      "end": 685.49,
+      "text": "to jeszcze w repertuarze"
+    },
+    {
+      "start": 685.49,
+      "end": 687.16,
+      "text": "zatrzęsienie piosenek"
+    },
+    {
+      "start": 687.16,
+      "end": 688.19,
+      "text": "opiewających"
+    },
+    {
+      "start": 688.19,
+      "end": 690.02,
+      "text": "właśnie najchłodniejszą"
+    },
+    {
+      "start": 690.02,
+      "end": 691.76,
+      "text": "i najciemniejszą spór"
+    },
+    {
+      "start": 691.76,
+      "end": 692.32,
+      "text": "roku."
+    },
+    {
+      "start": 692.32,
+      "end": 693.9,
+      "text": "Mam nadzieję, że"
+    },
+    {
+      "start": 693.9,
+      "end": 695.49,
+      "text": "Finnowie przyjmą"
+    },
+    {
+      "start": 695.49,
+      "end": 697.29,
+      "text": "moje przeprosiny,"
+    },
+    {
+      "start": 697.29,
+      "end": 699.61,
+      "text": "które niniejszym wyrażam"
+    },
+    {
+      "start": 699.61,
       "end": 702.8,
-      "text": "Mam nadzieję, że Finnowie przyjmą moje przeprosiny, które niniejszym wyrażam wraz z próbą zadośćuczynienia."
+      "text": "wraz z próbą zadośćuczynienia."
     },
     {
       "start": 703.7,
+      "end": 704.24,
+      "text": "Zaprezentuję Wam"
+    },
+    {
+      "start": 704.24,
+      "end": 705.98,
+      "text": "teraz bardzo długą,"
+    },
+    {
+      "start": 705.98,
+      "end": 708.37,
+      "text": "bo prawie 15-minutową"
+    },
+    {
+      "start": 708.37,
+      "end": 710.24,
+      "text": "ich piosenkę. Rzecz"
+    },
+    {
+      "start": 710.24,
+      "end": 711.97,
+      "text": "o tym, że wiosna"
+    },
+    {
+      "start": 711.97,
+      "end": 714.2,
+      "text": "budzi się z mrocznego"
+    },
+    {
+      "start": 714.2,
       "end": 715.06,
-      "text": "Zaprezentuję Wam teraz bardzo długą, bo prawie piętnastominutową ich piosenkę. Rzecz o tym, że wiosna budzi się z mrocznego snu."
+      "text": "snu."
     },
     {
-      "start": 715.38,
+      "start": 715.36,
+      "end": 717.05,
+      "text": "Tytuł tego ambitnego"
+    },
+    {
+      "start": 717.05,
+      "end": 718.38,
+      "text": "dzieła to Awaken"
+    },
+    {
+      "start": 718.38,
+      "end": 720.12,
+      "text": "from the Dark Slumber"
+    },
+    {
+      "start": 720.12,
+      "end": 721.69,
+      "text": "Spring i nietrudno"
+    },
+    {
+      "start": 721.69,
+      "end": 723.07,
+      "text": "się domyślić, że"
+    },
+    {
+      "start": 723.07,
+      "end": 724.76,
+      "text": "choć to metal w czystej"
+    },
+    {
+      "start": 724.76,
+      "end": 726.37,
+      "text": "postaci, patronem"
+    },
+    {
+      "start": 726.37,
+      "end": 727.9,
+      "text": "kompozycji jest"
+    },
+    {
+      "start": 727.9,
       "end": 729.52,
-      "text": "Tytuł tego ambitnego dzieła to Awaken from the Dark Slumber Spring i nietrudno się domyślić, że choć to metal w czystej postaci, patronem kompozycji jest Antonio Vivaldi."
+      "text": "Antonio Vivaldi."
     },
     {
-      "start": 1592.8,
-      "end": 1603.02,
-      "text": "Powiedziałem, że Winter Sun to metal w czystej postaci, no może niekoniecznie w czystej, bo jednak kłaniający się w pas klasyce,"
+      "start": 1593.79,
+      "end": 1594.91,
+      "text": "Powiedziałem, że"
     },
     {
-      "start": 1603.62,
-      "end": 1615.9,
-      "text": "ale żeby nie było nic w tym złego, wolę takie nawiązania niż pompowanie ego artystów doaranżowywaniem orkiestry symfonicznej do czysto rockowych piosenek."
+      "start": 1594.91,
+      "end": 1596.45,
+      "text": "Winter Sun to metal"
     },
     {
-      "start": 1616.76,
-      "end": 1622.5,
-      "text": "Nazw nie będę podawał sami doskonale, wiecie, tu mrugam znacząco okiem."
+      "start": 1596.45,
+      "end": 1597.43,
+      "text": "w czystej postaci,"
     },
     {
-      "start": 1622.8,
-      "end": 1637.82,
-      "text": "Wiosna w interpretacji Winter Sun niesie radość i nadzieję i słychać to w każdej nucie, ale przecież nie wszyscy cieszą się z przebi śniegów, przylaszczek i pierwiosnków."
+      "start": 1597.43,
+      "end": 1598.87,
+      "text": "no może niekoniecznie"
     },
     {
-      "start": 1637.82,
-      "end": 1646.72,
-      "text": "No ale jak ktoś nazywa swój zespół Nocturnal Depression, to zapewne nic go nie ucieszy."
+      "start": 1598.87,
+      "end": 1599.86,
+      "text": "w czystej, bo"
     },
     {
-      "start": 1647.28,
-      "end": 1655.26,
-      "text": "Spring, a więc po prostu wiosna, w interpretacji francuskiej grupy brzmi nieskończenie ponuro."
+      "start": 1599.86,
+      "end": 1601.4,
+      "text": "jednak kłaniający"
     },
     {
-      "start": 1656.02,
-      "end": 1660.52,
-      "text": "Jesteśmy dziećmi rozpaczy i kapłanami negacji."
+      "start": 1601.4,
+      "end": 1603.03,
+      "text": "się w pas klasyce,"
     },
     {
-      "start": 1661.08,
-      "end": 1668.34,
-      "text": "Że pozwolę sobie zacytować fragment utworu o bardzo, jak się domyślacie, wiosennej atmosferze."
+      "start": 1603.03,
+      "end": 1604.55,
+      "text": "ale żeby nie było"
     },
     {
-      "start": 1668.34,
-      "end": 1670.2,
-      "text": "Muzyka"
+      "start": 1604.55,
+      "end": 1606.11,
+      "text": "nic w tym złego,"
     },
     {
-      "start": 1992.89,
-      "end": 2007.19,
-      "text": "Skoro już udało mi się zapuścić w towarzystwie Nocturnal Depression w poszukiwaniu wiosny w głąb black metalowego Mordoru, to rozejrzyjmy się tutaj."
+      "start": 1606.11,
+      "end": 1607.82,
+      "text": "wolę takie nawiązania"
     },
     {
-      "start": 2008.01,
-      "end": 2019.55,
-      "text": "Mieszka tu na przykład furia, która często zajmuje się siłami natury, a więc i w wspominanej już zimowej audycji nam zagrała."
+      "start": 1607.82,
+      "end": 1609.26,
+      "text": "niż pompowanie ego"
     },
     {
-      "start": 2019.55,
-      "end": 2038.49,
-      "text": "Tym razem coś z płyty Marzannie Królowej Polski, a więc utwór z czasów, kiedy furia wciąż jeszcze żywiła się surowym mięsem i kąsała obcych, a nie jakieś tam teatry krakowy, paszporty, czerwone dywany."
+      "start": 1609.26,
+      "end": 1611.42,
+      "text": "artystów doaranżowywaniem"
     },
     {
-      "start": 2039.01,
-      "end": 2044.13,
-      "text": "Piosenka nazywa się Wodzenie i leci mniej więcej tak."
+      "start": 1611.42,
+      "end": 1613.31,
+      "text": "orkiestry symfonicznej"
     },
     {
-      "start": 2044.91,
-      "end": 2062.71,
-      "text": "Od kamienia do stawu, od czubka do korzenia, od zmierzchu do świtu, od gorączki do zziębienia, od sytości do rzygania, od topnienia do kwitnienia, od stania do leżenia, od niszczenia do tworzenia."
+      "start": 1613.31,
+      "end": 1614.93,
+      "text": "do czysto rockowych"
     },
     {
-      "start": 2419.04,
-      "end": 2427.52,
-      "text": "Słuchacie wiosennego wydania audycji Ciężko na sercu, w której przyszedł czas na austriacki zespół Kringa."
+      "start": 1614.93,
+      "end": 1615.89,
+      "text": "piosenek."
     },
     {
-      "start": 2428.12,
-      "end": 2431.9,
-      "text": "Nie jest bardzo znany, ale jest bardzo dobry."
+      "start": 1616.89,
+      "end": 1618.39,
+      "text": "Nazw nie będę podawał"
     },
     {
-      "start": 2431.9,
-      "end": 2448.48,
-      "text": "Na płycie All Stillborn Fires Lick My Heart z 2022 roku zajmuje się tenże Kringa m.in. mistycznym cyklem życia i śmierci."
+      "start": 1618.39,
+      "end": 1620.31,
+      "text": "sami doskonale, wiecie,"
     },
     {
-      "start": 2448.48,
-      "end": 2459.74,
-      "text": "W utworze Gardens in Bloom otrzymujemy zatem wizję więdnących kwiatów, gnijących owoców cienia pożerającego światło."
+      "start": 1620.31,
+      "end": 1621.67,
+      "text": "tu mrugam znacząco"
     },
     {
-      "start": 2460.74,
-      "end": 2466.52,
-      "text": "Ale już kilka chwil później w Labyrinth Hears mamy zupełnie inny obraz."
+      "start": 1621.67,
+      "end": 1623.25,
+      "text": "okiem. Wiosna w"
     },
     {
-      "start": 2467.44,
-      "end": 2483.7,
-      "text": "Widzę światło na końcu rozkładu, lud lodowcowy topnieje, skorupa ziemi zaczyna pękać, uwalniając to, co najgłębsze, nie ma już odwrotu, błogosławiąc powietrze nasieniem i parą."
+      "start": 1623.25,
+      "end": 1624.58,
+      "text": "interpretacji"
     },
     {
-      "start": 2484.5,
-      "end": 2489.64,
-      "text": "Bardzo to sugestywne, musicie Państwo przyznać, z muzyką jeszcze bardziej."
+      "start": 1624.58,
+      "end": 1626.79,
+      "text": "Winter Sun niesie radość"
     },
     {
-      "start": 2489.64,
-      "end": 2491.26,
-      "text": "Muzyka"
+      "start": 1626.79,
+      "end": 1628.59,
+      "text": "i nadzieję i słychać"
     },
     {
-      "start": 2895.17,
-      "end": 2902.67,
-      "text": "Nigdy byście pewnie Państwo nie zgadli, że utwór, który za chwilę usłyszycie rozpoczyna zdanie"
+      "start": 1628.59,
+      "end": 1630.39,
+      "text": "to w każdej nucie,"
     },
     {
-      "start": 2902.67,
+      "start": 1630.39,
+      "end": 1631.79,
+      "text": "ale przecież nie"
+    },
+    {
+      "start": 1631.79,
+      "end": 1633.39,
+      "text": "wszyscy cieszą się"
+    },
+    {
+      "start": 1633.39,
+      "end": 1635.06,
+      "text": "z przebi śniegów,"
+    },
+    {
+      "start": 1635.06,
+      "end": 1637.81,
+      "text": "przylaszczek i pierwiosnków."
+    },
+    {
+      "start": 1637.81,
+      "end": 1639.72,
+      "text": "No a jak ktoś nazywa"
+    },
+    {
+      "start": 1639.72,
+      "end": 1642.01,
+      "text": "swój zespół Nocturnal"
+    },
+    {
+      "start": 1642.01,
+      "end": 1644.53,
+      "text": "Depression, to zapewne"
+    },
+    {
+      "start": 1644.53,
+      "end": 1646.73,
+      "text": "nic go nie ucieszy."
+    },
+    {
+      "start": 1647.33,
+      "end": 1648.18,
+      "text": "Spring, a więc po"
+    },
+    {
+      "start": 1648.18,
+      "end": 1649.62,
+      "text": "prostu wiosna, w"
+    },
+    {
+      "start": 1649.62,
+      "end": 1651.96,
+      "text": "interpretacji francuskiej"
+    },
+    {
+      "start": 1651.96,
+      "end": 1654.16,
+      "text": "grupy brzmi nieskończenie"
+    },
+    {
+      "start": 1654.16,
+      "end": 1655.25,
+      "text": "ponuro."
+    },
+    {
+      "start": 1655.49,
+      "end": 1657.25,
+      "text": "Jesteśmy dziećmi"
+    },
+    {
+      "start": 1657.25,
+      "end": 1659.37,
+      "text": "rozpaczy i kapłanami"
+    },
+    {
+      "start": 1659.37,
+      "end": 1661.34,
+      "text": "negacji, że pozwolę"
+    },
+    {
+      "start": 1661.34,
+      "end": 1662.6,
+      "text": "sobie zacytować"
+    },
+    {
+      "start": 1662.6,
+      "end": 1664.01,
+      "text": "fragment utworu o"
+    },
+    {
+      "start": 1664.01,
+      "end": 1666.29,
+      "text": "bardzo, jak się domyślacie,"
+    },
+    {
+      "start": 1666.29,
+      "end": 1668.33,
+      "text": "wiosennej atmosferze."
+    },
+    {
+      "start": 1993.72,
+      "end": 1994.62,
+      "text": "skoro już udało mi"
+    },
+    {
+      "start": 1994.62,
+      "end": 1996.8,
+      "text": "się zapuścić w towarzystwie"
+    },
+    {
+      "start": 1996.8,
+      "end": 1997.75,
+      "text": "Nocturnal"
+    },
+    {
+      "start": 1997.75,
+      "end": 1998.5,
+      "text": "Depression"
+    },
+    {
+      "start": 1998.5,
+      "end": 2000.58,
+      "text": "w poszukiwaniu wiosny"
+    },
+    {
+      "start": 2000.58,
+      "end": 2002.79,
+      "text": "w głąb black metalowego"
+    },
+    {
+      "start": 2002.79,
+      "end": 2003.86,
+      "text": "Mordoru,"
+    },
+    {
+      "start": 2004.4,
+      "end": 2006.02,
+      "text": "to rozejrzyjmy się"
+    },
+    {
+      "start": 2006.02,
+      "end": 2007.2,
+      "text": "tutaj."
+    },
+    {
+      "start": 2008.02,
+      "end": 2008.09,
+      "text": "Mieszka tu na"
+    },
+    {
+      "start": 2008.09,
+      "end": 2009.43,
+      "text": "przykład furia,"
+    },
+    {
+      "start": 2009.43,
+      "end": 2011.39,
+      "text": "która często zajmuje"
+    },
+    {
+      "start": 2011.39,
+      "end": 2013.78,
+      "text": "się siłami natury,"
+    },
+    {
+      "start": 2013.78,
+      "end": 2016.11,
+      "text": "a więc i w wspominanej"
+    },
+    {
+      "start": 2016.11,
+      "end": 2017.98,
+      "text": "już zimowej audycji"
+    },
+    {
+      "start": 2017.98,
+      "end": 2019.56,
+      "text": "nam zagrała."
+    },
+    {
+      "start": 2020,
+      "end": 2021.62,
+      "text": "Tym razem coś z płyty"
+    },
+    {
+      "start": 2021.62,
+      "end": 2023.23,
+      "text": "Marzannie Królowej"
+    },
+    {
+      "start": 2023.23,
+      "end": 2024.1,
+      "text": "Polski,"
+    },
+    {
+      "start": 2025.1,
+      "end": 2026,
+      "text": "a więc utwór z czasów,"
+    },
+    {
+      "start": 2026,
+      "end": 2027.5,
+      "text": "kiedy furia wciąż"
+    },
+    {
+      "start": 2027.5,
+      "end": 2029.58,
+      "text": "jeszcze żywiła się"
+    },
+    {
+      "start": 2029.58,
+      "end": 2031.06,
+      "text": "surowym mięsem"
+    },
+    {
+      "start": 2031.06,
+      "end": 2032.56,
+      "text": "i kąsała obcych, a"
+    },
+    {
+      "start": 2032.56,
+      "end": 2034.26,
+      "text": "nie jakieś tam teatry"
+    },
+    {
+      "start": 2034.26,
+      "end": 2036.45,
+      "text": "krakowy, paszporty,"
+    },
+    {
+      "start": 2036.45,
+      "end": 2038.48,
+      "text": "czerwone dywany."
+    },
+    {
+      "start": 2039.08,
+      "end": 2040.61,
+      "text": "Piosenka nazywa się"
+    },
+    {
+      "start": 2040.61,
+      "end": 2042.24,
+      "text": "Wodzenie i leci"
+    },
+    {
+      "start": 2042.24,
+      "end": 2044.14,
+      "text": "mniej więcej tak."
+    },
+    {
+      "start": 2044.94,
+      "end": 2046.64,
+      "text": "Od kamienia do stawu,"
+    },
+    {
+      "start": 2046.64,
+      "end": 2048.73,
+      "text": "od czubka do korzenia,"
+    },
+    {
+      "start": 2048.73,
+      "end": 2050.44,
+      "text": "od zmierzchu do świtu,"
+    },
+    {
+      "start": 2050.56,
+      "end": 2053.08,
+      "text": "od gorączki do zziębienia,"
+    },
+    {
+      "start": 2053.08,
+      "end": 2055.44,
+      "text": "od sytości do rzygania,"
+    },
+    {
+      "start": 2055.88,
+      "end": 2057.95,
+      "text": "od topnienia do kwitnienia,"
+    },
+    {
+      "start": 2057.95,
+      "end": 2059.96,
+      "text": "od stania do leżenia,"
+    },
+    {
+      "start": 2059.96,
+      "end": 2061.42,
+      "text": "od niszczenia do"
+    },
+    {
+      "start": 2061.42,
+      "end": 2062.7,
+      "text": "tworzenia."
+    },
+    {
+      "start": 2420.03,
+      "end": 2421.46,
+      "text": "Wiosennego wydania"
+    },
+    {
+      "start": 2421.46,
+      "end": 2423.08,
+      "text": "audycji Ciężko na"
+    },
+    {
+      "start": 2423.08,
+      "end": 2425,
+      "text": "sercu, w której przyszedł"
+    },
+    {
+      "start": 2425,
+      "end": 2426.24,
+      "text": "czas na austriacki"
+    },
+    {
+      "start": 2426.24,
+      "end": 2427.51,
+      "text": "zespół Kringa."
+    },
+    {
+      "start": 2428.11,
+      "end": 2429.63,
+      "text": "Nie jest bardzo znany,"
+    },
+    {
+      "start": 2429.63,
+      "end": 2431.01,
+      "text": "ale jest bardzo"
+    },
+    {
+      "start": 2431.01,
+      "end": 2431.91,
+      "text": "dobry."
+    },
+    {
+      "start": 2432.45,
+      "end": 2434.76,
+      "text": "Na płycie All Stillborn"
+    },
+    {
+      "start": 2434.76,
+      "end": 2437.06,
+      "text": "Fires Lick My Heart"
+    },
+    {
+      "start": 2437.06,
+      "end": 2441.29,
+      "text": "z 2022 roku zajmuje"
+    },
+    {
+      "start": 2441.29,
+      "end": 2443.45,
+      "text": "się Kringa"
+    },
+    {
+      "start": 2443.45,
+      "end": 2446.46,
+      "text": "m.in. mistycznym cyklem"
+    },
+    {
+      "start": 2446.46,
+      "end": 2448.47,
+      "text": "życia i śmierci."
+    },
+    {
+      "start": 2448.47,
+      "end": 2449.93,
+      "text": "W utworze Gardens"
+    },
+    {
+      "start": 2449.93,
+      "end": 2451.67,
+      "text": "in Bloom otrzymujemy"
+    },
+    {
+      "start": 2451.67,
+      "end": 2453.6,
+      "text": "zatem wizję więdnących"
+    },
+    {
+      "start": 2453.6,
+      "end": 2455.67,
+      "text": "kwiatów, gnijących"
+    },
+    {
+      "start": 2455.67,
+      "end": 2458.61,
+      "text": "owoców cienia pożerającego"
+    },
+    {
+      "start": 2458.61,
+      "end": 2459.75,
+      "text": "światło."
+    },
+    {
+      "start": 2460.67,
+      "end": 2461.47,
+      "text": "Ale już kilka chwil"
+    },
+    {
+      "start": 2461.47,
+      "end": 2463.27,
+      "text": "później w Labyrinth"
+    },
+    {
+      "start": 2463.27,
+      "end": 2465.09,
+      "text": "Hears mamy zupełnie"
+    },
+    {
+      "start": 2465.09,
+      "end": 2466.47,
+      "text": "inny obraz."
+    },
+    {
+      "start": 2467.43,
+      "end": 2468.03,
+      "text": "Widzę światło na"
+    },
+    {
+      "start": 2468.03,
+      "end": 2470.04,
+      "text": "końcu rozkładu, lód"
+    },
+    {
+      "start": 2470.04,
+      "end": 2472.15,
+      "text": "lodowcowy topnieje,"
+    },
+    {
+      "start": 2472.15,
+      "end": 2474.26,
+      "text": "skorupa ziemi zaczyna"
+    },
+    {
+      "start": 2474.26,
+      "end": 2476.12,
+      "text": "pękać, uwalniając"
+    },
+    {
+      "start": 2476.12,
+      "end": 2476.53,
+      "text": "to,"
+    },
+    {
+      "start": 2476.53,
+      "end": 2478.29,
+      "text": "co najgłębsze nie"
+    },
+    {
+      "start": 2478.29,
+      "end": 2481.13,
+      "text": "ma już odwrotu, błogosławiąc"
+    },
+    {
+      "start": 2481.13,
+      "end": 2482.88,
+      "text": "powietrze nasieniem"
+    },
+    {
+      "start": 2482.88,
+      "end": 2483.71,
+      "text": "i parą."
+    },
+    {
+      "start": 2484.51,
+      "end": 2485.41,
+      "text": "Bardzo to sugestywne,"
+    },
+    {
+      "start": 2485.41,
+      "end": 2486.59,
+      "text": "musicie Państwo"
+    },
+    {
+      "start": 2486.59,
+      "end": 2488.04,
+      "text": "przyznać, z muzyką"
+    },
+    {
+      "start": 2488.04,
+      "end": 2489.63,
+      "text": "jeszcze bardziej."
+    },
+    {
+      "start": 2896.09,
+      "end": 2897.2,
+      "text": "Nigdy byście pewnie"
+    },
+    {
+      "start": 2897.2,
+      "end": 2898.43,
+      "text": "Państwo nie zgadli,"
+    },
+    {
+      "start": 2898.43,
+      "end": 2899.77,
+      "text": "że utwór, który za"
+    },
+    {
+      "start": 2899.77,
+      "end": 2901.05,
+      "text": "chwilę usłyszycie"
+    },
+    {
+      "start": 2901.05,
+      "end": 2902.65,
+      "text": "rozpoczyna zdanie"
+    },
+    {
+      "start": 2902.65,
+      "end": 2904.64,
+      "text": "Skowronek śpiewa"
+    },
+    {
+      "start": 2904.64,
       "end": 2906.31,
-      "text": "Skowronek śpiewa pieśń nadziei."
+      "text": "pieśń nadziei."
     },
     {
-      "start": 2906.31,
+      "start": 2906.93,
+      "end": 2907.34,
+      "text": "No a jednak to"
+    },
+    {
+      "start": 2907.34,
+      "end": 2908.66,
+      "text": "prawda. Później"
+    },
+    {
+      "start": 2908.66,
+      "end": 2910.45,
+      "text": "jest o tym, że stary"
+    },
+    {
+      "start": 2910.45,
       "end": 2913.01,
-      "text": "No a jednak to prawda. Później jest o tym, że stary ból odchodzi w zapomnienie,"
+      "text": "ból odchodzi w zapomnienie,"
     },
     {
-      "start": 2913.47,
-      "end": 2920.77,
-      "text": "a podmiot liryczny płacze ze wzruszenia, wsłuchując się w dźwięki budzącej się wiosny."
+      "start": 2913.01,
+      "end": 2914.68,
+      "text": "a podmiot liryczny"
     },
     {
-      "start": 2921.43,
-      "end": 2931.25,
-      "text": "Kto to taki romantyczny? Black metalowy Nargaroth, który nagrał w 2009 roku album Jahreszeiten"
+      "start": 2914.68,
+      "end": 2916.61,
+      "text": "płacze ze wzruszenia,"
     },
     {
-      "start": 2931.25,
+      "start": 2916.61,
+      "end": 2918.7,
+      "text": "wsłuchując się w dźwięki"
+    },
+    {
+      "start": 2918.7,
+      "end": 2920.81,
+      "text": "budzącej się wiosny."
+    },
+    {
+      "start": 2921.41,
+      "end": 2924.21,
+      "text": "Kto to taki romantyczny?"
+    },
+    {
+      "start": 2924.21,
+      "end": 2926.83,
+      "text": "Black metalowy Nargaroth,"
+    },
+    {
+      "start": 2926.83,
+      "end": 2929.11,
+      "text": "który nagrał w 2009"
+    },
+    {
+      "start": 2929.11,
+      "end": 2931.23,
+      "text": "roku album Jahreszeiten"
+    },
+    {
+      "start": 2931.23,
+      "end": 2933.36,
+      "text": "i o czterech porach"
+    },
+    {
+      "start": 2933.36,
+      "end": 2934.91,
+      "text": "roku, a więc"
+    },
+    {
+      "start": 2934.91,
+      "end": 2936.92,
+      "text": "również o wiośnie"
+    },
+    {
+      "start": 2936.92,
       "end": 2938.89,
-      "text": "i o czterech porach roku, a więc również o wiośnie nam tu śpiewa."
+      "text": "nam tu śpiewa."
     },
     {
-      "start": 2939.41,
-      "end": 2945.91,
-      "text": "Nie jestem fanem ani tego zespołu, ani tego utworu zatytułowanego Freeling, bo śpiewa po niemiecku."
+      "start": 2938.89,
+      "end": 2940.07,
+      "text": "Nie jestem fanem"
+    },
+    {
+      "start": 2940.07,
+      "end": 2941.67,
+      "text": "ani tego zespołu,"
+    },
+    {
+      "start": 2941.67,
+      "end": 2943.68,
+      "text": "ani tego utworu zatytułowanego"
+    },
+    {
+      "start": 2943.68,
+      "end": 2945.13,
+      "text": "Freeling, bo śpiewa"
+    },
+    {
+      "start": 2945.13,
+      "end": 2945.93,
+      "text": "po niemiecku."
     },
     {
       "start": 2947.05,
-      "end": 2954.69,
-      "text": "Jest to taki trochę wesołkowaty black metal, który odrzuca mnie raczej niż wciąga,"
+      "end": 2948.73,
+      "text": "Jest to taki trochę"
+    },
+    {
+      "start": 2948.73,
+      "end": 2950.39,
+      "text": "wesołkowaty black"
+    },
+    {
+      "start": 2950.39,
+      "end": 2952.39,
+      "text": "metal, który odrzuca"
+    },
+    {
+      "start": 2952.39,
+      "end": 2954.71,
+      "text": "mnie raczej niż wciąga,"
     },
     {
       "start": 2955.05,
-      "end": 2958.01,
-      "text": "choć na pewno jest to ciekawe."
+      "end": 2956.53,
+      "text": "choć na pewno jest"
+    },
+    {
+      "start": 2956.53,
+      "end": 2958.03,
+      "text": "to ciekawe."
     },
     {
       "start": 2959.19,
+      "end": 2960.58,
+      "text": "Warto poczytać komentarze"
+    },
+    {
+      "start": 2960.58,
+      "end": 2962.8,
+      "text": "na jednej z youtubowych"
+    },
+    {
+      "start": 2962.8,
       "end": 2964.57,
-      "text": "Warto poczytać komentarze na jednej z youtubowych wersji utworu."
+      "text": "wersji utworu."
     },
     {
       "start": 2964.95,
+      "end": 2965.94,
+      "text": "Dla jednych brzmi"
+    },
+    {
+      "start": 2965.94,
+      "end": 2967.04,
+      "text": "to jak hołd dla"
+    },
+    {
+      "start": 2967.04,
       "end": 2968.63,
-      "text": "Dla jednych brzmi to jak hołd dla Schlager Musik."
+      "text": "Schlager Musik."
     },
     {
-      "start": 2969.31,
+      "start": 2969.33,
+      "end": 2970.42,
+      "text": "Ktoś inny twierdzi,"
+    },
+    {
+      "start": 2970.42,
+      "end": 2971.35,
+      "text": "że to trawestacja"
+    },
+    {
+      "start": 2971.35,
       "end": 2972.83,
-      "text": "Ktoś inny twierdzi, że to trawestacja kompozycji Schuberta."
+      "text": "kompozycji Schuberta."
     },
     {
-      "start": 2973.79,
-      "end": 2977.77,
-      "text": "Muszę dopytać znajomych ekspertów od klasyki, może rzeczywiście."
+      "start": 2973.81,
+      "end": 2974.51,
+      "text": "Muszę dopytać znajomych"
+    },
+    {
+      "start": 2974.51,
+      "end": 2976.11,
+      "text": "ekspertów od klasyki,"
+    },
+    {
+      "start": 2976.11,
+      "end": 2977.75,
+      "text": "może rzeczywiście."
     },
     {
       "start": 2978.55,
-      "end": 2985.35,
-      "text": "Ale komuś innemu z kolei kojarzy się to z black metalową ciężarówką z lodami."
+      "end": 2979.67,
+      "text": "Ale komuś innemu z"
     },
     {
-      "start": 3606.44,
-      "end": 3622.16,
-      "text": "Na niezbyt przeze mnie cenionej, bo słabo znanej, przyznaję, bez bicia płycie Sorceress z 2016 roku, na bonusowym, pozaregulaminowym dysku,"
+      "start": 2979.67,
+      "end": 2981.59,
+      "text": "kolei kojarzy się"
     },
     {
-      "start": 3622.16,
-      "end": 3641.38,
-      "text": "Szwedzi z OPEC zamieścili utwór Spring, MCM, LXX i V, co po przełożeniu z angielskiego i rzymskiego zarazem oznaczać będzie wiosnę 1974 roku,"
+      "start": 2981.59,
+      "end": 2983.31,
+      "text": "to z black metalową"
     },
     {
-      "start": 3641.38,
-      "end": 3649.14,
-      "text": "a więc czas, kiedy na świat przyszedł Mikael Ackerfeld, czyli lider grupy OPEC."
+      "start": 2983.31,
+      "end": 2985.33,
+      "text": "ciężarówką z lodami."
     },
     {
-      "start": 3649.7,
+      "start": 2985.33,
+      "end": 2985.99,
+      "text": "Dla jednej z nich."
+    },
+    {
+      "start": 3607.42,
+      "end": 3609.13,
+      "text": "Na niezbyt przeze"
+    },
+    {
+      "start": 3609.13,
+      "end": 3610.81,
+      "text": "mnie cenionej, bo"
+    },
+    {
+      "start": 3610.81,
+      "end": 3612.62,
+      "text": "słabo znanej, przyznaję,"
+    },
+    {
+      "start": 3612.62,
+      "end": 3614.22,
+      "text": "bez bicia płycie"
+    },
+    {
+      "start": 3614.22,
+      "end": 3617.11,
+      "text": "Sorcerous z 2016"
+    },
+    {
+      "start": 3617.11,
+      "end": 3619.7,
+      "text": "roku, na bonusowym,"
+    },
+    {
+      "start": 3619.7,
+      "end": 3621.51,
+      "text": "pozaregulaminowym"
+    },
+    {
+      "start": 3621.51,
+      "end": 3622.18,
+      "text": "dysku,"
+    },
+    {
+      "start": 3622.18,
+      "end": 3625.34,
+      "text": "Szwedzi z OPEC zamieścili"
+    },
+    {
+      "start": 3625.34,
+      "end": 3627.95,
+      "text": "utwór Spring, MCM,"
+    },
+    {
+      "start": 3627.95,
+      "end": 3631.11,
+      "text": "LXX i V, co po przełożeniu"
+    },
+    {
+      "start": 3631.11,
+      "end": 3634.58,
+      "text": "z angielskiego i rzymskiego"
+    },
+    {
+      "start": 3634.58,
+      "end": 3636.75,
+      "text": "zarazem oznaczać"
+    },
+    {
+      "start": 3636.75,
+      "end": 3640.38,
+      "text": "będzie wiosnę 1974"
+    },
+    {
+      "start": 3640.38,
+      "end": 3641.4,
+      "text": "roku,"
+    },
+    {
+      "start": 3641.4,
+      "end": 3643.11,
+      "text": "a więc czas, kiedy"
+    },
+    {
+      "start": 3643.11,
+      "end": 3644.81,
+      "text": "na świat przyszedł"
+    },
+    {
+      "start": 3644.81,
+      "end": 3646.62,
+      "text": "Mikael Ackerfeld,"
+    },
+    {
+      "start": 3646.62,
+      "end": 3649.12,
+      "text": "czyli lider grupy OPEC."
+    },
+    {
+      "start": 3649.76,
+      "end": 3651.56,
+      "text": "Refren to Nieś mnie"
+    },
+    {
+      "start": 3651.56,
+      "end": 3653.35,
+      "text": "do domu, nieś mnie"
+    },
+    {
+      "start": 3653.35,
       "end": 3654.46,
-      "text": "Refren to Nieś mnie do domu, nieś mnie do domu."
+      "text": "do domu."
     },
     {
-      "start": 3655.06,
+      "start": 3655.1,
+      "end": 3657.2,
+      "text": "Ładne, nostalgiczne,"
+    },
+    {
+      "start": 3657.2,
+      "end": 3659.67,
+      "text": "lekkie, wiosna pełną"
+    },
+    {
+      "start": 3659.67,
       "end": 3660.64,
-      "text": "Ładne, nostalgiczne, lekkie, wiosna pełną gębą."
+      "text": "gębą."
     },
     {
-      "start": 4025.03,
-      "end": 4055.01,
-      "text": "Should be fine, right?"
+      "start": 4026.62,
+      "end": 4027.94,
+      "text": "Wiemy już, dlaczego"
     },
     {
-      "start": 4055.03,
-      "end": 4085.03,
-      "text": "Nie, nie, nie, nie, nie, nie, nie, nie, nie, nie, nie, nie, nie, nie, nie,"
+      "start": 4027.94,
+      "end": 4030.28,
+      "text": "lider Opeth lubi kwiecień,"
     },
     {
-      "start": 4597.09,
+      "start": 4030.28,
+      "end": 4031.48,
+      "text": "więc głupio byłoby"
+    },
+    {
+      "start": 4031.48,
+      "end": 4032.86,
+      "text": "nie zaprezentować"
+    },
+    {
+      "start": 4032.86,
+      "end": 4034.41,
+      "text": "utworu zatytułowanego"
+    },
+    {
+      "start": 4034.41,
+      "end": 4036.36,
+      "text": "April Aetherial,"
+    },
+    {
+      "start": 4036.84,
+      "end": 4039.43,
+      "text": "bo to jeden z najjaśniejszych"
+    },
+    {
+      "start": 4039.43,
+      "end": 4040.97,
+      "text": "punktów albumu My"
+    },
+    {
+      "start": 4040.97,
+      "end": 4042.26,
+      "text": "Arms, Your Hears,"
+    },
+    {
+      "start": 4042.76,
+      "end": 4044.5,
+      "text": "trzeciego w dorobku"
+    },
+    {
+      "start": 4044.5,
+      "end": 4045.74,
+      "text": "Szwedów,"
+    },
+    {
+      "start": 4046.58,
+      "end": 4047.44,
+      "text": "albumu, który w"
+    },
+    {
+      "start": 4047.44,
+      "end": 4050.71,
+      "text": "1998 roku zrobił z"
+    },
+    {
+      "start": 4050.71,
+      "end": 4052.04,
+      "text": "nich gwiazdy."
+    },
+    {
+      "start": 4052.64,
+      "end": 4054.18,
+      "text": "Oczywiście w ramach"
+    },
+    {
+      "start": 4054.18,
+      "end": 4055.76,
+      "text": "metalowego, wciąż"
+    },
+    {
+      "start": 4055.76,
+      "end": 4057.02,
+      "text": "jeszcze wtedy,"
+    },
+    {
+      "start": 4057.02,
+      "end": 4058.12,
+      "text": "undergroundu."
+    },
+    {
+      "start": 4058.52,
+      "end": 4060.46,
+      "text": "Moim zdaniem to płyta,"
+    },
+    {
+      "start": 4060.46,
+      "end": 4063.05,
+      "text": "która idealnie uchwyciła"
+    },
+    {
+      "start": 4063.05,
+      "end": 4064.98,
+      "text": "równowagę pomiędzy"
+    },
+    {
+      "start": 4064.98,
+      "end": 4066.48,
+      "text": "ambicjami grupy,"
+    },
+    {
+      "start": 4066.78,
+      "end": 4068.21,
+      "text": "tym ich progresywnym"
+    },
+    {
+      "start": 4068.21,
+      "end": 4070.01,
+      "text": "zacięciem, a jednak"
+    },
+    {
+      "start": 4070.01,
+      "end": 4071.44,
+      "text": "wciąż ekstremalnie"
+    },
+    {
+      "start": 4071.44,
+      "end": 4073.56,
+      "text": "metalowymi korzeniami."
+    },
+    {
+      "start": 4074.34,
+      "end": 4074.98,
+      "text": "Później, kiedy ten"
+    },
+    {
+      "start": 4074.98,
+      "end": 4076.57,
+      "text": "żywioł art-rockowy,"
+    },
+    {
+      "start": 4076.57,
+      "end": 4078.2,
+      "text": "a nawet hard-rockowy,"
+    },
+    {
+      "start": 4078.2,
+      "end": 4079.58,
+      "text": "zaczął przeważać,"
+    },
+    {
+      "start": 4080.04,
+      "end": 4081.35,
+      "text": "Już nie podobało mi"
+    },
+    {
+      "start": 4081.35,
+      "end": 4082.8,
+      "text": "się aż tak bardzo."
+    },
+    {
+      "start": 4598.17,
+      "end": 4599.62,
+      "text": "Inspirował i inspiruje"
+    },
+    {
+      "start": 4599.62,
+      "end": 4601.13,
+      "text": "innych artystów, a"
+    },
+    {
+      "start": 4601.13,
+      "end": 4602.61,
+      "text": "pewną warszawską"
+    },
+    {
+      "start": 4602.61,
+      "end": 4604.57,
+      "text": "grupę do tego stopnia,"
+    },
+    {
+      "start": 4604.57,
+      "end": 4606.19,
+      "text": "że wzięła sobie nazwę"
+    },
+    {
+      "start": 4606.19,
+      "end": 4607.36,
+      "text": "od wysłuchanej"
+    },
+    {
+      "start": 4607.36,
       "end": 4609.39,
-      "text": "Opeth inspirował i inspiruje innych artystów, a pewną warszawską grupę do tego stopnia, że wzięła sobie nazwę od wysłuchanej przed chwilą piosenki."
+      "text": "przed chwilą piosenki."
     },
     {
-      "start": 4610.13,
+      "start": 4609.39,
+      "end": 4611.02,
+      "text": "Równie ambitnie jak"
+    },
+    {
+      "start": 4611.02,
+      "end": 4613.03,
+      "text": "Opeth próbowali zresztą"
+    },
+    {
+      "start": 4613.03,
+      "end": 4615.05,
+      "text": "łączyć różne muzyczne"
+    },
+    {
+      "start": 4615.05,
       "end": 4615.95,
-      "text": "Równie ambitnie jak Opeth próbowali zresztą łączyć różne muzyczne żywioły."
+      "text": "żywioły."
     },
     {
-      "start": 4616.15,
+      "start": 4616.09,
+      "end": 4617.44,
+      "text": "Czasem wychodziło"
+    },
+    {
+      "start": 4617.44,
+      "end": 4619.05,
+      "text": "to lepiej, czasem"
+    },
+    {
+      "start": 4619.05,
+      "end": 4620.95,
+      "text": "trochę mniej przekonująco,"
+    },
+    {
+      "start": 4620.95,
+      "end": 4622.36,
+      "text": "ale trzeba przyznać"
+    },
+    {
+      "start": 4622.36,
+      "end": 4624.39,
+      "text": "zespołowi April Ethereal,"
+    },
+    {
+      "start": 4624.39,
       "end": 4626.69,
-      "text": "Czasem wychodziło to lepiej, czasem trochę mniej przekonująco, ale trzeba przyznać zespołowi April Ethereal, że kroczył własną ścieżką."
+      "text": "że kroczył własną ścieżką."
     },
     {
-      "start": 4627.09,
+      "start": 4628.13,
+      "end": 4628.29,
+      "text": "No niestety przed"
+    },
+    {
+      "start": 4628.29,
+      "end": 4630.52,
+      "text": "końcem pierwszej dekady"
+    },
+    {
+      "start": 4630.52,
+      "end": 4631.99,
+      "text": "XXI wieku zespół"
+    },
+    {
+      "start": 4631.99,
+      "end": 4633.79,
+      "text": "przestał istnieć,"
+    },
+    {
+      "start": 4633.79,
+      "end": 4635.89,
+      "text": "ale muzycy nie zniknęli"
+    },
+    {
+      "start": 4635.89,
+      "end": 4638.22,
+      "text": "i tę bardziej progresywną"
+    },
+    {
+      "start": 4638.22,
+      "end": 4639.97,
+      "text": "drogę kontynuuje"
+    },
+    {
+      "start": 4639.97,
+      "end": 4642.12,
+      "text": "grupa Thezis, a te"
+    },
+    {
+      "start": 4642.12,
+      "end": 4643.72,
+      "text": "bardziej metalowe wątki"
+    },
+    {
+      "start": 4643.72,
       "end": 4645.45,
-      "text": "No niestety przed końcem pierwszej dekady XXI wieku zespół przestał istnieć, ale muzycy nie zniknęli i tę bardziej progresywną drogę kontynuuje grupa Thezis, a te bardziej metalowe wątki rozwija Painting."
+      "text": "rozwija Painting."
     },
     {
       "start": 4645.45,
+      "end": 4647.46,
+      "text": "Nic bowiem w przyrodzie"
+    },
+    {
+      "start": 4647.46,
+      "end": 4649.08,
+      "text": "nie ginie, a już na"
+    },
+    {
+      "start": 4649.08,
       "end": 4650.91,
-      "text": "Nic bowiem w przyrodzie nie ginie, a już na pewno nie wiosną."
+      "text": "pewno nie wiosną."
     },
     {
-      "start": 4651.49,
-      "end": 4657.59,
-      "text": "Słuchamy utworu The First Step Into The Unknown grupy April Ethereal."
+      "start": 4651.51,
+      "end": 4652.71,
+      "text": "Słuchamy utworu The"
     },
     {
-      "start": 4915.72,
-      "end": 4920.52,
-      "text": "Kwietniowe niebo stało się w 1987 roku"
+      "start": 4652.71,
+      "end": 4654.64,
+      "text": "First Step Into The"
     },
     {
-      "start": 4920.52,
-      "end": 4924.16,
-      "text": "obiektem zainteresowań szkockiego zespołu"
+      "start": 4654.64,
+      "end": 4656.26,
+      "text": "Unknown grupy April"
     },
     {
-      "start": 4924.16,
-      "end": 4926.56,
-      "text": "The Jesus and Mary Chain,"
+      "start": 4656.26,
+      "end": 4657.57,
+      "text": "Ethereal."
     },
     {
-      "start": 4926.94,
-      "end": 4929.54,
-      "text": "co możecie łatwo sprawdzić na ich drugim albumie"
-    },
-    {
-      "start": 4929.54,
-      "end": 4932.96,
-      "text": "Darklands. Żaden to metal oczywiście,"
-    },
-    {
-      "start": 4933.2,
-      "end": 4936.8,
-      "text": "ale skoro grają głośno i przede wszystkim ciężko,"
-    },
-    {
-      "start": 4937.26,
-      "end": 4940.94,
-      "text": "drzwi mojej audycji stoją przed nimi otworem."
-    },
-    {
-      "start": 4940.94,
-      "end": 4943.26,
+      "start": 4657.57,
+      "end": 4658.85,
       "text": "Muzyka"
     },
     {
-      "start": 5174.73,
-      "end": 5189.69,
-      "text": "Jeszcze jeden gość z dalekiego estetycznie świata, ale muzyka wspaniała i nazwa grupy taka, że jakbym w dzisiejszej audycji ich nie zaprezentował, wstyd byłby na pokolenia."
+      "start": 4665.53,
+      "end": 4673.23,
+      "text": "DZIĘKI ZA OBSERWACIE"
     },
     {
-      "start": 5190.01,
-      "end": 5204.13,
-      "text": "Chodzi oczywiście o amerykański zespół Rides of Spring, który co prawda nazwę pożyczył sobie od Strawińskiego, ale muzyka to już był hardcore punk pełną gębą."
+      "start": 4708,
+      "end": 4737.98,
+      "text": "Dziękuje za oglądanie."
     },
     {
-      "start": 5204.75,
-      "end": 5217.39,
-      "text": "Rides of Spring to pionierzy sceny z Waszyngtonu, którzy co prawda pozostawili po sobie tylko jedną dużą płytę z połowy lat osiemdziesiątych, ale za to jaką?"
+      "start": 4738,
+      "end": 4742.22,
+      "text": "Wszelkie prawa zastrzeżone."
     },
     {
-      "start": 5217.91,
-      "end": 5225.41,
-      "text": "Otwierają utwór zatytułowany, a jakże, Wiosna, którego wysłuchamy już teraz."
+      "start": 4915.55,
+      "end": 4916.84,
+      "text": "Kwietniowe Niebo"
     },
     {
-      "start": 5353.12,
+      "start": 4916.84,
+      "end": 4919.83,
+      "text": "stało się w 1987"
+    },
+    {
+      "start": 4919.83,
+      "end": 4922.55,
+      "text": "roku obiektem zainteresowań"
+    },
+    {
+      "start": 4922.55,
+      "end": 4924.19,
+      "text": "szkockiego zespołu"
+    },
+    {
+      "start": 4924.19,
+      "end": 4926.2,
+      "text": "The Jesus and Mary"
+    },
+    {
+      "start": 4926.2,
+      "end": 4926.55,
+      "text": "Chain,"
+    },
+    {
+      "start": 4926.55,
+      "end": 4927.54,
+      "text": "co możecie łatwo"
+    },
+    {
+      "start": 4927.54,
+      "end": 4928.54,
+      "text": "sprawdzić na ich"
+    },
+    {
+      "start": 4928.54,
+      "end": 4930.55,
+      "text": "drugim albumie \"Darklands\"."
+    },
+    {
+      "start": 4930.55,
+      "end": 4931.53,
+      "text": "Żaden to metal"
+    },
+    {
+      "start": 4931.53,
+      "end": 4933.8,
+      "text": "oczywiście, ale skoro"
+    },
+    {
+      "start": 4933.8,
+      "end": 4935.6,
+      "text": "grają głośno i"
+    },
+    {
+      "start": 4935.6,
+      "end": 4936.26,
+      "text": "przede wszystkim"
+    },
+    {
+      "start": 4936.26,
+      "end": 4936.55,
+      "text": "ciężko,"
+    },
+    {
+      "start": 4936.55,
+      "end": 4938.94,
+      "text": "drzwi mojej audycji"
+    },
+    {
+      "start": 4938.94,
+      "end": 4941.55,
+      "text": "stoją przed nimi otworem."
+    },
+    {
+      "start": 5175.1,
+      "end": 5176.3,
+      "text": "Jeszcze jeden gość"
+    },
+    {
+      "start": 5176.3,
+      "end": 5177.98,
+      "text": "z dalekiego estetycznie"
+    },
+    {
+      "start": 5177.98,
+      "end": 5179.44,
+      "text": "świata, ale muzyka"
+    },
+    {
+      "start": 5179.44,
+      "end": 5181.34,
+      "text": "wspaniała i nazwa"
+    },
+    {
+      "start": 5181.34,
+      "end": 5183.46,
+      "text": "grupy taka, że"
+    },
+    {
+      "start": 5183.46,
+      "end": 5184.81,
+      "text": "jakbym w dzisiejszej"
+    },
+    {
+      "start": 5184.81,
+      "end": 5186.88,
+      "text": "audycji ich nie zaprezentował,"
+    },
+    {
+      "start": 5186.88,
+      "end": 5189.7,
+      "text": "wstyd byłby na pokolenia."
+    },
+    {
+      "start": 5190.08,
+      "end": 5191.45,
+      "text": "Chodzi oczywiście o"
+    },
+    {
+      "start": 5191.45,
+      "end": 5193.18,
+      "text": "amerykański zespół"
+    },
+    {
+      "start": 5193.18,
+      "end": 5194.75,
+      "text": "Rides of Spring,"
+    },
+    {
+      "start": 5194.75,
+      "end": 5196.56,
+      "text": "który co prawda nazwę"
+    },
+    {
+      "start": 5196.56,
+      "end": 5198.11,
+      "text": "pożyczył sobie od"
+    },
+    {
+      "start": 5198.11,
+      "end": 5199.94,
+      "text": "Strawińskiego, ale"
+    },
+    {
+      "start": 5199.94,
+      "end": 5201.37,
+      "text": "muzyka to już był"
+    },
+    {
+      "start": 5201.37,
+      "end": 5203.12,
+      "text": "hardcore punk pełną"
+    },
+    {
+      "start": 5203.12,
+      "end": 5204.14,
+      "text": "gębą."
+    },
+    {
+      "start": 5204.14,
+      "end": 5205.57,
+      "text": "Rides of Spring to"
+    },
+    {
+      "start": 5205.57,
+      "end": 5206.97,
+      "text": "pionierzy sceny z"
+    },
+    {
+      "start": 5206.97,
+      "end": 5208.81,
+      "text": "Waszyngtonu, którzy"
+    },
+    {
+      "start": 5208.81,
+      "end": 5210.59,
+      "text": "co prawda pozostawili"
+    },
+    {
+      "start": 5210.59,
+      "end": 5212.22,
+      "text": "po sobie tylko jedną"
+    },
+    {
+      "start": 5212.22,
+      "end": 5213.72,
+      "text": "dużą płytę z połowy"
+    },
+    {
+      "start": 5213.72,
+      "end": 5216,
+      "text": "lat osiemdziesiątych,"
+    },
+    {
+      "start": 5216,
+      "end": 5217.46,
+      "text": "ale za to jaką?"
+    },
+    {
+      "start": 5218.2,
+      "end": 5220.54,
+      "text": "Otwierają utwór zatytułowany,"
+    },
+    {
+      "start": 5220.54,
+      "end": 5222.3,
+      "text": "a jakże, Wiosna,"
+    },
+    {
+      "start": 5222.3,
+      "end": 5224.17,
+      "text": "którego wysłuchamy"
+    },
+    {
+      "start": 5224.17,
+      "end": 5225.4,
+      "text": "już teraz."
+    },
+    {
+      "start": 5354.04,
+      "end": 5354.99,
+      "text": "Nie wiem jak z tym"
+    },
+    {
+      "start": 5354.99,
+      "end": 5356.31,
+      "text": "jest u Państwa, ale"
+    },
+    {
+      "start": 5356.31,
+      "end": 5358.79,
+      "text": "u mnie koncept wiosny"
+    },
+    {
+      "start": 5358.79,
+      "end": 5362.07,
+      "text": "pcha skojarzenia muzyczne"
+    },
+    {
+      "start": 5362.07,
+      "end": 5363.78,
+      "text": "ku formie otwartej,"
+    },
+    {
+      "start": 5363.78,
+      "end": 5365.7,
+      "text": "ku rytmom wartkim,"
+    },
+    {
+      "start": 5365.7,
+      "end": 5368.67,
+      "text": "jaskrawym brzmieniom,"
+    },
+    {
+      "start": 5368.67,
+      "end": 5370.46,
+      "text": "kiedy jest hałaśliwie,"
+    },
+    {
+      "start": 5370.46,
+      "end": 5372.2,
+      "text": "ale wciąż dynamicznie"
+    },
+    {
+      "start": 5372.2,
+      "end": 5373.8,
+      "text": "to też wszystko się"
+    },
+    {
+      "start": 5373.8,
+      "end": 5375.56,
+      "text": "zgadza, bo ten wiosenny"
+    },
+    {
+      "start": 5375.56,
+      "end": 5377.06,
+      "text": "chaos, ten wybuch"
+    },
+    {
+      "start": 5377.06,
+      "end": 5378.04,
+      "text": "życia wtedy przez"
+    },
+    {
+      "start": 5378.04,
+      "end": 5379.33,
+      "text": "muzykę jest dobrze"
+    },
+    {
+      "start": 5379.33,
       "end": 5380.32,
-      "text": "Nie wiem jak z tym jest u Państwa, ale u mnie koncept wiosny pcha skojarzenia muzyczne ku formie otwartej, ku rytmom wartkim, jaskrawym brzmieniom, kiedy jest hałaśliwie, ale wciąż dynamicznie to też wszystko się zgadza, bo ten wiosenny chaos, ten wybuch życia wtedy przez muzykę jest dobrze oddawany."
+      "text": "oddawany."
     },
     {
-      "start": 5381.18,
+      "start": 5381.1,
+      "end": 5382.93,
+      "text": "Powiedziałbym nawet,"
+    },
+    {
+      "start": 5382.93,
+      "end": 5384.27,
+      "text": "że wesołe melodie"
+    },
+    {
+      "start": 5384.27,
+      "end": 5385.71,
+      "text": "są dopuszczalne,"
+    },
+    {
+      "start": 5385.71,
+      "end": 5387.87,
+      "text": "choć trochę się wstydzę,"
+    },
+    {
+      "start": 5387.87,
+      "end": 5388.88,
+      "text": "no ale przecież"
+    },
+    {
+      "start": 5388.88,
+      "end": 5390.7,
+      "text": "ludziom może się wiosna"
+    },
+    {
+      "start": 5390.7,
+      "end": 5392.13,
+      "text": "kojarzyć z różnymi"
+    },
+    {
+      "start": 5392.13,
+      "end": 5393.59,
+      "text": "innymi rzeczami,"
+    },
+    {
+      "start": 5393.59,
+      "end": 5395.06,
+      "text": "każdy inaczej może"
+    },
+    {
+      "start": 5395.06,
       "end": 5396.74,
-      "text": "Powiedziałbym nawet, że wesołe melodie są dopuszczalne, choć trochę się wstydzę, no ale przecież ludziom może się wiosna kojarzyć z różnymi innymi rzeczami, każdy inaczej może ją postrzegać."
+      "text": "ją postrzegać."
     },
     {
-      "start": 5397.64,
+      "start": 5397.7,
+      "end": 5399.23,
+      "text": "Takiemu na przykład"
+    },
+    {
+      "start": 5399.23,
+      "end": 5401.39,
+      "text": "Markusowi Stieglegerowi,"
+    },
+    {
+      "start": 5401.39,
+      "end": 5402.92,
+      "text": "gdzieś znanemu jako"
+    },
+    {
+      "start": 5402.92,
+      "end": 5404.47,
+      "text": "Vortex, ale kiedyś"
+    },
+    {
+      "start": 5404.47,
+      "end": 5406.05,
+      "text": "udzielającemu się"
+    },
+    {
+      "start": 5406.05,
+      "end": 5407.96,
+      "text": "jako Golgota, wiosna"
+    },
+    {
+      "start": 5407.96,
+      "end": 5410.12,
+      "text": "robi w głowie takie"
+    },
+    {
+      "start": 5410.12,
+      "end": 5412.65,
+      "text": "łubu-dubu, że raczej"
+    },
+    {
+      "start": 5412.65,
       "end": 5415.08,
-      "text": "Takiemu na przykład Markusowi Stieglegerowi, gdzieś znanemu jako Vortex, ale kiedyś udzielającemu się jako Golgota, wiosna robi w głowie takie łubu-dubu, że raczej jest i cicho i ciemno."
+      "text": "jest i cicho i ciemno."
     },
     {
       "start": 5416,
-      "end": 5422.98,
-      "text": "I pan Vortex oddaje nam to w formie sztuki, za którą możemy być tylko wdzięczni."
+      "end": 5416.88,
+      "text": "I pan Vortex oddaje"
     },
     {
-      "start": 5422.98,
-      "end": 5424.52,
-      "text": "Muzyka"
+      "start": 5416.88,
+      "end": 5419.11,
+      "text": "nam to w formie sztuki,"
     },
     {
-      "start": 5708.13,
-      "end": 5723.77,
-      "text": "Wysłuchaliśmy zespołu Golgata, nie Golgota. Bardzo Państwa przepraszam za to przejęzyczenie, no ale to chyba po prostu efekt zbliżającej się Wielkanocy, a więc Golgata Ride of Spring."
+      "start": 5419.11,
+      "end": 5420.91,
+      "text": "za którą możemy być"
     },
     {
-      "start": 5724.51,
-      "end": 5746.73,
-      "text": "Mija już druga godzina audycji o wiośnie i zero ćwierkania ptaszków. Wstyd. Niech nam więc zaćwierkają, ale chciałbym też, żeby biły dzwony, bo w końcu jesteśmy na pogrzebie, a więc porządek i obrządek musi być."
+      "start": 5420.91,
+      "end": 5422.96,
+      "text": "tylko wdzięczni."
     },
     {
-      "start": 5746.73,
-      "end": 5758.35,
-      "text": "Mamy zatem maj, ale pada śnieg, kondukt człapie wolno, a Taneli jarwa, śpiewa o własnym pochówku."
+      "start": 5708.96,
+      "end": 5710.5,
+      "text": "Wysłuchaliśmy zespołu"
     },
     {
-      "start": 5759.13,
-      "end": 5767.63,
-      "text": "Kiedy Sentenced wydali album Amok, z którego pobrałem Funeral Spring, wielu moich znajomych wpadło w Amok."
+      "start": 5710.5,
+      "end": 5712.29,
+      "text": "Golgata, nie Golgota."
     },
     {
-      "start": 5768.35,
-      "end": 5778.69,
-      "text": "Rozumiem to, choć sam szukałem wtedy w metalu rzeczy trochę bardziej ekstremalnych, ale przyznaję, jest to dobre, jest to nawet bardzo dobre."
+      "start": 5712.29,
+      "end": 5713.48,
+      "text": "Bardzo Państwa"
     },
     {
-      "start": 5779.23,
-      "end": 5790.61,
-      "text": "I gdyby teraz Finowie znowu się zeszli, gdyby wpadli na pomysł, by pojechać w trasę polegającą na graniu płyty Amok od deski do grobowej deski,"
+      "start": 5713.48,
+      "end": 5714.84,
+      "text": "przepraszam za to"
     },
     {
-      "start": 5790.61,
-      "end": 5798.89,
-      "text": "mieliby na pewno pełne sale, a ja miałbym 10% odstępnego za ten świetny pomysł."
+      "start": 5714.84,
+      "end": 5716.47,
+      "text": "przejęzyczenie, no"
     },
     {
-      "start": 6018.9,
+      "start": 5716.47,
+      "end": 5717.55,
+      "text": "ale to chyba po"
+    },
+    {
+      "start": 5717.55,
+      "end": 5719.45,
+      "text": "prostu efekt zbliżającej"
+    },
+    {
+      "start": 5719.45,
+      "end": 5720.98,
+      "text": "się Wielkanocy, a"
+    },
+    {
+      "start": 5720.98,
+      "end": 5722.55,
+      "text": "więc Golgata Ride"
+    },
+    {
+      "start": 5722.55,
+      "end": 5723.76,
+      "text": "of Spring."
+    },
+    {
+      "start": 5724.38,
+      "end": 5726.55,
+      "text": "Mija już druga godzina"
+    },
+    {
+      "start": 5726.55,
+      "end": 5728.37,
+      "text": "audycji o wiośnie i"
+    },
+    {
+      "start": 5728.37,
+      "end": 5731.21,
+      "text": "zero ćwierkania ptaszków."
+    },
+    {
+      "start": 5731.21,
+      "end": 5733.05,
+      "text": "Wstyd. Niech nam"
+    },
+    {
+      "start": 5733.05,
+      "end": 5734.99,
+      "text": "więc zaćwierkają,"
+    },
+    {
+      "start": 5734.99,
+      "end": 5736.96,
+      "text": "ale chciałbym też,"
+    },
+    {
+      "start": 5736.96,
+      "end": 5739.09,
+      "text": "żeby biły dzwony,"
+    },
+    {
+      "start": 5739.09,
+      "end": 5740.81,
+      "text": "bo w końcu jesteśmy"
+    },
+    {
+      "start": 5740.81,
+      "end": 5742.4,
+      "text": "na pogrzebie, a"
+    },
+    {
+      "start": 5742.4,
+      "end": 5745.26,
+      "text": "więc porządek i obrządek"
+    },
+    {
+      "start": 5745.26,
+      "end": 5746.72,
+      "text": "musi być."
+    },
+    {
+      "start": 5746.72,
+      "end": 5748.93,
+      "text": "Mamy zatem maj, ale"
+    },
+    {
+      "start": 5748.93,
+      "end": 5751.27,
+      "text": "pada śnieg, kondukt"
+    },
+    {
+      "start": 5751.27,
+      "end": 5753.27,
+      "text": "człapie wolno, a"
+    },
+    {
+      "start": 5753.27,
+      "end": 5755.69,
+      "text": "Taneli jarwa, śpiewa"
+    },
+    {
+      "start": 5755.69,
+      "end": 5758.34,
+      "text": "o własnym pochówku."
+    },
+    {
+      "start": 5759.12,
+      "end": 5760.18,
+      "text": "Kiedy Sentence wydali"
+    },
+    {
+      "start": 5760.18,
+      "end": 5761.33,
+      "text": "album Amok, z"
+    },
+    {
+      "start": 5761.33,
+      "end": 5762.79,
+      "text": "którego pobrałem"
+    },
+    {
+      "start": 5762.79,
+      "end": 5764.25,
+      "text": "Funeral Spring,"
+    },
+    {
+      "start": 5764.25,
+      "end": 5766.09,
+      "text": "wielu moich znajomych"
+    },
+    {
+      "start": 5766.09,
+      "end": 5767.62,
+      "text": "wpadło w Amok."
+    },
+    {
+      "start": 5768.32,
+      "end": 5769.6,
+      "text": "Rozumiem to, choć"
+    },
+    {
+      "start": 5769.6,
+      "end": 5770.88,
+      "text": "sam szukałem wtedy"
+    },
+    {
+      "start": 5770.88,
+      "end": 5771.93,
+      "text": "w metalu rzeczy"
+    },
+    {
+      "start": 5771.93,
+      "end": 5774.27,
+      "text": "trochę bardziej ekstremalnych,"
+    },
+    {
+      "start": 5774.27,
+      "end": 5775.71,
+      "text": "ale przyznaję, jest"
+    },
+    {
+      "start": 5775.71,
+      "end": 5776.68,
+      "text": "to dobre."
+    },
+    {
+      "start": 5776.8,
+      "end": 5777.58,
+      "text": "Jest to nawet"
+    },
+    {
+      "start": 5777.58,
+      "end": 5778.98,
+      "text": "bardzo dobre i gdyby"
+    },
+    {
+      "start": 5778.98,
+      "end": 5780.37,
+      "text": "teraz Finowie znowu"
+    },
+    {
+      "start": 5780.37,
+      "end": 5782.15,
+      "text": "się zeszli, gdyby wpadli"
+    },
+    {
+      "start": 5782.15,
+      "end": 5784.21,
+      "text": "na pomysł, by pojechać"
+    },
+    {
+      "start": 5784.21,
+      "end": 5786,
+      "text": "w trasę polegającą"
+    },
+    {
+      "start": 5786,
+      "end": 5788,
+      "text": "na graniu płyty Amok"
+    },
+    {
+      "start": 5788,
+      "end": 5789.87,
+      "text": "od deski do grobowej"
+    },
+    {
+      "start": 5789.87,
+      "end": 5791.63,
+      "text": "deski, mieliby na"
+    },
+    {
+      "start": 5791.63,
+      "end": 5793.51,
+      "text": "pewno pełne sale, a"
+    },
+    {
+      "start": 5793.51,
+      "end": 5796.38,
+      "text": "ja miałbym 10% odstępnego"
+    },
+    {
+      "start": 5796.38,
+      "end": 5798.9,
+      "text": "za ten świetny pomysł."
+    },
+    {
+      "start": 6019.74,
+      "end": 6020.83,
+      "text": "Skoro już Sentence"
+    },
+    {
+      "start": 6020.83,
+      "end": 6022.8,
+      "text": "wyprawili nam pogrzeb,"
+    },
+    {
+      "start": 6022.8,
+      "end": 6025.1,
+      "text": "zajrzyjmy do grobu,"
+    },
+    {
+      "start": 6025.1,
       "end": 6028.32,
-      "text": "Skoro już sentenst wyprawili nam pogrzeb, zajrzyjmy do grobu, do zapomnianego grobu."
+      "text": "do zapomnianego grobu."
     },
     {
-      "start": 6028.88,
+      "start": 6028.38,
+      "end": 6030.13,
+      "text": "Włosi z grupy Forgotten"
+    },
+    {
+      "start": 6030.13,
+      "end": 6031.79,
+      "text": "Tomb, kiedy jeszcze"
+    },
+    {
+      "start": 6031.79,
+      "end": 6033.33,
+      "text": "zajmowali się black"
+    },
+    {
+      "start": 6033.33,
+      "end": 6035.04,
+      "text": "metalem, bo ostatnio"
+    },
+    {
+      "start": 6035.04,
+      "end": 6036.24,
+      "text": "poszli w kierunku"
+    },
+    {
+      "start": 6036.24,
+      "end": 6037.74,
+      "text": "trochę łagodniejszych"
+    },
+    {
+      "start": 6037.74,
       "end": 6038.48,
-      "text": "Włosi z grupy Forgotten Tomb, kiedy jeszcze zajmowali się black metalem, bo ostatnio poszli w kierunku trochę łagodniejszych brzmień,"
+      "text": "brzmień,"
     },
     {
       "start": 6039.42,
-      "end": 6047.34,
-      "text": "nagrali album zatytułowany Springtime Depression. Po naszemu będzie to wiosenna deprecha."
+      "end": 6040.88,
+      "text": "nagrali album zatytułowany"
     },
     {
-      "start": 6047.34,
-      "end": 6058.86,
-      "text": "Wybrałem dla Państwa utwór Daylight Obsession, który co prawda jest o lecie, nie o wiośnie, ale ten o wiośnie tytułowy jest instrumentalny,"
+      "start": 6040.88,
+      "end": 6041.94,
+      "text": "Springtime"
     },
     {
-      "start": 6058.94,
+      "start": 6041.94,
+      "end": 6044.25,
+      "text": "Depression. Po naszemu"
+    },
+    {
+      "start": 6044.25,
+      "end": 6046.04,
+      "text": "będzie to wiosenna"
+    },
+    {
+      "start": 6046.04,
+      "end": 6047.36,
+      "text": "deprecha."
+    },
+    {
+      "start": 6048.02,
+      "end": 6049.57,
+      "text": "Wybrałem dla Państwa"
+    },
+    {
+      "start": 6049.57,
+      "end": 6051.63,
+      "text": "utwór Daylight Obsession,"
+    },
+    {
+      "start": 6051.63,
+      "end": 6052.83,
+      "text": "który co prawda"
+    },
+    {
+      "start": 6052.83,
+      "end": 6054.11,
+      "text": "jest o lecie, nie o"
+    },
+    {
+      "start": 6054.11,
+      "end": 6055.65,
+      "text": "wiośnie, ale ten o"
+    },
+    {
+      "start": 6055.65,
+      "end": 6057.14,
+      "text": "wiośnie tytułowy"
+    },
+    {
+      "start": 6057.14,
+      "end": 6058.88,
+      "text": "jest instrumentalny,"
+    },
+    {
+      "start": 6058.96,
+      "end": 6060.32,
+      "text": "a chciałem pozwolić"
+    },
+    {
+      "start": 6060.32,
+      "end": 6061.36,
+      "text": "Panu z Forgotten"
+    },
+    {
+      "start": 6061.36,
       "end": 6063.14,
-      "text": "a chciałem pozwolić Panu z Forgotten Tomb dla Was zaśpiewać."
+      "text": "Tomb dla Was zaśpiewać."
     },
     {
-      "start": 6063.14,
-      "end": 6064.76,
-      "text": "Muzyka"
+      "start": 6484.7,
+      "end": 6486.59,
+      "text": "Było o marcu, było"
     },
     {
-      "start": 6485.12,
-      "end": 6491.76,
-      "text": "Było o marcu, było o kwietniu, więc wypadałoby też znaleźć coś o maju."
+      "start": 6486.59,
+      "end": 6488.29,
+      "text": "o kwietniu, więc"
     },
     {
-      "start": 6492.44,
+      "start": 6488.29,
+      "end": 6490.56,
+      "text": "wypadałoby też znaleźć"
+    },
+    {
+      "start": 6490.56,
+      "end": 6491.78,
+      "text": "coś o maju."
+    },
+    {
+      "start": 6492.42,
+      "end": 6493.71,
+      "text": "Oczywiście, proszę"
+    },
+    {
+      "start": 6493.71,
+      "end": 6495.96,
+      "text": "bardzo, zespół nazywa"
+    },
+    {
+      "start": 6495.96,
+      "end": 6497.71,
+      "text": "się Majhem i zaśpiewa"
+    },
+    {
+      "start": 6497.71,
+      "end": 6500.21,
+      "text": "Wam piosenkę o zamarzającym"
+    },
+    {
+      "start": 6500.21,
       "end": 6501.56,
-      "text": "Oczywiście, proszę bardzo, zespół nazywa się Majhem i zaśpiewa Wam piosenkę o zamarzającym księżycu."
+      "text": "księżycu."
     },
     {
-      "start": 6501.56,
+      "start": 6502.22,
+      "end": 6503.1,
+      "text": "No bo tak to jest z"
+    },
+    {
+      "start": 6503.1,
+      "end": 6505.08,
+      "text": "tymi metaluchami."
+    },
+    {
+      "start": 6505.46,
+      "end": 6507.17,
+      "text": "Niby fajnie, że wiosna,"
+    },
+    {
+      "start": 6507.17,
+      "end": 6508.6,
+      "text": "ale ciągnie wilka"
+    },
+    {
+      "start": 6508.6,
       "end": 6510.3,
-      "text": "No bo tak to jest z tymi metaluchami. Niby fajnie, że wiosna, ale ciągnie wilka do zimnego lasu."
+      "text": "do zimnego lasu."
     },
     {
       "start": 6510.76,
-      "end": 6511.72,
+      "end": 6511.7,
       "text": "Dobranoc Państwu."
-    },
-    {
-      "start": 6512.92,
-      "end": 6513.66,
-      "text": "Dzień dobry."
     }
   ],
   "stats": {
-    "windowCount": 17,
-    "transcribedAudioSec": 1055.65,
-    "segmentCount": 108,
-    "characterCount": 10238
-  },
-  "sourceId": "2025-03-19-wiosenne-ciezkie-brzmienie"
+    "windowCount": 20,
+    "transcribedAudioSec": 1034.84,
+    "segmentCount": 569,
+    "characterCount": 10323
+  }
 }
