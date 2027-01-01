@@ -4,505 +4,1866 @@
   "provider": "whisper-cpp",
   "model": "large-v3-turbo-q5_0",
   "language": "pl",
-  "fileSizeBytes": 109924844,
-  "fileMtimeMs": 1789151194836.7483,
+  "params": {
+    "maxLen": 20,
+    "splitOnWord": true,
+    "vad": false,
+    "chunks": "speech-spans.json"
+  },
+  "fileSizeBytes": null,
+  "fileMtimeMs": null,
   "windows": [
     {
       "index": 0,
-      "start": 4.1,
-      "end": 9.4
+      "start": 5.15,
+      "end": 8.85
     },
     {
       "index": 1,
-      "start": 204.74,
-      "end": 396.51
+      "start": 205.82,
+      "end": 394.94
     },
     {
       "index": 2,
-      "start": 637.38,
-      "end": 670.84
+      "start": 638.36,
+      "end": 668.72
     },
     {
       "index": 3,
-      "start": 870.08,
-      "end": 911.23
+      "start": 872.54,
+      "end": 908.42
     },
     {
       "index": 4,
-      "start": 1278.34,
-      "end": 1327.9
+      "start": 1280.38,
+      "end": 1326.34
     },
     {
       "index": 5,
-      "start": 1352.71,
-      "end": 1410.3
+      "start": 1551.96,
+      "end": 1599.62
     },
     {
       "index": 6,
-      "start": 1548.39,
-      "end": 1602.94
+      "start": 1804.8,
+      "end": 1840.04
     },
     {
       "index": 7,
-      "start": 1803.59,
-      "end": 1841.02
+      "start": 2050.52,
+      "end": 2121.8
     },
     {
       "index": 8,
-      "start": 1870.95,
-      "end": 1874.46
+      "start": 2378.33,
+      "end": 2405.65
     },
     {
       "index": 9,
-      "start": 1935.84,
-      "end": 1947.84
+      "start": 2770.56,
+      "end": 2805.06
     },
     {
       "index": 10,
-      "start": 2049.57,
-      "end": 2125.37
+      "start": 3165.76,
+      "end": 3207.94
     },
     {
       "index": 11,
-      "start": 2375.81,
-      "end": 2407.87
+      "start": 3433.02,
+      "end": 3494.92
     },
     {
       "index": 12,
-      "start": 2769.41,
-      "end": 2806.78
+      "start": 3767.39,
+      "end": 3797.03
     },
     {
       "index": 13,
-      "start": 3162.6,
-      "end": 3229.69
+      "start": 3991.68,
+      "end": 4031.3
     },
     {
       "index": 14,
-      "start": 3432.1,
-      "end": 3499.2
+      "start": 4318.68,
+      "end": 4381.48
     },
     {
       "index": 15,
-      "start": 3765.16,
-      "end": 3801.72
+      "start": 4811.02,
+      "end": 4835.56
     },
     {
       "index": 16,
-      "start": 3990.5,
-      "end": 4033.56
+      "start": 5195.61,
+      "end": 5241.41
     },
     {
       "index": 17,
-      "start": 4315.43,
-      "end": 4385.95
+      "start": 5461.02,
+      "end": 5516.96
     },
     {
       "index": 18,
-      "start": 4809.28,
-      "end": 4837.85
+      "start": 5749.44,
+      "end": 5784.84
     },
     {
       "index": 19,
-      "start": 5194.56,
-      "end": 5242.84
-    },
-    {
-      "index": 20,
-      "start": 5459.81,
-      "end": 5520.96
-    },
-    {
-      "index": 21,
-      "start": 5748.16,
-      "end": 5785.92
-    },
-    {
-      "index": 22,
-      "start": 5994.72,
-      "end": 6075.9
+      "start": 5995.61,
+      "end": 6074.19
     }
   ],
   "segments": [
     {
-      "start": 4.1,
-      "end": 7.54,
-      "text": "Ciężko na sercu."
+      "start": 5.15,
+      "end": 8.85,
+      "text": "Ciężko na sercu"
     },
     {
-      "start": 205.52,
-      "end": 211.74,
-      "text": "Powitał nas zespół Everything is Fire i rzeczywiście dzisiaj będzie ogień."
+      "start": 205.82,
+      "end": 207.15,
+      "text": "Powitał nas zespół"
+    },
+    {
+      "start": 207.15,
+      "end": 208.56,
+      "text": "Everything is Fire"
+    },
+    {
+      "start": 208.56,
+      "end": 209.79,
+      "text": "i rzeczywiście"
+    },
+    {
+      "start": 209.79,
+      "end": 211.82,
+      "text": "dzisiaj będzie ogień."
     },
     {
       "start": 212.46,
+      "end": 213.62,
+      "text": "Witam Was i ja, Jarek"
+    },
+    {
+      "start": 213.62,
+      "end": 215.42,
+      "text": "Szubrycht w audycji"
+    },
+    {
+      "start": 215.42,
       "end": 216.96,
-      "text": "Witam Was i ja, Jarek Szubrycht w audycji Ciężko na sercu,"
+      "text": "Ciężko na sercu,"
     },
     {
       "start": 217.42,
+      "end": 218.92,
+      "text": "którą wydaje Mariusz"
+    },
+    {
+      "start": 218.92,
+      "end": 220.34,
+      "text": "Owczarek i też Was"
+    },
+    {
+      "start": 220.34,
       "end": 221.18,
-      "text": "którą wydaje Mariusz Owczarek i też Was wita."
+      "text": "wita."
     },
     {
       "start": 221.82,
+      "end": 224.02,
+      "text": "Dzisiaj zapraszam"
+    },
+    {
+      "start": 224.02,
+      "end": 226.87,
+      "text": "do zapoznania się z"
+    },
+    {
+      "start": 226.87,
+      "end": 230.18,
+      "text": "kilkunastoma utworami"
+    },
+    {
+      "start": 230.18,
       "end": 230.88,
-      "text": "Dzisiaj zapraszam do zapoznania się z kilkunastoma utworami autorstwa"
+      "text": "autorstwa"
     },
     {
       "start": 230.88,
-      "end": 236.46,
-      "text": "wyłącznie polskich artystów. Już podobną audycję robiłem jakiś czas temu."
+      "end": 232.53,
+      "text": "wyłącznie polskich"
     },
     {
-      "start": 237.78,
+      "start": 232.53,
+      "end": 233.66,
+      "text": "artystów."
+    },
+    {
+      "start": 233.66,
+      "end": 234.94,
+      "text": "Już podobną audycję"
+    },
+    {
+      "start": 234.94,
+      "end": 235.97,
+      "text": "robiłem jakiś czas"
+    },
+    {
+      "start": 235.97,
+      "end": 236.48,
+      "text": "temu."
+    },
+    {
+      "start": 237.76,
+      "end": 239.26,
+      "text": "Przedstawiałem grupy,"
+    },
+    {
+      "start": 239.26,
+      "end": 241.5,
+      "text": "które zgłosiły się"
+    },
+    {
+      "start": 241.5,
+      "end": 245.33,
+      "text": "i przeszły do półfinału"
+    },
+    {
+      "start": 245.33,
       "end": 245.84,
-      "text": "Przedstawiałem grupy, które zgłosiły się i przeszły do półfinału konkursu"
+      "text": "konkursu"
     },
     {
       "start": 245.84,
+      "end": 247.12,
+      "text": "Road to Mystic"
+    },
+    {
+      "start": 247.12,
+      "end": 248.5,
+      "text": "organizowanego w"
+    },
+    {
+      "start": 248.5,
       "end": 250.44,
-      "text": "Road to Mystic organizowanego w 2024 roku."
+      "text": "2024 roku."
     },
     {
       "start": 251.16,
+      "end": 251.83,
+      "text": "Teraz mamy rok"
+    },
+    {
+      "start": 251.83,
+      "end": 254.57,
+      "text": "kolejny, 2025 i"
+    },
+    {
+      "start": 254.57,
+      "end": 256.19,
+      "text": "kolejną edycję,"
+    },
+    {
+      "start": 256.19,
+      "end": 258.99,
+      "text": "której półfinał już"
+    },
+    {
+      "start": 258.99,
       "end": 260.52,
-      "text": "Teraz mamy rok kolejny, 2025 i kolejną edycję, której półfinał już za nami."
+      "text": "za nami."
     },
     {
       "start": 260.52,
-      "end": 267.26,
-      "text": "Wyczekałem do tego momentu, dlatego że nie chciałem wybierając pewne zespoły,"
+      "end": 261.8,
+      "text": "Wyczekałem do tego"
+    },
+    {
+      "start": 261.8,
+      "end": 263.09,
+      "text": "momentu, dlatego że"
+    },
+    {
+      "start": 263.09,
+      "end": 264.76,
+      "text": "nie chciałem wybierając"
+    },
+    {
+      "start": 264.76,
+      "end": 267.24,
+      "text": "pewne zespoły,"
     },
     {
       "start": 267.72,
+      "end": 269.22,
+      "text": "niczego sugerować,"
+    },
+    {
+      "start": 269.22,
+      "end": 271.13,
+      "text": "bo to są moje osobiste"
+    },
+    {
+      "start": 271.13,
       "end": 272.66,
-      "text": "niczego sugerować, bo to są moje osobiste preferencje."
+      "text": "preferencje."
     },
     {
-      "start": 273.54,
+      "start": 273.42,
+      "end": 276.33,
+      "text": "Te wybory fanów muzyki"
+    },
+    {
+      "start": 276.33,
       "end": 278.18,
-      "text": "Te wybory fanów muzyki już za nami."
+      "text": "już za nami."
     },
     {
-      "start": 278.84,
-      "end": 284.74,
-      "text": "Czwórka finalistów Road to Mystic zaprezentuje się 26 kwietnia"
+      "start": 278.68,
+      "end": 280.06,
+      "text": "Czwórka finalistów"
     },
     {
-      "start": 284.74,
-      "end": 292.18,
-      "text": "w gdańskim klubie Drizzly Grizzly. To jest dokładnie ten sam klub, który na festiwalu"
+      "start": 280.06,
+      "end": 282.74,
+      "text": "Road to Mystic zaprezentuje"
     },
     {
-      "start": 292.18,
+      "start": 282.74,
+      "end": 286.03,
+      "text": "się 26 kwietnia w gdańskim"
+    },
+    {
+      "start": 286.03,
+      "end": 288.06,
+      "text": "klubie Drizzly Grizzly."
+    },
+    {
+      "start": 288.18,
+      "end": 289.68,
+      "text": "To jest dokładnie"
+    },
+    {
+      "start": 289.68,
+      "end": 291.05,
+      "text": "ten sam klub, który"
+    },
+    {
+      "start": 291.05,
+      "end": 293.27,
+      "text": "na festiwalu przeistacza"
+    },
+    {
+      "start": 293.27,
+      "end": 294.86,
+      "text": "się w Sabbath Stage."
+    },
+    {
+      "start": 295.66,
+      "end": 297.38,
+      "text": "I jeden z tych czterech"
+    },
+    {
+      "start": 297.38,
+      "end": 299.4,
+      "text": "zespołów zagra na"
+    },
+    {
+      "start": 299.4,
       "end": 301.88,
-      "text": "przeistacza się w Sabbath Stage i jeden z tych czterech zespołów zagra na Mystic festiwalu."
+      "text": "Mystic Festiwalu."
     },
     {
       "start": 302,
+      "end": 303.07,
+      "text": "Czasem okazuje się,"
+    },
+    {
+      "start": 303.07,
+      "end": 304.28,
+      "text": "że mogą zagrać dwa,"
+    },
+    {
+      "start": 304.28,
+      "end": 305.41,
+      "text": "ale tego jeszcze"
+    },
+    {
+      "start": 305.41,
       "end": 306.7,
-      "text": "Czasem okazuje się, że mogą zagrać dwa, ale tego jeszcze dzisiaj nie wiemy."
+      "text": "dzisiaj nie wiemy."
     },
     {
       "start": 306.78,
+      "end": 308.1,
+      "text": "26 kwietnia"
+    },
+    {
+      "start": 308.1,
       "end": 309.96,
-      "text": "26 kwietnia wszystko się okaże."
+      "text": "wszystko się okaże."
     },
     {
       "start": 310.06,
+      "end": 311.42,
+      "text": "Wstęp na ten koncert"
+    },
+    {
+      "start": 311.42,
+      "end": 312.69,
+      "text": "jest wolny, więc"
+    },
+    {
+      "start": 312.69,
+      "end": 313.8,
+      "text": "oczywiście zapraszam"
+    },
+    {
+      "start": 313.8,
       "end": 314.52,
-      "text": "Wstęp na ten koncert jest wolny, więc oczywiście zapraszam wszystkich,"
+      "text": "wszystkich,"
     },
     {
-      "start": 314.68,
-      "end": 318.74,
-      "text": "którzy będą w pobliżu. Będzie dobra zabawa i dużo dobrej muzyki."
+      "start": 314.66,
+      "end": 315.62,
+      "text": "którzy będą w pobliżu."
     },
     {
-      "start": 318.74,
-      "end": 326.24,
-      "text": "A dzisiaj wciężko na sercu dobrej muzyki jeszcze więcej, bo mamy na to aż dwie godziny."
+      "start": 315.7,
+      "end": 317.26,
+      "text": "Będzie dobra zabawa"
     },
     {
-      "start": 326.88,
-      "end": 332.38,
-      "text": "I to moje najdłuższe wejście, to powitalne, bo postaram się jak najmniej gadać,"
+      "start": 317.26,
+      "end": 319.26,
+      "text": "i dużo dobrej muzyki."
     },
     {
-      "start": 332.46,
-      "end": 334.8,
-      "text": "żeby móc jak najwięcej zagrać."
+      "start": 319.96,
+      "end": 320.9,
+      "text": "A dzisiaj wciężko"
     },
     {
-      "start": 335.3,
-      "end": 340.8,
-      "text": "Niestety wszystkich 50 półfinalistów zagrać nie jestem w stanie."
+      "start": 320.9,
+      "end": 323.16,
+      "text": "na sercu dobrej muzyki"
     },
     {
-      "start": 340.8,
-      "end": 345.5,
-      "text": "Musiałem dokonywać wyborów, często bardzo trudnych, ale pocieszam się"
+      "start": 323.16,
+      "end": 324.72,
+      "text": "jeszcze więcej,"
     },
     {
-      "start": 345.5,
-      "end": 350.6,
-      "text": "i pocieszam Was, że wydaje mi się, że do wszystkich właściwie tych grup"
+      "start": 324.72,
+      "end": 325.82,
+      "text": "bo mamy na to aż dwie."
     },
     {
-      "start": 350.6,
-      "end": 356.48,
-      "text": "prędzej czy później będę wracał, bo poziom zgłoszeń nie po raz pierwszy."
+      "start": 325.82,
+      "end": 327.02,
+      "text": "godziny i to moje"
     },
     {
-      "start": 356.56,
+      "start": 327.02,
+      "end": 327.92,
+      "text": "najdłuższe"
+    },
+    {
+      "start": 327.92,
+      "end": 329.66,
+      "text": "wejście, to powitalne,"
+    },
+    {
+      "start": 330,
+      "end": 331.58,
+      "text": "bo postaram się jak"
+    },
+    {
+      "start": 331.58,
+      "end": 331.96,
+      "text": "najmniej"
+    },
+    {
+      "start": 331.96,
+      "end": 333.21,
+      "text": "gadać, żeby móc jak"
+    },
+    {
+      "start": 333.21,
+      "end": 333.94,
+      "text": "najwięcej"
+    },
+    {
+      "start": 333.94,
+      "end": 335.92,
+      "text": "zagrać. Niestety"
+    },
+    {
+      "start": 335.92,
+      "end": 338.28,
+      "text": "wszystkich pięćdziesięciu"
+    },
+    {
+      "start": 338.28,
+      "end": 339.62,
+      "text": "półfinalistów zagrać"
+    },
+    {
+      "start": 339.62,
+      "end": 340.82,
+      "text": "nie jestem w stanie."
+    },
+    {
+      "start": 340.82,
+      "end": 341.98,
+      "text": "Musiałem dokonywać"
+    },
+    {
+      "start": 341.98,
+      "end": 343.19,
+      "text": "wyborów, często"
+    },
+    {
+      "start": 343.19,
+      "end": 344.14,
+      "text": "bardzo trudnych,"
+    },
+    {
+      "start": 344.54,
+      "end": 345.45,
+      "text": "ale pocieszam się i"
+    },
+    {
+      "start": 345.45,
+      "end": 346.08,
+      "text": "pocieszam"
+    },
+    {
+      "start": 346.08,
+      "end": 347.54,
+      "text": "Was, że"
+    },
+    {
+      "start": 347.54,
+      "end": 348.72,
+      "text": "wydaje mi się, że"
+    },
+    {
+      "start": 348.72,
+      "end": 349.66,
+      "text": "do wszystkich"
+    },
+    {
+      "start": 349.66,
+      "end": 350.08,
+      "text": "właściwie"
+    },
+    {
+      "start": 350.08,
+      "end": 351.26,
+      "text": "tych grup prędzej"
+    },
+    {
+      "start": 351.26,
+      "end": 352.02,
+      "text": "czy później"
+    },
+    {
+      "start": 352.02,
+      "end": 353.38,
+      "text": "będę wracał, bo"
+    },
+    {
+      "start": 353.38,
+      "end": 354.32,
+      "text": "poziom"
+    },
+    {
+      "start": 354.32,
+      "end": 356.08,
+      "text": "zgłoszeń. Nie po"
+    },
+    {
+      "start": 356.08,
+      "end": 356.22,
+      "text": "raz"
+    },
+    {
+      "start": 356.22,
+      "end": 356.94,
+      "text": "pierwszy, zresztą w"
+    },
+    {
+      "start": 356.94,
+      "end": 358.46,
+      "text": "tym roku nadzwyczaj"
+    },
+    {
+      "start": 358.46,
       "end": 359.76,
-      "text": "Zresztą w tym roku nadzwyczaj wysoki."
+      "text": "wysoki."
     },
     {
-      "start": 360.54,
+      "start": 361.06,
+      "end": 362.36,
+      "text": "A więc, jak już wspomniałem,"
+    },
+    {
+      "start": 362.96,
+      "end": 363.86,
+      "text": "powitała nas grupa"
+    },
+    {
+      "start": 363.86,
       "end": 365.94,
-      "text": "A więc jak już wspomniałem, powitała nas grupa Everything is Fire,"
+      "text": "Everything is Fire,"
     },
     {
-      "start": 365.94,
-      "end": 374.62,
-      "text": "a pozostając w tej konwencji posłuchamy grupy Ionian, zespołu z Gdańska,"
+      "start": 366.54,
+      "end": 368.14,
+      "text": "a pozostając"
     },
     {
-      "start": 375.4,
-      "end": 380.32,
-      "text": "stworzonego przez starych wyjadaczy, chociaż szyld nowy,"
+      "start": 368.14,
+      "end": 369.94,
+      "text": "w tej konwencji"
     },
     {
-      "start": 381.04,
-      "end": 389.36,
-      "text": "no ale i muzyka świeża, trzeba przyznać, choć mieszcząca się w gatunku,"
+      "start": 369.94,
+      "end": 371.74,
+      "text": "posłuchamy grupy"
     },
     {
-      "start": 390.02,
+      "start": 371.74,
+      "end": 374,
+      "text": "Ionian, zespołu z"
+    },
+    {
+      "start": 374,
+      "end": 375.92,
+      "text": "Gdańska, stworzonego"
+    },
+    {
+      "start": 375.92,
+      "end": 377.5,
+      "text": "przez starych wyjadaczy,"
+    },
+    {
+      "start": 377.5,
+      "end": 377.86,
+      "text": "chociaż"
+    },
+    {
+      "start": 377.86,
+      "end": 380.3,
+      "text": "szyld nowy,"
+    },
+    {
+      "start": 380.3,
+      "end": 382.3,
+      "text": "no ale i muzyka"
+    },
+    {
+      "start": 382.3,
+      "end": 384.28,
+      "text": "świeża. Trzeba"
+    },
+    {
+      "start": 384.28,
+      "end": 385.04,
+      "text": "przyznać, choć"
+    },
+    {
+      "start": 385.04,
+      "end": 387.96,
+      "text": "mieszcząca się"
+    },
+    {
+      "start": 387.96,
+      "end": 389.38,
+      "text": "w gatunku,"
+    },
+    {
+      "start": 390.06,
+      "end": 391.61,
+      "text": "który można po"
+    },
+    {
+      "start": 391.61,
+      "end": 392,
+      "text": "prostu"
+    },
+    {
+      "start": 392,
+      "end": 393.74,
+      "text": "określić mianem"
+    },
+    {
+      "start": 393.74,
       "end": 394.94,
-      "text": "którym można po prostu określić mianem death metalu."
+      "text": "death metalu."
     },
     {
-      "start": 395.94,
-      "end": 396.48,
-      "text": "Dziękuje za oglądanie!"
+      "start": 638.36,
+      "end": 639.56,
+      "text": "Bardzo różne zespoły"
     },
     {
-      "start": 637.38,
+      "start": 639.56,
+      "end": 640.6,
+      "text": "zgłaszają się do"
+    },
+    {
+      "start": 640.6,
+      "end": 641.92,
+      "text": "Road to Mystic,"
+    },
+    {
+      "start": 641.92,
+      "end": 643.23,
+      "text": "bardzo szerokie"
+    },
+    {
+      "start": 643.23,
+      "end": 644.79,
+      "text": "jest to spektrum"
+    },
+    {
+      "start": 644.79,
+      "end": 646.1,
+      "text": "ciężkiej muzyki,"
+    },
+    {
+      "start": 646.1,
+      "end": 648.22,
+      "text": "którą chętnie widzimy"
+    },
+    {
+      "start": 648.22,
+      "end": 649.42,
+      "text": "później na scenach"
+    },
+    {
+      "start": 649.42,
       "end": 651.1,
-      "text": "Bardzo różne zespoły zgłaszają się do Road to Mystic. Bardzo szerokie jest to spektrum ciężkiej muzyki, którą chętnie widzimy później na scenach Mystic Festiwalu."
+      "text": "Mystic Festiwalu,"
     },
     {
       "start": 651.1,
+      "end": 651.82,
+      "text": "więc z jednej"
+    },
+    {
+      "start": 651.82,
+      "end": 652.77,
+      "text": "strony może to być"
+    },
+    {
+      "start": 652.77,
+      "end": 654,
+      "text": "właśnie death metal,"
+    },
+    {
+      "start": 654,
+      "end": 655.03,
+      "text": "ekstremalny black"
+    },
+    {
+      "start": 655.03,
+      "end": 656.43,
+      "text": "metal, a z drugiej"
+    },
+    {
+      "start": 656.43,
+      "end": 657.87,
+      "text": "strony mogą to być"
+    },
+    {
+      "start": 657.87,
+      "end": 659.22,
+      "text": "takie rzeczy jak"
+    },
+    {
+      "start": 659.22,
+      "end": 660.46,
+      "text": "grupa Negative"
+    },
+    {
+      "start": 660.46,
       "end": 662.26,
-      "text": "Więc z jednej strony może to być właśnie death metal, ekstremalny black metal, a z drugiej strony mogą to być takie rzeczy jak grupa Negative Paradise z Konina."
+      "text": "Paradise z Konina."
     },
     {
-      "start": 662.88,
+      "start": 662.6,
+      "end": 664.19,
+      "text": "Nie będę długo Wam"
+    },
+    {
+      "start": 664.19,
+      "end": 665.65,
+      "text": "opowiadał co to"
+    },
+    {
+      "start": 665.65,
       "end": 668.72,
-      "text": "Nie będę długo Wam opowiadał, co to trio robi. Sami posłuchajcie."
+      "text": "trio robi, sami posłuchajcie."
     },
     {
-      "start": 870.08,
+      "start": 872.54,
+      "end": 873.82,
+      "text": "Technicznego trash"
+    },
+    {
+      "start": 873.82,
+      "end": 874.8,
+      "text": "death metalu,"
+    },
+    {
+      "start": 874.8,
+      "end": 876.25,
+      "text": "szczególnie fanom z"
+    },
+    {
+      "start": 876.25,
+      "end": 877.74,
+      "text": "Warszawy tego zespołu"
+    },
+    {
+      "start": 877.74,
+      "end": 878.81,
+      "text": "przedstawiać nie"
+    },
+    {
+      "start": 878.81,
+      "end": 880.16,
+      "text": "trzeba, bo on już"
+    },
+    {
+      "start": 880.16,
+      "end": 882.41,
+      "text": "od dłuższego czasu"
+    },
+    {
+      "start": 882.41,
       "end": 885.08,
-      "text": "Panom technicznego trash death metalu, szczególnie fanom z Warszawy tego zespołu przedstawiać nie trzeba, bo on już od dłuższego czasu robi sporo zamieszania."
+      "text": "robi sporo zamieszania."
     },
     {
       "start": 885.08,
-      "end": 909.26,
-      "text": "Zespół Species, bardzo dobra technicznie zaawansowana grupa, która powoli, może nawet trochę zbyt wolno jak na ich umiejętności rozwija swoją karierę, ale liczę na to, że lada moment pojawi się nowy materiał i Species wykonają już nie krok naprzód, ale skok."
+      "end": 886.79,
+      "text": "Zespół Species,"
     },
     {
-      "start": 1279.34,
-      "end": 1283.78,
-      "text": "Przed nami zespół z Bydgoszczy, który nazywa się Technofobia."
+      "start": 886.79,
+      "end": 889.27,
+      "text": "bardzo dobra technicznie"
     },
     {
-      "start": 1284.48,
-      "end": 1291.2,
-      "text": "I jak mniemam, nie chodzi o to, że boją się technicznego grania takiego, jakie proponuje zespół Spises,"
+      "start": 889.27,
+      "end": 891.42,
+      "text": "zaawansowana grupa,"
     },
     {
-      "start": 1291.38,
+      "start": 891.42,
+      "end": 893.35,
+      "text": "która powoli, może"
+    },
+    {
+      "start": 893.35,
+      "end": 895.05,
+      "text": "nawet trochę zbyt"
+    },
+    {
+      "start": 895.05,
+      "end": 897.98,
+      "text": "wolno jak na ich umiejętności"
+    },
+    {
+      "start": 897.98,
+      "end": 900.5,
+      "text": "rozwija swoją karierę,"
+    },
+    {
+      "start": 900.5,
+      "end": 901.94,
+      "text": "ale liczę na to, że"
+    },
+    {
+      "start": 901.94,
+      "end": 903.4,
+      "text": "lada moment pojawi"
+    },
+    {
+      "start": 903.4,
+      "end": 904.85,
+      "text": "się nowy materiał i"
+    },
+    {
+      "start": 904.85,
+      "end": 906.21,
+      "text": "Species wykonają"
+    },
+    {
+      "start": 906.21,
+      "end": 907.93,
+      "text": "już nie krok naprzód,"
+    },
+    {
+      "start": 907.93,
+      "end": 908.42,
+      "text": "ale."
+    },
+    {
+      "start": 1280.38,
+      "end": 1281.94,
+      "text": "Zespół z Bydgoszczy,"
+    },
+    {
+      "start": 1281.94,
+      "end": 1282.98,
+      "text": "który nazywa się"
+    },
+    {
+      "start": 1282.98,
+      "end": 1284.43,
+      "text": "Technofobia. I jak"
+    },
+    {
+      "start": 1284.43,
+      "end": 1285.42,
+      "text": "mnie mam, nie"
+    },
+    {
+      "start": 1285.42,
+      "end": 1286.19,
+      "text": "chodzi o to, że boją"
+    },
+    {
+      "start": 1286.19,
+      "end": 1287.36,
+      "text": "się technicznego grania"
+    },
+    {
+      "start": 1287.36,
+      "end": 1289.34,
+      "text": "takiego, jakie proponuje"
+    },
+    {
+      "start": 1289.34,
+      "end": 1291.39,
+      "text": "zespół Spises, ale"
+    },
+    {
+      "start": 1291.39,
+      "end": 1292.45,
+      "text": "na przykład, że być"
+    },
+    {
+      "start": 1292.45,
+      "end": 1293.49,
+      "text": "może boją się muzyki"
+    },
+    {
+      "start": 1293.49,
+      "end": 1294.54,
+      "text": "techno chyba też,"
+    },
+    {
+      "start": 1294.54,
       "end": 1294.98,
-      "text": "ale na przykład, że być może boją się muzyki techno chyba też, nie?"
+      "text": "nie?"
     },
     {
-      "start": 1295.58,
-      "end": 1306.16,
-      "text": "Może na przykład technologii, która wkracza do każdej dziedziny naszego życia, zabierając nam pracę oraz duszę."
+      "start": 1294.98,
+      "end": 1296.14,
+      "text": "Nie, może na"
     },
     {
-      "start": 1306.16,
-      "end": 1309.82,
-      "text": "Ja trochę się boję, muszę przyznać."
+      "start": 1296.14,
+      "end": 1298.36,
+      "text": "przykład technologii,"
     },
     {
-      "start": 1310.28,
-      "end": 1318.98,
-      "text": "Technofobia wydała swoją debiutancką epkę Anti-Human Terror pod koniec ubiegłego roku."
+      "start": 1298.36,
+      "end": 1299.83,
+      "text": "która wkracza do"
     },
     {
-      "start": 1319.78,
+      "start": 1299.83,
+      "end": 1301.41,
+      "text": "każdej dziedziny"
+    },
+    {
+      "start": 1301.41,
+      "end": 1303.95,
+      "text": "naszego życia, zabierając"
+    },
+    {
+      "start": 1303.95,
+      "end": 1306.07,
+      "text": "nam pracę oraz duszę."
+    },
+    {
+      "start": 1306.07,
+      "end": 1307.87,
+      "text": "Ja trochę się boję,"
+    },
+    {
+      "start": 1307.87,
+      "end": 1309.78,
+      "text": "muszę przyznać."
+    },
+    {
+      "start": 1311.22,
+      "end": 1312.54,
+      "text": "Policja wydała"
+    },
+    {
+      "start": 1312.54,
+      "end": 1314.27,
+      "text": "swoją debiutancką"
+    },
+    {
+      "start": 1314.27,
+      "end": 1315.61,
+      "text": "epkę Anti-Human"
+    },
+    {
+      "start": 1315.61,
+      "end": 1318.08,
+      "text": "Terror pod koniec ubiegłego"
+    },
+    {
+      "start": 1318.08,
+      "end": 1319.66,
+      "text": "roku. I właśnie z"
+    },
+    {
+      "start": 1319.66,
+      "end": 1320.8,
+      "text": "tego wydawnictwa"
+    },
+    {
+      "start": 1320.8,
+      "end": 1322.16,
+      "text": "posłuchamy utworu,"
+    },
+    {
+      "start": 1322.16,
+      "end": 1323.82,
+      "text": "który jest propozycją"
+    },
+    {
+      "start": 1323.82,
+      "end": 1325.12,
+      "text": "prostą, bezpośrednią"
+    },
+    {
+      "start": 1325.12,
       "end": 1326.34,
-      "text": "I właśnie z tego wydawnictwa posłuchamy utworu, który jest propozycją prostą, bezpośrednią i konkretną."
+      "text": "i konkretną."
     },
     {
-      "start": 1326.34,
-      "end": 1327.9,
-      "text": "Muzyka"
+      "start": 1551.96,
+      "end": 1553.33,
+      "text": "Chcielibyście. Na"
     },
     {
-      "start": 1352.71,
-      "end": 1382.69,
-      "text": "Dziękuje za oglądanie."
+      "start": 1553.33,
+      "end": 1554.37,
+      "text": "szczęście już"
     },
     {
-      "start": 1382.71,
-      "end": 1412.69,
-      "text": "Dziękuje za oglądanie."
+      "start": 1554.37,
+      "end": 1556.01,
+      "text": "przyszła wiosna i"
     },
     {
-      "start": 1549.23,
-      "end": 1565.73,
-      "text": "Wieczny mróz. Chcielibyście. Na szczęście już przyszła wiosna i wieczny mróz ustępuje ptaszkom i promieniom słońca, a właściwie ptaszkom grzejącym się w promieniach słońca."
+      "start": 1556.01,
+      "end": 1558.1,
+      "text": "wieczny mróz ustępuje"
     },
     {
-      "start": 1565.73,
-      "end": 1588.25,
-      "text": "Natomiast Wieczny mróz zespół z Łodzi nie ustępuje nikomu, nie zna litości, choć ma na koncie singiel zatytułowany Litość, gra muzykę łączącą wpływy def metalu, thrash metalu, black metalu, różnych gatunków."
+      "start": 1558.1,
+      "end": 1560.52,
+      "text": "ptaszkom i promieniom"
     },
     {
-      "start": 1588.25,
-      "end": 1599.63,
-      "text": "Ważne, że robi to z serca surowo, bezkompromisowo. No i takie rzeczy też na Road to Mystic się zdarzają."
+      "start": 1560.52,
+      "end": 1561.99,
+      "text": "słońca, a właściwie"
     },
     {
-      "start": 1804.39,
-      "end": 1827.95,
-      "text": "Nazwa zespołu Viria, i tu czytam z przesłanego przez nich biogramu, oznacza nie tylko pozytywną energię i determinację, ale jest też manifestem zespołu, przekonaniem, że każdy koncert to nie tylko muzyczne przeżycie, ale prawdziwe katarzis, które ma wyzwalać energię i moc w publiczności."
+      "start": 1561.99,
+      "end": 1563.5,
+      "text": "ptaszkom grzejącym"
     },
     {
-      "start": 1829.43,
-      "end": 1839.47,
-      "text": "Nie wiem jeszcze jak z koncertami, ale muszę przyznać, że w wersji studyjnej Viria jest całkiem, całkiem przekonująca."
+      "start": 1563.5,
+      "end": 1565.74,
+      "text": "się w promieniach słońca."
     },
     {
-      "start": 1870.95,
-      "end": 1874.47,
-      "text": "What would you hide or possibly"
+      "start": 1565.74,
+      "end": 1568.15,
+      "text": "Natomiast wieczny mróz"
     },
     {
-      "start": 1935.84,
-      "end": 1947.84,
-      "text": "Muzyka"
+      "start": 1568.15,
+      "end": 1569.94,
+      "text": "zespół z Łodzi nie"
     },
     {
-      "start": 2049.57,
-      "end": 2070.75,
-      "text": "Bardzo mi się to podoba, że te nowe zespoły prezentują tak bardzo szerokie spektrum ciężkiego grania, że mniej jest teraz niż chociażby w latach dziewięćdziesiątych trendów, które w jakimś czasie obowiązywały właściwie większość sceny."
+      "start": 1569.94,
+      "end": 1571.86,
+      "text": "ustępuje nikomu,"
     },
     {
-      "start": 2070.75,
-      "end": 2087.73,
-      "text": "Kiedy grało się thrash, to prawie wszyscy grali thrash, potem kiedy death metal wszedł do biegu, to albo ci thrashowcy przerzucili się na death metal, albo przyszło trochę młodsze pokolenie, które właśnie death metal ćwiczyło, potem black metal i tak dalej, i tak dalej."
+      "start": 1571.86,
+      "end": 1573.66,
+      "text": "nie zna litości,"
     },
     {
-      "start": 2088.47,
-      "end": 2099.39,
-      "text": "Dzisiaj wszyscy, wszystko wszędzie naraz grają i super, i tak jest dobrze i dzięki temu mamy dużo nowej, bardzo zróżnicowanej muzyki."
+      "start": 1573.66,
+      "end": 1575.34,
+      "text": "choć ma na koncie"
     },
     {
-      "start": 2099.39,
-      "end": 2111.73,
-      "text": "Na przykład taki skow z Wrocławia, który łączy punk, black metal i jeszcze jakieś inne wpływy, bardziej alternatywne, sludge."
+      "start": 1575.34,
+      "end": 1577.61,
+      "text": "singiel zatytułowany"
     },
     {
-      "start": 2112.65,
-      "end": 2113.43,
+      "start": 1577.61,
+      "end": 1580.5,
+      "text": "Litość, gra muzykę łączącą"
+    },
+    {
+      "start": 1580.5,
+      "end": 1582.54,
+      "text": "wpływy DF-metalu,"
+    },
+    {
+      "start": 1582.54,
+      "end": 1584.34,
+      "text": "thrash-metalu,"
+    },
+    {
+      "start": 1584.34,
+      "end": 1586.02,
+      "text": "black-metalu,"
+    },
+    {
+      "start": 1586.02,
+      "end": 1588.24,
+      "text": "różnych gatunków."
+    },
+    {
+      "start": 1588.24,
+      "end": 1590.44,
+      "text": "Ważne, że robi to z"
+    },
+    {
+      "start": 1590.44,
+      "end": 1594.94,
+      "text": "serca surowo, bezkompromisowo."
+    },
+    {
+      "start": 1594.94,
+      "end": 1596.32,
+      "text": "No i takie rzeczy"
+    },
+    {
+      "start": 1596.32,
+      "end": 1598.07,
+      "text": "też na Road to Mystic"
+    },
+    {
+      "start": 1598.07,
+      "end": 1599.62,
+      "text": "się zdarzają."
+    },
+    {
+      "start": 1804.8,
+      "end": 1806.88,
+      "text": "Nazwa zespołu Viria,"
+    },
+    {
+      "start": 1806.88,
+      "end": 1809,
+      "text": "i tu czytam z przesłanego"
+    },
+    {
+      "start": 1809,
+      "end": 1810.58,
+      "text": "przez nich biogramu,"
+    },
+    {
+      "start": 1810.58,
+      "end": 1811.77,
+      "text": "oznacza nie tylko"
+    },
+    {
+      "start": 1811.77,
+      "end": 1813.21,
+      "text": "pozytywną energię i"
+    },
+    {
+      "start": 1813.21,
+      "end": 1814.71,
+      "text": "determinację, ale"
+    },
+    {
+      "start": 1814.71,
+      "end": 1816.12,
+      "text": "jest też manifestem"
+    },
+    {
+      "start": 1816.12,
+      "end": 1817.95,
+      "text": "zespołu, przekonaniem,"
+    },
+    {
+      "start": 1817.95,
+      "end": 1819.14,
+      "text": "że każdy koncert to"
+    },
+    {
+      "start": 1819.14,
+      "end": 1820.35,
+      "text": "nie tylko muzyczne"
+    },
+    {
+      "start": 1820.35,
+      "end": 1821.8,
+      "text": "przeżycie, ale"
+    },
+    {
+      "start": 1821.8,
+      "end": 1823.81,
+      "text": "prawdziwe katarzis,"
+    },
+    {
+      "start": 1823.81,
+      "end": 1825.03,
+      "text": "które ma wyzwalać"
+    },
+    {
+      "start": 1825.03,
+      "end": 1826.26,
+      "text": "energię i moc w"
+    },
+    {
+      "start": 1826.26,
+      "end": 1827.96,
+      "text": "publiczności."
+    },
+    {
+      "start": 1829.64,
+      "end": 1831,
+      "text": "Nie wiem jeszcze"
+    },
+    {
+      "start": 1831,
+      "end": 1832.54,
+      "text": "jak z koncertami,"
+    },
+    {
+      "start": 1832.54,
+      "end": 1834.27,
+      "text": "ale muszę przyznać,"
+    },
+    {
+      "start": 1834.27,
+      "end": 1835.99,
+      "text": "że w wersji studyjnej"
+    },
+    {
+      "start": 1835.99,
+      "end": 1837.73,
+      "text": "Viria jest całkiem,"
+    },
+    {
+      "start": 1837.73,
+      "end": 1840.04,
+      "text": "całkiem przekonująca."
+    },
+    {
+      "start": 2050.52,
+      "end": 2052.18,
+      "text": "Bardzo mi się to"
+    },
+    {
+      "start": 2052.18,
+      "end": 2053.96,
+      "text": "podoba, że te nowe"
+    },
+    {
+      "start": 2053.96,
+      "end": 2056.66,
+      "text": "zespoły prezentują"
+    },
+    {
+      "start": 2056.66,
+      "end": 2058.19,
+      "text": "tak bardzo szerokie"
+    },
+    {
+      "start": 2058.19,
+      "end": 2059.7,
+      "text": "spektrum ciężkiego"
+    },
+    {
+      "start": 2059.7,
+      "end": 2061.02,
+      "text": "grania, że mniej"
+    },
+    {
+      "start": 2061.02,
+      "end": 2062.04,
+      "text": "jest teraz niż"
+    },
+    {
+      "start": 2062.04,
+      "end": 2063.39,
+      "text": "chociażby w latach"
+    },
+    {
+      "start": 2063.39,
+      "end": 2065.27,
+      "text": "dziewięćdziesiątych"
+    },
+    {
+      "start": 2065.27,
+      "end": 2066.37,
+      "text": "trendów, które w"
+    },
+    {
+      "start": 2066.37,
+      "end": 2068.42,
+      "text": "jakimś czasie obowiązywały"
+    },
+    {
+      "start": 2068.42,
+      "end": 2069.97,
+      "text": "właściwie większość"
+    },
+    {
+      "start": 2069.97,
+      "end": 2070.76,
+      "text": "sceny."
+    },
+    {
+      "start": 2070.76,
+      "end": 2072.65,
+      "text": "Kiedy grało się thrash,"
+    },
+    {
+      "start": 2072.65,
+      "end": 2073.89,
+      "text": "to prawie wszyscy"
+    },
+    {
+      "start": 2073.89,
+      "end": 2075.56,
+      "text": "grali thrash. Potem"
+    },
+    {
+      "start": 2075.56,
+      "end": 2076.85,
+      "text": "kiedy death metal"
+    },
+    {
+      "start": 2076.85,
+      "end": 2078.3,
+      "text": "wszedł do biegu, to"
+    },
+    {
+      "start": 2078.3,
+      "end": 2079.68,
+      "text": "albo ci thrashowcy"
+    },
+    {
+      "start": 2079.68,
+      "end": 2081.22,
+      "text": "przerzucili się na"
+    },
+    {
+      "start": 2081.22,
+      "end": 2082.69,
+      "text": "death metal, albo"
+    },
+    {
+      "start": 2082.69,
+      "end": 2083.79,
+      "text": "przyszło trochę młodsze"
+    },
+    {
+      "start": 2083.79,
+      "end": 2084.61,
+      "text": "pokolenie, które"
+    },
+    {
+      "start": 2084.61,
+      "end": 2085.51,
+      "text": "właśnie death metal"
+    },
+    {
+      "start": 2085.51,
+      "end": 2086.18,
+      "text": "ćwiczyło."
+    },
+    {
+      "start": 2086.18,
+      "end": 2087.51,
+      "text": "Potem black metal i"
+    },
+    {
+      "start": 2087.51,
+      "end": 2088.67,
+      "text": "tak dalej, i tak"
+    },
+    {
+      "start": 2088.67,
+      "end": 2089.92,
+      "text": "dalej. Dzisiaj"
+    },
+    {
+      "start": 2089.92,
+      "end": 2091.33,
+      "text": "wszyscy, wszystko"
+    },
+    {
+      "start": 2091.33,
+      "end": 2092.82,
+      "text": "wszędzie naraz grają"
+    },
+    {
+      "start": 2092.82,
+      "end": 2094.23,
+      "text": "i super. I tak jest"
+    },
+    {
+      "start": 2094.23,
+      "end": 2095.31,
+      "text": "dobrze i dzięki"
+    },
+    {
+      "start": 2095.31,
+      "end": 2096.87,
+      "text": "temu mamy dużo nowej,"
+    },
+    {
+      "start": 2096.87,
+      "end": 2098.44,
+      "text": "bardzo zróżnicowanej"
+    },
+    {
+      "start": 2098.44,
+      "end": 2099.4,
+      "text": "muzyki."
+    },
+    {
+      "start": 2099.4,
+      "end": 2101.37,
+      "text": "Na przykład taki skow"
+    },
+    {
+      "start": 2101.37,
+      "end": 2104.17,
+      "text": "z Wrocławia, który łączy"
+    },
+    {
+      "start": 2104.17,
+      "end": 2105.63,
+      "text": "punk, black metal i"
+    },
+    {
+      "start": 2105.63,
+      "end": 2107.46,
+      "text": "jeszcze jakieś inne"
+    },
+    {
+      "start": 2107.46,
+      "end": 2109.19,
+      "text": "wpływy, bardziej"
+    },
+    {
+      "start": 2109.19,
+      "end": 2111.77,
+      "text": "alternatywne, slacz."
+    },
+    {
+      "start": 2111.77,
+      "end": 2113.44,
       "text": "Trudno powiedzieć."
     },
     {
-      "start": 2113.43,
-      "end": 2121.85,
-      "text": "W każdym razie robi to dobrze, robi to z pełną energią, robi to na surowo, tak jak trzeba."
+      "start": 2113.54,
+      "end": 2115.2,
+      "text": "W każdym razie robi"
     },
     {
-      "start": 2123.21,
-      "end": 2125.37,
-      "text": "JTK Blackout"
+      "start": 2115.2,
+      "end": 2116.81,
+      "text": "to dobrze, robi to"
     },
     {
-      "start": 2375.81,
-      "end": 2386.07,
-      "text": "Impermanence to sąsiedzi z Krakowa, może się mijamy na ulicach, ale się nie znamy, choć na pewno lada moment się poznamy,"
+      "start": 2116.81,
+      "end": 2118.38,
+      "text": "z pełną energią,"
     },
     {
-      "start": 2386.07,
-      "end": 2396.97,
-      "text": "bo pewnie zobaczę ich koncert w którymś z klubów. Łączą techniczny death metal z wpływami black metalu i robią to dobrze."
+      "start": 2118.38,
+      "end": 2120.07,
+      "text": "robi to na surowo,"
     },
     {
-      "start": 2397.09,
-      "end": 2405.83,
-      "text": "Póki co mają na koncie dwa single, ale przygotowują się do wydania płyty, no a ja z ciekawością na tę płytę czekam."
+      "start": 2120.07,
+      "end": 2121.8,
+      "text": "tak jak trzeba."
     },
     {
-      "start": 2769.41,
-      "end": 2783.49,
-      "text": "Heresy Denied pochodzą z Poznania. Grają razem już od dobrych kilkunastu lat i to słychać, słychać to doświadczenie, słychać, że są tu umiejętności, jest tu myśl."
+      "start": 2378.33,
+      "end": 2381.25,
+      "text": "z Krakowa. Może się"
     },
     {
-      "start": 2784.69,
-      "end": 2805.07,
-      "text": "Debutancki album Heresy Denied ukazał się w 2016 roku, w 2022 kolejny, a 2024 to singiel i tego właśnie za chwilę posłuchamy, Lifeless Silkwets, no i oby tak dalej, panowie, oby tak dalej."
+      "start": 2381.25,
+      "end": 2381.53,
+      "text": "mijamy"
     },
     {
-      "start": 3162.6,
+      "start": 2381.53,
+      "end": 2382.31,
+      "text": "na ulicach, ale się"
+    },
+    {
+      "start": 2382.31,
+      "end": 2383.75,
+      "text": "nie znamy. Choć na"
+    },
+    {
+      "start": 2383.75,
+      "end": 2384.11,
+      "text": "pewno"
+    },
+    {
+      "start": 2384.11,
+      "end": 2385.78,
+      "text": "lada moment się poznamy,"
+    },
+    {
+      "start": 2385.78,
+      "end": 2386.85,
+      "text": "bo pewnie zobaczę"
+    },
+    {
+      "start": 2386.85,
+      "end": 2387.37,
+      "text": "ich koncert"
+    },
+    {
+      "start": 2387.37,
+      "end": 2390.11,
+      "text": "w którymś z klubów."
+    },
+    {
+      "start": 2391.05,
+      "end": 2392.48,
+      "text": "Łączą techniczny"
+    },
+    {
+      "start": 2392.48,
+      "end": 2393.07,
+      "text": "death metal"
+    },
+    {
+      "start": 2393.07,
+      "end": 2394.51,
+      "text": "z wpływami black"
+    },
+    {
+      "start": 2394.51,
+      "end": 2396.15,
+      "text": "metalu i robią to"
+    },
+    {
+      "start": 2396.15,
+      "end": 2397.28,
+      "text": "dobrze. Póki co"
+    },
+    {
+      "start": 2397.28,
+      "end": 2398.49,
+      "text": "mają na koncie dwa"
+    },
+    {
+      "start": 2398.49,
+      "end": 2400.59,
+      "text": "single, ale przygotowują"
+    },
+    {
+      "start": 2400.59,
+      "end": 2401.75,
+      "text": "się do wydania"
+    },
+    {
+      "start": 2401.75,
+      "end": 2403.2,
+      "text": "płyty. No a ja z"
+    },
+    {
+      "start": 2403.2,
+      "end": 2404.73,
+      "text": "ciekawością na tę"
+    },
+    {
+      "start": 2404.73,
+      "end": 2405.05,
+      "text": "płytę"
+    },
+    {
+      "start": 2405.05,
+      "end": 2405.65,
+      "text": "czekam."
+    },
+    {
+      "start": 2770.56,
+      "end": 2772.68,
+      "text": "Heresy Denied pochodzą"
+    },
+    {
+      "start": 2772.68,
+      "end": 2775.18,
+      "text": "z Poznania. Grają"
+    },
+    {
+      "start": 2775.18,
+      "end": 2776.15,
+      "text": "razem już od dobrych"
+    },
+    {
+      "start": 2776.15,
+      "end": 2777.24,
+      "text": "kilkunastu lat i to"
+    },
+    {
+      "start": 2777.24,
+      "end": 2778.08,
+      "text": "słychać, słychać to"
+    },
+    {
+      "start": 2778.08,
+      "end": 2779.94,
+      "text": "doświadczenie, słychać,"
+    },
+    {
+      "start": 2779.94,
+      "end": 2781.96,
+      "text": "że są tu umiejętności,"
+    },
+    {
+      "start": 2781.96,
+      "end": 2783.5,
+      "text": "jest tu myśl."
+    },
+    {
+      "start": 2784.72,
+      "end": 2786.4,
+      "text": "Debiutancki album"
+    },
+    {
+      "start": 2786.4,
+      "end": 2788.31,
+      "text": "Heresy Denied ukazał"
+    },
+    {
+      "start": 2788.31,
+      "end": 2790.81,
+      "text": "się w 2016 roku, w"
+    },
+    {
+      "start": 2790.81,
+      "end": 2793.1,
+      "text": "2022 kolejny, a"
+    },
+    {
+      "start": 2793.1,
+      "end": 2795.46,
+      "text": "2024 to singiel i"
+    },
+    {
+      "start": 2795.46,
+      "end": 2797.01,
+      "text": "tego właśnie za"
+    },
+    {
+      "start": 2797.01,
+      "end": 2798.74,
+      "text": "chwilę posłuchamy,"
+    },
+    {
+      "start": 2798.74,
+      "end": 2800.65,
+      "text": "Lifeless Silkwets,"
+    },
+    {
+      "start": 2800.65,
+      "end": 2802.53,
+      "text": "no i oby tak dalej,"
+    },
+    {
+      "start": 2802.53,
+      "end": 2804,
+      "text": "panowie, oby tak"
+    },
+    {
+      "start": 2804,
+      "end": 2805.06,
+      "text": "dalej."
+    },
+    {
+      "start": 3165.76,
+      "end": 3167.39,
+      "text": "To podróż w ukryte"
+    },
+    {
+      "start": 3167.39,
+      "end": 3168.51,
+      "text": "zakątki ludzkich"
+    },
+    {
+      "start": 3168.51,
+      "end": 3169.56,
+      "text": "cierpień, zmagań"
+    },
+    {
+      "start": 3169.56,
       "end": 3170.7,
-      "text": "Album The Art of Death to podróż w ukryte zakątki ludzkich cierpień, zmagań oraz emocji."
+      "text": "oraz emocji."
     },
     {
       "start": 3171.3,
+      "end": 3173.12,
+      "text": "Tych dodających skrzydeł"
+    },
+    {
+      "start": 3173.12,
+      "end": 3175.65,
+      "text": "oraz tych sprowadzających"
+    },
+    {
+      "start": 3175.65,
       "end": 3177.08,
-      "text": "Tych dodających skrzydeł oraz tych sprowadzających na samo dno."
+      "text": "na samo dno."
     },
     {
       "start": 3178.4,
+      "end": 3179.82,
+      "text": "Czytam w notce o zespole"
+    },
+    {
+      "start": 3179.82,
       "end": 3181.82,
-      "text": "Czytam w notce o zespole Error Theory."
+      "text": "Error Theory."
     },
     {
-      "start": 3181.82,
-      "end": 3187.82,
-      "text": "Brzmi to dosyć patetycznie, może nawet trochę pretensjonalnie, ale muzyka fantastyczna."
+      "start": 3182,
+      "end": 3183.7,
+      "text": "Brzmi to dosyć patetycznie,"
     },
     {
-      "start": 3188.48,
-      "end": 3197.52,
-      "text": "Naprawdę The Art of Death nie bez powodu i nie bez pokrycia ma tę sztukę w tytule płyty."
+      "start": 3183.7,
+      "end": 3184.84,
+      "text": "może nawet trochę"
+    },
+    {
+      "start": 3184.84,
+      "end": 3186.35,
+      "text": "pretensjonalnie,"
+    },
+    {
+      "start": 3186.35,
+      "end": 3188.38,
+      "text": "ale muzyka fantastyczna."
+    },
+    {
+      "start": 3188.38,
+      "end": 3190.36,
+      "text": "Naprawdę The Art of"
+    },
+    {
+      "start": 3190.36,
+      "end": 3192.46,
+      "text": "Death nie bez powodu"
+    },
+    {
+      "start": 3192.46,
+      "end": 3194.31,
+      "text": "i nie bez pokrycia"
+    },
+    {
+      "start": 3194.31,
+      "end": 3196.36,
+      "text": "ma tę sztukę w tytule"
+    },
+    {
+      "start": 3196.36,
+      "end": 3197.54,
+      "text": "płyty."
     },
     {
       "start": 3197.64,
+      "end": 3198.53,
+      "text": "Error Theory to"
+    },
+    {
+      "start": 3198.53,
+      "end": 3199.67,
+      "text": "jest jedno z moich"
+    },
+    {
+      "start": 3199.67,
+      "end": 3201.25,
+      "text": "prywatnych, większych"
+    },
+    {
+      "start": 3201.25,
+      "end": 3202.52,
+      "text": "odkryć tegorocznej"
+    },
+    {
+      "start": 3202.52,
       "end": 3204.06,
-      "text": "Error Theory to jest jedno z moich prywatnych, większych odkryć tegorocznej edycji Road to Mystic."
+      "text": "edycji Road to Mystic."
     },
     {
       "start": 3204.14,
-      "end": 3207.46,
-      "text": "Będę się bardzo pilnie temu zespołowi przyglądał."
+      "end": 3205.65,
+      "text": "Będę się bardzo pilnie"
     },
     {
-      "start": 3211.96,
-      "end": 3229.7,
-      "text": "Wielkie prawa zastrzeżone."
+      "start": 3205.65,
+      "end": 3207.94,
+      "text": "temu zespołowi przyglądał."
     },
     {
-      "start": 3432.36,
+      "start": 3433.02,
+      "end": 3433.92,
+      "text": "Czy w konkursie"
+    },
+    {
+      "start": 3433.92,
+      "end": 3435.3,
+      "text": "pojawiają się zespoły"
+    },
+    {
+      "start": 3435.3,
       "end": 3436.02,
-      "text": "Czy w konkursie pojawiają się zespoły black metalowe?"
+      "text": "black metalowe?"
     },
     {
       "start": 3436.6,
@@ -510,276 +1871,1275 @@
       "text": "Jeszcze jak."
     },
     {
-      "start": 3437.9,
+      "start": 3437.88,
       "end": 3439.64,
       "text": "Na przykład taki KIR."
     },
     {
-      "start": 3440.12,
-      "end": 3443.68,
-      "text": "KIR to projekt założony przez muzyków Porońce i Autre,"
+      "start": 3439.64,
+      "end": 3441.39,
+      "text": "KIR to projekt założony"
+    },
+    {
+      "start": 3441.39,
+      "end": 3443.04,
+      "text": "przez muzyków Porońce"
+    },
+    {
+      "start": 3443.04,
+      "end": 3443.7,
+      "text": "i Autre,"
     },
     {
       "start": 3444.28,
+      "end": 3446.72,
+      "text": "który, cytuję, eksploruje"
+    },
+    {
+      "start": 3446.72,
+      "end": 3447.91,
+      "text": "najniższe poziomy"
+    },
+    {
+      "start": 3447.91,
       "end": 3448.76,
-      "text": "który, cytuję, eksploruje najniższe poziomy ludzkiej natury"
+      "text": "ludzkiej natury"
     },
     {
       "start": 3448.76,
+      "end": 3451.66,
+      "text": "stłamszonej pod betonowym"
+    },
+    {
+      "start": 3451.66,
       "end": 3453.54,
-      "text": "stłamszonej pod betonowym butem miasta."
+      "text": "butem miasta."
     },
     {
       "start": 3453.66,
+      "end": 3455.44,
+      "text": "No jak tak się przysłuchać"
+    },
+    {
+      "start": 3455.44,
       "end": 3457.62,
-      "text": "No jak tak się przysłuchać temu, co tutaj nagrywają,"
+      "text": "temu, co tutaj nagrywają,"
     },
     {
-      "start": 3458.42,
-      "end": 3461.6,
-      "text": "to tak, jest, jest ten betonowy."
+      "start": 3458.44,
+      "end": 3460,
+      "text": "to tak, jest, jest"
     },
     {
-      "start": 3461.6,
-      "end": 3462.9,
-      "text": "Bud miasta."
+      "start": 3460,
+      "end": 3462.88,
+      "text": "ten betonowy but miasta."
     },
     {
-      "start": 3464.2,
-      "end": 3468.54,
-      "text": "Lapelle du vide, mam nadzieję, że tak się to czyta,"
+      "start": 3463.02,
+      "end": 3464.82,
+      "text": "La Pelle du vide,"
     },
     {
-      "start": 3468.76,
+      "start": 3464.82,
+      "end": 3466.65,
+      "text": "mam nadzieję, że"
+    },
+    {
+      "start": 3466.65,
+      "end": 3468.52,
+      "text": "tak się to czyta,"
+    },
+    {
+      "start": 3468.52,
+      "end": 3469.7,
+      "text": "a może du vide? Nie"
+    },
+    {
+      "start": 3469.7,
       "end": 3470.32,
-      "text": "a może du vide? Nie wiem."
+      "text": "wiem."
     },
     {
-      "start": 3470.74,
-      "end": 3473.86,
-      "text": "Proszę nie tytułować płyt po francusku,"
+      "start": 3470.72,
+      "end": 3472.12,
+      "text": "Proszę nie tytułować"
     },
     {
-      "start": 3473.94,
-      "end": 3475.66,
-      "text": "jeżeli chcecie, żebym miał ciężko na sercu,"
+      "start": 3472.12,
+      "end": 3473.83,
+      "text": "płyt po francusku,"
     },
     {
-      "start": 3476.32,
-      "end": 3479.68,
-      "text": "nie łamał sobie języka i nie gwałcił wam uszu,"
+      "start": 3473.83,
+      "end": 3474.46,
+      "text": "jeżeli chcecie,"
     },
     {
-      "start": 3479.76,
+      "start": 3474.54,
+      "end": 3475.69,
+      "text": "żebym miał ciężko"
+    },
+    {
+      "start": 3475.69,
+      "end": 3476.85,
+      "text": "na sercu, nie łamał"
+    },
+    {
+      "start": 3476.85,
+      "end": 3477.76,
+      "text": "sobie języka"
+    },
+    {
+      "start": 3477.76,
+      "end": 3479.02,
+      "text": "i nie gwałcił wam"
+    },
+    {
+      "start": 3479.02,
+      "end": 3480.46,
+      "text": "uszu, próbując to"
+    },
+    {
+      "start": 3480.46,
       "end": 3481.48,
-      "text": "próbując to odczytać."
+      "text": "odczytać."
     },
     {
-      "start": 3481.48,
+      "start": 3481.92,
+      "end": 3483.34,
+      "text": "To jeden z najciekawszych"
+    },
+    {
+      "start": 3483.34,
+      "end": 3484.88,
+      "text": "polskich metalowych"
+    },
+    {
+      "start": 3484.88,
+      "end": 3486.21,
+      "text": "materiałów ubiegłego"
+    },
+    {
+      "start": 3486.21,
       "end": 3486.48,
-      "text": "To jeden z najciekawszych polskich metalowych materiałów ubiegłego roku."
+      "text": "roku."
     },
     {
       "start": 3486.84,
+      "end": 3487.94,
+      "text": "Nie zmieściłem go"
+    },
+    {
+      "start": 3487.94,
       "end": 3489.82,
-      "text": "Nie zmieściłem go niestety w podsumowaniu,"
+      "text": "niestety w podsumowaniu,"
     },
     {
-      "start": 3489.98,
+      "start": 3489.96,
+      "end": 3491.54,
+      "text": "ale teraz triumfalnie"
+    },
+    {
+      "start": 3491.54,
       "end": 3492.52,
-      "text": "ale teraz triumfalnie powraca."
+      "text": "powraca."
     },
     {
-      "start": 3493.1,
-      "end": 3495.14,
-      "text": "Kir w utworze momentu."
+      "start": 3493.02,
+      "end": 3494.92,
+      "text": "Kirw utworzy moment."
     },
     {
-      "start": 3495.96,
-      "end": 3497.6,
-      "text": "Przez z tego dnia."
+      "start": 3767.39,
+      "end": 3768.44,
+      "text": "Z Warszawy to jest"
     },
     {
-      "start": 3498.6,
-      "end": 3499.2,
-      "text": "Zdjęcie."
+      "start": 3768.44,
+      "end": 3770.34,
+      "text": "zespół, który lokalnie"
     },
     {
-      "start": 3766,
-      "end": 3786.74,
-      "text": "Diving Stove z Warszawy to jest zespół, który lokalnie robi sporo zamieszania i trudno się dziwić, bo tak grany thrash, bardzo staroszkolnie, z bardzo łatwo odszyfrowywalnymi inspiracjami, a no musi się sprawdzać na koncertach."
+      "start": 3770.34,
+      "end": 3772.97,
+      "text": "robi sporo zamieszania"
     },
     {
-      "start": 3786.74,
-      "end": 3797.04,
-      "text": "Jestem przekonany, że to jest petarda. Diving Stove zatem, póki co w wersji niekoncertowej, no ale to tylko na zachętę."
+      "start": 3772.97,
+      "end": 3774.6,
+      "text": "i trudno się dziwić,"
     },
     {
-      "start": 3797.04,
-      "end": 3801.72,
-      "text": "Muzyka"
+      "start": 3774.6,
+      "end": 3777.15,
+      "text": "bo tak grany thrash,"
     },
     {
-      "start": 3990.5,
+      "start": 3777.15,
+      "end": 3778.41,
+      "text": "bardzo staroszkolnie,"
+    },
+    {
+      "start": 3778.41,
+      "end": 3782.08,
+      "text": "z bardzo łatwo odszyfrowywalnymi"
+    },
+    {
+      "start": 3782.08,
+      "end": 3784.12,
+      "text": "inspiracjami, no"
+    },
+    {
+      "start": 3784.12,
+      "end": 3785.44,
+      "text": "musi się sprawdzać"
+    },
+    {
+      "start": 3785.44,
+      "end": 3786.75,
+      "text": "na koncertach."
+    },
+    {
+      "start": 3786.75,
+      "end": 3788.44,
+      "text": "Jestem przekonany,"
+    },
+    {
+      "start": 3788.44,
+      "end": 3789.83,
+      "text": "że to jest petarda"
+    },
+    {
+      "start": 3789.83,
+      "end": 3792,
+      "text": "diving stołów. Zatem,"
+    },
+    {
+      "start": 3792,
+      "end": 3793.19,
+      "text": "póki co w wersji"
+    },
+    {
+      "start": 3793.19,
+      "end": 3794.89,
+      "text": "niekoncertowej, no"
+    },
+    {
+      "start": 3794.89,
+      "end": 3796.02,
+      "text": "ale to tylko na"
+    },
+    {
+      "start": 3796.02,
+      "end": 3797.03,
+      "text": "zachętę."
+    },
+    {
+      "start": 3991.68,
+      "end": 3992.96,
+      "text": "Bardzo dziękuję zespołowi"
+    },
+    {
+      "start": 3992.96,
+      "end": 3995.17,
+      "text": "Maruntuka, że napisał"
+    },
+    {
+      "start": 3995.17,
+      "end": 3996.64,
+      "text": "sobie tak ładną notkę,"
+    },
+    {
+      "start": 3996.64,
+      "end": 3999.17,
+      "text": "że nie muszę nic wymyślać,"
+    },
+    {
+      "start": 3999.17,
+      "end": 4000.33,
+      "text": "tylko po prostu to"
+    },
+    {
+      "start": 4000.33,
       "end": 4001.48,
-      "text": "Bardzo dziękuję zespołowi Maruntuka, że napisał sobie tak ładną notkę, że nie muszę nic wymyślać, tylko po prostu to przeczytam."
+      "text": "przeczytam."
     },
     {
-      "start": 4002.36,
-      "end": 4009.5,
-      "text": "Maruntuka to taki trochę bękart Joba i Eldera, porzucony i wychowany przez mgłę."
+      "start": 4002.38,
+      "end": 4003.15,
+      "text": "Maruntuka to taki"
     },
     {
-      "start": 4010.08,
+      "start": 4003.15,
+      "end": 4004.93,
+      "text": "trochę bękart Joba"
+    },
+    {
+      "start": 4004.93,
+      "end": 4006.93,
+      "text": "i Eldera, porzucony"
+    },
+    {
+      "start": 4006.93,
+      "end": 4008.79,
+      "text": "i wychowany przez"
+    },
+    {
+      "start": 4008.79,
+      "end": 4009.52,
+      "text": "mgłę."
+    },
+    {
+      "start": 4010.06,
+      "end": 4011.92,
+      "text": "Bleki, sladże, łamańce,"
+    },
+    {
+      "start": 4011.92,
+      "end": 4013.72,
+      "text": "śluz, melodyjki, a"
+    },
+    {
+      "start": 4013.72,
+      "end": 4015.52,
+      "text": "na żywo spastyczny,"
+    },
+    {
+      "start": 4015.52,
       "end": 4017.58,
-      "text": "Bleki, sladże, łamańce, śluz, melodyjki, a na żywo spastyczny, tego nie przeczytam."
+      "text": "tego nie przeczytam."
     },
     {
-      "start": 4017.86,
+      "start": 4017.9,
+      "end": 4019.77,
+      "text": "Wydali niedawno debiut"
+    },
+    {
+      "start": 4019.77,
+      "end": 4021.26,
+      "text": "o tytule UZ, który"
+    },
+    {
+      "start": 4021.26,
+      "end": 4022.76,
+      "text": "zabierze Ciebie,"
+    },
+    {
+      "start": 4022.76,
+      "end": 4024.36,
+      "text": "drogi słuchaczu, w"
+    },
+    {
+      "start": 4024.36,
+      "end": 4025.77,
+      "text": "mroczną podróż do"
+    },
+    {
+      "start": 4025.77,
       "end": 4027.64,
-      "text": "Wydali niedawno debiut o tytule UZ, który zabierze ciebie, drogi słuchaczu, w mroczną podróż do bagnistej krainy."
+      "text": "bagnistej krainy."
     },
     {
       "start": 4028.12,
-      "end": 4032.12,
-      "text": "I pamiętaj, że na nadzieję jest już za późno."
+      "end": 4029.05,
+      "text": "I pamiętaj, że na"
     },
     {
-      "start": 4316.43,
-      "end": 4338.69,
-      "text": "Czernina. Bardzo piękna nazwa. Bardzo mi się podoba, kiedy zespoły wyszukują w polszczyźnie takich terminów trochę zapomnianych w codziennym języku, trochę porzuconych, trochę przykrytych już pajęczyną, by nadać im zupełnie nowych znaczeń."
+      "start": 4029.05,
+      "end": 4031.3,
+      "text": "nadzieję jest już..."
     },
     {
-      "start": 4339.69,
-      "end": 4353.31,
-      "text": "Czernina gra, różne rzeczy gra, bo jest tu i Black, i Sludge, i Prototrush, i Hardcore, i Noise, i różne inne dźwięki."
+      "start": 4318.68,
+      "end": 4320.59,
+      "text": "Bardzo mi się podoba,"
     },
     {
-      "start": 4353.43,
-      "end": 4367.09,
-      "text": "Wszystko to jakoś zlepione w przekonującą całość, czy też, jak życzy sobie zespół, wychodzi absolutny kwas w dobrym tego słowa znaczeniu."
+      "start": 4320.59,
+      "end": 4322.48,
+      "text": "kiedy zespoły wyszukują"
     },
     {
-      "start": 4368.57,
-      "end": 4376.41,
-      "text": "Słuchamy utworu z płyty wydanej w ubiegłym roku, która nosi tytuł Na pograniczu usidlenia."
+      "start": 4322.48,
+      "end": 4323.22,
+      "text": "w polszczyźnie"
     },
     {
-      "start": 4376.79,
-      "end": 4381.49,
-      "text": "I muszę przyznać, że rzeczywiście ja też już jestem przez Czerninę prawie usidlony."
+      "start": 4323.22,
+      "end": 4325.11,
+      "text": "takich terminów"
     },
     {
-      "start": 4809.28,
-      "end": 4814.8,
-      "text": "Doom metal i okolice też są obecne w Road to Mystic. Oczywiście, że są."
+      "start": 4325.11,
+      "end": 4327.16,
+      "text": "trochę zapomnianych"
     },
     {
-      "start": 4815.6,
+      "start": 4327.16,
+      "end": 4329.94,
+      "text": "w codziennym języku,"
+    },
+    {
+      "start": 4329.94,
+      "end": 4331.42,
+      "text": "trochę porzuconych,"
+    },
+    {
+      "start": 4331.42,
+      "end": 4332.96,
+      "text": "trochę przykrytych"
+    },
+    {
+      "start": 4332.96,
+      "end": 4334.97,
+      "text": "już pajęczyną, by"
+    },
+    {
+      "start": 4334.97,
+      "end": 4336.61,
+      "text": "nadać im zupełnie"
+    },
+    {
+      "start": 4336.61,
+      "end": 4338.68,
+      "text": "nowych znaczeń."
+    },
+    {
+      "start": 4339.68,
+      "end": 4341.95,
+      "text": "Czernina gra, różne"
+    },
+    {
+      "start": 4341.95,
+      "end": 4344.11,
+      "text": "rzeczy gra, bo jest"
+    },
+    {
+      "start": 4344.11,
+      "end": 4346.5,
+      "text": "tu i Black, i Sludge,"
+    },
+    {
+      "start": 4346.5,
+      "end": 4348.25,
+      "text": "i Prototrush, i"
+    },
+    {
+      "start": 4348.25,
+      "end": 4350.53,
+      "text": "Hardcore, i Noise,"
+    },
+    {
+      "start": 4350.53,
+      "end": 4353.32,
+      "text": "i różne inne dźwięki."
+    },
+    {
+      "start": 4353.32,
+      "end": 4355.95,
+      "text": "Wszystko to jakoś zlepione"
+    },
+    {
+      "start": 4355.95,
+      "end": 4358.36,
+      "text": "w przekonującą całość,"
+    },
+    {
+      "start": 4358.36,
+      "end": 4359.98,
+      "text": "czy też jak życzy"
+    },
+    {
+      "start": 4359.98,
+      "end": 4362.16,
+      "text": "sobie zespół wychodzi"
+    },
+    {
+      "start": 4362.16,
+      "end": 4363.76,
+      "text": "absolutny kwas w"
+    },
+    {
+      "start": 4363.76,
+      "end": 4365.48,
+      "text": "dobrym tego słowa"
+    },
+    {
+      "start": 4365.48,
+      "end": 4367.1,
+      "text": "znaczeniu."
+    },
+    {
+      "start": 4368.1,
+      "end": 4370.01,
+      "text": "Słuchamy utworu z płyty"
+    },
+    {
+      "start": 4370.01,
+      "end": 4371.5,
+      "text": "wydanej w ubiegłym"
+    },
+    {
+      "start": 4371.5,
+      "end": 4373.58,
+      "text": "roku, która nosi tytuł"
+    },
+    {
+      "start": 4373.58,
+      "end": 4376.42,
+      "text": "Na pograniczu usiedlenia."
+    },
+    {
+      "start": 4376.8,
+      "end": 4377.47,
+      "text": "I muszę przyznać,"
+    },
+    {
+      "start": 4377.47,
+      "end": 4378.7,
+      "text": "że rzeczywiście ja"
+    },
+    {
+      "start": 4378.7,
+      "end": 4379.38,
+      "text": "też już jestem"
+    },
+    {
+      "start": 4379.38,
+      "end": 4380.57,
+      "text": "przez Czerninę prawie"
+    },
+    {
+      "start": 4380.57,
+      "end": 4381.48,
+      "text": "usiedlony."
+    },
+    {
+      "start": 4811.02,
+      "end": 4811.95,
+      "text": "i okolice też są"
+    },
+    {
+      "start": 4811.95,
+      "end": 4813.14,
+      "text": "obecne w Road to"
+    },
+    {
+      "start": 4813.14,
+      "end": 4813.78,
+      "text": "Mystic."
+    },
+    {
+      "start": 4813.84,
+      "end": 4814.78,
+      "text": "Oczywiście, że są."
+    },
+    {
+      "start": 4815.58,
+      "end": 4816.98,
+      "text": "Weźmy taki zespół"
+    },
+    {
+      "start": 4816.98,
+      "end": 4818.22,
+      "text": "Metallus."
+    },
+    {
+      "start": 4818.9,
+      "end": 4819.88,
+      "text": "I znowu cytuję."
+    },
+    {
+      "start": 4820.54,
+      "end": 4821.32,
+      "text": "Majestatyczny niczym"
+    },
+    {
+      "start": 4821.32,
       "end": 4822.02,
-      "text": "Weźmy taki zespół Metallus. I znowu cytuję, majestatyczny niczym katedra,"
+      "text": "katedra,"
     },
     {
-      "start": 4822.4,
+      "start": 4822.38,
+      "end": 4824.02,
+      "text": "powolny niczym góra."
+    },
+    {
+      "start": 4824.8,
+      "end": 4824.9,
+      "text": "No ja nie wiem"
+    },
+    {
+      "start": 4824.9,
+      "end": 4826.27,
+      "text": "swoją drogą, czy góra"
+    },
+    {
+      "start": 4826.27,
       "end": 4827.06,
-      "text": "powolny niczym góra. No ja nie wiem swoją drogą, czy góra jest powolna."
+      "text": "jest powolna."
     },
     {
-      "start": 4827.06,
-      "end": 4829.64,
-      "text": "Wydaje mi się, że raczej nieruchoma, no ale niech będzie."
+      "start": 4827.24,
+      "end": 4827.81,
+      "text": "Wydaje mi się, że"
+    },
+    {
+      "start": 4827.81,
+      "end": 4828.78,
+      "text": "raczej nieruchoma,"
+    },
+    {
+      "start": 4828.78,
+      "end": 4829.62,
+      "text": "no ale niech będzie."
     },
     {
       "start": 4830.62,
-      "end": 4835.9,
-      "text": "I, to mi się podoba, barbarzyński niczym biceps Konana."
+      "end": 4831.98,
+      "text": "I to mi się podoba."
     },
     {
-      "start": 5194.56,
-      "end": 5210.28,
-      "text": "Takie zespoły jak Rawna to ja bardzo, bardzo lubię, nawet nie dlatego, że uważam, że to był najlepszy zespół w tegorocznym półfinale Road to Mystic, choć moim zdaniem jeden z lepszych zdecydowanie,"
+      "start": 4833.02,
+      "end": 4833.84,
+      "text": "Barbarzyński niczym"
     },
     {
-      "start": 5210.28,
-      "end": 5228.14,
-      "text": "ale przede wszystkim dlatego, że jestem w kropce próbując opisać tę muzykę, bo oczywiście wpływy są wyraźne, jest tam trochę i black metalu i trochę jakichś post hardkorowych rzeczy, innych dziwadeł i łamańców,"
+      "start": 4833.84,
+      "end": 4835.56,
+      "text": "biceps kontynu."
     },
     {
-      "start": 5228.14,
-      "end": 5241.04,
-      "text": "no ale nazwy na to jakiejś jednoznacznej, takiej, którą mógłbym rzucić i będą Państwo już wiedzieli co za chwilę usłyszycie, nie, nie ma, takiej nazwy nie ma, więc rawny trzeba po prostu posłuchać."
+      "start": 5195.61,
+      "end": 5196.53,
+      "text": "Takie zespoły jak"
     },
     {
-      "start": 5241.04,
-      "end": 5242.84,
-      "text": "Muzyka"
+      "start": 5196.53,
+      "end": 5197.58,
+      "text": "Rawna to ja bardzo,"
     },
     {
-      "start": 5460.77,
-      "end": 5468.53,
-      "text": "Zawsze kiedy widzę nazwę grupy Sunday at Nine, zastanawiam się, co ja robię w niedzielę o dziewiątej."
+      "start": 5197.58,
+      "end": 5199.15,
+      "text": "bardzo lubię. Nawet"
     },
     {
-      "start": 5469.33,
-      "end": 5479.07,
-      "text": "Nie śpię już, bo ja nie jestem ze śpiochów i wcześniej wstaję, no ale chyba nic szczególnie interesującego."
+      "start": 5199.15,
+      "end": 5200.31,
+      "text": "nie dlatego, że"
     },
     {
-      "start": 5479.07,
-      "end": 5494.93,
-      "text": "Więc na pewno dobrym rozwiązaniem będzie choćby w niedzielę o dziewiątej sięgnięcie po wydany w ubiegłym roku debiutancki album Sunday at Nine, zatytułowany Chosen Obed Forgotten."
+      "start": 5200.31,
+      "end": 5201.66,
+      "text": "uważam, że to był"
     },
     {
-      "start": 5494.93,
-      "end": 5516.93,
-      "text": "To muzyka pełna energii, więc można się obejść bez kawy, która ma w sobie trochę groove metalu, trochę tych bardziej melodyjnych obrzeży, death metalu, trochę progresji, dobrze wymyślone, profesjonalne granie."
+      "start": 5201.66,
+      "end": 5203.28,
+      "text": "najlepszy zespół w"
     },
     {
-      "start": 5748.16,
-      "end": 5760.14,
-      "text": "Kolejny zespół, któremu wróżę dużą karierę, jeżeli tylko nie odciągną ich odgrania inne pomysły na życie, to Entreaty."
+      "start": 5203.28,
+      "end": 5204.9,
+      "text": "tegorocznym półfinale"
     },
     {
-      "start": 5760.14,
+      "start": 5204.9,
+      "end": 5206.67,
+      "text": "Road to Mystic, choć"
+    },
+    {
+      "start": 5206.67,
+      "end": 5208.11,
+      "text": "moim zdaniem jeden"
+    },
+    {
+      "start": 5208.11,
+      "end": 5210.27,
+      "text": "z lepszych zdecydowanie,"
+    },
+    {
+      "start": 5210.27,
+      "end": 5211.23,
+      "text": "ale przede"
+    },
+    {
+      "start": 5211.23,
+      "end": 5213.08,
+      "text": "wszystkim dlatego,"
+    },
+    {
+      "start": 5213.08,
+      "end": 5214.73,
+      "text": "że jestem w kropce"
+    },
+    {
+      "start": 5214.73,
+      "end": 5216.46,
+      "text": "próbując opisać tę"
+    },
+    {
+      "start": 5216.46,
+      "end": 5217.88,
+      "text": "muzykę, bo"
+    },
+    {
+      "start": 5217.88,
+      "end": 5218.96,
+      "text": "oczywiście wpływy"
+    },
+    {
+      "start": 5218.96,
+      "end": 5220.03,
+      "text": "są wyraźne."
+    },
+    {
+      "start": 5220.03,
+      "end": 5221.11,
+      "text": "Jest tam trochę i"
+    },
+    {
+      "start": 5221.11,
+      "end": 5222.03,
+      "text": "black metalu i"
+    },
+    {
+      "start": 5222.03,
+      "end": 5223.57,
+      "text": "trochę jakichś post"
+    },
+    {
+      "start": 5223.57,
+      "end": 5224.89,
+      "text": "hardkorowych rzeczy,"
+    },
+    {
+      "start": 5224.89,
+      "end": 5226.78,
+      "text": "innych dziwadeł i łamańców,"
+    },
+    {
+      "start": 5226.78,
+      "end": 5227.84,
+      "text": "no ale nazwy na to"
+    },
+    {
+      "start": 5227.84,
+      "end": 5229.36,
+      "text": "jakiejś jednoznacznej"
+    },
+    {
+      "start": 5229.36,
+      "end": 5230.9,
+      "text": "takiej, którą mógłbym"
+    },
+    {
+      "start": 5230.9,
+      "end": 5231.9,
+      "text": "rzucić i będą"
+    },
+    {
+      "start": 5231.9,
+      "end": 5233.34,
+      "text": "Państwo już wiedzieli"
+    },
+    {
+      "start": 5233.34,
+      "end": 5234.9,
+      "text": "co za chwilę usłyszycie,"
+    },
+    {
+      "start": 5234.9,
+      "end": 5236.83,
+      "text": "nie, nie ma. Takiej"
+    },
+    {
+      "start": 5236.83,
+      "end": 5238.36,
+      "text": "nazwy nie ma, więc"
+    },
+    {
+      "start": 5238.36,
+      "end": 5239.96,
+      "text": "rawny trzeba po"
+    },
+    {
+      "start": 5239.96,
+      "end": 5241.41,
+      "text": "prostu posłuchać."
+    },
+    {
+      "start": 5461.02,
+      "end": 5462.64,
+      "text": "Zawsze, kiedy widzę"
+    },
+    {
+      "start": 5462.64,
+      "end": 5463.89,
+      "text": "nazwę grupy Sunday"
+    },
+    {
+      "start": 5463.89,
+      "end": 5465.57,
+      "text": "at Nine, zastanawiam"
+    },
+    {
+      "start": 5465.57,
+      "end": 5466.77,
+      "text": "się, co ja robię w"
+    },
+    {
+      "start": 5466.77,
+      "end": 5468.52,
+      "text": "niedzielę o dziewiątej."
+    },
+    {
+      "start": 5469.34,
+      "end": 5470.12,
+      "text": "Nie śpię już, bo ja"
+    },
+    {
+      "start": 5470.12,
+      "end": 5472.02,
+      "text": "nie jestem ze śpiochów"
+    },
+    {
+      "start": 5472.02,
+      "end": 5473.96,
+      "text": "i wcześniej wstaję."
+    },
+    {
+      "start": 5475.64,
+      "end": 5475.81,
+      "text": "No ale chyba nic"
+    },
+    {
+      "start": 5475.81,
+      "end": 5479.08,
+      "text": "szczególnie interesującego."
+    },
+    {
+      "start": 5479.18,
+      "end": 5480.64,
+      "text": "Więc na pewno dobrym"
+    },
+    {
+      "start": 5480.64,
+      "end": 5482.21,
+      "text": "rozwiązaniem będzie,"
+    },
+    {
+      "start": 5482.21,
+      "end": 5483.54,
+      "text": "choćby w niedzielę"
+    },
+    {
+      "start": 5483.54,
+      "end": 5484.6,
+      "text": "o dziewiątej,"
+    },
+    {
+      "start": 5484.7,
+      "end": 5486.91,
+      "text": "sięgnięcie po wydany"
+    },
+    {
+      "start": 5486.91,
+      "end": 5489.86,
+      "text": "w ubiegłym roku debiutancki"
+    },
+    {
+      "start": 5489.86,
+      "end": 5491.43,
+      "text": "album Sunday at"
+    },
+    {
+      "start": 5491.43,
+      "end": 5492.04,
+      "text": "Nine,"
+    },
+    {
+      "start": 5492.14,
+      "end": 5493.57,
+      "text": "zatytułowany Chosen"
+    },
+    {
+      "start": 5493.57,
+      "end": 5494.92,
+      "text": "Obeid Forgotten."
+    },
+    {
+      "start": 5495.56,
+      "end": 5496.48,
+      "text": "To muzyka pełna"
+    },
+    {
+      "start": 5496.48,
+      "end": 5498.64,
+      "text": "energii, więc można"
+    },
+    {
+      "start": 5498.64,
+      "end": 5500.84,
+      "text": "się obejść bez kawy,"
+    },
+    {
+      "start": 5501.96,
+      "end": 5502.53,
+      "text": "która ma w sobie"
+    },
+    {
+      "start": 5502.53,
+      "end": 5505.14,
+      "text": "trochę groove metalu,"
+    },
+    {
+      "start": 5505.14,
+      "end": 5506.5,
+      "text": "trochę tych"
+    },
+    {
+      "start": 5506.5,
+      "end": 5509.07,
+      "text": "bardziej melodyjnych"
+    },
+    {
+      "start": 5509.07,
+      "end": 5510.78,
+      "text": "obrzeży death metalu,"
+    },
+    {
+      "start": 5510.78,
+      "end": 5512.65,
+      "text": "trochę progresji,"
+    },
+    {
+      "start": 5512.65,
+      "end": 5514.69,
+      "text": "dobrze wymyślone,"
+    },
+    {
+      "start": 5514.69,
+      "end": 5516.96,
+      "text": "profesjonalne granie."
+    },
+    {
+      "start": 5749.44,
+      "end": 5751.2,
+      "text": "Kolejny zespół, któremu"
+    },
+    {
+      "start": 5751.2,
+      "end": 5753.19,
+      "text": "wróżę dużą karierę,"
+    },
+    {
+      "start": 5753.19,
+      "end": 5754.66,
+      "text": "jeżeli tylko nie odciągną"
+    },
+    {
+      "start": 5754.66,
+      "end": 5756.58,
+      "text": "ich odgrania inne"
+    },
+    {
+      "start": 5756.58,
+      "end": 5758.4,
+      "text": "pomysły na życie,"
+    },
+    {
+      "start": 5758.4,
+      "end": 5760.12,
+      "text": "to Entreaty."
+    },
+    {
+      "start": 5760.12,
+      "end": 5762.27,
+      "text": "W 2024 roku wydali"
+    },
+    {
+      "start": 5762.27,
+      "end": 5763.64,
+      "text": "swój debiutancki"
+    },
+    {
+      "start": 5763.64,
+      "end": 5765.12,
+      "text": "album, nazywa się"
+    },
+    {
+      "start": 5765.12,
+      "end": 5766.53,
+      "text": "New Definition of"
+    },
+    {
+      "start": 5766.53,
       "end": 5767.4,
-      "text": "W 2024 roku wydali swój debiutancki album, nazywa się New Definition of an End."
+      "text": "an End."
     },
     {
       "start": 5767.92,
-      "end": 5783.34,
-      "text": "Posłuchamy oczywiście fragmentu tej płyty, no i proszę Państwa, wszystkim grupom, niezależnie od tego, jaką muzykę prezentują, życzyłbym tak dojrzałych debiutów na takim poziomie."
+      "end": 5768.13,
+      "text": "Posłuchamy"
     },
     {
-      "start": 5783.7,
-      "end": 5784.1,
+      "start": 5768.13,
+      "end": 5769.64,
+      "text": "oczywiście fragmentu"
+    },
+    {
+      "start": 5769.64,
+      "end": 5770.42,
+      "text": "tej płyty."
+    },
+    {
+      "start": 5771.08,
+      "end": 5772.86,
+      "text": "No i proszę Państwa,"
+    },
+    {
+      "start": 5772.86,
+      "end": 5774.53,
+      "text": "wszystkim grupom,"
+    },
+    {
+      "start": 5774.53,
+      "end": 5776.4,
+      "text": "niezależnie od tego,"
+    },
+    {
+      "start": 5776.4,
+      "end": 5778.71,
+      "text": "jaką muzykę prezentują,"
+    },
+    {
+      "start": 5778.71,
+      "end": 5780.76,
+      "text": "życzyłbym tak dojrzałych"
+    },
+    {
+      "start": 5780.76,
+      "end": 5782.29,
+      "text": "debiutów na takim"
+    },
+    {
+      "start": 5782.29,
+      "end": 5783.32,
+      "text": "poziomie."
+    },
+    {
+      "start": 5783.32,
+      "end": 5784.84,
       "text": "Entreaty."
     },
     {
-      "start": 5994.72,
-      "end": 6011.4,
-      "text": "Na koniec zespół, który prezentowałem tydzień temu, Uliata Digir. Uliata Digir to metal z braku lepszego terminu awangardowy, metal poszukujący."
+      "start": 5995.61,
+      "end": 5997.41,
+      "text": "Na koniec zespół,"
     },
     {
-      "start": 6011.4,
-      "end": 6039.54,
-      "text": "Czasem zupełnie nie metal, bo odpływają bardzo dalekie terytoria. Wydali na początku tego roku swój debiutancki album. Jest to naprawdę fantastyczna jazda, w której odnajdą się i fani Imperial Triumphant, czy Oransi Pazuzu, ale też ci, którzy pamiętają takie projekty jak chociażby Yakuza."
+      "start": 5997.41,
+      "end": 5998.57,
+      "text": "który prezentowałem"
     },
     {
-      "start": 6040.2,
-      "end": 6066.32,
-      "text": "Życzę zespołowi Uliata Digir jak najlepiej, choć trudne zadanie przed sobą postawili. Już się zamykam, bo i tak cała piosenka się nie zmieści, trwa 15 minut, ale to nie jest tak bardzo istotne, bo jestem przekonany, że nawet po tym, co się zmieści, sięgniecie po ten znakomity album."
+      "start": 5998.57,
+      "end": 6000.6,
+      "text": "tydzień temu, Uliata"
     },
     {
-      "start": 6067,
-      "end": 6074.18,
-      "text": "Uliata Digir na dobranoc, a ja żegnam się z Państwem. Do usłyszenia za tydzień."
+      "start": 6000.6,
+      "end": 6004.18,
+      "text": "Digir. Uliata Digir"
+    },
+    {
+      "start": 6004.18,
+      "end": 6007.68,
+      "text": "to metal z braku lepszego"
+    },
+    {
+      "start": 6007.68,
+      "end": 6010.29,
+      "text": "terminu, awangardowy,"
+    },
+    {
+      "start": 6010.29,
+      "end": 6011.39,
+      "text": "metal poszukujący."
+    },
+    {
+      "start": 6011.39,
+      "end": 6013.56,
+      "text": "Czasem zupełnie nie"
+    },
+    {
+      "start": 6013.56,
+      "end": 6015.82,
+      "text": "metal, bo odpływają"
+    },
+    {
+      "start": 6015.82,
+      "end": 6018.99,
+      "text": "bardzo dalekie terytoria."
+    },
+    {
+      "start": 6018.99,
+      "end": 6021.03,
+      "text": "Wydali na początku"
+    },
+    {
+      "start": 6021.03,
+      "end": 6023.93,
+      "text": "tego roku swój debiutancki"
+    },
+    {
+      "start": 6023.93,
+      "end": 6025.83,
+      "text": "album. Jest to"
+    },
+    {
+      "start": 6025.83,
+      "end": 6027.83,
+      "text": "naprawdę fantastyczna"
+    },
+    {
+      "start": 6027.83,
+      "end": 6029.93,
+      "text": "jazda, w której odnajdą"
+    },
+    {
+      "start": 6029.93,
+      "end": 6031.53,
+      "text": "się i fani Imperial"
+    },
+    {
+      "start": 6031.53,
+      "end": 6033.93,
+      "text": "Triumphant, czy Oransipa"
+    },
+    {
+      "start": 6033.93,
+      "end": 6035.35,
+      "text": "Zuzu, ale też ci,"
+    },
+    {
+      "start": 6035.35,
+      "end": 6036.86,
+      "text": "którzy pamiętają"
+    },
+    {
+      "start": 6036.86,
+      "end": 6037.97,
+      "text": "takie projekty jak"
+    },
+    {
+      "start": 6037.97,
+      "end": 6039.53,
+      "text": "chociażby Yakuza."
+    },
+    {
+      "start": 6040.11,
+      "end": 6042.31,
+      "text": "Życzę zespołowi Uliata"
+    },
+    {
+      "start": 6042.31,
+      "end": 6044.53,
+      "text": "Digir jak najlepiej,"
+    },
+    {
+      "start": 6044.53,
+      "end": 6046.27,
+      "text": "choć trudne zadanie"
+    },
+    {
+      "start": 6046.27,
+      "end": 6048.71,
+      "text": "przed sobą postawili."
+    },
+    {
+      "start": 6048.71,
+      "end": 6050.36,
+      "text": "Już się zamykam, bo"
+    },
+    {
+      "start": 6050.36,
+      "end": 6051.76,
+      "text": "i tak cała piosenka"
+    },
+    {
+      "start": 6051.76,
+      "end": 6053.52,
+      "text": "się nie zmieści, trwa"
+    },
+    {
+      "start": 6053.52,
+      "end": 6055.48,
+      "text": "15 minut, ale to"
+    },
+    {
+      "start": 6055.48,
+      "end": 6057.32,
+      "text": "nie jest tak bardzo"
+    },
+    {
+      "start": 6057.32,
+      "end": 6059.29,
+      "text": "istotne, bo jestem"
+    },
+    {
+      "start": 6059.29,
+      "end": 6060.85,
+      "text": "przekonany, że"
+    },
+    {
+      "start": 6060.85,
+      "end": 6061.87,
+      "text": "nawet po tym, co"
+    },
+    {
+      "start": 6061.87,
+      "end": 6064.03,
+      "text": "się zmieści, sięgniecie"
+    },
+    {
+      "start": 6064.03,
+      "end": 6065.58,
+      "text": "po ten znakomity"
+    },
+    {
+      "start": 6065.58,
+      "end": 6066.33,
+      "text": "album."
+    },
+    {
+      "start": 6066.83,
+      "end": 6068.46,
+      "text": "Uliata Digir na"
+    },
+    {
+      "start": 6068.46,
+      "end": 6070.64,
+      "text": "dobranoc, a ja żegnam"
+    },
+    {
+      "start": 6070.64,
+      "end": 6072.38,
+      "text": "się z Państwem. Do"
+    },
+    {
+      "start": 6072.38,
+      "end": 6074.19,
+      "text": "usłyszenia za tydzień."
     }
   ],
   "stats": {
-    "windowCount": 23,
-    "transcribedAudioSec": 1172.82,
-    "segmentCount": 130,
-    "characterCount": 11420
-  },
-  "sourceId": "2025-03-12-polskie-kapele-metalowe-w-drodze-na-mystic-festival-2025"
+    "windowCount": 20,
+    "transcribedAudioSec": 997.42,
+    "segmentCount": 604,
+    "characterCount": 10616
+  }
 }
